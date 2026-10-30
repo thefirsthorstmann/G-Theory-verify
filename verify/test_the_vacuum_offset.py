@@ -32,7 +32,7 @@ adds beyond it.
   pair, hence Om_m^2 — distinguishable in principle from pure-geometry
   vacua.
 
-  THE NAMED OPEN PROBLEM, stated with its teeth showing. Under the naive
+  THE NAMED OPEN PROBLEM, stated with its forbids showing. Under the naive
   expansion scalings the offset does not hold constant: frozen comoving
   ceiling with physical dilution gives rho ~ a^-4 (radiation-like); the
   pair-density route gives a^-6. Neither is w = -1. Either the ceiling and
@@ -104,7 +104,7 @@ def test_the_offset_is_infrared_and_the_catastrophe_never_arises():
     assert 8e122 < rho_planck / (OM_L * RHO_CRIT) < 9.5e122
 
 
-def test_the_equation_of_state_problem_is_named_with_teeth():
+def test_the_equation_of_state_problem_is_named_with_its_forbids():
     """Naive scalings fail w = -1 and are recorded before any reading."""
     # frozen comoving ceiling, physical dilution: E ~ 1/a, V ~ a^3 -> a^-4
     a = 2.0

@@ -6,7 +6,7 @@ that body's own mass. The worry was a strong-equivalence violation. It
 does not occur, and the reason comes from words already derived.
 
 THE NORDTVEDT PARAMETER IS A COMBINATION OF THE OTHERS: η = 4β − γ − 3.
-This paper derives γ = 1 (the ruler paying the enclosed variation) and
+This paper derives γ = 1 (the ruler carrying the enclosed variation) and
 β = 1 (the isotropic transform of the assembled metric), so **η = 0
 exactly** — not assumed, not fitted, and comfortably inside lunar
 ranging's four parts in ten thousand and the pulsar ensembles' one.

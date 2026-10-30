@@ -31,7 +31,7 @@ Theorem already required of any dimensionful quantity, arriving here by a
 second road.
 
 THE ADJUDICATION, which is the point. The cosmological ledger of
-2026-08-03 pre-registered three outcomes and killed two by data: the
+2026-08-03 pre-registered three outcomes and retired two by data: the
 record register (no acceleration) and the event-horizon register (w
 rising toward −1/3, wa > 0 — the wrong sign against the DESI
 preference), leaving the capacity register, w = −1 exact, as the only
@@ -45,7 +45,7 @@ evolve. So w = −1 EXACTLY, at every redshift, and the evolving
 frozen-horizon reading is excluded rather than merely disfavored.
 
 WHICH FORBIDS, sharply and against live data. The register no longer has
-a second register to retreat to. The banked kill condition stands and now
+a second register to retreat to. The banked refutation condition stands and now
 bites harder: sustained (w₀, wa) ≠ (−1, 0) at five standard deviations in
 two independent supernova compilations, with the low-redshift calibration
 dispute adjudicated, refutes the coordinate rule itself.
@@ -206,10 +206,10 @@ def test_the_capacity_statement_needed_no_growing_horizon():
                    / (3 * H * H / (8 * math.pi * G)) - 1.0) < 1e-12
 
 
-def test_the_kill_condition_stands_and_has_no_fallback():
+def test_the_refutation_condition_stands_and_has_no_fallback():
     """With the second register excluded there is nowhere to retreat, so
-    the banked kill condition now bears on the coordinate rule itself."""
-    kill = dict(quantity="(w0, wa)", target=(-1.0, 0.0), sigma=5,
+    the banked refutation condition now bears on the coordinate rule itself."""
+    refutation = dict(quantity="(w0, wa)", target=(-1.0, 0.0), sigma=5,
                 compilations=2, caveat="low-z calibration dispute adjudicated")
-    assert kill["target"] == (-1.0, 0.0) and kill["sigma"] >= 5
-    assert kill["compilations"] >= 2 and "calibration" in kill["caveat"]
+    assert refutation["target"] == (-1.0, 0.0) and refutation["sigma"] >= 5
+    assert refutation["compilations"] >= 2 and "calibration" in refutation["caveat"]

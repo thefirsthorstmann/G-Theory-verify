@@ -11,7 +11,7 @@ a prescription:
   1. the deficit is the summed census, adding exactly;
   2. the sum face gives g_tt = −(1 − 2d);
   3. the ruler stretches by 1/(1 − 2d) ALONG the deficit's gradient and
-     stays areal transverse to it — the difference face pays variation,
+     stays areal transverse to it — the difference face carries variation,
      and variation has a direction;
   4. equivalently, and as a check on the other three, the determinant
      equals the flat one.

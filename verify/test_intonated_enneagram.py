@@ -380,9 +380,9 @@ def test_the_doubling_order_splits_three_three_by_carry():
     whether the root-step carries:
         1->2->4->8   no carry, cost 0   (the pure single-digit powers 2^0..2^3)
         8->7->5->1   carries, cost 9 per step
-    Three free, three paying. 16 = 2^4 is the FIRST ELEMENT OF THE PAYING HALF, so
-    its span is the unique nine: it is the only step that has paid exactly once.
-    Everything after pays cumulatively.
+    Three free, three working. 16 = 2^4 is the FIRST ELEMENT OF THE WORKING HALF, so
+    its span is the unique nine: it is the only step that has settled exactly once.
+    Everything after costs cumulatively.
 
     NB this is a split WITHIN the doubling order and is NOT the banked hexad/triad
     split (hexad {1,2,4,5,7,8} against triad {3,6,9}). Different object, new here."""
@@ -551,8 +551,8 @@ def test_the_collapse_is_two_single_pair_steps_through_a_resting_place():
 
     assert moved[3] == [1] and moved[4] == [0]     # pair {2,7} first, then {1,8}
     assert F(1) + F(90, 360) == F(5, 4) and F(1) + F(80, 360) == F(11, 9)
-    assert (F(5, 4)) / (F(11, 9)) == F(45, 44)     # step one pays 45/44
-    assert (F(9, 8)) / (F(10, 9)) == F(81, 80)     # step two pays the syntonic comma
+    assert (F(5, 4)) / (F(11, 9)) == F(45, 44)     # step one costs 45/44
+    assert (F(9, 8)) / (F(10, 9)) == F(81, 80)     # step two costs the syntonic comma
 
     mid = [0, 45, 80, 120, 160, 200, 240, 280, 315]
     assert len(set(mid)) == 9
@@ -836,7 +836,7 @@ def test_constructibility_decays_monotonically_down_the_frontier():
     exactly the multiples of 15 degrees, and 9/9 layouts exist — two of them sit at
     the just end of this very frontier. The intonated layout is not distinguished
     by constructibility; it is distinguished by being the layout that keeps the
-    most of it while paying the least uniformity."""
+    most of it while costing the least uniformity."""
     from sympy import factorint
     FERMAT = {3, 5, 17, 257, 65537}
     con = lambda d: all(p in FERMAT and e == 1 for p, e in
@@ -1566,7 +1566,7 @@ def test_the_two_mirror_FIXED_POINTS_are_nodes_of_every_mode():
     """The root (seat 9, 0 deg) and the empty seat (180 deg) are the only places on
     the figure that never oscillate, in any mode. And the monopole k=0 -- the uniform
     mode -- is the only mode that costs nothing, and it is absent from the spring.
-    Neutral twice over: the seat that does not move, the mode that does not pay."""
+    Neutral twice over: the seat that does not move, the mode that does not work."""
     for k in (1, 2, 3, 4):
         u = [math.sin(2 * math.pi * k * j / 9) for j in range(9)]
         assert abs(u[0]) < 1e-12                      # the root never moves

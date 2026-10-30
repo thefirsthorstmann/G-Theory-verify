@@ -31,9 +31,9 @@ unification is the seat-held-from-below pattern (7.99999...; the FSC paper's
 GRADES.  Every identity below: exact, forced arithmetic.  The reading -- a
 decimal value is a turn-statement riding the wheel, and instruments probing
 past the turn read wheel-plus-drive rather than object (the overblow, CC's
-flute) -- is a CONJECTURE with named teeth: the alpha war resolving floor-ward
+flute) -- is a CONJECTURE with named forbids: the alpha war resolving floor-ward
 (Berkeley-ward) is its confirmation direction; reconciliation at the Paris-side
-centers strands it; any determination landing outside (.035999, .036) kills
+centers strands it; any determination landing outside (.035999, .036) refutes
 the window census.  The g-2 route is the stated wrinkle: no recoil to overblow,
 yet it sits mid-pack; its drive would have to be the depth of the QED series
 itself.  THE SWEEP: the pre-registered candidate set (commas, halves, banked

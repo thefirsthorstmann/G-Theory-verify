@@ -135,7 +135,7 @@ def test_the_lead_in_minimal_form_its_type_flag_and_the_G_prediction():
     bare fit. PREDICTION: if the count is ever forced, the framework outputs
     G = 5 x 2^-151 x hbar c / m_e^2, ~35x sharper than CODATA-18 and sitting
     -106 ppm from its centre -- inside the unresolved G discordance, so the
-    lead is neither killable nor confirmable on today's G."""
+    lead is neither refutable nor confirmable on today's G."""
     assert F(5, 4) * F(1, 2 ** 149) == F(5, 2 ** 151)      # minimal form, exact
 
     hbar, c = 1.054571817e-34, 299792458.0                 # exact (SI 2019)
@@ -441,10 +441,10 @@ def test_the_comma_ledger_selects_the_up_branch():
     assert F(2999997, 10 ** 6) == 3 * (1 - F(1, 10 ** 6))
 
 
-def test_the_exact_slide_and_the_369_digit_read_killed():
+def test_the_exact_slide_and_the_369_digit_read_retired():
     """The {1,8} slide now has a closed form: s = (sec 50 - sqrt 2)/(1 + tan 50),
     angle 3.6942 degrees. The '3.69' was a two-decimal display of mine; the
-    digit-read (three-six-nine) dies at the third decimal. Pinned so the
+    digit-read (three-six-nine) fails at the third decimal. Pinned so the
     pattern cannot regrow from the rounding."""
     s = (1 / math.cos(math.radians(50)) - math.sqrt(2)) / (1 + math.tan(math.radians(50)))
     # it satisfies the defining condition: the slide sends the 45-point to 40
@@ -652,7 +652,7 @@ def test_the_tower_law_and_the_assembled_sentence():
     combination 15, (2) the promotion law's applicability (anchored by
     2->3->7->127 being the figure's own chain), (3) the single gait. Those
     three are where the adversarial pass must aim."""
-    assert float(F(5, 2 ** 15 - 1)) > 1e-4                 # the literal sentence dies
+    assert float(F(5, 2 ** 15 - 1)) > 1e-4                 # the literal sentence fails
 
     assert 2 ** 2 - 1 == 3 and 2 ** 3 - 1 == 7 and 2 ** 7 - 1 == 127
     # promote(2)=3, promote(3)=7, promote(7)=127 -- the figure's chain, one
@@ -665,11 +665,11 @@ def test_the_tower_law_and_the_assembled_sentence():
     assert F(5, 2 ** phi15 - 1) == F(5, 2 ** 151 - 1)      # the sentence's object
 
 
-def test_the_coverage_theorem_that_killed_catch_three():
+def test_the_coverage_theorem_that_retired_catch_three():
     """Regime methodology, pinned so it is reusable: near m ~ 1.005 the grid
     {1 + 1/n} has spacing ~1/n^2 ~ 24 ppm, so EVERY value in the band sits
     within ~12 ppm of some banked-looking n. Total coverage = zero information.
-    This is what killed the (205/204) x 2^-127 scan -- and it kills the whole
+    This is what retired the (205/204) x 2^-127 scan -- and it refutes the whole
     class: a match to 1 + 1/n at n ~ 200 can never be evidence by itself."""
     for probe in (1.004879, 1.00463, 1.00512, 1.00548):    # arbitrary values
         best = min(abs(probe - (1 + 1 / n)) for n in range(150, 261))

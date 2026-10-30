@@ -36,7 +36,7 @@ GRAVITY: NO ATTAINED ZERO, THEREFORE NO SINGULARITY (2026-08-15).
   THE DOCTRINE AT BOTH ENDS, which is the tidy part. The program forbids the
   attained zero. At the NEAR end that forbids a zero separation, which removes
   the singularity (this file). At the FAR end it forbids a sharing function
-  that reaches exactly zero — which kills max(0,1-x), the kinked F that the
+  that reaches exactly zero — which excludes max(0,1-x), the kinked F that the
   naive partition picture produces, and pushes F into the family that only
   approaches zero, which is precisely the family with the Mellin decay that
   keeps the ripple beneath measurement. ONE DOCTRINE, BOTH ENDS, and it happens
@@ -134,7 +134,7 @@ def test_the_floor_leaves_an_exact_short_range_correction():
 
 
 def test_the_doctrine_reads_at_both_ends():
-    """No attained zero: near end kills the singularity, far end kills the
+    """No attained zero: near end removes the singularity, far end removes the
     kinked F. One banked doctrine, two consequences."""
     kink = lambda x: max(0.0, 1.0 - x)
     assert kink(1.0) == 0.0 and kink(2.0) == 0.0       # ATTAINS zero — forbidden

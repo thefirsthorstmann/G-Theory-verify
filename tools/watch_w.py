@@ -9,7 +9,7 @@ constant of integration, so
 and there is no second register to retreat to — the frozen-horizon branch,
 which would have allowed an evolving term, was withdrawn on 2026-08-18.
 
-The kill condition, banked 2026-08-03, is a CONJUNCTION of three things and
+The refutation condition, banked 2026-08-03, is a CONJUNCTION of three things and
 not one:
 
     sustained (w0, wa) != (-1, 0) at >= 5 sigma
@@ -24,7 +24,7 @@ condition, and reminds you that the other two are what actually close it.
                             --wa -0.4  --wabar 0.25 --label "DESI DR2 + PantheonPlus"
     python3 tools/watch_w.py --compilations 2 --adjudicated
 
-Verdicts are two-sided: a pair can kill the claim by landing far, or support
+Verdicts are two-sided: a pair can refute the claim by landing far, or support
 it by landing close with tight bars.
 """
 
@@ -75,7 +75,7 @@ def report(label, w0, w0bar, wa, wabar, compilations, adjudicated):
             print("  VERDICT: ON NOTICE. The number is fatal but the conjunction is")
             print("           not complete. This is the state to watch, not to act on.")
     elif s >= 3.0:
-        print("  VERDICT: IN TROUBLE at %.1f sigma. One tightening reaches the kill." % s)
+        print("  VERDICT: IN TROUBLE at %.1f sigma. One tightening reaches the refutation." % s)
     elif max(w0bar, wabar) < 0.02:
         print("  VERDICT: SURVIVES A SHARP TEST. Bars under two hundredths and the")
         print("           position still standing. This is the outcome that counts.")
@@ -105,7 +105,7 @@ def main():
     print("    evolve. The evolving alternative was withdrawn 2026-08-18 and")
     print("    there is no second register.")
     print()
-    print("THE KILL, banked 2026-08-03 -- a conjunction of three:")
+    print("THE REFUTATION, banked 2026-08-03 -- a conjunction of three:")
     print("    (w0, wa) != (-1, 0) at >= %.0f sigma" % KILL_SIGMA)
     print("    in >= %d independent SN compilations" % NEED_COMPILATIONS)
     print("    with the low-z calibration dispute adjudicated")

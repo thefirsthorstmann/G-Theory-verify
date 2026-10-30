@@ -6,7 +6,7 @@ The banked pieces (each at its own grade, none new here):
   * one carry = T(n) commas at rung n;
     comma(n) = 2/(n(n+1)); T(n)*comma(n) = 1   (forced, banked 2026-08-03)
   * T(7) = 28 survived the trail-of-28 audit (2026-08-04); the PERFECT-NUMBER
-    reading of 28 DIED the same day (failed its own 8128 prediction) and this
+    reading of 28 was RETIRED the same day (failed its own 8128 prediction) and this
     battery does not rest on it.
 
 THE CLOSURE (2026-08-31, this battery's reason to exist), exact:
@@ -155,7 +155,7 @@ def test_the_displacement_family_frame():
     composite dress = (Dn - Dp)/2 x 10, split dress = (Dn + Dp) x 10 (units
     1e-6 u from offset units 1e-5).  Ordering fact: the higher floor displaces
     more (66's floor 33 vs 72's floor 9), sign-consistent with octaves-free/
-    floor-paid.  Razor exclusions pinned: no licensed static closure."""
+    floor-settled.  Razor exclusions pinned: no licensed static closure."""
     Dp = (1.008 - MP) * 1e5 - 72
     Dn = (MN - 1.008) * 1e5 - 66
     assert abs((Dn - Dp) / 2 * 10 - ((MP - 1.00728) + (MN - 1.00866)) / 2 * 1e6) < 1e-9
@@ -167,9 +167,9 @@ def test_the_displacement_family_frame():
     assert abs(Dn / Dp - 1.5) > 0.05 and abs(Dn / Dp - 1.4) > 0.005
 
 
-def test_the_timeline_kills_are_pinned():
-    """The cycle-count campaign's first sitting (2026-08-31): razor kills, so
-    they are not rediscovered.  The (28,39) common-slip pair dies at 13.8
+def test_the_timeline_refutations_are_pinned():
+    """The cycle-count campaign's first sitting (2026-08-31): razor refutes, so
+    they are not rediscovered.  The (28,39) common-slip pair fails at 13.8
     sigma; the discharge-as-eleven-commas at ~15 sigma; N = 50 (the banked
     EW->CMB count) yields no licensed comma.  The LIVE candidate is Watch-tier
     only: syntonic comma per octave x 39.328(4) octaves = the neutron load,
@@ -197,16 +197,16 @@ def test_the_seating_rung_derives_as_the_hexad_part():
     the neutral pion's neighbourhood (+0.7%), a different office, signpost
     only.  License: 6 = the turn's digits, the reptend period, the reseats per
     octave.  Grade: STRIKING (scan stated) + Reading (the why of six is open).
-    FORBID: lattice T_c leaving [153, 160] MeV kills the exact form.
+    FORBID: lattice T_c leaving [153, 160] MeV refutes the exact form.
 
     THE CLOCK READING it completes (CC's decimal semantics): the value's turn
     is the IDENTITY (the seat), the wheel is CIRCULATION (free), and the dress
     is HISTORY — the neutron's sixth-decimal content reads the elapsed
     development, N = log2(m_p/(6 T_CMB)) = 39.276 octaves of cooling since
     the hadrons sat down.  The deposit per octave is thereby razor-boxed:
-    s = load/N = 0.0125166(10) — and the derivation KILLS the naive syntonic
+    s = load/N = 0.0125166(10) — and the derivation REFUTES the naive syntonic
     branch (1/80 at ~13 sigma) and the per-decade 1/24 (~21 sigma): a real
-    derivation may kill its campaign's favourite, and this one did.  CAUTION
+    derivation may refute its campaign's favourite, and this one did.  CAUTION
     PINNED: at this precision every superparticular (1+1/k) family matches
     SOME k by construction (here k = 765 = 45x17; CC's notes carry 51x15 =
     765) — guaranteed-hit decoration, not evidence.  The nucleons' clock
@@ -237,7 +237,7 @@ def test_the_why_of_six():
     carry price at the tower's base rung T(3) = 6 with comma(3) = 1/6, the
     web's seed product 2x3, and the banked sixes (reptend period, turn
     digits, reseats per octave).  THE FENCE: the perfect-number reading of 6
-    died 2026-08-04 (N3, at 8128); nothing here rests on it — the surviving
+    retired 2026-08-04 (N3, at 8128); nothing here rests on it — the surviving
     frame is T(n)/comma(n).  THE MECHANISM (Reading, one confirmed instance):
     T_seat = m_p x comma(3) — the seat commits when the temperature falls to
     one rung-3 comma of the object's own mass, the minimum legal transfer at
@@ -273,7 +273,7 @@ def test_the_deposit_is_a_dressed_syntonic():
     octave — on its own degree's turn.  One object, one degree, one syntonic
     per octave: the per-octave law is occupancy, not choice.  (Which degree
     is the nucleon's, the process dress, and the proton's discharge law
-    remain the open set.)  Killed and pinned: Pythagorean-per-octave (903
+    remain the open set.)  Retired and pinned: Pythagorean-per-octave (903
     sigma), six-syntonic-per-octave (5e4 sigma), ln(81/80) (75 sigma), the
     N-offset repairs (>= 19 sigma)."""
     import math
@@ -311,7 +311,7 @@ def test_the_degree_identification():
     above the proton's seat, 40 x (9/8)^5 / 72 = 32805/32768.  The schisma
     (+0.1129%) is NEAR the process dress (+0.1327%) but 15% low: kept apart.
     The axis object's touching schedule stays open (the cycle-close slip is
-    Pythagorean-sized: killed)."""
+    Pythagorean-sized: retired)."""
     assert 72 == 3 * 24 and 66 == 2 * 33
     assert F(40, 1) * F(9, 8) ** 5 / 72 == F(32805, 32768)   # the schisma, exact
     assert abs(2.79284734 / -1.91304273 - -1.45990) < 1e-5   # the soft mu ratio
@@ -444,9 +444,9 @@ def test_the_process_dress_is_the_fork_gap():
     is THE FORK'S GAP worn three ways — +0.133(8)% on the deposit, 0.0521
     octaves on the count, the lattice's 3.7-sigma objection to 162 MeV.
 
-    THE KILL THAT PROVED UNIFORMITY: the spill-share candidate (1/216 of the
+    THE REFUTATION THAT PROVED UNIFORMITY: the spill-share candidate (1/216 of the
     proton's spill lands on the axis; predicts the neutron dress as 1/768 at
-    +0.3 sigma — beautiful) DIES at 565 sigma on its own second prediction,
+    +0.3 sigma — beautiful) FAILS at 565 sigma on its own second prediction,
     the proton's displacement.  Like 8128.  Since Dp/Dn holds 23/32 at 0.2
     sigma, the dress CANCELS in the ratio: it rides the deposit as delivered,
     identically for both recipients — source/clock-side, never landing-side.
@@ -471,7 +471,7 @@ def test_the_process_dress_is_the_fork_gap():
     dress = Dn / N / s0 - 1
     Np = Dn / s0
     assert abs(dress - (Np / N - 1)) < 1e-12               # the identity: one object
-    assert abs((23 / 32) * N * s0 - Dp) / 8.3e-7 > 500     # the spill-share: killed
+    assert abs((23 / 32) * N * s0 - Dp) / 8.3e-7 > 500     # the spill-share: retired
     f = 2 ** (Np - N)
     assert abs(f - 29 / 28) / 0.0023 < 1                   # the bridge edge above
     assert abs(f - 28 / 27) / 0.0023 < 1                   # the bridge edge below
@@ -493,12 +493,12 @@ def test_the_alpha_is_a_current_not_a_ledger():
     offices of the sixth decimal.  Tier-3's alpha-clock premise was the
     wrong office — which is why its closure failed, honestly, when tested.
 
-    THE CURRENT MODEL, razor, no free parameter, KILLED and pinned: arrival
+    THE CURRENT MODEL, razor, no free parameter, RETIRED and pinned: arrival
     (9/32)s per octave, leak 3/64 on the standing current, steady state =
     (9/32)(64/3)s = SIX DEPOSITS EXACTLY — one rotation's worth in flight,
     0.7510(1)e-6 — excluded by every war camp at >= 3.4 sigma.  The
     noticing (partition x leak-inverse = the tick count) stays beside its
-    kill.  THE SURVIVING FORM: the finite flight, d_alpha = flow x tau with
+    refutation.  THE SURVIVING FORM: the finite flight, d_alpha = flow x tau with
     tau/N = 1/r identically — the borrow in flight for 3/5 of the age
     (La's inverse, the blend) or 4/7 (the seed's fourth, Paris).  The war
     chooses the fraction; both endings are licensed and named."""
@@ -644,7 +644,7 @@ def test_the_gate_toll_candidate():
     and log2(25/24) at -2.1; 28/27 is 19x closer, UNIQUE in the razor band,
     and pure web (2^2 x 7 / 3^3).  READING: seating is receipt zero — the
     commitment (Origin III: rounding is costly) charges one septimal step at
-    the gate, partitioned 23/32 like every receipt (a neutron-only toll dies
+    the gate, partitioned 23/32 like every receipt (a neutron-only toll fails
     at 16 sigma on the ratio).  THE TWO FACES ARE ONE IDENTITY: load counts
     from 14 m_p/81 = 162.17 MeV while the CROSSOVER observable stays m_p/6 —
     the 162 MeV lattice tension dissolves; the lattice never sees the gate.

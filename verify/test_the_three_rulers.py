@@ -23,7 +23,7 @@ from the weak. The account's boundary sits exactly where physics' boundary
 sits, which is a fact in its favour once stated plainly and a weakness
 only while left unremarked.
 
-A CANDIDATE TESTED AND KILLED, on two counts. The nuclear-to-Planck ratio
+A CANDIDATE TESTED AND RETIRED, on two counts. The nuclear-to-Planck ratio
 is 7.0710 × 10¹⁹ and 5√2 = 7.07107, a miss of seven parts per million —
 inside the eleven-ppm floor that G's own uncertainty imposes. It does not
 survive. Sweeping ten thousand words of the form 2^a3^b7^c5^e(√2) and

@@ -1,4 +1,4 @@
-"""test_the_covariant_trigger.py — THE BOARD'S DEEPEST CUT, PAID
+"""test_the_covariant_trigger.py — THE BOARD'S DEEPEST CUT, SETTLED
 (2026-08-17). The objection: §9's meeting theorem speaks of two clocks
 "run on one shared tick," and simultaneity of carry boundaries at
 separated places is frame-dependent — the failure mode that has decided
@@ -91,7 +91,7 @@ def test_the_union_set_is_frame_independent_and_the_naive_one_is_not():
                            for j, (tb, _) in enumerate(Bb) if abs(tb - ta) < 1e-9})
     assert len(set(map(frozenset, invariant_sets))) == 1        # one set, all frames
     assert invariant_sets[0] == {(3, 2), (8, 5)}
-    assert naive_sets[0] and not any(naive_sets[1:])            # the naive one dies
+    assert naive_sets[0] and not any(naive_sets[1:])            # the naive one fails
 
 
 def test_selectivity_is_per_tick_and_averages_to_the_bilinear_law():

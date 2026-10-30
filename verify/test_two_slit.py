@@ -35,7 +35,7 @@ def test_fringe_ladder_is_quantized():
         assert (a1 + a2, b1 + b2) == (4, 0)
 
 
-def test_which_path_rounding_kills_the_fringes():
+def test_which_path_rounding_erases_the_fringes():
     """Reading the node = rounding its phase: the screen goes flat —
     the discarded half (the phase, the M-face) WAS the fringe."""
     assert which_path_rounding(1, 1) == 2          # flat, no d anywhere

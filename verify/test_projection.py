@@ -66,7 +66,7 @@ def test_missing_least_action_is_rejected():
 
 
 def test_the_crown_jewels_are_well_formed():
-    """Worst-case #2 paid: the muon, the 1836, and the 137 rendered as
+    """Worst-case #2 settled: the muon, the 1836, and the 137 rendered as
     well-formed projections — selection QUANTIFIED, not confessed
     (muon: 1-of-6, p ~ 6.8e-4 with the post-hoc caveat; 1836: the 1800
     rival on the record; 137: additive form priced cheap, the block

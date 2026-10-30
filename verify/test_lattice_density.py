@@ -16,7 +16,7 @@ def test_validation_anchor_the_gA_scan():
 def test_theta23_razor_tiers():
     """4/7: rivals 3/5 (q<=7), 5/9 (q<=10), 13/23 (q<=23), 27/47 (q<=50).
     Uniqueness sigma at q<=10: 0.0079 — current 0.019 needs x2.4;
-    at q<=23 (killing 13/23): 0.0031 — needs x6."""
+    at q<=23 (excluding 13/23): 0.0031 — needs x6."""
     seat = F(4, 7)
     assert nearest_rival(seat, 7)[0] == F(3, 5)
     assert nearest_rival(seat, 10)[0] == F(5, 9)

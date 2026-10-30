@@ -116,7 +116,7 @@ def test_the_ideal_sits_four_hundredths_of_a_percent_from_the_round_value():
     assert abs(_h0(CELL) - 70.05) < 0.01
 
 
-def test_the_kill_threshold_is_eight_tenths_of_a_percent():
+def test_the_refutation_threshold_is_eight_tenths_of_a_percent():
     """Hold the chiral centre fixed and tighten the bar. Three sigma arrives
     at a bar of about 0.0013, which is 0.8 percent."""
     n0 = 3 * 7 ** 3 / (2 ** 11 * math.pi)
@@ -124,10 +124,10 @@ def test_the_kill_threshold_is_eight_tenths_of_a_percent():
     assert abs(centre - n0) / 0.007 < 1.0               # today: cannot discriminate
     for bar, floor in ((0.005, 0.7), (0.003, 1.3), (0.002, 1.9), (0.0016, 2.4)):
         assert abs(centre - n0) / bar > floor
-    kill = abs(centre - n0) / 3
-    assert 0.00130 < kill < 0.00140                     # the bar that ends it
-    assert 0.008 < kill / n0 < 0.009                    # eight tenths of a percent
-    assert abs(centre - n0) / kill >= 3.0
+    bar = abs(centre - n0) / 3
+    assert 0.00130 < bar < 0.00140                     # the bar that ends it
+    assert 0.008 < bar / n0 < 0.009                    # eight tenths of a percent
+    assert abs(centre - n0) / bar >= 3.0
 
 
 def test_the_expansion_side_of_the_watch_is_already_sharper_against_one_camp():

@@ -60,7 +60,7 @@ definition would make that mean what it says.
   swapped and the spill is one-way. But topology alone would let you unwind as
   easily as wind, so the DIRECTION stays with the rounding clause.
 
-  AND THE CONDITIONAL IS ALREADY PAID: all three forbid conditionally on
+  AND THE CONDITIONAL IS ALREADY SETTLED: all three forbid conditionally on
   physical quantities being held forms, and the held form is the banked
   wheel-read at modulus one. Same object, different modulus.
 
@@ -185,7 +185,7 @@ def test_entropy_is_zero_between_carries_and_one_bit_at_them():
     a2, b2 = tick(a, b, F(1, 8))
     assert (a2, b2) == (124, F(1, 4))
     assert tick(a2, b2, F(-1, 8)) == (a, b)            # invertible: zero cost
-    # but at the boundary the collapse is where the branch dies:
+    # but at the boundary the collapse is where the branch vanishes:
     assert _collapse(998, F(1)) == _collapse(999, F(0)) == 999
     assert (998, F(1)) != (999, F(0))                  # two states, one value
 

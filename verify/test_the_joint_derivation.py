@@ -45,7 +45,7 @@ THIRD THING IT ALSO PRODUCES (2026-08-15).
 
   THE FORBID, which is the useful output. This mechanism predicts gravity is
   log-periodic with exactly one cycle per factor-b in separation, at the stated
-  amplitude. A convergent null across a single decade, at any scale, kills it.
+  amplitude. A convergent null across a single decade, at any scale, refutes it.
   That is a sharper falsification condition than the smooth law would have
   given, and it is the reason the negative is worth keeping.
 """

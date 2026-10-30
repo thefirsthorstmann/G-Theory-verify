@@ -1,7 +1,7 @@
 """test_vacuum_campaign.py — PART THREE OPENS: the vacuum, 2026-08-09.
 
 The banked identity rho_Lambda = rho_P N^-2 = pi rho_P / S_hor gains a mechanism
-(Theorem 8 of the gravity paper at the k-less tier) and its owed teeth-test (K4,
+(Theorem 8 of the gravity paper at the k-less tier) and its owed forbid-test (K4,
 journal:1582) is BUILT: the parameter-free w(z) triplet. Everything here is a
 ratio or an exact congruence except the flow integrations, whose closure is
 asserted, not narrated. Verdicts in this file are asserts — never prose written
@@ -263,7 +263,7 @@ def test_reader_Bprime_and_the_crossing_trinity():
     DESI DR2's CPL fits (Gaussian approx) B-prime sits at 4.8-6.8 sigma where
     LCDM sits at 3.6-5.0 in the same metric -- one to two sigma WORSE than
     LCDM, because its running (wa ~ +0.56 over the data range) opposes the
-    data's hint. It dies with LCDM if wa < 0 confirms; it is distinguished
+    data's hint. It is refuted with LCDM if wa < 0 confirms; it is distinguished
     FROM LCDM by positive running and the crossing-now signature. Recorded as
     the refined candidate at reading-grade dynamics, not a victory."""
     cH = math.sqrt(2 / 3)

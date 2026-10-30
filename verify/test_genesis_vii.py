@@ -130,7 +130,7 @@ def test_the_neutrino_note_is_not_a_stake():
     from NEGATIVE to 0.3 eV across the current h band. Pure h-leverage
     is not a prediction; logged as consistency-note with a double wake."""
     smn = lambda h: (4 / 15 * h ** 2 - 0.1200) * 93.14
-    assert smn(0.67) < 0                          # dies at low h
+    assert smn(0.67) < 0                          # fails at low h
     assert 0.05 < smn(0.6736) < 0.15              # plausible at canonical h
     assert smn(0.68) > 0.25                       # explodes at high h
 

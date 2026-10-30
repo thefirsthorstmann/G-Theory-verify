@@ -114,7 +114,7 @@ MW_OVER_MZ = {
     "least_action": "9/8 = the FIRST overshoot (the escapement's own "
                     "interval); 13 = the NEXT ladder rung after the "
                     "seat's 17 — no deeper rung skipped",
-    "grade": "Striking, pre-registered (PDG side; kill > 0.8820)",
+    "grade": "Striking, pre-registered (PDG side; refuted above 0.8820)",
 }
 
 MU_RATIO = {
@@ -150,7 +150,7 @@ R_MAGNETIC = {
     ],
     "in_system": 0.8487263666666667,
     "observed": ("field split: dispersive 0.846-0.847 | lattice 0.811",
-                 "side taken HIGH; kill < 0.83",
+                 "side taken HIGH; refuted below 0.83",
                  "the two camps read different systematics; the "
                  "framework's stream was re-identified magnetic at 13 "
                  "sigma from charge — discriminating, not convenient"),

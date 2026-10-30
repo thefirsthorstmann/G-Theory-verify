@@ -24,7 +24,7 @@ clause does not, and is stated.
   a permutation because three and eight are coprime) admits exactly ONE
   composition law. Three is invertible mod eight, so the tick cancels and
   f = addition is forced; max, min, lcm, gcd, product, xor, first and
-  ceiling-average each die at a named witness. k_union = k_a + k_b.
+  ceiling-average each fail at a named witness. k_union = k_a + k_b.
 
   CRITERION THREE, THE LEDGER. The union conserves the count and destroys the
   which-is-which: exactly two ordered pre-images, exactly one bit, matching

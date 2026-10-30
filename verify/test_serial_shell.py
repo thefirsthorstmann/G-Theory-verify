@@ -88,11 +88,11 @@ def test_the_rate_leg_closes_the_concentrated_collapse():
     assert rate_depth_cap(9e13, 1.0) < 250        # even 1 g of mc^2: finite
 
 
-def test_the_universal_form_kills_every_schedule():
+def test_the_universal_form_refutes_every_schedule():
     """Referee-pass strengthening: the rate leg is SCHEDULE-UNIVERSAL.
     Any summable schedule (geometric, polynomial, anything) has
     tau_n -> 0, so it crosses the ML floor at a finite stage — the
-    supertask dies with no scaling assumption at all."""
+    supertask fails with no scaling assumption at all."""
     from serial_shell import universal_stage_cap
     t_min = 3.31e-39                              # pi hbar / 2E for 5e4 J
     k41 = lambda n: 1.0 * 2 ** (-2 * n / 3)      # the K41 geometric schedule

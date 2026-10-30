@@ -1,15 +1,15 @@
-"""test_the_spatial_word.py — GAMMA, PAID (2026-08-16). The last named
+"""test_the_spatial_word.py — GAMMA, SETTLED (2026-08-16). The last named
 word of the weak field. The banked four-valued quantity doctrine (just,
 not tempered: sum and difference are faces of one directed object) splits
-the two reads: a CLOCK is a sum-face read, compared remotely — it pays
+the two reads: a CLOCK is a sum-face read, compared remotely — it carries
 the account's VALUE, two legs, the derived budget line y² = 1 − 2d. A
-RULER is a difference-face read, compared locally — it pays the
-account's VARIATION. The shell theorem kills variation inside shells
+RULER is a difference-face read, compared locally — it carries the
+account's VARIATION. The shell theorem removes variation inside shells
 (outer shells: value without variation), so the ruler's tax is the
 ENCLOSED account's edge amplitude alone: dℓ = dr/y_enc,
 g_rr = 1/(1 − 2φ_enc). Three regimes land GR-exact at once — exterior
 (γ = 1, Schwarzschild complete), interior (the interior solution's own
-e^λ), hollow shell (space exactly flat while the clock still pays) —
+e^λ), hollow shell (space exactly flat while the clock still carries the account) —
 and the classical file follows: light's full 4GM/c²b with the factor
 two derived, the Shapiro (1+γ) = 2, β = 1 through the isotropic
 transform, the perihelion base 6πGM/pc² as the metric's own. The wall
@@ -24,7 +24,7 @@ def test_the_ruler_word_in_three_regimes():
     """g_rr = 1/(1 − 2φ_enc) is Schwarzschild outside (enclosed = all),
     the interior solution's e^λ inside a uniform body
     (φ_enc = φ_R r²/R²), and exactly 1 — flat — inside a hollow shell
-    (enclosed = 0), where the clock still pays the account: the split
+    (enclosed = 0), where the clock still carries the account: the split
     general relativity itself carries, from the layers' own logic."""
     phiR = 0.1
     for x in (0.3, 0.7, 1.0):
@@ -138,7 +138,7 @@ def test_the_exterior_metric_assembles_to_schwarzschild():
         iso_product = (((1 - u / 4) / (1 + u / 4)) ** 2) * (1 + u / 4) ** 4
         assert areal_product == 1.0                     # areal form: product one
         assert abs(iso_product - 1.0) > u * u / 10      # isotropic: it is not
-    assert 1 - 2 * (GM / (2 * GM)) == 0                 # both words die at r = 2
+    assert 1 - 2 * (GM / (2 * GM)) == 0                 # both words vanish at r = 2
 
 
 def test_the_wall_fork_localizes_to_the_interior_clock():

@@ -11,7 +11,7 @@ What is borrowed is the **femtometre** and nothing else.
 WHAT FOLLOWS, FIRST. A nucleon occupying a sphere of that radius fixes the
 saturation density at 3·7³/(2¹¹π) = 0.1599321 per cubic femtometre. Chiral
 effective theory puts it at 0.164 ± 0.007, so the statement sits six
-tenths of a standard deviation low — agreeing, and tightenable to a kill.
+tenths of a standard deviation low — agreeing, and tightenable to a refutation.
 
 WHAT FOLLOWS, SECOND. With the banked dimensionless depth of 10⁴² and the
 frozen comoving horizon's own closed form, the expansion rate comes out

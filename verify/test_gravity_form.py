@@ -62,7 +62,7 @@ def test_the_monopole_is_the_only_free_mode_and_is_absent_from_the_spring():
 
 def test_the_dipole_vanishes_exactly_when_the_two_fixed_points_weigh_the_same():
     """Mode index IS multipole order on this ring. A source on the two antipodal
-    fixed points has M_k = a + b(-1)^k. So the dipole dies iff a == b, and then
+    fixed points has M_k = a + b(-1)^k. So the dipole vanishes iff a == b, and then
     the lowest radiating moment is the QUADRUPOLE -- spin-2. If instead gravity
     weighted only the OCCUPIED seat (a=1,b=0) the dipole would survive and the
     prediction would be spin-1."""
@@ -76,7 +76,7 @@ def test_the_dipole_vanishes_exactly_when_the_two_fixed_points_weigh_the_same():
     # (node of every mode), so a coupling whose criterion is "does not oscillate"
     # cannot distinguish them. The criterion itself is a reading, not forced.
 
-    # HONEST LIMIT, kept: with a == b EVERY odd moment dies, not just the dipole.
+    # HONEST LIMIT, kept: with a == b EVERY odd moment vanishes, not just the dipole.
     # GR does radiate at odd l (mass octupole). So the two-delta model is too
     # crude to be final; only the LEADING-ORDER statement survives.
     assert all(M(1, 1, k) == 0 for k in (1, 3, 5, 7))
@@ -331,7 +331,7 @@ def test_the_deficit_is_sourced_absolutely_and_universal_relatively():
         absolute deficit = k x 10^-6  -- proportional to the source count (F ~ M)
         relative deficit = 10^-6      -- identical for every k (equivalence principle)
     Gravity's two signatures at once. The sourcedness plus the pinned inverse
-    square are the discriminators that kill the Lambda rival at seat level
+    square are the discriminators that refute the Lambda rival at seat level
     (Lambda is unsourced, and its effective force grows with distance)."""
     r = 142857
     rotations = {int(str(r)[i:] + str(r)[:i]) for i in range(6)}

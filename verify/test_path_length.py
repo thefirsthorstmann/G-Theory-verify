@@ -656,7 +656,7 @@ def test_the_sectors_do_not_map_onto_fifty_one_consecutive_integers():
                 lambda c: length(next(iter(c))) + 5 * crossings(next(iter(c)))):
         vals = [key(c) for c in C51]
         assert not (len(set(vals)) == 51 and max(vals) - min(vals) + 1 == 51)
-    # so the two 51s stay two objects. The resemblance dies and nothing was spent.
+    # so the two 51s stay two objects. The resemblance vanishes and nothing was spent.
 
 
 def test_the_density_of_states():
@@ -778,7 +778,7 @@ def test_the_sixty_is_the_four_shell_madelung_capacity():
 
 
 def test_but_the_landscape_is_not_madelung_structured():
-    """NEGATIVE, and it is what kills the simple version: the level multiplicities are
+    """NEGATIVE, and it is what refutes the simple version: the level multiplicities are
     not subshell capacities. Madelung fills 2, 6, 10, 14 in n+l order; this landscape's
     levels hold 1, 3, 6, 12, 10, 6, 9, 4, 3, 6. Only the TOTAL agrees."""
     from collections import Counter

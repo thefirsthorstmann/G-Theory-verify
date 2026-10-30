@@ -19,7 +19,7 @@ composite clause were derived separately, one from the round trip's
 composition law and one from the census adding; they are the same
 equation. Nothing was fitted to make them agree.
 
-THE NEW STATEMENT: TWIST IS PAID OUT OF DEPTH. With rotation the time
+THE NEW STATEMENT: TWIST IS DRAWN OUT OF DEPTH. With rotation the time
 word's equation gains a term, and it gains it with a minus sign:
 
     f ∇²f  =  (∇f)²  −  (∇χ)²
@@ -53,7 +53,7 @@ G2 = lambda u: sp.diff(u, RHO) ** 2 + sp.diff(u, Z) ** 2
 
 def test_the_stationary_class_is_annihilated_the_same_way():
     """The theorem, extended: with the time, dragging and spatial words
-    all arbitrary, the two field equations plus the quadrature kill every
+    all arbitrary, the two field equations plus the quadrature remove every
     Ricci component — so rotation is inside, Kerr with it."""
     f = sp.Function('f')(RHO, Z)
     om = sp.Function('om')(RHO, Z)
@@ -155,7 +155,7 @@ def test_the_one_signed_source_holds_on_kerr_itself():
 def test_twist_can_only_make_the_deficit_shallower():
     """The reading, as arithmetic: a non-positive Laplacian for ln f makes
     the deficit subharmonic, so it lies below the harmonic function with
-    the same boundary data. Circulation is paid out of depth."""
+    the same boundary data. Circulation is drawn out of depth."""
     for gchi2, f in ((0.0, 0.9), (0.4, 0.9), (2.5, 0.5)):
         lap_lnf = -gchi2 / f ** 2
         assert lap_lnf <= 0

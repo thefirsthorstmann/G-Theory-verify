@@ -1,12 +1,12 @@
 """test_the_wall_derived.py — THE WALL, RESOLVED (2026-08-16, second
 writing). CC: "zero assumptions, thats the jam." The identified rule of
 the first writing is DISCHARGED: the register's own counting — the
-exterior's rule applied without amendment (the round trip pays the
+exterior's rule applied without amendment (the round trip carries the
 endpoint's share on each leg, linearly; the share from the banked shell
 count) — gives ONE rule inside and out, Φ(r) = 1 − 2·d(r), seam
 automatic. It reproduces the field equations EXACTLY for the hollow
 shell (vacuum standing point) and moves the program's wall in solid
-matter: the center reads √(1−3φ_R), dying at surface deficit 1/3 — THE
+matter: the center reads √(1−3φ_R), vanishing at surface deficit 1/3 — THE
 PHOTON STATION. The count's wall coincides with the photon sphere: no
 static body inside its own circle of light; compactness ceiling 2/3;
 redshift ceiling √3 − 1; wall over horizon 3/2 — THE FIFTH. The
@@ -65,11 +65,11 @@ def test_the_hollow_shell_agrees_with_the_field_equations_exactly():
 
 
 def test_the_counts_wall_is_the_photon_station():
-    """The center reads √(1 − 3φ_R); it dies at φ_R = 1/3 — the photon
+    """The center reads √(1 − 3φ_R); it vanishes at φ_R = 1/3 — the photon
     sphere's own deficit. The floor is the half, the center sits a fifth
     deeper, and the half over the fifth is the third: one mechanism, one
     station. No static body sits inside its own circle of light."""
-    assert 1 - 2 * (F(3, 2) * F(1, 3)) == 0       # center dies
+    assert 1 - 2 * (F(3, 2) * F(1, 3)) == 0       # center vanishes
     assert F(1, 2) / F(3, 2) == F(1, 3)           # half over fifth = third
     assert 1 / F(1, 3) == 3                       # R_wall = 3 = R_photon
     for pR in (F(1, 4), F(3, 10), F(33, 100)):    # below the wall the center ticks

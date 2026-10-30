@@ -48,7 +48,7 @@ mechanism as the fourth and fifth sitting invisible as to which is which.
 
   THE TRIGGER, ASSEMBLED (Reading, the build's target tonight): WHERE —
   adjacency in the register; WHEN — the shared downbeat, the co-closure
-  point, once per record; WHAT — the held pair collapsing, paying the
+  point, once per record; WHAT — the held pair collapsing, settling the
   which-is-which bit. The salsa one is the ignition; the float is the
   exclusion era; the next downbeat is the next union window. FLAGGED for the
   parked Pauli crosswalk: exclusion-after-a-single-shared-origin now has a
@@ -122,12 +122,12 @@ def test_fa_and_sol_are_one_octave_split_and_the_bit_spans_the_kiss():
 
 
 def test_the_trigger_assembled_and_the_pauli_flag():
-    """WHERE adjacency, WHEN the shared downbeat, WHAT the held pair paying
+    """WHERE adjacency, WHEN the shared downbeat, WHAT the held pair settling
     its bit — Reading, with the exclusion mechanism flagged for the parked
     Pauli crosswalk."""
     trigger = {"where": "adjacency in the register",
                "when": "the shared downbeat (co-closure, once per record)",
-               "what": "held pair collapses, which-is-which bit paid"}
+               "what": "held pair collapses, which-is-which bit settled"}
     assert len(trigger) == 3
     exclusion_mechanism = "coprimality after a single shared origin"
     violation_at_origin = "informational (superposition), never physical"

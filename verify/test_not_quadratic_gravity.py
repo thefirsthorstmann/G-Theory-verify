@@ -73,7 +73,7 @@ def test_what_was_verified_is_ricci_flatness():
 
 def test_every_vacuum_solution_also_solves_quadratic_gravity():
     """Which is why the question arises, and why it is not decisive:
-    Ricci-flat kills the scalar curvature, hence every quadratic term and
+    Ricci-flat removes the scalar curvature, hence every quadratic term and
     its variation, and Einstein metrics are Bach-flat."""
     ricci_flat = dict(R_ab=0, R=0)
     assert ricci_flat["R_ab"] == 0 and ricci_flat["R"] == 0

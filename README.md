@@ -43,8 +43,7 @@ carries a grade, and the grades are kept apart on purpose — see
 ## What is in the box
 
 ```
-verify/            the suite — each file states its claims in its docstring, in the
-                   laboratory's working register, dated
+verify/            the suite — each file states its claims in its docstring, dated
 catalog/           the public records' sources, which the batteries pin their text
                    claims against (22 files)
 lean/              the forced arithmetic formalized in Lean 4 with Mathlib; `lake build`

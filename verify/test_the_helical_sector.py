@@ -23,7 +23,7 @@ Blanchet and Whiting 2012):
 Verified here exactly at Newtonian order, symbolically, for general
 masses — WITH THE BANKED APPORTIONMENT: z_a carries the body's kinetic
 dilation and ONLY THE COMPANION'S deficit. Three negative controls give
-the check teeth: the law fails if the kinetic term is dropped, fails if
+the check's forbids: the law fails if the kinetic term is dropped, fails if
 the companion's deficit is halved, and fails if each body is charged the
 total mass's deficit. The apportionment is not a convention; the first
 law selects it.

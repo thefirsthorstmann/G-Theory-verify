@@ -32,7 +32,7 @@ cos² = 1/3. The simplex angle in d dimensions is arccos(−1/d). Asking the
 second to be exactly **twice** the first requires 2cos² − 1 = −1/d with
 cos² = 1/3, which forces **d = 3 and nothing else**. So in three
 dimensions the minimal balanced frame's own angle is precisely double the
-angle where the quadrupole's anisotropy dies — Fa's frame and the
+angle where the quadrupole's anisotropy vanishes — Fa's frame and the
 quadrupole's zero are one object here and separate everywhere else. That
 is the second time the quadrupole and Fa have arrived together, the first
 being the coefficient's numerator, and this time the coincidence has a
@@ -126,7 +126,7 @@ def test_fas_denominator_is_the_dimension():
 
 
 def test_three_is_the_only_dimension_meeting_the_quadrupoles_zero():
-    """The magic angle has cos² = 1/3, where the l = 2 anisotropy dies.
+    """The magic angle has cos² = 1/3, where the l = 2 anisotropy vanishes.
     Requiring the simplex angle to be exactly twice it forces d = 3."""
     magic_cos2 = 1 / 3
     assert abs(3 * magic_cos2 - 1) < 1e-15               # P2 vanishes there

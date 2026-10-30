@@ -4,7 +4,7 @@ the register instead of reading it. The parent that works is the MIRROR:
 an observation is a round trip across the antipodal pair (§3's arena),
 its two legs each spend the one-way deficit φ = GM/rc², and counting is
 linear — so the observed budget is exactly 1 − 2φ, §21's half-power read
-y = √Φ is its amplitude, and the budget dies at φ = 1/2: r = 2GM/c².
+y = √Φ is its amplitude, and the budget vanishes at φ = 1/2: r = 2GM/c².
 The coefficient of the horizon is the number of legs in an observation.
 From the budget line + φ = M/r (banked) + the areal subtense r² + \
 stationarity, four of the six landmarks DERIVE by extremal calculus —

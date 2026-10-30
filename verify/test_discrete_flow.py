@@ -22,7 +22,7 @@ def test_viscosity_in_thirds():
     assert viscosity(Fraction(1, 2)) == 0          # the zero-dial floor
 
 
-def test_each_rival_dies_by_its_own_clause():
+def test_each_rival_is_refuted_by_its_own_clause():
     assert not rank3_vanishes(3)                   # triangle: parity
     assert rank3_vanishes(4) and not rank4_isotropic(4)   # square: isotropy
     assert rank3_vanishes(5) and rank4_isotropic(5)       # pentagon: tiling

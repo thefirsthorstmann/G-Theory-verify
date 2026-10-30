@@ -5,8 +5,8 @@ not, and locating it precisely is this battery's result.
 
 THE LAW, assembled from pieces already derived. The deficit at a point is
 the shell-summed carry census over all source records, and composite
-rates add exactly (§18). The sum face pays it twice, giving g_tt. The
-difference face pays its variation, giving the ruler. The subtense is
+rates add exactly (§18). The sum face carries it twice, giving g_tt. The
+difference face carries its variation, giving the ruler. The subtense is
 areal. In one sentence: **solve for the count, then read it.**
 
 ONE SOURCE IS EXACT. The census gives GM/rc² and the read is Schwarzschild

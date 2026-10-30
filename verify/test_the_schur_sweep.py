@@ -48,7 +48,7 @@ foreign to the account. Recorded as a failure.
 
 AND THE REASON IS BETTER THAN THE PREDICTION — a double uniqueness. The
 quadrupole is **the only monochromatic multipole**: x_i x_j is quadratic,
-so its motion is a constant plus the octave, and the constant dies under
+so its motion is a constant plus the octave, and the constant vanishes under
 differentiation, leaving one line. Every higher multipole mixes — the
 octupole carries the first and third together, the sixteen-pole the
 second and fourth. And the quadrupole is **the only multipole whose
@@ -196,7 +196,7 @@ def test_the_octupole_is_not_a_pure_power_of_three():
 
 def test_the_quadrupole_is_the_only_monochromatic_multipole():
     """Which is the reason. Its moment is quadratic, so the motion is a
-    constant plus the octave and the constant dies under differentiation.
+    constant plus the octave and the constant vanishes under differentiation.
     Every higher multipole mixes harmonics."""
     N = 1 << 12
     th = 2 * np.pi * np.arange(N) / N
