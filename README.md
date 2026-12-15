@@ -48,6 +48,9 @@ catalog/           the public records' sources, which the batteries pin their te
                    claims against (22 files)
 lean/              the forced arithmetic formalized in Lean 4 with Mathlib; `lake build`
                    from `lean/` re-checks it (see lean/README.md)
+absolute-shtuka/   the programs that check each exact statement of record 23,
+                   The Absolute Shtuka on Discrete Terms; each runs on its own
+                   with python3 (see absolute-shtuka/README.md)
 tools/             the two scripts the batteries call
 verify/gtheory.py  the engine: the banked objects and registered choices
 verify/stakes.py   pre-registered falsification conditions: every live claim
@@ -64,8 +67,8 @@ public statements of these results are the records below.
 
 ## The records
 
-The October 2026 versions, in the intended reading order. Each concept DOI
-resolves to the latest version of its record.
+The October 2026 versions, in the intended reading order, and the records
+published since. Each concept DOI resolves to the latest version of its record.
 
 | # | work | latest version | concept DOI (resolves to the latest version) |
 |---|------|----------------|------------------------------------------------|
@@ -91,6 +94,7 @@ resolves to the latest version of its record.
 | 20 | *QED on Discrete Terms* | [10.5281/zenodo.23741222](https://doi.org/10.5281/zenodo.23741222) (2026-10-28) | [10.5281/zenodo.22119528](https://doi.org/10.5281/zenodo.22119528) |
 | 21 | *The Proton and Neutron Masses on Discrete Terms* | [10.5281/zenodo.23785126](https://doi.org/10.5281/zenodo.23785126) (2026-10-29) | [10.5281/zenodo.22217669](https://doi.org/10.5281/zenodo.22217669) |
 | 22 | *G-Theory — The Falsification Schedule* | [10.5281/zenodo.23785195](https://doi.org/10.5281/zenodo.23785195) (2026-10-29) | [10.5281/zenodo.22119549](https://doi.org/10.5281/zenodo.22119549) |
+| 23 | *The Absolute Shtuka on Discrete Terms* | [10.5281/zenodo.25237676](https://doi.org/10.5281/zenodo.25237676) (2026-12-15) | [10.5281/zenodo.25237675](https://doi.org/10.5281/zenodo.25237675) |
 
 Begin at the piano; it asks nothing but a moment's listening.
 
