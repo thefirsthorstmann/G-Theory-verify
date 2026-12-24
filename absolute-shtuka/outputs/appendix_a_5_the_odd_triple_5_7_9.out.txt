@@ -1,0 +1,5 @@
+$ python3 -B checks/smoke/smoke_57_the_odd_triple_5_7_9_parts_a3_and_b.py
+A3 the C pair test (9,5) against appendix_a_5_the_component_pair_sieve_kernel on 5,000 seeded pairs: equal True; codes {0: 2967, 1: 274, 2: 417, 5: 1342}
+B full survivor lists: (7,5) [6488, 6610, 6709, 6948] against Proposition A.5.5(ii) [6488, 6610, 6709, 6948]: True; (7,9) [6699, 7023, 7917, 7944] against [6699, 7023, 7917, 7944]: True
+[wall-clock 1.2 s, exit status 0]
+[total wall-clock 1.2 s]

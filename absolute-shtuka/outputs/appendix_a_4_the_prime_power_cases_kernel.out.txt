@@ -1,0 +1,22 @@
+# ./appendix_a_4_the_prime_power_cases_kernel 3 2 passing_lifts/prime_power_passing_3_2.txt
+q 9: forms 1 bad 1 lifts 243 passing 243 admissible a' 243 b' 243 c' 242 any 243
+# ./appendix_a_4_the_prime_power_cases_kernel 3 3 passing_lifts/prime_power_passing_3_3.txt
+q 27: forms 21 bad 16 lifts 3888 passing 2881 admissible a' 2684 b' 2684 c' 2234 any 2881
+# ./appendix_a_4_the_prime_power_cases_kernel 3 4 passing_lifts/prime_power_passing_3_4.txt
+q 81: forms 1287 bad 43 lifts 10449 passing 5 admissible a' 5 b' 5 c' 0 any 5
+# ./appendix_a_4_the_prime_power_cases_kernel 5 2 passing_lifts/prime_power_passing_5_2.txt
+q 25: forms 6 bad 6 lifts 18750 passing 12293 admissible a' 11915 b' 12293 c' 8059 any 12293
+# ./appendix_a_4_the_prime_power_cases_kernel 5 3 passing_lifts/prime_power_passing_5_3.txt
+q 125: forms 2002 bad 176 lifts 550000 passing 24 admissible a' 0 b' 24 c' 0 any 24
+# ./appendix_a_4_the_prime_power_cases_kernel 7 2 passing_lifts/prime_power_passing_7_2.txt
+q 49: forms 21 bad 20 lifts 336140 passing 3361 admissible a' 2418 b' 2418 c' 36 any 2454
+# ./appendix_a_4_the_prime_power_cases_kernel 11 2 passing_lifts/prime_power_passing_11_2.txt
+q 121: forms 126 bad 100 lifts 16105100 passing 116 admissible a' 0 b' 0 c' 0 any 0
+# ./appendix_a_4_the_prime_power_cases_kernel 13 2 passing_lifts/prime_power_passing_13_2.txt
+q 169: forms 252 bad 178 lifts 66090154 passing 79 admissible a' 0 b' 0 c' 0 any 0
+# ./appendix_a_4_the_prime_power_cases_kernel 17 2 passing_lifts/prime_power_passing_17_2.txt
+q 289: forms 792 bad 386 lifts 548064802 passing 54 admissible a' 0 b' 0 c' 0 any 0
+real 342.90
+user 333.93
+sys 3.35
+exit 0

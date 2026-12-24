@@ -1,0 +1,29 @@
+START 2026-12-23T02:34:54Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 1.9 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 1.5 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 2.4 s
+TARGET N 540 units 144 words 30958682112 survivors 0 chunks 10368 resumed 0; survivors 0; closing 0; first []; 341.9 s this start; 2026-12-23T02:40:41Z
+START 2026-12-23T02:46:24Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 1.9 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 1.5 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 2.5 s
+TARGET N 660 units 160 words 52428800000 survivors 0 chunks 12800 resumed 8215; survivors 0; closing 0; first []; 185.8 s this start; 2026-12-23T02:49:35Z
+START 2026-12-23T02:56:20Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 13.8 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 5.3 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 5.5 s
+TARGET N 780 units 192 words 130459631616 survivors 0 chunks 18432 resumed 2236; survivors 0; closing 0; first []; 1343.6 s this start; 2026-12-23T03:19:09Z
+START 2026-12-23T03:43:42Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 9.2 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 3.8 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 5.6 s
+START 2026-12-23T11:58:22Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 10.4 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 4.4 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 8.6 s
+START 2026-12-23T12:23:54Z threads 15
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 8.3 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 5.4 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 7.1 s
+TARGET N 1260 units 288 words 990677827584 survivors 0 chunks 41472 resumed 24294; survivors 0; closing 0; first []; 5207.3 s this start; 2026-12-23T13:51:03Z
+REGISTRATION 12, ADDENDUM 1: controls hold as sets True | 540 closing 0 | 660 closing 0 | 780 closing 0 | 1260 closing 0

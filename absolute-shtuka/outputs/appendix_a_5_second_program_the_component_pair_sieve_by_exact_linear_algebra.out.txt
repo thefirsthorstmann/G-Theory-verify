@@ -1,0 +1,4 @@
+$ python3 -B appendix_a_5_second_program_the_component_pair_sieve_by_exact_linear_algebra.py
+1 1
+[wall-clock 0.1 s, exit status 0]
+[total wall-clock 0.1 s]

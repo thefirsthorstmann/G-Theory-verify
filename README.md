@@ -2,14 +2,14 @@
 
 [![tests](https://github.com/thefirsthorstmann/g-theory-verify/actions/workflows/tests.yml/badge.svg)](https://github.com/thefirsthorstmann/g-theory-verify/actions/workflows/tests.yml)
 
-1,410 machine-checked tests, as of 29 October 2026 (one further test reads a laboratory note and skips outside it), underlying the G-Theory research
+1,417 machine-checked tests, as of 24 December 2026 (one further test reads a laboratory note and skips outside it), underlying the G-Theory research
 program: an investigation of dimensionless structure in physics from the arithmetic
 relation of 2 and 3, developed with zero adjustable parameters.
 
 ```bash
 pip install -r requirements.txt
 pytest
-# 1410 passed, 1 skipped
+# 1417 passed, 1 skipped
 ```
 
 ## What green means

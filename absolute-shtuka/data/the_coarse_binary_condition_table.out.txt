@@ -1,0 +1,90 @@
+a 3 Y   3 setting L: TOTAL      64 | chi 0: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 3 Y   3 setting U: TOTAL      64 | chi 0: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 3 Y   5 setting L: TOTAL     224 | chi 0: 112 of 128 [R1 0 R2 0 R2p 16 R4 0] orient 1 agree True; chi 1: 112 of 128 [R1 0 R2 0 R2p 16 R4 0] orient 1 agree True
+a 3 Y   5 setting U: TOTAL     224 | chi 0: 112 of 128 [R1 0 R2 0 R2p 16 R4 0] orient 1 agree True; chi 1: 112 of 128 [R1 0 R2 0 R2p 16 R4 0] orient 1 agree True
+a 3 Y   7 setting L: TOTAL     448 | chi 0: 224 of 320 [R1 32 R2 16 R2p 48 R4 0] orient 1 agree True; chi 1: 224 of 320 [R1 96 R2 0 R2p 0 R4 0] orient 1 agree True
+a 3 Y   7 setting U: TOTAL     448 | chi 0: 224 of 320 [R1 32 R2 16 R2p 48 R4 0] orient 1 agree True; chi 1: 224 of 320 [R1 96 R2 0 R2p 0 R4 0] orient 1 agree True
+a 3 Y   9 setting L: TOTAL     288 | chi 0: 160 of 320 [R1 0 R2 0 R2p 160 R4 0] orient 1 agree True; chi 1: 128 of 320 [R1 64 R2 0 R2p 128 R4 0] orient 1 agree True
+a 3 Y   9 setting U: TOTAL     288 | chi 0: 160 of 320 [R1 0 R2 0 R2p 160 R4 0] orient 1 agree True; chi 1: 128 of 320 [R1 64 R2 0 R2p 128 R4 0] orient 1 agree True
+a 3 Y  11 setting L: TOTAL     496 | chi 0: 496 of 1216 [R1 304 R2 176 R2p 240 R4 0] orient 1 agree True
+a 3 Y  11 setting U: TOTAL     960 | chi 0: 496 of 1216 [R1 304 R2 176 R2p 240 R4 0] orient 1 agree True; chi 1: 464 of 1216 [R1 688 R2 0 R2p 64 R4 0] orient 1 agree True
+a 3 Y  13 setting L: TOTAL     576 | chi 0: 576 of 2176 [R1 656 R2 512 R2p 400 R4 32] orient 1 agree True
+a 3 Y  13 setting U: TOTAL    1280 | chi 0: 608 of 2176 [R1 656 R2 512 R2p 400 R4 0] orient 1 agree True; chi 1: 672 of 2240 [R1 880 R2 272 R2p 416 R4 0] orient 1 agree True
+a 3 Y  25 setting L: TOTAL      16 | chi 0: 0 of 7872 [R1 2768 R2 256 R2p 4848 R4 0] orient 1 agree True; chi 1: 16 of 8000 [R1 3232 R2 0 R2p 4752 R4 0] orient 1 agree True
+a 3 Y  25 setting U: TOTAL      16 | chi 0: 0 of 7872 [R1 2768 R2 256 R2p 4848 R4 0] orient 1 agree True; chi 1: 16 of 8000 [R1 3232 R2 0 R2p 4752 R4 0] orient 1 agree True
+a 3 Y  27 setting L: TOTAL       0 | chi 0: 0 of 5440 [R1 1984 R2 0 R2p 3456 R4 0] orient 1 agree True; chi 1: 0 of 5152 [R1 2112 R2 0 R2p 3040 R4 0] orient 1 agree True
+a 3 Y  27 setting U: TOTAL       0 | chi 0: 0 of 5440 [R1 1984 R2 0 R2p 3456 R4 0] orient 1 agree True; chi 1: 0 of 5152 [R1 2112 R2 0 R2p 3040 R4 0] orient 1 agree True
+a 3 Y  49 setting L: TOTAL       0 | chi 0: 0 of 1792 [R1 912 R2 288 R2p 592 R4 0] orient 1 agree True; chi 1: 0 of 1760 [R1 1264 R2 0 R2p 496 R4 0] orient 1 agree True
+a 3 Y  49 setting U: TOTAL       0 | chi 0: 0 of 1792 [R1 912 R2 288 R2p 592 R4 0] orient 1 agree True; chi 1: 0 of 1760 [R1 1264 R2 0 R2p 496 R4 0] orient 1 agree True
+a 3 Y  81 setting L: TOTAL       0 | chi 0: 0 of 32 [R1 16 R2 0 R2p 16 R4 0] orient 1 agree True; chi 1: 0 of 32 [R1 16 R2 0 R2p 16 R4 0] orient 1 agree True
+a 3 Y  81 setting U: TOTAL       0 | chi 0: 0 of 32 [R1 16 R2 0 R2p 16 R4 0] orient 1 agree True; chi 1: 0 of 32 [R1 16 R2 0 R2p 16 R4 0] orient 1 agree True
+a 4 Y   3 setting L: TOTAL     248 | chi 0: 124 of 128 [R1 0 R2 0 R2p 4 R4 0] orient 0 agree True; chi 1: 124 of 128 [R1 2 R2 0 R2p 2 R4 0] orient 0 agree True
+a 4 Y   3 setting U: TOTAL     248 | chi 0: 124 of 128 [R1 0 R2 0 R2p 4 R4 0] orient 0 agree True; chi 1: 124 of 128 [R1 2 R2 0 R2p 2 R4 0] orient 0 agree True
+a 4 Y   5 setting L: TOTAL    6372 | chi 0: 3180 of 4096 [R1 88 R2 12 R2p 816 R4 0] orient 0 agree True; chi 1: 3192 of 4096 [R1 90 R2 0 R2p 814 R4 0] orient 0 agree True
+a 4 Y   5 setting U: TOTAL    6372 | chi 0: 3180 of 4096 [R1 88 R2 12 R2p 816 R4 0] orient 0 agree True; chi 1: 3192 of 4096 [R1 90 R2 0 R2p 814 R4 0] orient 0 agree True
+a 4 Y   7 setting L: TOTAL    4032 | chi 0: 2112 of 10240 [R1 2384 R2 912 R2p 4832 R4 0] orient 1 agree True; chi 1: 1920 of 10240 [R1 5472 R2 0 R2p 2848 R4 0] orient 1 agree True
+a 4 Y   7 setting U: TOTAL    4032 | chi 0: 2112 of 10240 [R1 2384 R2 912 R2p 4832 R4 0] orient 1 agree True; chi 1: 1920 of 10240 [R1 5472 R2 0 R2p 2848 R4 0] orient 1 agree True
+a 4 Y   9 setting L: TOTAL     576 | chi 0: 288 of 10240 [R1 2720 R2 0 R2p 7232 R4 0] orient 1 agree True; chi 1: 288 of 10240 [R1 4032 R2 0 R2p 5920 R4 0] orient 1 agree True
+a 4 Y   9 setting U: TOTAL     576 | chi 0: 288 of 10240 [R1 2720 R2 0 R2p 7232 R4 0] orient 1 agree True; chi 1: 288 of 10240 [R1 4032 R2 0 R2p 5920 R4 0] orient 1 agree True
+a 4 Y  11 setting L: TOTAL     160 | chi 0: 160 of 38912 [R1 19600 R2 10880 R2p 8272 R4 0] orient 1 agree True
+a 4 Y  11 setting U: TOTAL     320 | chi 0: 160 of 38912 [R1 19600 R2 10880 R2p 8272 R4 0] orient 1 agree True; chi 1: 160 of 38912 [R1 33744 R2 0 R2p 5008 R4 0] orient 1 agree True
+a 4 Y  13 setting L: TOTAL      96 | chi 0: 96 of 69632 [R1 39408 R2 21760 R2p 8368 R4 0] orient 1 agree True
+a 4 Y  13 setting U: TOTAL     192 | chi 0: 96 of 69632 [R1 39408 R2 21760 R2p 8368 R4 0] orient 1 agree True; chi 1: 96 of 71680 [R1 55408 R2 6720 R2p 9456 R4 0] orient 1 agree True
+a 4 Y  25 setting L: TOTAL       0 | chi 0: 0 of 251904 [R1 145504 R2 19776 R2p 86624 R4 0] orient 1 agree True; chi 1: 0 of 256000 [R1 163792 R2 0 R2p 92208 R4 0] orient 1 agree True
+a 4 Y  25 setting U: TOTAL       0 | chi 0: 0 of 251904 [R1 145504 R2 19776 R2p 86624 R4 0] orient 1 agree True; chi 1: 0 of 256000 [R1 163792 R2 0 R2p 92208 R4 0] orient 1 agree True
+a 4 Y  27 setting L: TOTAL       0 | chi 0: 0 of 174080 [R1 89408 R2 0 R2p 84672 R4 0] orient 1 agree True; chi 1: 0 of 164864 [R1 97152 R2 0 R2p 67712 R4 0] orient 1 agree True
+a 4 Y  27 setting U: TOTAL       0 | chi 0: 0 of 174080 [R1 89408 R2 0 R2p 84672 R4 0] orient 1 agree True; chi 1: 0 of 164864 [R1 97152 R2 0 R2p 67712 R4 0] orient 1 agree True
+a 4 Y  49 setting L: TOTAL       0 | chi 0: 0 of 57344 [R1 47040 R2 5024 R2p 5280 R4 0] orient 1 agree True; chi 1: 0 of 56320 [R1 54080 R2 0 R2p 2240 R4 0] orient 1 agree True
+a 4 Y  49 setting U: TOTAL       0 | chi 0: 0 of 57344 [R1 47040 R2 5024 R2p 5280 R4 0] orient 1 agree True; chi 1: 0 of 56320 [R1 54080 R2 0 R2p 2240 R4 0] orient 1 agree True
+a 4 Y  81 setting L: TOTAL       0 | chi 0: 0 of 1024 [R1 768 R2 0 R2p 256 R4 0] orient 1 agree True; chi 1: 0 of 1024 [R1 768 R2 0 R2p 256 R4 0] orient 1 agree True
+a 4 Y  81 setting U: TOTAL       0 | chi 0: 0 of 1024 [R1 768 R2 0 R2p 256 R4 0] orient 1 agree True; chi 1: 0 of 1024 [R1 768 R2 0 R2p 256 R4 0] orient 1 agree True
+a 5 Y   3 setting L: TOTAL     762 | chi 0: 402 of 576 [R1 0 R2 0 R2p 174 R4 0] orient 0 agree True; chi 1: 360 of 576 [R1 57 R2 0 R2p 159 R4 0] orient 0 agree True
+a 5 Y   3 setting U: TOTAL     762 | chi 0: 402 of 576 [R1 0 R2 0 R2p 174 R4 0] orient 0 agree True; chi 1: 360 of 576 [R1 57 R2 0 R2p 159 R4 0] orient 0 agree True
+a 5 Y   5 setting L: TOTAL     508 | chi 0: 240 of 18432 [R1 3799 R2 658 R2p 13735 R4 0] orient 0 agree True; chi 1: 268 of 18432 [R1 4497 R2 0 R2p 13667 R4 0] orient 0 agree True
+a 5 Y   5 setting U: TOTAL     508 | chi 0: 240 of 18432 [R1 3799 R2 658 R2p 13735 R4 0] orient 0 agree True; chi 1: 268 of 18432 [R1 4497 R2 0 R2p 13667 R4 0] orient 0 agree True
+a 5 Y   7 setting L: TOTAL       0 | chi 0: 0 of 139968 [R1 57342 R2 24998 R2p 57628 R4 0] orient 0 agree True; chi 1: 0 of 139968 [R1 100134 R2 0 R2p 39834 R4 0] orient 0 agree True
+a 5 Y   7 setting U: TOTAL       0 | chi 0: 0 of 139968 [R1 57342 R2 24998 R2p 57628 R4 0] orient 0 agree True; chi 1: 0 of 139968 [R1 100134 R2 0 R2p 39834 R4 0] orient 0 agree True
+a 5 Y   9 setting L: TOTAL       0 | chi 0: 0 of 139968 [R1 60021 R2 0 R2p 79947 R4 0] orient 0 agree True; chi 1: 0 of 139968 [R1 71964 R2 0 R2p 68004 R4 0] orient 0 agree True
+a 5 Y   9 setting U: TOTAL       0 | chi 0: 0 of 139968 [R1 60021 R2 0 R2p 79947 R4 0] orient 0 agree True; chi 1: 0 of 139968 [R1 71964 R2 0 R2p 68004 R4 0] orient 0 agree True
+a 5 Y  11 setting L: TOTAL       0 | chi 0: 0 of 1206272 [R1 864960 R2 256960 R2p 84352 R4 0] orient 1 agree True
+a 5 Y  11 setting U: TOTAL       0 | chi 0: 0 of 1206272 [R1 864960 R2 256960 R2p 84352 R4 0] orient 1 agree True; chi 1: 0 of 1206272 [R1 1187136 R2 0 R2p 19136 R4 0] orient 1 agree True
+a 5 Y  13 setting L: TOTAL       0 | chi 0: 0 of 2158592 [R1 1630320 R2 442128 R2p 86144 R4 0] orient 1 agree True
+a 5 Y  13 setting U: TOTAL       0 | chi 0: 0 of 2158592 [R1 1630320 R2 442128 R2p 86144 R4 0] orient 1 agree True; chi 1: 0 of 2222080 [R1 2136816 R2 47392 R2p 37872 R4 0] orient 1 agree True
+a 5 Y  25 setting L: TOTAL       0 | chi 0: 0 of 7809024 [R1 6140080 R2 436400 R2p 1232544 R4 0] orient 1 agree True; chi 1: 0 of 7936000 [R1 6781056 R2 0 R2p 1154944 R4 0] orient 1 agree True
+a 5 Y  25 setting U: TOTAL       0 | chi 0: 0 of 7809024 [R1 6140080 R2 436400 R2p 1232544 R4 0] orient 1 agree True; chi 1: 0 of 7936000 [R1 6781056 R2 0 R2p 1154944 R4 0] orient 1 agree True
+a 5 Y  27 setting L: TOTAL       0 | chi 0: 0 of 5396480 [R1 3665280 R2 0 R2p 1731200 R4 0] orient 1 agree True; chi 1: 0 of 5110784 [R1 3843552 R2 0 R2p 1267232 R4 0] orient 1 agree True
+a 5 Y  27 setting U: TOTAL       0 | chi 0: 0 of 5396480 [R1 3665280 R2 0 R2p 1731200 R4 0] orient 1 agree True; chi 1: 0 of 5110784 [R1 3843552 R2 0 R2p 1267232 R4 0] orient 1 agree True
+a 5 Y  49 setting L: TOTAL       0 | chi 0: 0 of 1777664 [R1 1640992 R2 48432 R2p 88240 R4 0] orient 1 agree True; chi 1: 0 of 1745920 [R1 1738272 R2 0 R2p 7648 R4 0] orient 1 agree True
+a 5 Y  49 setting U: TOTAL       0 | chi 0: 0 of 1777664 [R1 1640992 R2 48432 R2p 88240 R4 0] orient 1 agree True; chi 1: 0 of 1745920 [R1 1738272 R2 0 R2p 7648 R4 0] orient 1 agree True
+a 5 Y  81 setting L: TOTAL       0 | chi 0: 0 of 31744 [R1 27808 R2 0 R2p 3936 R4 0] orient 1 agree True; chi 1: 0 of 31744 [R1 27808 R2 0 R2p 3936 R4 0] orient 1 agree True
+a 5 Y  81 setting U: TOTAL       0 | chi 0: 0 of 31744 [R1 27808 R2 0 R2p 3936 R4 0] orient 1 agree True; chi 1: 0 of 31744 [R1 27808 R2 0 R2p 3936 R4 0] orient 1 agree True
+a 6 Y   3 setting L: TOTAL      24 | chi 0: 12 of 2976 [R1 192 R2 0 R2p 2772 R4 0] orient 0 agree True; chi 1: 12 of 2976 [R1 769 R2 0 R2p 2195 R4 0] orient 0 agree True
+a 6 Y   3 setting U: TOTAL      24 | chi 0: 12 of 2976 [R1 192 R2 0 R2p 2772 R4 0] orient 0 agree True; chi 1: 12 of 2976 [R1 769 R2 0 R2p 2195 R4 0] orient 0 agree True
+a 6 Y   5 setting L: TOTAL       0 | chi 0: 0 of 95232 [R1 44121 R2 12060 R2p 39051 R4 0] orient 0 agree True; chi 1: 0 of 95232 [R1 51666 R2 0 R2p 43566 R4 0] orient 0 agree True
+a 6 Y   5 setting U: TOTAL       0 | chi 0: 0 of 95232 [R1 44121 R2 12060 R2p 39051 R4 0] orient 0 agree True; chi 1: 0 of 95232 [R1 51666 R2 0 R2p 43566 R4 0] orient 0 agree True
+a 6 Y   7 setting L: TOTAL       0 | chi 0: 0 of 723168 [R1 512123 R2 110552 R2p 100493 R4 0] orient 0 agree True; chi 1: 0 of 723168 [R1 684020 R2 0 R2p 39148 R4 0] orient 0 agree True
+a 6 Y   7 setting U: TOTAL       0 | chi 0: 0 of 723168 [R1 512123 R2 110552 R2p 100493 R4 0] orient 0 agree True; chi 1: 0 of 723168 [R1 684020 R2 0 R2p 39148 R4 0] orient 0 agree True
+a 6 Y   9 setting L: TOTAL       0 | chi 0: 0 of 723168 [R1 400221 R2 0 R2p 322947 R4 0] orient 0 agree True; chi 1: 0 of 723168 [R1 475830 R2 0 R2p 247338 R4 0] orient 0 agree True
+a 6 Y   9 setting U: TOTAL       0 | chi 0: 0 of 723168 [R1 400221 R2 0 R2p 322947 R4 0] orient 0 agree True; chi 1: 0 of 723168 [R1 475830 R2 0 R2p 247338 R4 0] orient 0 agree True
+a 6 Y  11 setting L: TOTAL       0 | chi 0: 0 of 9216672 [R1 7696426 R2 1116566 R2p 403680 R4 0] orient 0 agree True
+a 6 Y  11 setting U: TOTAL       0 | chi 0: 0 of 9216672 [R1 7696426 R2 1116566 R2p 403680 R4 0] orient 0 agree True; chi 1: 0 of 9216672 [R1 9216672 R2 0 R2p 0 R4 0] orient 0 agree True
+a 6 Y  13 setting L: TOTAL       0 | chi 0: 0 of 22516416 [R1 19346266 R2 2395464 R2p 774686 R4 0] orient 0 agree True
+a 6 Y  13 setting U: TOTAL       0 | chi 0: 0 of 22516416 [R1 19346266 R2 2395464 R2p 774686 R4 0] orient 0 agree True; chi 1: 0 of 22578912 [R1 22506392 R2 0 R2p 72520 R4 0] orient 0 agree True
+a 6 Y  25 setting L: TOTAL       0 | chi 0: 0 of 166256640 [R1 150249952 R2 3192304 R2p 12814384 R4 0] orient 1 agree True; chi 1: 0 of 168960000 [R1 162083232 R2 0 R2p 6876768 R4 0] orient 1 agree True
+a 6 Y  25 setting U: TOTAL       0 | chi 0: 0 of 166256640 [R1 150249952 R2 3192304 R2p 12814384 R4 0] orient 1 agree True; chi 1: 0 of 168960000 [R1 162083232 R2 0 R2p 6876768 R4 0] orient 1 agree True
+a 6 Y  27 setting L: TOTAL       0 | chi 0: 0 of 114892800 [R1 93160896 R2 0 R2p 21731904 R4 0] orient 1 agree True; chi 1: 0 of 108810240 [R1 93684400 R2 0 R2p 15125840 R4 0] orient 1 agree True
+a 6 Y  27 setting U: TOTAL       0 | chi 0: 0 of 114892800 [R1 93160896 R2 0 R2p 21731904 R4 0] orient 1 agree True; chi 1: 0 of 108810240 [R1 93684400 R2 0 R2p 15125840 R4 0] orient 1 agree True
+a 6 Y  49 setting L: TOTAL       0 | chi 0: 0 of 37847040 [R1 36443904 R2 248208 R2p 1154928 R4 0] orient 1 agree True; chi 1: 0 of 37171200 [R1 37160832 R2 0 R2p 10368 R4 0] orient 1 agree True
+a 6 Y  49 setting U: TOTAL       0 | chi 0: 0 of 37847040 [R1 36443904 R2 248208 R2p 1154928 R4 0] orient 1 agree True; chi 1: 0 of 37171200 [R1 37160832 R2 0 R2p 10368 R4 0] orient 1 agree True
+a 6 Y  81 setting L: TOTAL       0 | chi 0: 0 of 675840 [R1 633600 R2 0 R2p 42240 R4 0] orient 1 agree True; chi 1: 0 of 675840 [R1 633600 R2 0 R2p 42240 R4 0] orient 1 agree True
+a 6 Y  81 setting U: TOTAL       0 | chi 0: 0 of 675840 [R1 633600 R2 0 R2p 42240 R4 0] orient 1 agree True; chi 1: 0 of 675840 [R1 633600 R2 0 R2p 42240 R4 0] orient 1 agree True
+setting L, components with no survivor: (a3,27) (a3,49) (a3,81) (a4,25) (a4,27) (a4,49) (a4,81) (a5,7) (a5,9) (a5,11) (a5,13) (a5,25) (a5,27) (a5,49) (a5,81) (a6,5) (a6,7) (a6,9) (a6,11) (a6,13) (a6,25) (a6,27) (a6,49) (a6,81)
+setting U, components with no survivor: (a3,27) (a3,49) (a3,81) (a4,25) (a4,27) (a4,49) (a4,81) (a5,7) (a5,9) (a5,11) (a5,13) (a5,25) (a5,27) (a5,49) (a5,81) (a6,5) (a6,7) (a6,9) (a6,11) (a6,13) (a6,25) (a6,27) (a6,49) (a6,81)
+setting L: of 1212 remaining levels, excluded by the binary condition or by 125: 838 {'125': 320, 'table': 399, 'a7': 119}
+setting U: of 1212 remaining levels, excluded by the binary condition or by 125: 838 {'125': 320, 'table': 399, 'a7': 119}
+ALL METHOD AGREEMENTS: True
+
+real	6m42.790s
+user	16m4.976s
+sys	0m15.061s
+exit 0

@@ -1,0 +1,12 @@
+$ python3 -B checks/smoke/smoke_49_the_triple_join_controls_and_a_at_most_1.py
+(1) closing words at 60 and 84: 25344 words, 25344 distinct inputs; rejected by method 1 0, by method 2 0; agree True; method 2 decision keeps all (the decision and the joint decision): True
+(2) collapsed triple at (3,5), X 5: chi(0,0) 126 of 128 against Proposition A.5.5(ii) 126 of 128; chi(0,1) 126 of 128 against Proposition A.5.5(ii) 126 of 128; chi(1,0) 127 of 128 against Proposition A.5.5(ii) 127 of 128; chi(1,1) 127 of 128 against Proposition A.5.5(ii) 127 of 128
+(2) collapsed triple at (3,7), X 7: chi(0,0) 288 of 320 against Proposition A.5.5(ii) 288 of 320; chi(0,1) 288 of 320 against Proposition A.5.5(ii) 288 of 320; chi(1,0) 305 of 320 against Proposition A.5.5(ii) 305 of 320; chi(1,1) 298 of 320 against Proposition A.5.5(ii) 298 of 320
+(2) collapsed triple at (5,7), X 7: chi(0,0) 6488 of 10240 against Proposition A.5.5(ii) 6488 of 10240; chi(0,1) 6610 of 10240 against Proposition A.5.5(ii) 6610 of 10240; chi(1,0) 6709 of 10240 against Proposition A.5.5(ii) 6709 of 10240; chi(1,1) 6948 of 10240 against Proposition A.5.5(ii) 6948 of 10240
+(2) collapsed triple at (7,11), X 11: chi(0,0) 18 of 295488 against Proposition A.5.5(ii) 18 of 295488; chi(0,1) 28 of 295488 against Proposition A.5.5(ii) 28 of 295488; chi(1,0) 56 of 295488 against Proposition A.5.5(ii) 56 of 295488; chi(1,1) 48 of 295488 against Proposition A.5.5(ii) 48 of 295488
+(2) reproduces the counts of Proposition A.5.5(ii): True
+a 0 pair ( 5,11) X 11 Y  5: chi(0,0) 0 of 38912 [pfX 20480 pfY 0 tested 18432 R1 10389 R2 8006 R2p 37] joint 0 m2-agree True; chi(0,1) 0 of 38912 [pfX 20480 pfY 0 tested 18432 R1 11644 R2 6784 R2p 4] joint 0 m2-agree True; chi(1,0) 0 of 38912 [pfX 20480 pfY 0 tested 18432 R1 17620 R2 808 R2p 4] joint 0 m2-agree True; chi(1,1) 0 of 38912 [pfX 20480 pfY 0 tested 18432 R1 18426 R2 6 R2p 0] joint 0 m2-agree True | TOTAL U 0 L 0 | joint U 0 L 0
+a 0 pair ( 7,11) X 11 Y  7: chi(0,0) 0 of 295488 [pfX 155520 pfY 4032 tested 135936 R1 103209 R2 32662 R2p 65] joint 0 m2-agree True; chi(0,1) 0 of 295488 [pfX 155520 pfY 4032 tested 135936 R1 127984 R2 7952 R2p 0] joint 0 m2-agree True; chi(1,0) 0 of 295488 [pfX 155520 pfY 4032 tested 135936 R1 134744 R2 1192 R2p 0] joint 0 m2-agree True; chi(1,1) 0 of 295488 [pfX 155520 pfY 4032 tested 135936 R1 135936 R2 0 R2p 0] joint 0 m2-agree True | TOTAL U 0 L 0 | joint U 0 L 0
+smoke run: CONTROLS HOLD | METHOD AGREEMENTS: True
+[wall-clock 28.7 s, exit status 0]
+[total wall-clock 28.7 s]

@@ -1,0 +1,21 @@
+q 25: bad forms 6, lifts 18750, passing 12293, a' 11915 b' 12293 c' 8059 any 12293; largest class 0 20, largest nonzero class 15; solution-space dimensions {5: 6}; 0.1 s
+  brute force at 25: passing orbits 250, orbits met by the passing lifts 250, equal: True; flags constant on each orbit: True
+  flags of all 12293 passing lifts unchanged under 40 random group elements each: True
+q 27: bad forms 16, lifts 3888, passing 2881, a' 2684 b' 2684 c' 2234 any 2881; largest class 0 12, largest nonzero class 12; solution-space dimensions {5: 16}; 0.0 s
+  brute force at 27: passing orbits 170, orbits met by the passing lifts 170, equal: True; flags constant on each orbit: True
+  flags of all 2881 passing lifts unchanged under 40 random group elements each: True
+q 121: bad forms 100, lifts 16105100, passing 116, a' 0 b' 0 c' 0 any 0; largest class 0 12, largest nonzero class 10; solution-space dimensions {1: 3, 3: 19, 4: 6, 5: 72}; 11.2 s
+    class 0: sub-class 0 of 0, nonzero sub-classes of sizes (1, 1) pair at +-k0: 18 lifts
+    class 0: sub-class 0 of 4, nonzero sub-classes of sizes (1, 1) pair at +-k0: 75 lifts
+    class 0: sub-class 0 of 6, nonzero sub-classes of sizes (1, 1) pair at +-k0: 20 lifts
+    class 0: sub-class 0 of 8, nonzero sub-classes of sizes (1, 1) pair at +-k0: 3 lifts
+  every passing lift at 121: bad True, Q True, admissible none True; unchanged under 200 random group elements each: True
+q 169: bad forms 178, lifts 66090154, passing 79, a' 0 b' 0 c' 0 any 0; largest class 0 10, largest nonzero class 10; solution-space dimensions {'inconsistent': 1, 1: 26, 2: 15, 3: 44, 4: 13, 5: 79}; 28.5 s
+    class 0: sub-class 0 of 0, nonzero sub-classes of sizes (1, 1) pair at +-k0: 33 lifts
+    class 0: sub-class 0 of 4, nonzero sub-classes of sizes (1, 1) pair at +-k0: 46 lifts
+  every passing lift at 169: bad True, Q True, admissible none True; unchanged under 200 random group elements each: True
+time 56.0 s
+real 56.26
+user 44.64
+sys 10.68
+exit 0

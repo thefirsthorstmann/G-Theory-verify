@@ -1,0 +1,72 @@
+modulus  199:   4249575 beginnings | without a zero-sum-free signing      0 | first None | 11.6 s
+modulus  211:   5359095 beginnings | without a zero-sum-free signing      0 | first None | 14.1 s
+modulus  197:   4082925 beginnings | without a zero-sum-free signing      0 | first None | 10.1 s
+modulus  193:   3764376 beginnings | without a zero-sum-free signing      0 | first None | 9.1 s
+modulus  191:   3612280 beginnings | without a zero-sum-free signing      0 | first None | 7.3 s
+modulus  181:   2919735 beginnings | without a zero-sum-free signing      0 | first None | 6.0 s
+modulus  289:  14891626 beginnings | without a zero-sum-free signing      0 | first None | 31.4 s
+modulus  173:   2441626 beginnings | without a zero-sum-free signing      0 | first None | 4.6 s
+modulus  179:   2794155 beginnings | without a zero-sum-free signing      0 | first None | 5.1 s
+modulus  167:   2123555 beginnings | without a zero-sum-free signing      0 | first None | 3.9 s
+modulus  163:   1929501 beginnings | without a zero-sum-free signing      0 | first None | 4.4 s
+modulus  157:   1663740 beginnings | without a zero-sum-free signing      0 | first None | 4.0 s
+modulus  169:   1663740 beginnings | without a zero-sum-free signing      0 | first None | 4.4 s
+modulus  149:   1353275 beginnings | without a zero-sum-free signing      0 | first None | 3.4 s
+modulus  151:   1426425 beginnings | without a zero-sum-free signing      0 | first None | 3.6 s
+modulus  139:   1028790 beginnings | without a zero-sum-free signing      0 | first None | 2.7 s
+modulus  131:    814385 beginnings | without a zero-sum-free signing      0 | first None | 2.1 s
+modulus  137:    971635 beginnings | without a zero-sum-free signing      0 | first None | 2.5 s
+modulus  127:    720720 beginnings | without a zero-sum-free signing      0 | first None | 1.8 s
+modulus  113:    455126 beginnings | without a zero-sum-free signing      0 | first None | 1.2 s
+modulus  121:    424270 beginnings | without a zero-sum-free signing      0 | first None | 1.1 s
+modulus  109:    395010 beginnings | without a zero-sum-free signing      0 | first None | 1.1 s
+modulus  103:    316251 beginnings | without a zero-sum-free signing      0 | first None | 0.9 s
+modulus  101:    292825 beginnings | without a zero-sum-free signing      0 | first None | 0.8 s
+modulus  107:    367290 beginnings | without a zero-sum-free signing      0 | first None | 1.0 s
+modulus   89:    178365 beginnings | without a zero-sum-free signing      0 | first None | 0.5 s
+modulus  125:    292825 beginnings | without a zero-sum-free signing      0 | first None | 0.8 s
+modulus   97:    249900 beginnings | without a zero-sum-free signing      0 | first None | 0.8 s
+modulus   83:    135751 beginnings | without a zero-sum-free signing      0 | first None | 0.4 s
+modulus   73:     82251 beginnings | without a zero-sum-free signing      0 | first None | 0.3 s
+modulus   79:    111930 beginnings | without a zero-sum-free signing      0 | first None | 0.4 s
+modulus   67:     58905 beginnings | without a zero-sum-free signing      0 | first None | 0.2 s
+modulus   71:     73815 beginnings | without a zero-sum-free signing      0 | first None | 0.2 s
+modulus   61:     40920 beginnings | without a zero-sum-free signing      0 | first None | 0.1 s
+modulus   53:     23751 beginnings | without a zero-sum-free signing      0 | first None | 0.1 s
+modulus   81:     27405 beginnings | without a zero-sum-free signing      0 | first None | 0.1 s
+modulus   59:     35960 beginnings | without a zero-sum-free signing      0 | first None | 0.1 s
+modulus   43:     10626 beginnings | without a zero-sum-free signing      0 | first None | 0.0 s
+modulus   47:     14950 beginnings | without a zero-sum-free signing      0 | first None | 0.1 s
+modulus   49:     10626 beginnings | without a zero-sum-free signing      0 | first None | 0.0 s
+modulus   31:      3060 beginnings | without a zero-sum-free signing     17 | first (1, 1, 2, 4, 8, 15) | 0.0 s
+modulus   37:      5985 beginnings | without a zero-sum-free signing      0 | first None | 0.0 s
+modulus   29:      2380 beginnings | without a zero-sum-free signing     79 | first (1, 1, 2, 4, 7, 14) | 0.0 s
+modulus   23:      1001 beginnings | without a zero-sum-free signing    447 | first (1, 1, 1, 3, 6, 11) | 0.0 s
+modulus   41:      8855 beginnings | without a zero-sum-free signing      0 | first None | 0.0 s
+modulus   25:       715 beginnings | without a zero-sum-free signing    176 | first (1, 1, 2, 3, 6, 12) | 0.0 s
+modulus   19:       495 beginnings | without a zero-sum-free signing    473 | first (1, 1, 1, 2, 5, 9) | 0.0 s
+modulus   27:       495 beginnings | without a zero-sum-free signing     43 | first (1, 1, 2, 4, 7, 13) | 0.0 s
+modulus   13:       126 beginnings | without a zero-sum-free signing    178 | first (1, 1, 1, 1, 3, 6) | 0.0 s
+modulus   17:       330 beginnings | without a zero-sum-free signing    386 | first (1, 1, 1, 2, 4, 8) | 0.0 s
+modulus   11:        70 beginnings | without a zero-sum-free signing    100 | first (1, 1, 1, 1, 2, 5) | 0.0 s
+modulus    7:        15 beginnings | without a zero-sum-free signing     20 | first (1, 1, 1, 1, 1, 2) | 0.0 s
+modulus   32:       330 beginnings | without a zero-sum-free signing      0 | first None | 0.0 s
+modulus    9:        15 beginnings | without a zero-sum-free signing     16 | first (1, 1, 1, 1, 1, 4) | 0.0 s
+modulus    5:         5 beginnings | without a zero-sum-free signing      6 | first (1, 1, 1, 1, 1, 1) | 0.0 s
+modulus   16:        35 beginnings | without a zero-sum-free signing     22 | first (1, 1, 1, 3, 3, 7) | 0.0 s
+modulus    8:         5 beginnings | without a zero-sum-free signing      5 | first (1, 1, 1, 1, 1, 3) | 0.0 s
+modulus    2:         1 beginnings | without a zero-sum-free signing      1 | first (1, 1, 1, 1, 1, 1) | 0.0 s
+modulus    3:         1 beginnings | without a zero-sum-free signing      1 | first (1, 1, 1, 1, 1, 1) | 0.0 s
+modulus    4:         1 beginnings | without a zero-sum-free signing      1 | first (1, 1, 1, 1, 1, 1) | 0.0 s
+modulus  361:  36890001 beginnings | without a zero-sum-free signing      0 | first None | 68.9 s
+[HOLDS] Proposition A.3.8: no six-tuple of units is without a zero-sum-free signing modulo any of the 36 primes from 37 to 211 (44114259 five-term beginnings in all)
+[HOLDS] Proposition A.3.8, existence: such six-tuples exist modulo each prime from 3 to 31; counts [(3, 1), (5, 6), (7, 20), (11, 100), (13, 178), (17, 386), (19, 473), (23, 447), (29, 79), (31, 17)]
+     the numbers of bad normal forms (1, a <= b <= c <= d <= e): all nine equal
+[HOLDS] Proposition A.3.8: none modulo 32 (330 five-term beginnings)
+[HOLDS] Proposition A.3.8: they exist modulo [(2, 1), (4, 1), (8, 5), (16, 22), (9, 16), (27, 43), (25, 176)] and none modulo [(32, 0), (81, 0), (125, 0), (49, 0), (121, 0)]
+     reported, no claim: [(169, 0, None), (289, 0, None), (361, 0, None)]
+ALL HOLD
+real 69.38
+user 202.31
+sys 2.77
+exit 0

@@ -1,0 +1,12 @@
+PASS u_1 u_2 = eps u_3 with eps = -1; u_(j+3) = u_j
+PASS the rule of Step 1 of the proof of Theorem 7.3 with eps = -1 equals gamma on 64 of 64; with eps = +1 on 0 of the 32 with l even
+PASS 2 cos(2 pi/n) in Q(zeta_4M) exactly at the stated divisibility, n in [5, 7, 8, 9, 10, 12, 14, 16, 18], 1 <= M <= 400 (failures [])
+PASS bad tuples modulo 25 with mu_1 = 1: 495360; canonical forms: 35
+PASS modulus 125: none of the 546875 lifts of the 35 canonical bad tuples modulo 25 is bad | 41.8 s
+PASS bad tuples modulo 11 with mu_1 = 1: 93280; canonical forms: 30
+PASS modulus 121: none of the 53146830 lifts of the 30 canonical bad tuples modulo 11 is bad | 165.0 s
+ALL True 7 of 7 | 165.0 s
+real 165.90
+user 143.32
+sys 17.65
+exit 0

@@ -1,0 +1,24 @@
+invariance of (Q, a', b', c') under a random scaling, sign change and permutation (3,000 tuples each):
+  mod 121: identical flags (True, 0)
+  mod 169: identical flags (True, 0)
+q 9: forms 1 bad 1 lifts 243 passing 243 a' 243 b' 243 c' 242 any 243; largest class 0 22, largest nonzero class 21 (mod 3); 0 s
+q 27: forms 21 bad 16 lifts 3888 passing 2881 a' 2684 b' 2684 c' 2234 any 2881; largest class 0 12, largest nonzero class 12 (mod 9); 0 s
+q 81: forms 1287 bad 43 lifts 10449 passing 5 a' 5 b' 5 c' 0 any 5; largest class 0 4, largest nonzero class 4 (mod 27); 0 s
+q 25: forms 6 bad 6 lifts 18750 passing 12293 a' 11915 b' 12293 c' 8059 any 12293; largest class 0 20, largest nonzero class 15 (mod 5); 1 s
+q 125: forms 2002 bad 176 lifts 550000 passing 24 a' 0 b' 24 c' 0 any 24; largest class 0 4, largest nonzero class 4 (mod 25); 1 s
+q 49: forms 21 bad 20 lifts 336140 passing 3361 a' 2418 b' 2418 c' 36 any 2454; largest class 0 14, largest nonzero class 15 (mod 7); 2 s
+q 121: forms 126 bad 100 lifts 16105100 passing 116 a' 0 b' 0 c' 0 any 0; largest class 0 12, largest nonzero class 10 (mod 11); 6 s
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (0, (1, 1), 'pair +-k0'): 18 lifts
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (4, (1, 1), 'pair +-k0'): 75 lifts
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (6, (1, 1), 'pair +-k0'): 20 lifts
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (8, (1, 1), 'pair +-k0'): 3 lifts
+q 169: forms 252 bad 178 lifts 66090154 passing 79 a' 0 b' 0 c' 0 any 0; largest class 0 10, largest nonzero class 10 (mod 13); 20 s
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (0, (1, 1), 'pair +-k0'): 33 lifts
+    class 0 shape (sub-class 0 size, nonzero sizes, where): (4, (1, 1), 'pair +-k0'): 46 lifts
+brute force at 25: 2303680 passing mu with mu_1 = 1; orbits 250; orbits met by the passing lifts 250; equal sets: True; flags constant on each orbit: True
+brute force at 27: 1383232 passing mu with mu_1 = 1; orbits 170; orbits met by the passing lifts 170; equal sets: True; flags constant on each orbit: True
+time 235.0 s
+real 235.45
+user 200.05
+sys 6.37
+exit 0

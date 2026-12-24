@@ -1,0 +1,14 @@
+R7 empty (a-class, X, Y) in setting U: [(0, 5, 11), (0, 7, 11), (3, 3, 11), (3, 3, 13), (3, 5, 7), (3, 5, 9), (3, 5, 11), (3, 5, 13), (3, 7, 9), (3, 7, 11)]
+R7 Extension 3 (output_S8b), empty at a <= 1: [('5', '9'), ('7', '9')]
+empty component pairs in setting U (output_S4): 22: [(5, 81), (3, 49), (7, 81), (5, 49), (11, 81), (13, 81), (9, 11), (9, 49), (9, 13), (7, 27), (7, 25), (9, 25), (25, 81), (11, 49), (13, 49), (11, 27), (11, 25), (13, 27), (13, 25), (27, 49), (25, 49), (25, 27)]
+R8 (49,81) empty: True; R9 odd triples empty: ['(3,7,11)', '(5,7,11)', '(5,7,9)', '(3,5,11)', '(3,5,13)']; levels enumerated above 120: 55
+base 1851; excluded 1851; remaining 0
+   R1/R2 pair sieve 7.13 or 11.13           639
+   R12 every word with m_2 < N/2 enumerated 1
+   R3 every word enumerated                 20
+   R4 component                             902
+   R5 binary, a = 7 or 125                  226
+   R6 full binary                           29
+   R7 triple join                           27
+   R8 pair                                  1
+   R9 odd triple                            6

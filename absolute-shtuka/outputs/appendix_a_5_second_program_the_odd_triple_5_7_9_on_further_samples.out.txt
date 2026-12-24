@@ -1,0 +1,4 @@
+$ python3 -B appendix_a_5_second_program_the_odd_triple_5_7_9_on_further_samples.py
+Proposition A.5.5(vii), further samples: 2000 seeded pair-passing triples at (5,7,9); codes equal True; exact codes {1: 1848, 2: 152}; C survivors 0, exact survivors 0
+[wall-clock 70.4 s, exit status 0]
+[total wall-clock 70.4 s]

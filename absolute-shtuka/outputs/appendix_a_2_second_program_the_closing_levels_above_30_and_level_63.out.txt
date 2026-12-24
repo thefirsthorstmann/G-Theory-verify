@@ -1,0 +1,12 @@
+PASS level 36: 248832 words with m_1 = 1, closing 1440; times phi = 12: (17280, 10368, 96) | file (17280, 10368, 96) | 1.2 s
+PASS level 44: 3200000 words with m_1 = 1, closing 192; times phi = 20: (3840, 3840, 0) | file (3840, 3840, 0) | 14.0 s
+PASS level 52: 7962624 words with m_1 = 1, closing 608; times phi = 24: (14592, 9216, 0) | file (14592, 9216, 0) | 39.9 s
+PASS level 60: 1048576 words with m_1 = 1, closing 912; times phi = 16: (14592, 6912, 0) | file (14592, 6912, 0) | 5.8 s
+PASS level 63: 60466176 words with m_1 = 1, closing 0; times phi = 36: (0, 0, 0) | file (0, 0, 0) | 522.3 s
+PASS level 68: 33554432 words with m_1 = 1, closing 192; times phi = 32: (6144, 0, 0) | file (6144, 0, 0) | 209.8 s
+PASS level 84: 7962624 words with m_1 = 1, closing 448; times phi = 24: (10752, 4608, 0) | file (10752, 4608, 0) | 60.4 s
+ALL True 7 of 7 | 853.5 s
+real 854.27
+user 732.22
+sys 105.64
+exit 0

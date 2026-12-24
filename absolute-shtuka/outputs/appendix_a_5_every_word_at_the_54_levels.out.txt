@@ -1,0 +1,7 @@
+$ python3 -B appendix_a_5_every_word_at_the_54_levels.py 3 125 /dev/stdout
+N 36 units 12 words 248832 survivors 1440; closing 1440 as expected; kappa {1: 96, 3: 256, 9: 352, 25: 64, 27: 192, 75: 256, 147: 160, 169: 32, 225: 32}; first words [(1, 5, 1, 7, 7, 31), (1, 7, 1, 5, 5, 11), (1, 7, 1, 5, 5, 25), (1, 7, 1, 5, 11, 5), (1, 5, 1, 11, 5, 11)]
+N 52 units 24 words 7962624 survivors 608; closing 608 as expected; kappa {9: 224, 13: 288, 117: 96}; first words [(1, 5, 3, 11, 43, 19), (1, 5, 3, 37, 35, 45), (1, 3, 5, 7, 37, 9), (1, 3, 5, 33, 41, 35), (1, 3, 7, 11, 31, 9)]
+N 84 units 24 words 7962624 survivors 448; closing 448 as expected; kappa {1: 96, 9: 32, 25: 128, 63: 192}; first words [(1, 11, 5, 25, 61, 29), (1, 11, 5, 29, 17, 23), (1, 11, 5, 67, 65, 71), (1, 11, 5, 71, 25, 65), (1, 5, 11, 23, 17, 71)]
+N 125 units 100 words 10000000000 survivors 0; closing 0 as expected; kappa {}; first words []
+[wall-clock 462.7 s, exit status 0]
+[total wall-clock 462.7 s]

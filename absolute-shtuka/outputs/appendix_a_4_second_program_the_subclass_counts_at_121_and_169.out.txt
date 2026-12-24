@@ -1,0 +1,7 @@
+modulus  121: normal forms 126, bad forms 100, lifts tested 16105100, lifts passing Q 116, forms with a passing lift 56; kernel (126, 100, 16105100, 116, 56): AGREE [45.2 s]
+modulus  169: normal forms 252, bad forms 178, lifts tested 66090154, lifts passing Q 79, forms with a passing lift 53; kernel (252, 178, 66090154, 79, 53): AGREE [263.1 s]
+Table A.3 at 121 and 169: HOLDS
+real 308.58
+user 266.88
+sys 30.77
+exit 0

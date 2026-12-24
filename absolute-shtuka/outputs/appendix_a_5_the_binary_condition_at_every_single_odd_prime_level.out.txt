@@ -1,0 +1,6 @@
+$ python3 -B checks/smoke/smoke_41_the_controls_and_the_level_125.py
+(1) closing words at 8: 1280; the class sums vanish off class 0 and class 0 gives T with T^2 = kappa: False
+(2) with a = 2 the joint test reproduces the single-component survivors at 10 components, both characters: True
+multisets containing 1 mod 125: 3162510; passing the single test: chi 0 0, chi 1 0
+[wall-clock 16.9 s, exit status 0]
+[total wall-clock 16.9 s]

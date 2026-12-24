@@ -1,0 +1,6 @@
+p 17: mu tested 1048576, passing 0, largest class 0 among mu with every nonzero class >= 2: 8
+p 19: mu tested 1889568, passing 0, largest class 0 among mu with every nonzero class >= 2: 6
+real 1.53
+user 0.95
+sys 0.54
+exit 0

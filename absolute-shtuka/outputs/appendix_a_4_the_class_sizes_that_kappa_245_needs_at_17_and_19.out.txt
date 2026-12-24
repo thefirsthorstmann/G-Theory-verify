@@ -1,0 +1,25 @@
+Part H, exact least class sizes:
+  p 17 n  5 k 1 c -7: B = -1/2 + sqrt(5)/2, A_0 = -13*sqrt(5)/2 - 1/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n  5 k 2 c +7: B = -sqrt(5)/2 - 1/2, A_0 = -1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n  5 k 3 c +7: B = -sqrt(5)/2 - 1/2, A_0 = -1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n  5 k 4 c -7: B = -1/2 + sqrt(5)/2, A_0 = -13*sqrt(5)/2 - 1/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n 10 k 1 c -7: B = 1/2 + sqrt(5)/2, A_0 = 1/2 - 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n 10 k 3 c +7: B = 1/2 - sqrt(5)/2, A_0 = 1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n 10 k 7 c +7: B = 1/2 - sqrt(5)/2, A_0 = 1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 17 n 10 k 9 c -7: B = 1/2 + sqrt(5)/2, A_0 = 1/2 - 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n  5 k 1 c -7: B = -1/2 + sqrt(5)/2, A_0 = -13*sqrt(5)/2 - 1/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n  5 k 2 c +7: B = -sqrt(5)/2 - 1/2, A_0 = -1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n  5 k 3 c +7: B = -sqrt(5)/2 - 1/2, A_0 = -1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n  5 k 4 c -7: B = -1/2 + sqrt(5)/2, A_0 = -13*sqrt(5)/2 - 1/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n 10 k 1 c -7: B = 1/2 + sqrt(5)/2, A_0 = 1/2 - 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n 10 k 3 c +7: B = 1/2 - sqrt(5)/2, A_0 = 1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n 10 k 7 c +7: B = 1/2 - sqrt(5)/2, A_0 = 1/2 + 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+  p 19 n 10 k 9 c -7: B = 1/2 + sqrt(5)/2, A_0 = 1/2 - 13*sqrt(5)/2; max|sigma B| = 1.6180 -> nonzero classes >= 2; max|sigma A_0| = 15.0344 -> class 0 >= 16
+Part K, every mu with mu_1 = 1:
+  p 17: least sizes class 0 >= 16, nonzero >= 2; mu tested 1048576, passing 0; largest class 0 among mu with every nonzero class >= 2: 8; examples []
+  p 19: least sizes class 0 >= 16, nonzero >= 2; mu tested 1889568, passing 0; largest class 0 among mu with every nonzero class >= 2: 6; examples []
+Lemma A.4.4, the class sizes for kappa = 245: HOLDS (no mu passes)
+real 6.58
+user 5.50
+sys 1.02
+exit 0

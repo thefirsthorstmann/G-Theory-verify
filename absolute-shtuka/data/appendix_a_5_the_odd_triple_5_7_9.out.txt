@@ -1,0 +1,26 @@
+A3 the C pair test (9,5) against Registration 4's kernel on 5,000 seeded pairs: equal True; codes {0: 2967, 1: 274, 2: 417, 5: 1342}
+B full survivor lists: (7,5) [6488, 6610, 6709, 6948] against output_S4 [6488, 6610, 6709, 6948]: True; (7,9) [6699, 7023, 7917, 7944] against [6699, 7023, 7917, 7944]: True
+A2 the C odd triple against stage 1's printed counts: 11 lines compared, all equal: True
+A1 the C odd triple against the exact method, triple by triple: 2000 compared, equal True; codes {1: 1795, 2: 205}
+C jobs 60, pairs (y, z) 48753300, sample stride 1625
+   10 of 60 jobs, 185 s
+   20 of 60 jobs, 272 s
+   30 of 60 jobs, 337 s
+   40 of 60 jobs, 408 s
+   50 of 60 jobs, 530 s
+   60 of 60 jobs, 634 s
+C chi(7:0, 5:0, 9:0): pairs 5416917, passing (9,5) 3392514, codes 1 2394715, 2 997757, 5 42, survive 0
+C chi(7:0, 5:0, 9:1): pairs 5675037, passing (9,5) 3535614, codes 1 2854035, 2 681553, 5 26, survive 0
+C chi(7:0, 5:1, 9:0): pairs 5439441, passing (9,5) 3419631, codes 1 3140617, 2 278636, 5 378, survive 0
+C chi(7:0, 5:1, 9:1): pairs 5699295, passing (9,5) 3559770, codes 1 3553338, 2 6432, 5 0, survive 0
+C chi(7:1, 5:0, 9:0): pairs 6529671, passing (9,5) 4097310, codes 1 4087344, 2 9966, 5 0, survive 0
+C chi(7:1, 5:0, 9:1): pairs 6577002, passing (9,5) 4107759, codes 1 4100391, 2 7368, 5 0, survive 0
+C chi(7:1, 5:1, 9:0): pairs 6683037, passing (9,5) 4219686, codes 1 4219686, 2 0, 5 0, survive 0
+C chi(7:1, 5:1, 9:1): pairs 6732900, passing (9,5) 4228194, codes 1 4228194, 2 0, 5 0, survive 0
+D the exact method on the 0 survivors (all 0: True) and the 18779 sampled triples (codes equal: True); sampled codes {1: 17551, 2: 1228}
+triple (5,7,9) at a = 2: TOTAL U 0 (exact survivors 0) | controls A3 True B True A2 True (11 lines) A1 True | method agreement True | 1776 s
+
+real	29m36.538s
+user	39m24.380s
+sys	0m24.420s
+exit 0

@@ -1,0 +1,55 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+Section 4, l totally ramified, N=7: disc = -16807 = sign * {7: 5}; Phi_N(x + 1) = x**6 + 7*x**5 + 21*x**4 + 35*x**3 + 35*x**2 + 21*x + 7; Eisenstein at 7: True
+Section 4, l totally ramified, N=9: disc = -19683 = sign * {3: 9}; Phi_N(x + 1) = x**6 + 6*x**5 + 15*x**4 + 21*x**3 + 18*x**2 + 9*x + 3; Eisenstein at 3: True
+Section 4, l totally ramified, N=14: disc = -16807 = sign * {7: 5}; Phi_N(x - 1) = x**6 - 7*x**5 + 21*x**4 - 35*x**3 + 35*x**2 - 21*x + 7; Eisenstein at 7: True
+Section 4, l totally ramified, N=18: disc = -19683 = sign * {3: 9}; Phi_N(x - 1) = x**6 - 6*x**5 + 15*x**4 - 21*x**3 + 18*x**2 - 9*x + 3; Eisenstein at 3: True
+Section 11, psi_l, N=7, l=7: i^l = -I; generators agree mod l: True; map fixing i fails at x = i: True; 200 random elements agree: True; T^(lN) - 1 divisible by T^N - 1: True
+Section 11, psi_l, N=9, l=3: i^l = -I; generators agree mod l: True; map fixing i fails at x = i: True; 200 random elements agree: True; T^(lN) - 1 divisible by T^N - 1: True
+Section 11, psi_l, N=14, l=7: i^l = -I; generators agree mod l: True; map fixing i fails at x = i: True; 200 random elements agree: True; T^(lN) - 1 divisible by T^N - 1: True
+Section 11, psi_l, N=18, l=3: i^l = -I; generators agree mod l: True; map fixing i fails at x = i: True; 200 random elements agree: True; T^(lN) - 1 divisible by T^N - 1: True
+Section 11, the endomorphisms of Z[i], l=3: candidates and whether phi(i) = i^l mod l: [(-I, True), (I, False)]
+Section 11, the endomorphisms of Z[i], l=7: candidates and whether phi(i) = i^l mod l: [(-I, True), (I, False)]
+Section 11, the units u, N=7: (c, k) with i^c zeta_N^k = zeta_2N: [(2, 4)]
+Section 11, the units u, N=9: (c, k) with i^c zeta_N^k = zeta_2N: [(2, 5)]
+Section 11, the units u, N=14: (c, k) with i^c zeta_N^k = zeta_2N: [(1, 11), (3, 4)]
+Section 11, the units u, N=18: (c, k) with i^c zeta_N^k = zeta_2N: [(1, 14), (3, 5)]
+Section 11, no Frobenius lift on Z[zeta_N, i], N=7: valuations of zeta^a - zeta^7 over the units a: [Fraction(1, 6)]
+Section 11, no Frobenius lift on Z[zeta_N, i], N=9: valuations of zeta^a - zeta^3 over the units a: [Fraction(1, 6)]
+Section 11, no Frobenius lift on Z[zeta_N, i], N=14: valuations of zeta^a - zeta^7 over the units a: [Fraction(1, 6)]
+Section 11, no Frobenius lift on Z[zeta_N, i], N=18: valuations of zeta^a - zeta^3 over the units a: [Fraction(1, 6)]
+Section 11, the quotients, N=7: least psi_l-stable set of levels containing N: [1, 7]; N / l image of N: 1
+Section 11, the quotients, N=9: least psi_l-stable set of levels containing N: [1, 3, 9]; N / l image of N: 3
+Section 11, the quotients, N=14: least psi_l-stable set of levels containing N: [2, 14]; N / l image of N: 2
+Section 11, the quotients, N=18: least psi_l-stable set of levels containing N: [2, 6, 18]; N / l image of N: 6
+Proposition 11.6(e), the primes above l, N=7: T^N - 1 mod 7 = [('x - 1', 7)]; x^2 + 1 irreducible mod 7: True
+Proposition 11.6(e), the primes above l, N=9: T^N - 1 mod 3 = [('x - 1', 9)]; x^2 + 1 irreducible mod 3: True
+Proposition 11.6(e), the primes above l, N=14: T^N - 1 mod 7 = [('x + 1', 7), ('x - 1', 7)]; x^2 + 1 irreducible mod 7: True
+     zeta_14 = -zeta_7^4, so zeta_14 = -1 modulo the prime above 7
+Proposition 11.6(e), the primes above l, N=18: T^N - 1 mod 3 = [('x + 1', 9), ('x - 1', 9)]; x^2 + 1 irreducible mod 3: True
+     zeta_18 = -zeta_9^5, so zeta_18 = -1 modulo the prime above 3
+HOLDS - Section 4, l totally ramified: l is the only prime dividing disc(Phi_N), and Phi_N(x +- 1) is Eisenstein at l: l totally ramified, e = 6 = |Gamma|
+HOLDS - Section 11, psi_l: psi_l is well defined, agrees with the l-th power map mod l on T and i (i^l = -i), and on 200 random elements; fixing i fails at x = i
+HOLDS - Section 11, the endomorphisms of Z[i]: on Z[i] complex conjugation is the only ring endomorphism reducing to the l-th power map mod l (l = 3, 7)
+HOLDS - Section 11, psi_l and the letter: psi_l and sigma_b commute on the generators T and i
+HOLDS - Section 11, the units u: the units i^c T^k with value zeta_2N on the factor of level N are -T^4, -T^5, i T^11 and -i T^4, i T^14 and -i T^5
+HOLDS - Section 11, no Frobenius lift on Z[zeta_N, i]: v(zeta_N^a - zeta_N^l) = 1/6 < 1 = v(l) for every unit a: Z[zeta_N, i] has no Frobenius lift at l
+HOLDS - Section 11, the quotients: the least psi_l-stable sets of levels keeping N are {1,7}, {1,3,9}, {2,14}, {2,6,18}; psi_l carries N to N/l
+HOLDS - Proposition 11.6(e), the primes above l: one prime of S above l at levels 7 and 9, (l, T - 1), residue field F_(l^2); two at 14 and 18, the factor N over (l, T + 1)
+HOLDS - Proof of Proposition 11.6(b), the frames and J: for the eight third turns, conj(F) = J F J^-1, det F = 1 and F^3 = -I
+9 of 9
+real 0.95
+user 0.85
+sys 0.08
+exit 0

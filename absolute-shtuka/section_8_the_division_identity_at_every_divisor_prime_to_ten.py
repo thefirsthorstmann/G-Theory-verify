@@ -7,7 +7,7 @@ All exact (fractions):
   twelve units, so it is not an admitted level.
 - D3: at (7, 10) the residues run 1, 3, 2, 6, 4, 5, and the first full period gives 7 S_6 = 999999 and r_6 = 1.
 
-Exit status 0 in every case; the three claims are printed HOLDS or FAILS. Runtime under one second.
+Exit status 0 when every claim holds and 1 otherwise; the three claims are printed HOLDS or FAILS. Runtime under one second.
 """
 from fractions import Fraction
 from math import gcd

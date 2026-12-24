@@ -1,0 +1,14 @@
+$ ./appendix_a_5_second_program_the_component_pairs_kernel U O:5:1 data/orbits_for_the_component_pairs_kernel/reps_O_5_1_U.txt O:3:1 3
+SETTING U  R = O:5:1 (4 representatives)  E = O:3:1: 32 tuples with first entry 1, 32 pass E's single test
+rep 1 1 1 1 1 1 : 32
+rep 1 1 1 1 1 2 : 32
+rep 1 1 1 1 2 2 : 32
+rep 1 1 1 2 2 2 : 32
+COMBO (R T, E T): 126 of 128
+COMBO (R T, E L): 126 of 128
+COMBO (R L, E T): 127 of 128
+COMBO (R L, E L): 127 of 128
+SUM OVER COMBINATIONS 506; PAIRS SURVIVING SOME COMBINATION 128
+TOTAL joint survivors 128 over 4 of 4 representatives
+[wall-clock 0.3 s, exit status 0]
+[total wall-clock 0.3 s]

@@ -1,0 +1,165 @@
+# direct at every prime from 5 to 211: ./KERNEL direct p lists/bad_p.txt
+mode=direct n=5 units=4 values=2 leaves=6 expected=6 count_ok bad=6
+exit=0
+mode=direct n=7 units=6 values=3 leaves=21 expected=21 count_ok bad=20
+exit=0
+mode=direct n=11 units=10 values=5 leaves=126 expected=126 count_ok bad=100
+exit=0
+mode=direct n=13 units=12 values=6 leaves=252 expected=252 count_ok bad=178
+exit=0
+mode=direct n=17 units=16 values=8 leaves=792 expected=792 count_ok bad=386
+exit=0
+mode=direct n=19 units=18 values=9 leaves=1287 expected=1287 count_ok bad=473
+exit=0
+mode=direct n=23 units=22 values=11 leaves=3003 expected=3003 count_ok bad=447
+exit=0
+mode=direct n=29 units=28 values=14 leaves=8568 expected=8568 count_ok bad=79
+exit=0
+mode=direct n=31 units=30 values=15 leaves=11628 expected=11628 count_ok bad=17
+exit=0
+mode=direct n=37 units=36 values=18 leaves=26334 expected=26334 count_ok bad=0
+exit=0
+mode=direct n=41 units=40 values=20 leaves=42504 expected=42504 count_ok bad=0
+exit=0
+mode=direct n=43 units=42 values=21 leaves=53130 expected=53130 count_ok bad=0
+exit=0
+mode=direct n=47 units=46 values=23 leaves=80730 expected=80730 count_ok bad=0
+exit=0
+mode=direct n=53 units=52 values=26 leaves=142506 expected=142506 count_ok bad=0
+exit=0
+mode=direct n=59 units=58 values=29 leaves=237336 expected=237336 count_ok bad=0
+exit=0
+mode=direct n=61 units=60 values=30 leaves=278256 expected=278256 count_ok bad=0
+exit=0
+mode=direct n=67 units=66 values=33 leaves=435897 expected=435897 count_ok bad=0
+exit=0
+mode=direct n=71 units=70 values=35 leaves=575757 expected=575757 count_ok bad=0
+exit=0
+mode=direct n=73 units=72 values=36 leaves=658008 expected=658008 count_ok bad=0
+exit=0
+mode=direct n=79 units=78 values=39 leaves=962598 expected=962598 count_ok bad=0
+exit=0
+mode=direct n=83 units=82 values=41 leaves=1221759 expected=1221759 count_ok bad=0
+exit=0
+mode=direct n=89 units=88 values=44 leaves=1712304 expected=1712304 count_ok bad=0
+exit=0
+mode=direct n=97 units=96 values=48 leaves=2598960 expected=2598960 count_ok bad=0
+exit=0
+mode=direct n=101 units=100 values=50 leaves=3162510 expected=3162510 count_ok bad=0
+exit=0
+mode=direct n=103 units=102 values=51 leaves=3478761 expected=3478761 count_ok bad=0
+exit=0
+mode=direct n=107 units=106 values=53 leaves=4187106 expected=4187106 count_ok bad=0
+exit=0
+mode=direct n=109 units=108 values=54 leaves=4582116 expected=4582116 count_ok bad=0
+exit=0
+mode=direct n=113 units=112 values=56 leaves=5461512 expected=5461512 count_ok bad=0
+exit=0
+mode=direct n=127 units=126 values=63 leaves=9657648 expected=9657648 count_ok bad=0
+exit=0
+mode=direct n=131 units=130 values=65 leaves=11238513 expected=11238513 count_ok bad=0
+exit=0
+mode=direct n=137 units=136 values=68 leaves=13991544 expected=13991544 count_ok bad=0
+exit=0
+mode=direct n=139 units=138 values=69 leaves=15020334 expected=15020334 count_ok bad=0
+exit=0
+mode=direct n=149 units=148 values=74 leaves=21111090 expected=21111090 count_ok bad=0
+exit=0
+mode=direct n=151 units=150 values=75 leaves=22537515 expected=22537515 count_ok bad=0
+exit=0
+mode=direct n=157 units=156 values=78 leaves=27285336 expected=27285336 count_ok bad=0
+exit=0
+mode=direct n=163 units=162 values=81 leaves=32801517 expected=32801517 count_ok bad=0
+exit=0
+mode=direct n=167 units=166 values=83 leaves=36949857 expected=36949857 count_ok bad=0
+exit=0
+mode=direct n=173 units=172 values=86 leaves=43949268 expected=43949268 count_ok bad=0
+exit=0
+mode=direct n=179 units=178 values=89 leaves=51971283 expected=51971283 count_ok bad=0
+exit=0
+mode=direct n=181 units=180 values=90 leaves=54891018 expected=54891018 count_ok bad=0
+exit=0
+mode=direct n=191 units=190 values=95 leaves=71523144 expected=71523144 count_ok bad=0
+exit=0
+mode=direct n=193 units=192 values=96 leaves=75287520 expected=75287520 count_ok bad=0
+exit=0
+mode=direct n=197 units=196 values=98 leaves=83291670 expected=83291670 count_ok bad=0
+exit=0
+mode=direct n=199 units=198 values=99 leaves=87541245 expected=87541245 count_ok bad=0
+exit=0
+mode=direct n=211 units=210 values=105 leaves=116828271 expected=116828271 count_ok bad=0
+exit=0
+# full at the primes from 5 to 31: ./KERNEL full p
+mode=full n=5 units=4 values=4 leaves=1024 expected=1024 count_ok bad=1024 bad_ordered=phi*bad=4096
+exit=0
+mode=full n=7 units=6 values=6 leaves=7776 expected=7776 count_ok bad=7744 bad_ordered=phi*bad=46464
+exit=0
+mode=full n=11 units=10 values=10 leaves=100000 expected=100000 count_ok bad=93280 bad_ordered=phi*bad=932800
+exit=0
+mode=full n=13 units=12 values=12 leaves=248832 expected=248832 count_ok bad=217280 bad_ordered=phi*bad=2607360
+exit=0
+mode=full n=17 units=16 values=16 leaves=1048576 expected=1048576 count_ok bad=703680 bad_ordered=phi*bad=11258880
+exit=0
+mode=full n=19 units=18 values=18 leaves=1889568 expected=1889568 count_ok bad=1013760 bad_ordered=phi*bad=18247680
+exit=0
+mode=full n=23 units=22 values=22 leaves=5153632 expected=5153632 count_ok bad=1236480 bad_ordered=phi*bad=27202560
+exit=0
+mode=full n=29 units=28 values=28 leaves=17210368 expected=17210368 count_ok bad=264960 bad_ordered=phi*bad=7418880
+exit=0
+mode=full n=31 units=30 values=30 leaves=24300000 expected=24300000 count_ok bad=57600 bad_ordered=phi*bad=1728000
+exit=0
+# direct at the prime powers: ./KERNEL direct n
+mode=direct n=2 units=1 values=1 leaves=1 expected=1 count_ok bad=1
+exit=0
+mode=direct n=4 units=2 values=1 leaves=1 expected=1 count_ok bad=1
+exit=0
+mode=direct n=8 units=4 values=2 leaves=6 expected=6 count_ok bad=5
+exit=0
+mode=direct n=16 units=8 values=4 leaves=56 expected=56 count_ok bad=22
+exit=0
+mode=direct n=32 units=16 values=8 leaves=792 expected=792 count_ok bad=0
+exit=0
+mode=direct n=64 units=32 values=16 leaves=15504 expected=15504 count_ok bad=0
+exit=0
+mode=direct n=3 units=2 values=1 leaves=1 expected=1 count_ok bad=1
+exit=0
+mode=direct n=9 units=6 values=3 leaves=21 expected=21 count_ok bad=16
+exit=0
+mode=direct n=27 units=18 values=9 leaves=1287 expected=1287 count_ok bad=43
+exit=0
+mode=direct n=81 units=54 values=27 leaves=169911 expected=169911 count_ok bad=0
+exit=0
+mode=direct n=25 units=20 values=10 leaves=2002 expected=2002 count_ok bad=176
+exit=0
+mode=direct n=125 units=100 values=50 leaves=3162510 expected=3162510 count_ok bad=0
+exit=0
+mode=direct n=49 units=42 values=21 leaves=53130 expected=53130 count_ok bad=0
+exit=0
+mode=direct n=121 units=110 values=55 leaves=5006386 expected=5006386 count_ok bad=0
+exit=0
+# lift from p to p^2: ./KERNEL direct 3 lists/bad_3.txt, then ./KERNEL lift p lists/bad_p.txt lists/lift_p.txt; sort -u
+mode=lift p=3 n=9 input_tuples=1 points_tested=1620 bad_points=1400
+exit=0 unique_bad_normalized_mod_9=16
+mode=lift p=5 n=25 input_tuples=6 points_tested=35625 bad_points=3351
+exit=0 unique_bad_normalized_mod_25=176
+mode=lift p=7 n=49 input_tuples=20 points_tested=271313 bad_points=0
+exit=0 unique_bad_normalized_mod_49=0
+mode=lift p=11 n=121 input_tuples=100 points_tested=3938429 bad_points=0
+exit=0 unique_bad_normalized_mod_121=0
+mode=lift p=13 n=169 input_tuples=178 points_tested=10339082 bad_points=0
+exit=0 unique_bad_normalized_mod_169=0
+mode=lift p=17 n=289 input_tuples=386 points_tested=39672475 bad_points=0
+exit=0 unique_bad_normalized_mod_289=0
+mode=lift p=19 n=361 input_tuples=473 points_tested=65942426 bad_points=0
+exit=0 unique_bad_normalized_mod_361=0
+mode=lift p=23 n=529 input_tuples=447 points_tested=125088927 bad_points=0
+exit=0 unique_bad_normalized_mod_529=0
+mode=lift p=29 n=841 input_tuples=79 points_tested=55875199 bad_points=0
+exit=0 unique_bad_normalized_mod_841=0
+mode=lift p=31 n=961 input_tuples=17 points_tested=15699857 bad_points=0
+exit=0 unique_bad_normalized_mod_961=0
+# wall_seconds=39
+real 39.00
+user 34.39
+sys 0.77
+exit 0

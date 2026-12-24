@@ -1,0 +1,17 @@
+control at 2, relative positions of A_9 (normalized v(2) = 1): {(Fraction(-1, 2), Fraction(1, 2))}
+solution dimensions over Q (n1, n3, n9) across the 96 data: Counter({(4, 0, 0): 96})
+traces seen: tr F^2 {'(-1+0j)'} | tr P ['(0.5+0j)']
+tr Step_9 vs tr P^3 (first 12 data): [(2, 0, 1, '(0.125+0j)', '(-1.375+0j)'), (2, 0, 2, '(0.125+0j)', '(-1.375+0j)'), (2, 0, 4, '(0.125+0j)', '(-1.375+0j)'), (2, 0, 5, '(0.125+0j)', '(-1.375+0j)'), (2, 0, 7, '(0.125+0j)', '(-1.375+0j)'), (2, 0, 8, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 1, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 2, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 4, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 5, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 7, '(0.125+0j)', '(-1.375+0j)'), (2, 1, 8, '(0.125+0j)', '(-1.375+0j)')]
+relative positions at 3 of the level-9 solution vectors: {} | invertible: {}
+relative positions at 3 of the level-3 solution vectors: {}
+
+HOLDS - the only torsion unit +-T^k equal to zeta_18 on the level-9 component is -T^5
+HOLDS - control: A_9 at the place above 2 is (-1/2, 1/2) in v(2) = 1, that is (-1, 1) in the uniformizer, for every frame and unit
+HOLDS - second way, level 3: n3 > 0 exactly when tr P = tr F^2
+HOLDS - second way, level 9: n9 > 0 exactly when tr Step_9 = tr P^3
+HOLDS - level 1: the commutant of F, dimension 4 over Q (2 over Q(i)), for every datum
+5 of 5
+real 16.34
+user 14.81
+sys 0.30
+exit 0

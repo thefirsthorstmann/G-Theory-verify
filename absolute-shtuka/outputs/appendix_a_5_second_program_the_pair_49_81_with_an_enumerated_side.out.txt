@@ -1,0 +1,9 @@
+$ ./appendix_a_5_second_program_the_pair_49_81_with_an_enumerated_side 81 49 data/orbits_for_the_pair_49_81/reps_81_chi0.txt data/orbits_for_the_pair_49_81/reps_81_chi1.txt work/survivors_81_49.txt
+pair (X=81 reps, Y=49 enumerated): tuples enumerated 130691232; passing the single test at Y: chi0 1278720 chi1 1255680; reps at X: chi0 1 chi1 1
+  chi(X 0, Y 0): tested 1278720 survive 0 [R1 1254960 R2 0 R2p 23760]; flag sets: 4:23760 5:1102320 7:152640
+  chi(X 0, Y 1): tested 1255680 survive 0 [R1 1255680 R2 0 R2p 0]; flag sets: 5:1105920 7:149760
+  chi(X 1, Y 0): tested 1278720 survive 0 [R1 1254960 R2 0 R2p 23760]; flag sets: 4:23760 5:1102320 7:152640
+  chi(X 1, Y 1): tested 1255680 survive 0 [R1 1255680 R2 0 R2p 0]; flag sets: 5:1105920 7:149760
+TOTAL SURVIVING 0
+[wall-clock 109.4 s, exit status 0]
+[total wall-clock 109.4 s]

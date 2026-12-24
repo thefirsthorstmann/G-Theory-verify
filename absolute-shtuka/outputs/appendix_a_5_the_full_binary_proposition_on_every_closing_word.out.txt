@@ -1,0 +1,19 @@
+$ python3 -B appendix_a_5_the_full_binary_proposition_on_every_closing_word.py
+N   3 (a 0): words    32, eps 0/1:    32/    0; every class off rho* sums to zero:    32 of    32; largest modulus declared zero 2.7e-14
+N   6 (a 1): words    32, eps 0/1:    32/    0; every class off rho* sums to zero:    32 of    32; largest modulus declared zero 1.6e-13
+N   7 (a 0): words    48, eps 0/1:    48/    0; every class off rho* sums to zero:    48 of    48; largest modulus declared zero 7.5e-14
+N   9 (a 0): words    48, eps 0/1:    48/    0; every class off rho* sums to zero:    48 of    48; largest modulus declared zero 1.4e-13
+N  12 (a 2): words  4096, eps 0/1:  2048/ 2048; every class off rho* sums to zero:  4096 of  4096; largest modulus declared zero 0.0e+00
+N  14 (a 1): words    48, eps 0/1:    48/    0; every class off rho* sums to zero:    48 of    48; largest modulus declared zero 3.8e-13
+N  18 (a 1): words    48, eps 0/1:    48/    0; every class off rho* sums to zero:    48 of    48; largest modulus declared zero 2.5e-13
+N  20 (a 2): words 19072, eps 0/1: 19072/    0; every class off rho* sums to zero: 19072 of 19072; largest modulus declared zero 0.0e+00
+N  28 (a 2): words 18432, eps 0/1:  6912/11520; every class off rho* sums to zero: 18432 of 18432; largest modulus declared zero 0.0e+00
+N  36 (a 2): words 17280, eps 0/1:  6912/10368; every class off rho* sums to zero: 17280 of 17280; largest modulus declared zero 0.0e+00
+N  44 (a 2): words  3840, eps 0/1:     0/ 3840; every class off rho* sums to zero:  3840 of  3840; largest modulus declared zero 0.0e+00
+N  52 (a 2): words 14592, eps 0/1: 14592/    0; every class off rho* sums to zero: 14592 of 14592; largest modulus declared zero 0.0e+00
+N  60 (a 2): words 14592, eps 0/1: 11520/ 3072; every class off rho* sums to zero: 14592 of 14592; largest modulus declared zero 0.0e+00
+N  68 (a 2): words  6144, eps 0/1:  6144/    0; every class off rho* sums to zero:  6144 of  6144; largest modulus declared zero 0.0e+00
+N  84 (a 2): words 10752, eps 0/1:  6144/ 4608; every class off rho* sums to zero: 10752 of 10752; largest modulus declared zero 0.0e+00
+Proposition A.5.1(B) on every closing six-tuple: HOLDS
+[wall-clock 43.4 s, exit status 0]
+[total wall-clock 43.4 s]

@@ -9,7 +9,7 @@ authors:
 version: 2.4.0
 date-released: 2026-10-29
 abstract: >-
-  1,410 machine-checked tests underlying the G-Theory research program:
+  1,417 machine-checked tests underlying the G-Theory research program:
   dimensionless structure in physics from the arithmetic relation of 2 and 3,
   with zero adjustable parameters. Each result carries an explicit grade;
   forced structural results and selection-bearing numerical results are kept

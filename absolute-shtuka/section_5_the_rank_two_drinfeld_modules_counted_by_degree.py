@@ -7,7 +7,7 @@ All exact:
   2^d (2^d - 1) for each P of degree d: 12, 112, 720 and 5952 at degrees 2 to 5 over 1, 2, 3 and 6 polynomials, in all
   6796; at degrees 2 to 4, 844.
 
-Exit status 0 in every case; the two claims are printed HOLDS or FAILS. Runtime under one second.
+Exit status 0 when every claim holds and 1 otherwise; the two claims are printed HOLDS or FAILS. Runtime under one second.
 """
 results = []
 def claim(tag, text, ok):

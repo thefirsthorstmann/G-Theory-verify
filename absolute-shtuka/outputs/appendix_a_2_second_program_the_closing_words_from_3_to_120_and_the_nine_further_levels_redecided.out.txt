@@ -1,0 +1,49 @@
+PASS 127 files: the levels 3 to 120 and the nine further levels
+PASS every file: phi, L, the prime and its root of order L, the group, the representatives, the words screened, closing = order x listed words 
+PASS the closing levels from 3 to 120: [3, 4, 6, 7, 8, 9, 12, 14, 18, 20, 28, 36, 44, 52, 60, 68, 84]
+     3..120: words screened 126243922080, not rejected by step 1 49744, listed closing words 18240, closing six-tuples in all 110400
+     nine further levels: words screened 151778279424, not rejected 38080, closing 0
+PASS totals of Propositions A.2.1 and A.2.2: 1.2624e11 and 49,744 from 3 to 120; 1.5178e11 and 38,080 at the nine, none closing
+PASS the nine further levels: 2 phi(N)^5 words each, 151,778,279,424 in all
+PASS level  3:   16 listed words all close; kappa x 2 = {'25': 24, '121': 8}; irrational 0; complement halves 8; kappa odd
+PASS level  4:   64 listed words all close; kappa x 1 = {'0': 48, '256': 16}; irrational 0; complement halves 8
+PASS level  6:   16 listed words all close; kappa x 2 = {'25': 24, '121': 8}; irrational 0; complement halves 8; kappa odd
+PASS level  7:    8 listed words all close; kappa x 6 = {'25': 48}; irrational 0; complement halves 48; kappa odd
+PASS level  8:  640 listed words all close; kappa x 2 = {'72': 384, '8': 768, '200': 128}; irrational 1280; complement halves 64
+PASS level  9:    8 listed words all close; kappa x 6 = {'1': 48}; irrational 0; complement halves 48; kappa odd
+PASS level 12: 2048 listed words all close; kappa x 2 = {'121': 64, '1': 384, '27': 384, '147': 384, '25': 384, '3': 768, '81': 448, '225': 192, '169': 192, '243': 128, '9': 384, '75': 384}; irrational 2048; complement halves 64; kappa odd
+PASS level 14:    8 listed words all close; kappa x 6 = {'25': 48}; irrational 0; complement halves 48; kappa odd
+PASS level 18:    8 listed words all close; kappa x 6 = {'1': 48}; irrational 0; complement halves 48; kappa odd
+PASS level 20: 4768 listed words all close; kappa x 4 = {'81': 2304, '1': 3840, '5': 2688, '25': 3072, '45': 3456, '225': 384, '121': 1280, '125': 1920, '245': 128}; irrational 8192; complement halves 0; kappa odd
+PASS level 28: 3072 listed words all close; kappa x 6 = {'7': 5376, '49': 5760, '63': 5376, '25': 768, '175': 768, '81': 384}; irrational 11520; complement halves 96; kappa odd
+PASS level 36: 2880 listed words all close; kappa x 6 = {'3': 3072, '147': 1920, '25': 768, '75': 3072, '27': 2304, '9': 4224, '225': 384, '1': 1152, '169': 384}; irrational 10368; complement halves 96; kappa odd
+PASS level 44:  384 listed words all close; kappa x 10 = {'11': 3840}; irrational 3840; complement halves 0; kappa odd
+PASS level 52: 1216 listed words all close; kappa x 12 = {'13': 6912, '9': 5376, '117': 2304}; irrational 9216; complement halves 0; kappa odd
+PASS level 60: 1824 listed words all close; kappa x 8 = {'45': 2304, '25': 3072, '1': 3072, '81': 1536, '5': 1536, '3': 3072}; irrational 6912; complement halves 0; kappa odd
+PASS level 68:  384 listed words all close; kappa x 16 = {'1': 6144}; irrational 0; complement halves 0; kappa odd
+PASS level 84:  896 listed words all close; kappa x 12 = {'63': 4608, '1': 2304, '25': 3072, '9': 768}; irrational 4608; complement halves 0; kappa odd
+PASS kappa at 4: {0, 256}; at 8: {8, 72, 200}, none a square of a whole number other than 0 and 256
+     listed closing words re-decided: 18240
+     table of the seventeen levels: level | phi | closing | with m_1 = 1 | irrational | complement halves | kappa
+       3 |   2 |     32 |    16 |      0 |   8 | 25 (24), 121 (8)
+       4 |   2 |     64 |    32 |      0 |   8 | 0 (48), 256 (16)
+       6 |   2 |     32 |    16 |      0 |   8 | 25 (24), 121 (8)
+       7 |   6 |     48 |     8 |      0 |  48 | 25 (48)
+       8 |   4 |   1280 |   320 |   1280 |  64 | 8 (768), 72 (384), 200 (128)
+       9 |   6 |     48 |     8 |      0 |  48 | 1 (48)
+      12 |   4 |   4096 |  1024 |   2048 |  64 | 1 (384), 3 (768), 9 (384), 25 (384), 27 (384), 75 (384), 81 (448), 121 (64), 147 (384), 169 (192), 225 (192), 243 (128)
+      14 |   6 |     48 |     8 |      0 |  48 | 25 (48)
+      18 |   6 |     48 |     8 |      0 |  48 | 1 (48)
+      20 |   8 |  19072 |  2384 |   8192 |   0 | 1 (3840), 5 (2688), 25 (3072), 45 (3456), 81 (2304), 121 (1280), 125 (1920), 225 (384), 245 (128)
+      28 |  12 |  18432 |  1536 |  11520 |  96 | 7 (5376), 25 (768), 49 (5760), 63 (5376), 81 (384), 175 (768)
+      36 |  12 |  17280 |  1440 |  10368 |  96 | 1 (1152), 3 (3072), 9 (4224), 25 (768), 27 (2304), 75 (3072), 147 (1920), 169 (384), 225 (384)
+      44 |  20 |   3840 |   192 |   3840 |   0 | 11 (3840)
+      52 |  24 |  14592 |   608 |   9216 |   0 | 9 (5376), 13 (6912), 117 (2304)
+      60 |  16 |  14592 |   912 |   6912 |   0 | 1 (3072), 3 (3072), 5 (1536), 25 (3072), 45 (2304), 81 (1536)
+      68 |  32 |   6144 |   192 |      0 |   0 | 1 (6144)
+      84 |  24 |  10752 |   448 |   4608 |   0 | 1 (2304), 9 (768), 25 (3072), 63 (4608)
+ALL True 23 of 23
+real 2.04
+user 1.44
+sys 0.56
+exit 0

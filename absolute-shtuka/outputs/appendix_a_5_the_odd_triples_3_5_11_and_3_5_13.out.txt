@@ -1,0 +1,4 @@
+$ python3 -B checks/smoke/smoke_58_the_odd_triples_control.py
+control: (5,3) totals [126, 126, 127, 127] against the pair (3,5) of Proposition A.5.5(ii) [126, 126, 127, 127]: True
+[wall-clock 0.2 s, exit status 0]
+[total wall-clock 0.2 s]

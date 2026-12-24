@@ -1,0 +1,8 @@
+# ./appendix_a_4_the_prime_power_cases_kernel_threaded 13 2 4 passing_lifts/prime_power_passing_13_2_threaded.txt
+q 169: forms 252 bad 178 lifts 66090154 passing 79 admissible a' 0 b' 0 c' 0 any 0
+# ./appendix_a_4_the_prime_power_cases_kernel_threaded 17 2 4 passing_lifts/prime_power_passing_17_2_threaded.txt
+q 289: forms 792 bad 386 lifts 548064802 passing 54 admissible a' 0 b' 0 c' 0 any 0
+real 117.28
+user 433.35
+sys 4.77
+exit 0

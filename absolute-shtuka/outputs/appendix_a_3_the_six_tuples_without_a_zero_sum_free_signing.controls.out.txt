@@ -1,0 +1,12 @@
+[HOLDS] control at 5: 5 beginnings; six-tuples without a zero-sum-free signing: 6 by the sets of subset sums, 6 by direct enumeration; first found (1, 1, 1, 1, 1, 1) and (1, 1, 1, 1, 1, 1)
+[HOLDS] control at 7: 15 beginnings; six-tuples without a zero-sum-free signing: 20 by the sets of subset sums, 20 by direct enumeration; first found (1, 1, 1, 1, 1, 2) and (1, 1, 1, 1, 1, 2)
+[HOLDS] control at 11: 70 beginnings; six-tuples without a zero-sum-free signing: 100 by the sets of subset sums, 100 by direct enumeration; first found (1, 1, 1, 1, 2, 5) and (1, 1, 1, 1, 2, 5)
+[HOLDS] control at 13: 126 beginnings; six-tuples without a zero-sum-free signing: 178 by the sets of subset sums, 178 by direct enumeration; first found (1, 1, 1, 1, 3, 6) and (1, 1, 1, 1, 3, 6)
+[HOLDS] control at 8: 5 beginnings; six-tuples without a zero-sum-free signing: 5 by the sets of subset sums, 5 by direct enumeration; first found (1, 1, 1, 1, 1, 3) and (1, 1, 1, 1, 1, 3)
+[HOLDS] control at 9: 15 beginnings; six-tuples without a zero-sum-free signing: 16 by the sets of subset sums, 16 by direct enumeration; first found (1, 1, 1, 1, 1, 4) and (1, 1, 1, 1, 1, 4)
+[HOLDS] control at 16: 35 beginnings; six-tuples without a zero-sum-free signing: 22 by the sets of subset sums, 22 by direct enumeration; first found (1, 1, 1, 3, 3, 7) and (1, 1, 1, 3, 3, 7)
+CONTROLS HOLD
+real 0.40
+user 0.31
+sys 0.04
+exit 0

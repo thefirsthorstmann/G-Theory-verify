@@ -1,0 +1,10 @@
+OK   1: all 24 elements of the binary tetrahedral group keep Lambda with determinant 1 | 24 of 24
+OK   1: the 8 third turns (real part 1/2) are among them; in O^2 only the 8 units of the quaternion group are integral at 2 | third turns 8, integral in O^2: 8
+OK   2: at N = 7, 9, 14, 18 every zeta^-a - zeta^a is a unit at 2 (odd norm), so each axial rotation moves Lambda by one coroot | N=7: 6 units, norms [7]; N=9: 6 units, norms [3]; N=14: 12 units, norms [1]; N=18: 12 units, norms [1]
+OK   3: the Newton polygon of x^2 - t x + 1 at t = -5/8 and 1/8 has slopes +3 and -3 in v_2 (gap 12 in units of pi) | {'-5/8': (3, -3), '1/8': (3, -3)}
+OK   4: at every pair (N, b) of Proposition 9.4, for all 16 third-turn matrices and every unit a, (1 + i)^k times Phi^k (k = d and the step, k = 6) is nonzero modulo the prime over 2 in Lambda and in O^2, so each moves both lattices by exactly k coroots | (7,3) d=2 r=3: zero residues 0 in Lambda, 0 in O^2; (14,3) d=2 r=17: zero residues 0 in Lambda, 0 in O^2; (7,5) d=4 r=5: zero residues 0 in Lambda, 0 in O^2; (14,5) d=4 r=5: zero residues 0 in Lambda, 0 in O^2; (9,2) d=1 r=11: zero residues 0 in Lambda, 0 in O^2; (18,11) d=1 r=29: zero residues 0 in Lambda, 0 in O^2; (9,5) d=5 r=5: zero residues 0 in Lambda, 0 in O^2; (18,5) d=5 r=5: zero residues 0 in Lambda, 0 in O^2
+ALL True 5 of 5
+real 2.67
+user 2.37
+sys 0.15
+exit 0

@@ -1,0 +1,6 @@
+$ python3 -B appendix_a_5_the_pairs_5_9_and_7_9_at_a_at_most_1.py
+a 0 pair ( 5, 9) X  9 Y  5: chi(0,0) 0 of 10240 [pfX 2048 pfY 0 tested 8192 R1 2640 R2 819 R2p 4733] joint 0 m2-agree True; chi(0,1) 0 of 10240 [pfX 2048 pfY 0 tested 8192 R1 3276 R2 805 R2p 4111] joint 0 m2-agree True; chi(1,0) 0 of 10240 [pfX 2048 pfY 0 tested 8192 R1 4077 R2 311 R2p 3804] joint 0 m2-agree True; chi(1,1) 0 of 10240 [pfX 2048 pfY 0 tested 8192 R1 4540 R2 202 R2p 3450] joint 0 m2-agree True | TOTAL U 0 L 0 | joint U 0 L 0
+a 0 pair ( 7, 9) X  7 Y  9: chi(0,0) 0 of 77760 [pfX 15552 pfY 3072 tested 59136 R1 27555 R2 15782 R2p 15799] joint 0 m2-agree True; chi(0,1) 0 of 77760 [pfX 15552 pfY 3072 tested 59136 R1 32796 R2 13418 R2p 12922] joint 0 m2-agree True; chi(1,0) 0 of 77760 [pfX 15552 pfY 3072 tested 59136 R1 44450 R2 4656 R2p 10030] joint 0 m2-agree True; chi(1,1) 0 of 77760 [pfX 15552 pfY 3072 tested 59136 R1 48292 R2 2610 R2p 8234] joint 0 m2-agree True | TOTAL U 0 L 0 | joint U 0 L 0
+PAIRS AT a <= 1: (5,9) TOTAL U 0 method agreement True; (7,9) TOTAL U 0 method agreement True
+[wall-clock 4.8 s, exit status 0]
+[total wall-clock 4.8 s]

@@ -1,0 +1,57 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+traces and determinants over the 96 data: {'trA1': ['-1', '1'], 'trA1sq': ['-1'], 'trP': ['1/2'], 'detP': ['1'], 'trSt': ['1/8'], 'detSt': ['1'], 'trP3': ['-11/8']}
+resultants of the two sides' characteristic polynomials, level 3: {9/4} | level 9: {9/4}
+solver controls (dimension found, planted solution in the span), levels 3 and 9: [(4, True, 4, True), (4, True, 4, True)]
+8x^6 - x^3 + 8, factor degrees: over Q [6] | over Q(i, sqrt 3) = Q(zeta_12) [6]
+factor degrees modulo primes 1 mod 12: {13: [2, 2, 2], 37: [3, 3], 61: [2, 2, 2], 73: [3, 3], 97: [1, 1, 1, 1, 1, 1], 109: [2, 2, 2], 157: [2, 2, 2], 181: [2, 2, 2], 193: [1, 1, 1, 1, 1, 1], 229: [3, 3], 241: [2, 2, 2], 277: [3, 3], 313: [1, 1, 1, 1, 1, 1], 337: [1, 1, 1, 1, 1, 1], 349: [1, 1, 1, 1, 1, 1], 373: [2, 2, 2], 397: [1, 1, 1, 1, 1, 1]}
+2x^4 - x^2 + 2 (a square root of an eigenvalue of the level-3 composite), factor degrees over Q(i): [4]
+cos 2theta_3, cos 6theta_3, cos 2theta_9: -7/8 -7/128 -127/128
+clause 4, relative positions at 3 over the three components: {(Fraction(0, 1), Fraction(0, 1))} | control at 2, level 9: {(Fraction(-1, 2), Fraction(1, 2))}
+least valuations at 3 of A9 - A3, A3 - A1, step_9 - 1, P - A1^2: [(Fraction(1, 6), Fraction(1, 2), Fraction(1, 3), Fraction(1, 2))]
+Proposition 11.6, factor degrees of 8x^12 + 5x^6 + 8 over Q(i): [12]
+Proposition 11.6, factor degrees of 8x^12 + 5x^6 + 8 over Q(i, sqrt 2): [12]
+Proposition 11.6, factor degrees of 8x^6 - x^3 + 8 over Q(i): [6]
+Proposition 11.6, factor degrees of 8x^6 - x^3 + 8 over Q(i, sqrt 2): [6]
+Proposition 11.6, factor degrees of 8x^6 - x^3 + 8 over Q(zeta_12) = Q(i, sqrt 3): [6]
+Proposition 11.6, factor degrees of 8x^6 - x^3 + 8 over Q(i, sqrt -255): [3, 3]
+Proposition 11.6, factor degrees of 8x^6 - x^3 + 8 over Q(zeta_12, sqrt -255) = Q(i, sqrt 3, sqrt -255): [3, 3]
+
+HOLDS - every trace and determinant is rational
+HOLDS - traces: level 1 +-1, its square -1; level 3 1/2; level 9 1/8; every determinant 1
+HOLDS - the level-9 step agrees with Proposition 9.3: 8V has characteristic polynomial y^2 - y + 64
+HOLDS - second way: no common eigenvalue of the two sides at level 3 or at level 9, so only M = 0 (Sylvester)
+HOLDS - solver control: planted solutions are found at levels 3 and 9
+HOLDS - every extension: 8x^6 - x^3 + 8 is irreducible over Q and has no factor of degree 1 or 2 over Q(zeta_12)
+HOLDS - second way: some prime 1 mod 12 gives an irreducible factor of degree 3 or more, so every factor over Q(zeta_12) has degree at least 3
+HOLDS - with determinant one, the trace of a cube root of the level-9 step solves s^3 - 3s = 1/8, i.e. 8s^3 - 24s - 1, irreducible over Q and over Q(i)
+HOLDS - the trace and determinant of X times its letter-image are fixed by the letter at level 3, so lie in Q(i)
+HOLDS - for the level-3 composite of the least extension, no level-1 matrix over Q(i) gives even a rank-1 Frobenius on level 3
+HOLDS - no scalar repairs it: cos 2theta_3 = -7/8 is not -1/2, and cos 6theta_3 = -7/128 is not cos 2theta_9 = -127/128
+HOLDS - clause 4 of Definition 4.1 in the full ring: relative position (0, 0) at the place above 3 on every component, all data: no leg at 3
+HOLDS - control at 2: (-1/2, 1/2) in v(2) = 1, the coroot (-1, 1) of Proposition 9.2
+HOLDS - modulo the prime above 3 the components agree and the steps reduce to the identity: M = 1 commutes there
+HOLDS - N(T) = 1 + T + ... + T^8 takes the values 9, 0, 0 on the components 1, 3, 9
+HOLDS - Proposition 11.6(c): 8x^12 + 5x^6 + 8 over Q(i) is irreducible
+HOLDS - Proposition 11.6(c): 8x^12 + 5x^6 + 8 over Q(i, sqrt 2) is irreducible
+HOLDS - Proposition 11.6(c): 8x^6 - x^3 + 8 over Q(i) is irreducible
+HOLDS - Proposition 11.6(c): 8x^6 - x^3 + 8 over Q(i, sqrt 2) is irreducible
+HOLDS - Proposition 11.6(c): 8x^6 - x^3 + 8 over Q(zeta_12) = Q(i, sqrt 3) is irreducible
+HOLDS - Proposition 11.6(d): 8x^6 - x^3 + 8 over Q(i, sqrt -255) is a product of two irreducible cubics and has no root
+HOLDS - Proposition 11.6(d): 8x^6 - x^3 + 8 over Q(zeta_12, sqrt -255) = Q(i, sqrt 3, sqrt -255) is a product of two irreducible cubics and has no root
+22 of 22
+real 7.14
+user 6.85
+sys 0.16
+exit 0

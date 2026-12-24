@@ -1,0 +1,30 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+Proposition 11.6(c), by split primes: 8x^12+5x^6+8 over Q(i,sqrt2): split prime, pattern with no part sum 1 or 2: (17, [6, 6])
+Proposition 11.6(c), by split primes: 8x^12+5x^6+8 over Q(zeta_12): split prime, pattern with no part sum 1 or 2: (13, [3, 3, 3, 3])
+Proposition 11.6(c), by split primes: 8x^12-5x^6+8 over Q(i,sqrt2): split prime, pattern with no part sum 1 or 2: (17, [6, 6])
+Proposition 11.6(c), by split primes: 8x^12-5x^6+8 over Q(zeta_12): split prime, pattern with no part sum 1 or 2: (13, [3, 3, 3, 3])
+The form of (d) at levels 7, 14 and 18, no root: 8x^6+5x^3+8 over Q(i,sqrt-231): split prime with no linear factor: (13, [3, 3])
+The form of (d) at levels 7, 14 and 18, no root: 8x^6-5x^3+8 over Q(i,sqrt-231): split prime with no linear factor: (13, [3, 3])
+The form of (d) at levels 7, 14 and 18, random, level 7: only M = 0 so far: True; controls: True  (5 s)
+The form of (d) at levels 7, 14 and 18, random, level 14: only M = 0 so far: True; controls: True  (9 s)
+The form of (d) at levels 7, 14 and 18, random, level 18: only M = 0 so far: True; controls: True  (13 s)
+HOLDS - Proposition 11.6(c), by split primes: 8x^12 +- 5x^6 + 8 has no factor of degree 1 or 2 over Q(i, sqrt2) or Q(zeta_12) (split primes)
+HOLDS - The form of (d) at levels 7, 14 and 18, no root: 8x^6 +- 5x^3 + 8 has no root in Q(i, sqrt-231) (split primes)
+HOLDS - The form of (d) at levels 7, 14 and 18, random: scalar-and-power form at levels 7, 14 and 18, random extensions, scalars and j = -1 to 2: only M = 0 (controls find planted solutions)
+3 of 3 in 13 s
+real 14.00
+user 13.66
+sys 0.19
+exit 0

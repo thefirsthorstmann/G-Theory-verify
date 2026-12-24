@@ -1,0 +1,45 @@
+$ ./appendix_a_5_third_program_the_pair_test_at_11_13_and_7_13 13 7 7 AB 4
+p=13 (rows) q=7 (columns); representatives at 7: 10; other prime 13, first entry 1: 248832 tuples; pairs 2488320; deciders AB; threads 4
+pairs tested: 2488320
+  (trivial, trivial)         survive 0 | R1 (d forced 0) 1486105 | R2 (singleton forced 0) 1002215
+  (trivial, Legendre at q)   survive 0 | R1 (d forced 0) 2272966 | R2 (singleton forced 0) 215354
+  (Legendre at p, trivial)   survive 0 | R1 (d forced 0) 2134781 | R2 (singleton forced 0) 353539
+  (Legendre, Legendre)       survive 0 | R1 (d forced 0) 2487480 | R2 (singleton forced 0) 840
+pairs with at least one surviving character pair: 0
+A/B disagreements on the decision code (survive / R1 / R2): 0
+bipartite sign violations (must be 0): 0
+[wall-clock 33.9 s, exit status 0]
+$ ./appendix_a_5_third_program_the_pair_test_at_11_13_and_7_13 13 7 13 AB 4
+p=13 (rows) q=7 (columns); representatives at 13: 80; other prime 7, first entry 1: 7776 tuples; pairs 622080; deciders AB; threads 4
+pairs tested: 622080
+  (trivial, trivial)         survive 0 | R1 (d forced 0) 379377 | R2 (singleton forced 0) 242703
+  (trivial, Legendre at q)   survive 0 | R1 (d forced 0) 532788 | R2 (singleton forced 0) 89292
+  (Legendre at p, trivial)   survive 0 | R1 (d forced 0) 576946 | R2 (singleton forced 0) 45134
+  (Legendre, Legendre)       survive 0 | R1 (d forced 0) 621526 | R2 (singleton forced 0) 554
+pairs with at least one surviving character pair: 0
+A/B disagreements on the decision code (survive / R1 / R2): 0
+bipartite sign violations (must be 0): 0
+[wall-clock 9.0 s, exit status 0]
+$ ./appendix_a_5_third_program_the_pair_test_at_11_13_and_7_13 13 11 11 AB 4
+p=13 (rows) q=11 (columns); representatives at 11: 42; other prime 13, first entry 1: 248832 tuples; pairs 10450944; deciders AB; threads 4
+pairs tested: 10450944
+  (trivial, trivial)         survive 0 | R1 (d forced 0) 8239330 | R2 (singleton forced 0) 2211614
+  (trivial, Legendre at q)   survive 0 | R1 (d forced 0) 10437974 | R2 (singleton forced 0) 12970
+  (Legendre at p, trivial)   survive 0 | R1 (d forced 0) 10037924 | R2 (singleton forced 0) 413020
+  (Legendre, Legendre)       survive 0 | R1 (d forced 0) 10450944 | R2 (singleton forced 0) 0
+pairs with at least one surviving character pair: 0
+A/B disagreements on the decision code (survive / R1 / R2): 0
+bipartite sign violations (must be 0): 0
+[wall-clock 239.9 s, exit status 0]
+$ ./appendix_a_5_third_program_the_pair_test_at_11_13_and_7_13 13 11 13 AB 4
+p=13 (rows) q=11 (columns); representatives at 13: 80; other prime 11, first entry 1: 100000 tuples; pairs 8000000; deciders AB; threads 4
+pairs tested: 8000000
+  (trivial, trivial)         survive 0 | R1 (d forced 0) 6303577 | R2 (singleton forced 0) 1696423
+  (trivial, Legendre at q)   survive 0 | R1 (d forced 0) 7887680 | R2 (singleton forced 0) 112320
+  (Legendre at p, trivial)   survive 0 | R1 (d forced 0) 7928272 | R2 (singleton forced 0) 71728
+  (Legendre, Legendre)       survive 0 | R1 (d forced 0) 8000000 | R2 (singleton forced 0) 0
+pairs with at least one surviving character pair: 0
+A/B disagreements on the decision code (survive / R1 / R2): 0
+bipartite sign violations (must be 0): 0
+[wall-clock 135.7 s, exit status 0]
+[total wall-clock 418.5 s]

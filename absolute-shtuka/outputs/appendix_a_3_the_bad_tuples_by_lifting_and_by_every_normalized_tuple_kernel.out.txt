@@ -1,0 +1,8 @@
+part1 0
+part2 0
+part3 0
+part4 0
+real 547.63
+user 519.03
+sys 7.58
+exit 0

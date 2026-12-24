@@ -1,0 +1,10 @@
+OK   Remark 10.7, the frames: all 48 frames carry Lambda = O e1 + O (1,1)/(1+i) into itself with det 1 (no frame leg at 2 in Lambda) | in O^2 only 16 of 48 frames are integral at 2
+OK   the lattice Lambda: (1 - zeta_8) Lambda has Gram determinant 3 - 2 sqrt 2, a unit ((3 - 2 sqrt 2)(3 + 2 sqrt 2) = 1) | Gram det 3 - 2*sqrt(2)
+OK   Remark 10.7, the letter: at S = +-1, +-i the letter carries Lambda into itself, a = 1..8 
+OK   Remark 10.7, the letter: at S = zeta_14 and zeta_18 the letter (a = 1) does not carry Lambda into itself: in Lambda the leg at 2 sits in the letter | not kept at levels [7, 9]
+OK   Remark 10.7 and Proposition 9.3, the step: the sixfold step's traces -5/8, 1/8 are not 2-integral, so no lattice is kept by it at 2 (its leg at 2 is in every lattice) 
+ALL True 5 of 5
+real 52.94
+user 47.47
+sys 0.78
+exit 0

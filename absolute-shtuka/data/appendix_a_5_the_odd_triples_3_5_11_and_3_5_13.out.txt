@@ -1,0 +1,25 @@
+control: (5,3) totals [126, 126, 127, 127] against output_S4's (3,5) [126, 126, 127, 127]: True
+Y 11 chi(5:0, 11:0, 3:0): pairs 1321404, passing the pair 1223712, codes 1 472092, 2 751620, 5 0, survive 0
+Y 11 chi(5:0, 11:0, 3:1): pairs 1321404, passing the pair 1224024, codes 1 806184, 2 417840, 5 0, survive 0
+Y 11 chi(5:0, 11:1, 3:0): pairs 1541208, passing the pair 1453008, codes 1 1411416, 2 41592, 5 0, survive 0
+Y 11 chi(5:0, 11:1, 3:1): pairs 1541208, passing the pair 1457412, codes 1 1442964, 2 14448, 5 0, survive 0
+Y 11 chi(5:1, 11:0, 3:0): pairs 1330806, passing the pair 1233408, codes 1 714132, 2 519276, 5 0, survive 0
+Y 11 chi(5:1, 11:0, 3:1): pairs 1341096, passing the pair 1244460, codes 1 1146972, 2 97488, 5 0, survive 0
+Y 11 chi(5:1, 11:1, 3:0): pairs 1800672, passing the pair 1698876, codes 1 1698660, 2 216, 5 0, survive 0
+Y 11 chi(5:1, 11:1, 3:1): pairs 1813872, passing the pair 1718184, codes 1 1718064, 2 120, 5 0, survive 0
+triple (3,5,11) at a = 2: TOTAL U 0; exact on 0 survivors all 0 True, on 7476 samples codes equal True; (5,11) totals [41772, 48744, 41988, 56796]
+Y 13 chi(5:0, 13:0, 3:0): pairs 439344, passing the pair 380808, codes 1 212112, 2 168696, 5 0, survive 0
+Y 13 chi(5:0, 13:0, 3:1): pairs 439344, passing the pair 383616, codes 1 300408, 2 83208, 5 0, survive 0
+Y 13 chi(5:0, 13:1, 3:0): pairs 460608, passing the pair 401544, codes 1 378696, 2 22848, 5 0, survive 0
+Y 13 chi(5:0, 13:1, 3:1): pairs 460608, passing the pair 407160, codes 1 405720, 2 1440, 5 0, survive 0
+Y 13 chi(5:1, 13:0, 3:0): pairs 442368, passing the pair 383424, codes 1 266280, 2 117144, 5 0, survive 0
+Y 13 chi(5:1, 13:0, 3:1): pairs 445488, passing the pair 389352, codes 1 382536, 2 6816, 5 0, survive 0
+Y 13 chi(5:1, 13:1, 3:0): pairs 529080, passing the pair 461136, codes 1 460416, 2 720, 5 0, survive 0
+Y 13 chi(5:1, 13:1, 3:1): pairs 533040, passing the pair 472272, codes 1 472272, 2 0, 5 0, survive 0
+triple (3,5,13) at a = 2: TOTAL U 0; exact on 0 survivors all 0 True, on 6989 samples codes equal True; (5,13) totals [13872, 14544, 13944, 16680]
+STAGE 3: control True | (3,5,11) TOTAL U 0 agree True samples 7476; (3,5,13) TOTAL U 0 agree True samples 6989 | 1025 s
+
+real	17m5.211s
+user	21m27.340s
+sys	0m14.550s
+exit 0

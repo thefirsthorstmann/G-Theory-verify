@@ -1,0 +1,67 @@
+Proposition 11.6(c) and (d), the eigenvalues of the step: disc(8y^2+5y+8) = -231, disc(8y^2-y+8) = -255; x^2 - disc irreducible over Q(i) and Q(zeta_12): True
+Proposition 11.6(c), by sympy: 8x^12+5x^6+8 over Q(i): factor degrees [12]  (1 s)
+Proposition 11.6(c), by sympy: 8x^12-5x^6+8 over Q(i): factor degrees [12]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6-x^3+8 over Q(i): factor degrees [6]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6-x^3+8 over Q(i,sqrt2): factor degrees [6]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6-x^3+8 over Q(zeta_12): factor degrees [6]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6+x^3+8 over Q(i): factor degrees [6]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6+x^3+8 over Q(i,sqrt2): factor degrees [6]  (1 s)
+Proposition 11.6(c), by sympy: 8x^6+x^3+8 over Q(zeta_12): factor degrees [6]  (1 s)
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+Proposition 11.6(c), by split primes: 8x^12+5x^6+8 over Q(i): split prime and pattern with no part sum 1 or 2: (13, [3, 3, 3, 3])
+Proposition 11.6(c), by split primes: 8x^12-5x^6+8 over Q(i): split prime and pattern with no part sum 1 or 2: (13, [3, 3, 3, 3])
+Proposition 11.6(c), by split primes: 8x^6-x^3+8 over Q(i): split prime and pattern with no part sum 1 or 2: (37, [3, 3])
+Proposition 11.6(c), by split primes: 8x^6-x^3+8 over Q(i,sqrt2): split prime and pattern with no part sum 1 or 2: (73, [3, 3])
+Proposition 11.6(c), by split primes: 8x^6-x^3+8 over Q(zeta_12): split prime and pattern with no part sum 1 or 2: (37, [3, 3])
+Proposition 11.6(c), by split primes: 8x^6+x^3+8 over Q(i): split prime and pattern with no part sum 1 or 2: (37, [3, 3])
+Proposition 11.6(c), by split primes: 8x^6+x^3+8 over Q(i,sqrt2): split prime and pattern with no part sum 1 or 2: (73, [3, 3])
+Proposition 11.6(c), by split primes: 8x^6+x^3+8 over Q(zeta_12): split prime and pattern with no part sum 1 or 2: (37, [3, 3])
+Proposition 11.6(d), the two cubics: 8x^6-x^3+8 over Q(i,sqrt-255): degrees [3, 3]; split prime with no linear factor: (37, [3, 3])
+Proposition 11.6(d), the two cubics: 8x^6-x^3+8 over Q(zeta_12,sqrt-255): degrees [3, 3]; split prime with no linear factor: (37, [3, 3])  (1 s)
+Section 11, psi_l the only Frobenius lift on S: Q(zeta_4), l = 7: one prime above l: True; valuations of 1 - eta over eta != 1: ['0']
+Section 11, psi_l the only Frobenius lift on S: Q(zeta_28), l = 7: one prime above l: True; valuations of 1 - eta over eta != 1: ['0', '1/6']
+Section 11, psi_l the only Frobenius lift on S: Q(zeta_4), l = 3: one prime above l: True; valuations of 1 - eta over eta != 1: ['0']
+Section 11, psi_l the only Frobenius lift on S: Q(zeta_12), l = 3: one prime above l: True; valuations of 1 - eta over eta != 1: ['0', '1/2']
+Section 11, psi_l the only Frobenius lift on S: Q(zeta_36), l = 3: one prime above l: True; valuations of 1 - eta over eta != 1: ['0', '1/6', '1/2']
+Proof of Proposition 11.6(d), B sigma_b(B): B tau(B) = P'^(6j+1) for j = -2 to 3, 40 random pairs each: True  (2 s)
+Proof of Proposition 11.6(c), the coefficients: tr and det of A' tau(A') fixed by tau over Q(zeta_12) and Q(zeta_24): True; Gal elements fixing i in Q(zeta_12): [1, 5]; fixing zeta_8 in Q(zeta_24): [1, 17]
+Random extensions, level 7: letter orders top 6, low 1; so far: the letter True, (c) True, (d) True, controls True  (5 s)
+Random extensions, level 9: letter orders top 6, low 2; so far: the letter True, (c) True, (d) True, controls True  (14 s)
+Random extensions, level 14: letter orders top 6, low 1; so far: the letter True, (c) True, (d) True, controls True  (17 s)
+Random extensions, level 18: letter orders top 6, low 2; so far: the letter True, (c) True, (d) True, controls True  (20 s)
+Section 11, the root beta: P' = [[nu, 0], [0, nu]]; nu^3 satisfies 8y^2 - y + 8 whenever 8nu^6 - nu^3 + 8 = 0: True
+Proposition 11.6(e), the residual of J, level 7: least valuations of the residual of M = J on the components of level >= 3: {7: ['1/6']}  (20 s)
+Proposition 11.6(e), the residual of J, level 9: least valuations of the residual of M = J on the components of level >= 3: {3: ['1/2'], 9: ['1/6']}  (21 s)
+Proposition 11.6(e), the residual of J, level 14: least valuations of the residual of M = J on the components of level >= 3: {7: ['1/6'], 14: ['1/6']}  (23 s)
+Proposition 11.6(e), the residual of J, level 18: least valuations of the residual of M = J on the components of level >= 3: {3: ['1/2'], 6: ['1/2'], 9: ['1/6'], 18: ['1/6']}  (25 s)
+Further factorizations, printed: over Q(i, sqrt-231): 8x^6+5x^3+8 degrees [3, 3], 8x^6-5x^3+8 degrees [3, 3]; 8x^12+5x^6+8 over Q(i,sqrt2): [12], over Q(zeta_12): [12]  (26 s)
+HOLDS - Proposition 11.6(c) and (d), the eigenvalues of the step: discriminants -231 and -255, product of roots 1, neither discriminant a square in Q(i) or Q(zeta_12)
+HOLDS - Proposition 11.6(c), by sympy: 8x^12 +- 5x^6 + 8 irreducible over Q(i); 8x^6 -+ x^3 + 8 irreducible over Q(i), Q(i,sqrt2), Q(zeta_12) (sympy)
+HOLDS - Proposition 11.6(c), by split primes: a split prime excludes every factor of degree 1 or 2, for each polynomial and field factored by sympy above
+HOLDS - Proposition 11.6(d), the two cubics: over Q(i,sqrt-255) and Q(zeta_12,sqrt-255), 8x^6 - x^3 + 8 is two irreducible cubics with no root (two ways)
+HOLDS - Section 11, psi_l the only Frobenius lift on S: every root of unity eta != 1 in the five component fields has v(1 - eta) < 1 at l: psi_l is the only Frobenius lift on S
+HOLDS - Proof of Proposition 11.6(d), B sigma_b(B): B tau(B) = P'^(6j+1) with B = P'^(3j) A', exact at 240 random pairs, j = -2 to 3
+HOLDS - Proof of Proposition 11.6(c), the coefficients: tr and det of P' = A' tau(A') are fixed by the letter: they lie in Q(i), or in Q(i, sqrt2) with sqrt2 adjoined
+HOLDS - Section 11, the letter and iota: letter of order 6 on level N, 1 on levels 1 and 2, 2 on levels 3 and 6; psi_l acts by zeta_m' -> zeta_m^21 (i -> -i), and the letter has the same order on the image
+HOLDS - Proposition 11.6(c), random extensions: 6 random extensions per level and generator: A sigma(M) = M iota(A') and P_N M = M iota(Q') have only M = 0
+HOLDS - Proposition 11.6(d), random scalars and powers of the step: level 9: A sigma(M) = c M iota(P'^(3j) A') has only M = 0 for random A', random c, j = -1, 0, 1, 2
+HOLDS - Proposition 11.6(c) and (d), controls: a planted solution is exact and the solver's nullity is at least 1
+HOLDS - Section 11, the root beta: root case at level 9, A' = [[0,1],[nu,0]] gives P' = nu 1 and nu^3 an eigenvalue of the step
+HOLDS - Proposition 11.6(e), the residual of J: residual of M = J is zero on the components of levels 1 and 2 at every level; level 9: 1/6 on level 9, 1/2 on level 3
+13 of 13 in 26 s
+real 26.68
+user 26.15
+sys 0.32
+exit 0

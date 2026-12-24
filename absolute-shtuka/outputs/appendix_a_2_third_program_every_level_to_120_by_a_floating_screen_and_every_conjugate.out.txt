@@ -1,0 +1,131 @@
+N   3 units   2 words           32 passed     16 close(m1=1)     16 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 4.3e-13 min dev open 1e+09 | 25(12) 121(4)
+N   4 units   2 words           64 passed     64 close(m1=1)     32 close(m1=N-1)     32 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 8.7e-29 min dev open 1e+09 | 0(24/24) 256(8/8)
+N   5 units   4 words         1024 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N   6 units   2 words           32 passed     16 close(m1=1)     16 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 4.3e-13 min dev open 1e+09 | 25(12) 121(4)
+N   7 units   6 words         7776 passed      8 close(m1=1)      8 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 1.6e-13 min dev open 1e+09 | 25(8)
+N   8 units   4 words         2048 passed    640 close(m1=1)    320 close(m1=N-1)    320 irrational(m1=1)   320 | max|Re tr| 0.0e+00 max dev closing 4.7e-13 min dev open 1e+09 | 8(192/192) 72(96/96) 200(32/32)
+N   9 units   6 words         7776 passed      8 close(m1=1)      8 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 1.6e-14 min dev open 1e+09 | 1(8)
+N  10 units   4 words         1024 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  11 units  10 words       100000 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  12 units   4 words         2048 passed   2048 close(m1=1)   1024 close(m1=N-1)   1024 irrational(m1=1)   512 | max|Re tr| 0.0e+00 max dev closing 7.0e-13 min dev open 1e+09 | 1(96/96) 3(192/192) 9(96/96) 25(96/96) 27(96/96) 75(96/96) 81(112/112) 121(16/16) 147(96/96) 169(48/48) 225(48/48) 243(32/32)
+N  13 units  12 words       248832 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  14 units   6 words         7776 passed      8 close(m1=1)      8 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 1.3e-13 min dev open 1e+09 | 25(8)
+N  15 units   8 words        32768 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  16 units   8 words        65536 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  17 units  16 words      1048576 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  18 units   6 words         7776 passed      8 close(m1=1)      8 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 1.9e-14 min dev open 1e+09 | 1(8)
+N  19 units  18 words      1889568 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2e+02 |
+N  20 units   8 words        65536 passed   4768 close(m1=1)   2384 close(m1=N-1)   2384 irrational(m1=1)  1024 | max|Re tr| 0.0e+00 max dev closing 2.6e-13 min dev open 1e+09 | 1(480/480) 5(336/336) 25(384/384) 45(432/432) 81(288/288) 121(160/160) 125(240/240) 225(48/48) 245(16/16)
+N  21 units  12 words       248832 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  22 units  10 words       100000 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  23 units  22 words      5153632 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2.5e+02 |
+N  24 units   8 words        65536 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  25 units  20 words      3200000 passed     12 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  26 units  12 words       248832 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  27 units  18 words      1889568 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  28 units  12 words       497664 passed   3072 close(m1=1)   1536 close(m1=N-1)   1536 irrational(m1=1)   960 | max|Re tr| 0.0e+00 max dev closing 2.6e-13 min dev open 1e+09 | 7(448/448) 25(64/64) 49(480/480) 63(448/448) 81(32/32) 175(64/64)
+N  29 units  28 words     17210368 passed     56 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  30 units   8 words        32768 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  31 units  30 words     24300000 passed     56 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  32 units  16 words      2097152 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  33 units  20 words      3200000 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2e+02 |
+N  34 units  16 words      1048576 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  35 units  24 words      7962624 passed     24 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.8e+02 |
+N  36 units  12 words       497664 passed   2880 close(m1=1)   1440 close(m1=N-1)   1440 irrational(m1=1)   864 | max|Re tr| 0.0e+00 max dev closing 5.4e-13 min dev open 1e+09 | 1(96/96) 3(256/256) 9(352/352) 25(64/64) 27(192/192) 75(256/256) 147(160/160) 169(32/32) 225(32/32)
+N  37 units  36 words     60466176 passed    156 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N  38 units  18 words      1889568 passed      8 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2e+02 |
+N  39 units  24 words      7962624 passed     40 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  40 units  16 words      2097152 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  41 units  40 words    102400000 passed    276 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  42 units  12 words       248832 passed     12 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  43 units  42 words    130691232 passed    348 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  44 units  20 words      6400000 passed    384 close(m1=1)    192 close(m1=N-1)    192 irrational(m1=1)   192 | max|Re tr| 0.0e+00 max dev closing 1.6e-13 min dev open 1e+09 | 11(192/192)
+N  45 units  24 words      7962624 passed      0 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  46 units  22 words      5153632 passed     12 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2.3e+02 |
+N  47 units  46 words    205962976 passed    430 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  48 units  16 words      2097152 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  49 units  42 words    130691232 passed    310 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  50 units  20 words      3200000 passed      8 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2.3e+02 |
+N  51 units  32 words     33554432 passed     88 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N  52 units  24 words     15925248 passed   1216 close(m1=1)    608 close(m1=N-1)    608 irrational(m1=1)   384 | max|Re tr| 0.0e+00 max dev closing 4.4e-13 min dev open 1e+09 | 9(224/224) 13(288/288) 117(96/96)
+N  53 units  52 words    380204032 passed   1004 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  54 units  18 words      1889568 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  55 units  40 words    102400000 passed    268 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  56 units  24 words     15925248 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  57 units  36 words     60466176 passed    132 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N  58 units  28 words     17210368 passed     52 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  59 units  58 words    656356768 passed   1698 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  60 units  16 words      2097152 passed   1824 close(m1=1)    912 close(m1=N-1)    912 irrational(m1=1)   432 | max|Re tr| 0.0e+00 max dev closing 5.1e-13 min dev open 1e+09 | 1(192/192) 3(192/192) 5(96/96) 25(192/192) 45(144/144) 81(96/96)
+N  61 units  60 words    777600000 passed   1848 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  62 units  30 words     24300000 passed     72 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  63 units  36 words     60466176 passed    140 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.8e+02 |
+N  64 units  32 words     67108864 passed    224 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  65 units  48 words    254803968 passed    700 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  66 units  20 words      3200000 passed      8 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2e+02 |
+N  67 units  66 words   1252332576 passed   3008 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  68 units  32 words     67108864 passed    512 close(m1=1)    192 close(m1=N-1)    192 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 5.5e-14 min dev open 2.2e+02 | 1(192/192)
+N  69 units  44 words    164916224 passed    432 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  70 units  24 words      7962624 passed     24 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  71 units  70 words   1680700000 passed   4056 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  72 units  24 words     15925248 passed      0 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1e+09 |
+N  73 units  72 words   1934917632 passed   4518 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  74 units  36 words     60466176 passed    128 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.9e+02 |
+N  75 units  40 words    102400000 passed    248 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  76 units  36 words    120932352 passed    192 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  77 units  60 words    777600000 passed   1838 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  78 units  24 words      7962624 passed     36 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  79 units  78 words   2887174368 passed   6930 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  80 units  32 words     67108864 passed    256 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.9e+02 |
+N  81 units  54 words    459165024 passed   1204 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  82 units  40 words    102400000 passed    232 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.8e+02 |
+N  83 units  82 words   3707398432 passed   9142 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  84 units  24 words     15925248 passed    896 close(m1=1)    448 close(m1=N-1)    448 irrational(m1=1)   192 | max|Re tr| 0.0e+00 max dev closing 3.9e-13 min dev open 1e+09 | 1(96/96) 9(32/32) 25(128/128) 63(192/192)
+N  85 units  64 words   1073741824 passed   2738 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  86 units  42 words    130691232 passed    288 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  87 units  56 words    550731776 passed   1422 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N  88 units  40 words    204800000 passed    512 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  89 units  88 words   5277319168 passed  12890 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N  90 units  24 words      7962624 passed      4 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2.2e+02 |
+N  91 units  72 words   1934917632 passed   4710 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N  92 units  44 words    329832448 passed    320 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  93 units  60 words    777600000 passed   1982 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N  94 units  46 words    205962976 passed    458 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  95 units  72 words   1934917632 passed   4606 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.2e+02 |
+N  96 units  32 words     67108864 passed     64 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 2.3e+02 |
+N  97 units  96 words   8153726976 passed  19928 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N  98 units  42 words    130691232 passed    276 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N  99 units  60 words    777600000 passed   2040 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N 100 units  40 words    204800000 passed    512 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 93 |
+N 101 units 100 words  10000000000 passed  24282 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N 102 units  32 words     33554432 passed     88 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 103 units 102 words  11040808032 passed  27494 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N 104 units  48 words    509607936 passed   1216 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N 105 units  48 words    254803968 passed    604 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 106 units  52 words    380204032 passed    896 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.2e+02 |
+N 107 units 106 words  13382255776 passed  32056 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N 108 units  36 words    120932352 passed    128 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.2e+02 |
+N 109 units 108 words  14693280768 passed  35872 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.2e+02 |
+N 110 units  40 words    102400000 passed    300 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 111 units  72 words   1934917632 passed   4688 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N 112 units  48 words    509607936 passed   1408 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.5e+02 |
+N 113 units 112 words  17623416832 passed  44110 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.8e+02 |
+N 114 units  36 words     60466176 passed    160 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.4e+02 |
+N 115 units  88 words   5277319168 passed  12928 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 116 units  56 words   1101463552 passed   2240 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.2e+02 |
+N 117 units  72 words   1934917632 passed   4562 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 118 units  58 words    656356768 passed   1520 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.6e+02 |
+N 119 units  96 words   8153726976 passed  19968 close(m1=1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.7e+02 |
+N 120 units  32 words     67108864 passed    320 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 90 |
+N 124 units  60 words   1555200000 passed   3456 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 1.3e+02 |
+N 128 units  64 words   2147483648 passed   6336 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 90 |
+N 148 units  72 words   3869835264 passed  10112 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 86 |
+N 164 units  80 words   6553600000 passed  17344 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 67 |
+N 172 units  84 words   8364238848 passed  21824 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 98 |
+N 188 units  92 words  13181630464 passed  31264 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 74 |
+N 212 units 104 words  24333058048 passed  58720 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 84 |
+N 236 units 116 words  42006833152 passed  99264 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 84 |
+N 244 units 120 words  49766400000 passed 140800 close(m1=1)      0 close(m1=N-1)      0 irrational(m1=1)     0 | max|Re tr| 0.0e+00 max dev closing 0.0e+00 min dev open 84 |
+real 291.62
+user 1141.48
+sys 12.55
+exit 0

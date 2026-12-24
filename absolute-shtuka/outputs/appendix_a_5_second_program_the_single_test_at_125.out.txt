@@ -1,0 +1,8 @@
+$ python3 -B appendix_a_5_second_program_the_single_test_at_125.py
+multisets containing the class of 1: 3162510  (1.7 s)
+Proposition A.5.5(iii), method A: multisets passing the blocks c != 0 (condition Q): 24; passing the whole test with the trivial character: 0; with the Legendre character: 0  (11.4 s)
+Proposition A.5.5(iii), method B (exact Fractions): of the 24 Q-passing multisets, 0 pass a character; seeded sample of 3,000 multisets x 2 characters: 6000 of 6,000 fail, as method A says
+Proposition A.5.5(iii), direct check: 2,000 seeded tuples of units mod 125 x 2 characters, failing: 4000 of 4,000
+Proposition A.5.5(iii), verdict: no tuple passes at 125  (14.1 s)
+[wall-clock 14.3 s, exit status 0]
+[total wall-clock 14.3 s]

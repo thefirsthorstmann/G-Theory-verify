@@ -1,0 +1,21 @@
+f + (x - 1)^6 = [9, -6, 15, -21, 15, -6, 9] (from x^0 upward); every coefficient divisible by 3: True
+f(1 + u) = [15, 45, 117, 159, 120, 48, 8] (from u^0 upward); valuations at 3: [1, 2, 2, 1, 1, 1, 0] ; lower hull: [(0, 1), (6, 0)]
+h(1 + z) = [15, 15, 8] (from z^0 upward); valuations at 3: [1, 1, 0] ; lower hull: [(0, 1), (2, 0)]
+first way: every root r of f has v3(r - 1) = 1/6, with denominator 6 = the degree: True; every root s of h has v3(s - 1) = 1/2
+norm of beta - 1: 15/8 valuation 1 | norm of beta^3 - 1: 3375/512 valuation 3
+x^6 - x^3 + 64 = 8 f(x/2): True | irreducible: True | primes above 3 in Q(2 beta), (e, f): [(6, 1)]
+second way: v3(r - 1) = 1/6 and v3(beta^3 - 1) = 1/2 for every embedding
+f modulo h: 255/512 + 16065/4096 s; product of f(s)/8 over the roots of h: 65025/262144, valuation 2; product of the 36 differences r_i - r_j^3: valuation 6 (36 x 1/6 = 6)
+beta is integral at 3: True | v3(tau(beta) - beta^3) = 1/6 for every root tau(beta)
+HOLDS - 8x^6 - x^3 + 8 is -(x - 1)^6 modulo 3
+HOLDS - 8x^6 - x^3 + 8 = h(x^3) with h(y) = 8y^2 - y + 8, so beta^3 is a root of h
+HOLDS - after x = 1 + u the Newton polygon of 8x^6 - x^3 + 8 at 3 is one segment, from (0, 1) to (6, 0)
+HOLDS - 3 is totally ramified in Q(beta) (first way: the slope 1/6 has the degree as denominator; second way: one prime above 3, e = 6, f = 1)
+HOLDS - v3(r - 1) = 1/6 for every root r of 8x^6 - x^3 + 8 (Newton polygon; norm 15/8 over 6)
+HOLDS - v3(beta^3 - 1) = 1/2 (Newton polygon of 8(1 + z)^2 - (1 + z) + 8 from (0, 1) to (2, 0); norm (15/8)^3 over 6)
+HOLDS - every root tau(beta) has v3(tau(beta) - beta^3) = 1/6 < 1 (ultrametric; product of the 36 differences, valuation 6), so no extension of psi_3 reduces to the cube map modulo 3
+7 of 7 hold
+real 0.84
+user 0.69
+sys 0.11
+exit 0

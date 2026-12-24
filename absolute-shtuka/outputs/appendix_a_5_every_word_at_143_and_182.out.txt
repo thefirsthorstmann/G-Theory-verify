@@ -1,0 +1,8 @@
+$ python3 -B checks/smoke/smoke_37_every_word_at_the_controls_and_182.py 3
+N 36 units 12 words 248832 survivors 1440; survivors decided exactly: closing 1440 (kappa {1: 96, 3: 256, 9: 352, 25: 64, 27: 192, 75: 256, 147: 160, 169: 32, 225: 32}); expected 1440
+N 52 units 24 words 7962624 survivors 608; survivors decided exactly: closing 608 (kappa {9: 224, 13: 288, 117: 96}); expected 608
+N 84 units 24 words 7962624 survivors 448; survivors decided exactly: closing 448 (kappa {1: 96, 9: 32, 25: 128, 63: 192}); expected 448
+N 182 units 72 words 1934917632 survivors 0; survivors decided exactly: closing 0 (kappa {}); expected 0
+smoke run, controls and 182: HOLDS
+[wall-clock 103.5 s, exit status 0]
+[total wall-clock 103.5 s]

@@ -1,0 +1,57 @@
+$ checks/run_the_full_binary_table.sh
+single a 0 binmode reduced: 1 binary tuples, 1 pass the full single test
+single a 1 binmode reduced: 1 binary tuples, 1 pass the full single test
+single a 2 binmode reduced: 1 binary tuples, 1 pass the full single test
+single a 3 binmode reduced: 32 binary tuples, 32 pass the full single test
+single a 4 binmode reduced: 1024 binary tuples, 992 pass the full single test
+single a 5 binmode reduced: 32768 binary tuples, 21120 pass the full single test
+single a 6 binmode reduced: 1048576 binary tuples, 0 pass the full single test
+single a 5 binmode full: 1048576 binary tuples, 675840 pass the full single test
+single a 6 binmode full: 33554432 binary tuples, 0 pass the full single test
+pair a 0 Y 3^1 binmode reduced: orbits 1 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 1 (passing single 1), pairs tested 1 | chi 0: 1 pairs survive, 1 orbits | chi 1: 1 pairs survive, 1 orbits
+pair a 0 Y 5^1 binmode reduced: orbits 4 (passing the single Y test: chi 0 4, chi 1 4), binary tuples 1 (passing single 1), pairs tested 4 | chi 0: 4 pairs survive, 4 orbits | chi 1: 4 pairs survive, 4 orbits
+pair a 0 Y 7^1 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 1 (passing single 1), pairs tested 10 | chi 0: 8 pairs survive, 8 orbits | chi 1: 8 pairs survive, 8 orbits
+pair a 0 Y 3^2 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 1 (passing single 1), pairs tested 10 | chi 0: 8 pairs survive, 8 orbits | chi 1: 8 pairs survive, 8 orbits
+pair a 0 Y 11^1 binmode reduced: orbits 42 (passing the single Y test: chi 0 38, chi 1 38), binary tuples 1 (passing single 1), pairs tested 38 | chi 0: 18 pairs survive, 18 orbits | chi 1: 18 pairs survive, 18 orbits
+pair a 0 Y 13^1 binmode reduced: orbits 80 (passing the single Y test: chi 0 68, chi 1 70), binary tuples 1 (passing single 1), pairs tested 70 | chi 0: 22 pairs survive, 22 orbits | chi 1: 26 pairs survive, 26 orbits
+pair a 0 Y 5^2 binmode reduced: orbits 504 (passing the single Y test: chi 0 246, chi 1 250), binary tuples 1 (passing single 1), pairs tested 250 | chi 0: 0 pairs survive, 0 orbits | chi 1: 1 pairs survive, 1 orbits
+pair a 0 Y 3^3 binmode reduced: orbits 335 (passing the single Y test: chi 0 170, chi 1 161), binary tuples 1 (passing single 1), pairs tested 170 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 0 Y 7^2 binmode reduced: orbits 10966 (passing the single Y test: chi 0 56, chi 1 55), binary tuples 1 (passing single 1), pairs tested 56 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 0 Y 3^4 binmode reduced: orbits 33566 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 1 (passing single 1), pairs tested 1 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 3 Y 3^1 binmode reduced: orbits 1 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 32 (passing single 32), pairs tested 32 | chi 0: 31 pairs survive, 1 orbits | chi 1: 31 pairs survive, 1 orbits
+pair a 3 Y 5^1 binmode reduced: orbits 4 (passing the single Y test: chi 0 4, chi 1 4), binary tuples 32 (passing single 32), pairs tested 128 | chi 0: 80 pairs survive, 4 orbits | chi 1: 81 pairs survive, 4 orbits
+pair a 3 Y 7^1 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 32 (passing single 32), pairs tested 320 | chi 0: 82 pairs survive, 6 orbits | chi 1: 82 pairs survive, 6 orbits
+pair a 3 Y 3^2 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 32 (passing single 32), pairs tested 320 | chi 0: 18 pairs survive, 3 orbits | chi 1: 18 pairs survive, 3 orbits
+pair a 3 Y 11^1 binmode reduced: orbits 42 (passing the single Y test: chi 0 38, chi 1 38), binary tuples 32 (passing single 32), pairs tested 1216 | chi 0: 8 pairs survive, 2 orbits | chi 1: 8 pairs survive, 2 orbits
+pair a 3 Y 13^1 binmode reduced: orbits 80 (passing the single Y test: chi 0 68, chi 1 70), binary tuples 32 (passing single 32), pairs tested 2240 | chi 0: 6 pairs survive, 2 orbits | chi 1: 6 pairs survive, 2 orbits
+pair a 3 Y 5^2 binmode reduced: orbits 504 (passing the single Y test: chi 0 246, chi 1 250), binary tuples 32 (passing single 32), pairs tested 8000 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 3 Y 3^3 binmode reduced: orbits 335 (passing the single Y test: chi 0 170, chi 1 161), binary tuples 32 (passing single 32), pairs tested 5440 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 3 Y 7^2 binmode reduced: orbits 10966 (passing the single Y test: chi 0 56, chi 1 55), binary tuples 32 (passing single 32), pairs tested 1792 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 3 Y 3^4 binmode reduced: orbits 33566 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 32 (passing single 32), pairs tested 32 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 3^1 binmode reduced: orbits 1 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 1024 (passing single 992), pairs tested 992 | chi 0: 780 pairs survive, 1 orbits | chi 1: 780 pairs survive, 1 orbits
+pair a 4 Y 5^1 binmode reduced: orbits 4 (passing the single Y test: chi 0 4, chi 1 4), binary tuples 1024 (passing single 992), pairs tested 3968 | chi 0: 60 pairs survive, 2 orbits | chi 1: 76 pairs survive, 3 orbits
+pair a 4 Y 7^1 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 1024 (passing single 992), pairs tested 9920 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 3^2 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 1024 (passing single 992), pairs tested 9920 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 11^1 binmode reduced: orbits 42 (passing the single Y test: chi 0 38, chi 1 38), binary tuples 1024 (passing single 992), pairs tested 37696 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 13^1 binmode reduced: orbits 80 (passing the single Y test: chi 0 68, chi 1 70), binary tuples 1024 (passing single 992), pairs tested 69440 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 5^2 binmode reduced: orbits 504 (passing the single Y test: chi 0 246, chi 1 250), binary tuples 1024 (passing single 992), pairs tested 248000 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 3^3 binmode reduced: orbits 335 (passing the single Y test: chi 0 170, chi 1 161), binary tuples 1024 (passing single 992), pairs tested 168640 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 7^2 binmode reduced: orbits 10966 (passing the single Y test: chi 0 56, chi 1 55), binary tuples 1024 (passing single 992), pairs tested 55552 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 4 Y 3^4 binmode reduced: orbits 33566 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 1024 (passing single 992), pairs tested 992 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 3^1 binmode reduced: orbits 1 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 32768 (passing single 21120), pairs tested 21120 | chi 0: 120 pairs survive, 1 orbits | chi 1: 120 pairs survive, 1 orbits
+pair a 5 Y 5^1 binmode reduced: orbits 4 (passing the single Y test: chi 0 4, chi 1 4), binary tuples 32768 (passing single 21120), pairs tested 84480 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 7^1 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 32768 (passing single 21120), pairs tested 211200 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 3^2 binmode reduced: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 32768 (passing single 21120), pairs tested 211200 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 11^1 binmode reduced: orbits 42 (passing the single Y test: chi 0 38, chi 1 38), binary tuples 32768 (passing single 21120), pairs tested 802560 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 13^1 binmode reduced: orbits 80 (passing the single Y test: chi 0 68, chi 1 70), binary tuples 32768 (passing single 21120), pairs tested 1478400 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 5^2 binmode reduced: orbits 504 (passing the single Y test: chi 0 246, chi 1 250), binary tuples 32768 (passing single 21120), pairs tested 5280000 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 3^3 binmode reduced: orbits 335 (passing the single Y test: chi 0 170, chi 1 161), binary tuples 32768 (passing single 21120), pairs tested 3590400 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 7^2 binmode reduced: orbits 10966 (passing the single Y test: chi 0 56, chi 1 55), binary tuples 32768 (passing single 21120), pairs tested 1182720 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 5 Y 3^4 binmode reduced: orbits 33566 (passing the single Y test: chi 0 1, chi 1 1), binary tuples 32768 (passing single 21120), pairs tested 21120 | chi 0: 0 pairs survive, 0 orbits | chi 1: 0 pairs survive, 0 orbits
+pair a 2 Y 7^1 binmode full: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 32 (passing single 32), pairs tested 320 | chi 0: 320 pairs survive, 10 orbits | chi 1: 320 pairs survive, 10 orbits
+pair a 3 Y 7^1 binmode full: orbits 10 (passing the single Y test: chi 0 10, chi 1 10), binary tuples 1024 (passing single 1024), pairs tested 10240 | chi 0: 2624 pairs survive, 6 orbits | chi 1: 2624 pairs survive, 6 orbits
+pair a 3 Y 11^1 binmode full: orbits 42 (passing the single Y test: chi 0 38, chi 1 38), binary tuples 1024 (passing single 1024), pairs tested 38912 | chi 0: 256 pairs survive, 2 orbits | chi 1: 256 pairs survive, 2 orbits
+pair a 3 Y 13^1 binmode full: orbits 80 (passing the single Y test: chi 0 68, chi 1 70), binary tuples 1024 (passing single 1024), pairs tested 71680 | chi 0: 192 pairs survive, 2 orbits | chi 1: 192 pairs survive, 2 orbits
+done
+[wall-clock 52.5 s, exit status 0]
+[total wall-clock 52.5 s]

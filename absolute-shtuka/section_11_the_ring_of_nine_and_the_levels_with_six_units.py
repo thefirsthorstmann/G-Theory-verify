@@ -12,7 +12,7 @@ All exact:
 - N6 (Proposition 11.3(c)): the period of 1/7 in base ten read modulo 9 visits each unit once and never 0, 3 or 6, and its
   halves sum to 142 + 857 = 999.
 
-Exit status 0 in every case; the six claims are printed HOLDS or FAILS. Runtime under one second.
+Exit status 0 when every claim holds and 1 otherwise; the six claims are printed HOLDS or FAILS. Runtime under one second.
 """
 from math import gcd
 

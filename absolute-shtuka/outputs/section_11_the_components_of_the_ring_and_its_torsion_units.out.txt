@@ -1,0 +1,29 @@
+Section 11, the components: Phi_d irreducible over Q(i) for every divisor d of 7, 9, 14, 18: True
+Proposition 11.6(d), the field fixed by the letter: level 7, b = 3: sigma_c with c = 17 on Q(zeta_28); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 7, b = 5: sigma_c with c = 5 on Q(zeta_28); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 14, b = 3: sigma_c with c = 17 on Q(zeta_28); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 14, b = 5: sigma_c with c = 5 on Q(zeta_28); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 9, b = 2: sigma_c with c = 29 on Q(zeta_36); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 9, b = 5: sigma_c with c = 5 on Q(zeta_36); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 18, b = 5: sigma_c with c = 5 on Q(zeta_36); fixed subspace of dimension 2; i fixed: True
+Proposition 11.6(d), the field fixed by the letter: level 18, b = 11: sigma_c with c = 29 on Q(zeta_36); fixed subspace of dimension 2; i fixed: True
+Section 11, the torsion units at level 7: level 7: pairs of roots of unity on the components of levels 1 and 7 that come from S: 28 of 112, all with equal powers of i: True
+A further torsion unit at levels 14 and 18: level 14: e = (1 + T^7)/2 idempotent: True; u' = e + (1 - e)(-i T^4): components are 2N-th roots of unity: True; component zeta_28 on level 14: True; component 1 on the levels dividing 7: True; differs from every i^c T^k: True
+A further torsion unit at levels 14 and 18: level 18: e = (1 + T^9)/2 idempotent: True; u' = e + (1 - e)(-i T^5): components are 2N-th roots of unity: True; component zeta_36 on level 18: True; component 1 on the levels dividing 9: True; differs from every i^c T^k: True
+Proposition 11.6(b) with the further unit: level 14, component 7, unit u' (Y = F there), 48 unknowns over Q: nullity -> number of (frame, letter): {8: 16}
+Proposition 11.6(b), control: level 14, component 7, control u = i^1 T^11, starting unit 1: nullity -> number: {0: 16}
+Proposition 11.6(b) with the further unit: level 18, component 3, unit u' (Y = F there), 16 unknowns over Q: nullity -> number of (frame, letter): {4: 16}
+Proposition 11.6(b), control: level 18, component 3, control u = i^3 T^5, starting unit 1: nullity -> number: {0: 16}
+Proposition 11.6(b) with the further unit: level 18, component 9, unit u' (Y = F there), 48 unknowns over Q: nullity -> number of (frame, letter): {8: 16}
+Proposition 11.6(b), control: level 18, component 9, control u = i^3 T^5, starting unit 1: nullity -> number: {0: 16}
+HOLDS - Section 11, the components: S (x) Q is the product of the fields Q(zeta_d, i) over the divisors d of N
+HOLDS - Proposition 11.6(d), the field fixed by the letter: the field fixed by the letter on the component of level N is Q(i) at all four levels
+HOLDS - Section 11, the torsion units at level 7: at level 7 the torsion units of S are exactly the 28 elements i^c T^k
+HOLDS - A further torsion unit at levels 14 and 18: at levels 14 and 18, u' is a torsion unit of S with component zeta_2N on level N, not of the form i^c T^k
+HOLDS - Proposition 11.6(b) with the further unit: for u', the equation of (b) has nonzero solutions on component 7 at level 14 and on components 3 and 9 at level 18
+HOLDS - Proposition 11.6(b), control: control, for the units i^c T^k the same equations have only M = 0
+6 of 6 in 18 s
+real 18.83
+user 18.44
+sys 0.24
+exit 0

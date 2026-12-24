@@ -1,0 +1,14 @@
+control (25,81) chi(0,0): enumerated 3200000 single 2299840 (list 2299840) tested 2299840 survive 0 -> True
+control (25,81) chi(0,1): enumerated 3200000 single 2303680 (list 2303680) tested 2303680 survive 0 -> True
+control (25,81) chi(1,0): enumerated 3200000 single 2299840 (list 2299840) tested 2299840 survive 0 -> True
+control (25,81) chi(1,1): enumerated 3200000 single 2303680 (list 2303680) tested 2303680 survive 0 -> True
+pair (49,81) chi(0,0): enumerated 130691232, passing the single test at 49 1278720, tested 1278720, survive 0 [R1 1254960 R2 0 R2p 23760]; sample single 2000 (16 pass), pairs 16; m2-agree True
+pair (49,81) chi(0,1): enumerated 130691232, passing the single test at 49 1255680, tested 1255680, survive 0 [R1 1255680 R2 0 R2p 0]; sample single 2000 (18 pass), pairs 18; m2-agree True
+pair (49,81) chi(1,0): enumerated 130691232, passing the single test at 49 1278720, tested 1278720, survive 0 [R1 1254960 R2 0 R2p 23760]; sample single 2000 (20 pass), pairs 20; m2-agree True
+pair (49,81) chi(1,1): enumerated 130691232, passing the single test at 49 1255680, tested 1255680, survive 0 [R1 1255680 R2 0 R2p 0]; sample single 2000 (20 pass), pairs 20; m2-agree True
+CONTROL HOLDS | METHOD AGREEMENT: True | pair (49,81) TOTAL SURVIVING 0 (settings L and U coincide here)
+
+real	5m11.231s
+user	10m6.515s
+sys	0m11.007s
+exit 0

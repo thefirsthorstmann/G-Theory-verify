@@ -1,0 +1,34 @@
+$ python3 -B appendix_a_5_the_pair_sieve.py
+representatives mod 3: 1
+representatives mod 5: 4
+representatives mod 7: 10
+representatives mod 11: 42
+representatives mod 13: 80
+rows  5 cols  3 chi (1, 1): tested        128 survive       126 | R1 0 R2 2 R3 0 R4 0 | method 2 on 526 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  5 cols  3 chi (1, L): tested        128 survive       126 | R1 1 R2 1 R3 0 R4 0 | method 2 on 526 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  5 cols  3 chi (L, 1): tested        128 survive       126 | R1 0 R2 1 R3 0 R4 1 | method 2 on 526 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  5 cols  3 chi (L, L): tested        128 survive       127 | R1 1 R2 0 R3 0 R4 0 | method 2 on 527 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  7 cols  3 chi (1, 1): tested        320 survive       287 | R1 0 R2 32 R3 1 R4 0 | method 2 on 687 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  7 cols  3 chi (1, L): tested        320 survive       287 | R1 5 R2 27 R3 1 R4 0 | method 2 on 687 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  7 cols  3 chi (L, 1): tested        320 survive       305 | R1 8 R2 7 R3 0 R4 0 | method 2 on 705 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  7 cols  3 chi (L, L): tested        320 survive       298 | R1 15 R2 7 R3 0 R4 0 | method 2 on 698 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 11 cols  3 chi (1, 1): tested       1344 survive       880 | R1 99 R2 336 R3 29 R4 0 | method 2 on 1280 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 11 cols  3 chi (1, L): tested       1344 survive       852 | R1 191 R2 278 R3 23 R4 0 | method 2 on 1252 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  3 chi (1, 1): tested       2560 survive      1277 | R1 290 R2 944 R3 49 R4 0 | method 2 on 1677 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  3 chi (1, L): tested       2560 survive      1279 | R1 497 R2 747 R3 37 R4 0 | method 2 on 1679 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows  7 cols  5 chi (1, 1): tested      10240 survive      6441 | R1 497 R2 3255 R3 47 R4 0 | method 2 on 400 pairs agrees: True
+rows  7 cols  5 chi (1, L): tested      10240 survive      6541 | R1 556 R2 3074 R3 69 R4 0 | method 2 on 400 pairs agrees: True
+rows  7 cols  5 chi (L, 1): tested      10240 survive      6709 | R1 2424 R2 1107 R3 0 R4 0 | method 2 on 400 pairs agrees: True
+rows  7 cols  5 chi (L, L): tested      10240 survive      6948 | R1 2585 R2 707 R3 0 R4 0 | method 2 on 400 pairs agrees: True
+rows 11 cols  5 chi (1, 1): tested      43008 survive      3238 | R1 11532 R2 28238 R3 0 R4 0 | method 2 on 3638 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 11 cols  5 chi (1, L): tested      43008 survive      3266 | R1 13117 R2 26614 R3 11 R4 0 | method 2 on 3666 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  5 chi (1, 1): tested      81920 survive       756 | R1 30389 R2 50775 R3 0 R4 0 | method 2 on 1156 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  5 chi (1, L): tested      81920 survive       756 | R1 34256 R2 46900 R3 8 R4 0 | method 2 on 1156 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 11 cols  7 chi (1, 1): tested     326592 survive        18 | R1 171385 R2 155189 R3 0 R4 0 | method 2 on 418 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 11 cols  7 chi (1, L): tested     326592 survive        28 | R1 262079 R2 64485 R3 0 R4 0 | method 2 on 428 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  7 chi (1, 1): tested     622080 survive         0 | R1 379377 R2 242703 R3 0 R4 0 | method 2 on 400 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols  7 chi (1, L): tested     622080 survive         0 | R1 532788 R2 89292 R3 0 R4 0 | method 2 on 400 pairs agrees: True; survivors re-tested by method 2 survive: True
+rows 13 cols 11 chi (1, 1): tested    8000000 survive         0 | R1 6303577 R2 1696423 R3 0 R4 0 | method 2 on 400 pairs agrees: True; survivors re-tested by method 2 survive: True
+ALL METHOD AGREEMENTS: True
+[wall-clock 142.9 s, exit status 0]
+[total wall-clock 142.9 s]

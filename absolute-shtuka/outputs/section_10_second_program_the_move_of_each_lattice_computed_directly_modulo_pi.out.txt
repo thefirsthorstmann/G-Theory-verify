@@ -1,0 +1,36 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+OK   5: for each of the 8 third turns, (A^-1 F A)_21 is a Gaussian integer of odd norm (a unit modulo pi) | ['-1+0i', '0+-1i', '0+1i', '1+0i', '-1+0i', '0+-1i', '0+1i', '1+0i']
+OK   6: every zeta^-a + zeta^a has odd norm at N = 7, 9, 14, 18, so the frames' moves of O^2 do not cancel modulo pi | N=7: [1]; N=9: [1]; N=14: [49]; N=18: [9]
+OK   7: explicit products at one place over 2: least valuation exactly -d for Lambda and O^2 (move exactly 2d) | (7,3) a=1: -2,-2; (7,3) a=3: -2,-2; (7,3) a=1: -2,-2; (7,3) a=3: -2,-2; (7,3) a=1: -2,-2; (7,3) a=3: -2,-2 ... 15 cases
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, 1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, 1/2, 1/2), a = 3: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, 1/2, -1/2), a = 1: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, 1/2, -1/2), a = 3: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, -1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (7, 3, 2), third turn (1/2, 1/2, -1/2, 1/2), a = 3: least valuations at pi in Lambda and in O^2: -2,-2
+     7: (N, b, d) = (9, 2, 1), third turn (1/2, 1/2, 1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -1,-1
+     7: (N, b, d) = (9, 2, 1), third turn (1/2, 1/2, 1/2, -1/2), a = 1: least valuations at pi in Lambda and in O^2: -1,-1
+     7: (N, b, d) = (9, 2, 1), third turn (1/2, 1/2, -1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -1,-1
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, 1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -4,-4
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, 1/2, 1/2), a = 3: least valuations at pi in Lambda and in O^2: -4,-4
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, 1/2, -1/2), a = 1: least valuations at pi in Lambda and in O^2: -4,-4
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, 1/2, -1/2), a = 3: least valuations at pi in Lambda and in O^2: -4,-4
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, -1/2, 1/2), a = 1: least valuations at pi in Lambda and in O^2: -4,-4
+     7: (N, b, d) = (14, 5, 4), third turn (1/2, 1/2, -1/2, 1/2), a = 3: least valuations at pi in Lambda and in O^2: -4,-4
+ALL True 3 of 3
+real 1.17
+user 1.06
+sys 0.09
+exit 0

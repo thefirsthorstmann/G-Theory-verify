@@ -1,0 +1,19 @@
+N=7: factors [1, 7]; nullities over Q (true lift) [(4, 0)]; (map fixing i) [(4, 0)]; (tr, det) of Phi^6 [('-5/8', '1')]; controls [(1, True), (7, True)]; 4 s
+N=9: factors [1, 3, 9]; nullities over Q (true lift) [(4, 0, 0)]; (map fixing i) [(4, 0, 0)]; (tr, det) of Phi^6 [('1/8', '1')]; controls [(1, True), (3, True), (9, True)]; 8 s
+N=14: factors [1, 2, 7, 14]; nullities over Q (true lift) [(4, 4, 0, 0)]; (map fixing i) [(4, 4, 0, 0)]; (tr, det) of Phi^6 [('-5/8', '1')]; controls [(1, True), (2, True), (7, True), (14, True)]; 25 s
+N=18: factors [1, 2, 3, 6, 9, 18]; nullities over Q (true lift) [(4, 4, 0, 0, 0, 0)]; (map fixing i) [(4, 4, 0, 0, 0, 0)]; (tr, det) of Phi^6 [('1/8', '1')]; controls [(1, True), (2, True), (3, True), (6, True), (9, True), (18, True)]; 39 s
+Proposition 11.6(e): least valuations (factor 9, factor 3) of the residual of M = J: [('1/6', '1/2')] | residual of M = 1 on the factor of level 1, least valuation: ['0']
+HOLDS - closed form of the resultant of two monic quadratics agrees with sympy
+HOLDS - Q(zeta_12) and Q(zeta_36) have exactly one prime above 3 (Phi_m is a power of one irreducible modulo 3)
+HOLDS - Proposition 11.6(b), first way: true lift, nullity 0 on every factor of level >= 3 (full rank mod 2^61 - 1) and exactly 4 on levels 1 and 2, all data and units
+HOLDS - Proof of Proposition 11.6(b), levels 1 and 2: on levels 1 and 2, psi_l(A) = J A J^-1 (true lift) and psi_l(A) = A (map fixing i), exactly
+HOLDS - Proposition 11.6(b), second way: the r-fold products have characteristic polynomials with nonzero resultant on every factor of level >= 3, zero on 1 and 2
+HOLDS - Proposition 11.6(c), the step: Phi^6 on the factor of level N has trace -5/8 (7, 14) or 1/8 (9, 18) and determinant 1, all 96 data
+HOLDS - Proposition 11.6(b), controls: a planted solution is exact and the assembled matrix is deficient on every factor at every level
+HOLDS - Proposition 11.6(b), the map fixing i: the map that fixes i gives the same nullities on every factor
+HOLDS - Proposition 11.6(e): level 9, M = J: residual 0 on the factor of level 1, least valuations 1/6 (factor 9) and 1/2 (factor 3); M = 1: valuation 0 on level 1
+9 of 9 in 40 s
+real 40.25
+user 39.43
+sys 0.45
+exit 0

@@ -1,0 +1,45 @@
+Proposition A.4.5, the positive controls, full lists and orbit representatives:
+   (3,20) full: words 19072 kept mu    32 of    32 pairs    610304 filter survivors  3072 exact  3072 closing rebuilt  3072 (want 3072) | reps 4768 x orbit  4 (union True, free True): exact  768 ->  3072
+   (5,12) full: words  4096 kept mu  1024 of  1024 pairs   4194304 filter survivors  1920 exact  1920 closing rebuilt  1920 (want 1920) | reps 2048 x orbit  2 (union True, free True): exact  960 ->  1920
+   (7,12) full: words  4096 kept mu  7744 of  7776 pairs  31719424 filter survivors   384 exact   384 closing rebuilt   384 (want 384) | reps 2048 x orbit  2 (union True, free True): exact  192 ->   384
+Proposition A.4.5, the negative controls (full lists):
+   (3, 4): words    64 kept mu      32 pairs        2048 filter survivors 0 exact 0
+   (5, 4): words    64 kept mu    1024 pairs       65536 filter survivors 0 exact 0
+   (7, 4): words    64 kept mu    7744 pairs      495616 filter survivors 0 exact 0
+   (11, 4): words    64 kept mu   93280 pairs     5969920 filter survivors 0 exact 0
+   (13, 4): words    64 kept mu  217280 pairs    13905920 filter survivors 0 exact 0
+   (17, 4): words    64 kept mu  703680 pairs    45035520 filter survivors 0 exact 0
+   (3,28): words 18432 kept mu      32 pairs      589824 filter survivors 0 exact 0
+Proposition A.4.5, the kept mu (no nonzero class of size 1) against the bad mu of Table A.2: [(3, 32, 32), (5, 1024, 1024), (7, 7744, 7744)]
+Proposition A.4.5, the case-(c) lifts by 17 and 19 over the levels of Theorem 7.9 with pM > 120 (orbit representatives):
+   (17, 8) N   136: words  1280 reps  640 x  2 | kept mu  703680 of 1048576 | pairs   450355200 | filter survivors 0 exact 0 closing 0 | 2 s
+   (17, 9) N   153: words    48 reps    8 x  6 | kept mu  703680 of 1048576 | pairs     5629440 | filter survivors 0 exact 0 closing 0 | 0 s
+   (17,12) N   204: words  4096 reps 2048 x  2 | kept mu  703680 of 1048576 | pairs  1441136640 | filter survivors 0 exact 0 closing 0 | 6 s
+   (17,14) N   238: words    48 reps    8 x  6 | kept mu  703680 of 1048576 | pairs     5629440 | filter survivors 0 exact 0 closing 0 | 0 s
+   (17,18) N   306: words    48 reps    8 x  6 | kept mu  703680 of 1048576 | pairs     5629440 | filter survivors 0 exact 0 closing 0 | 0 s
+   (17,20) N   340: words 19072 reps 4768 x  4 | kept mu  703680 of 1048576 | pairs  3355146240 | filter survivors 0 exact 0 closing 0 | 14 s
+   (17,28) N   476: words 18432 reps 3072 x  6 | kept mu  703680 of 1048576 | pairs  2161704960 | filter survivors 0 exact 0 closing 0 | 10 s
+   (17,36) N   612: words 17280 reps 2880 x  6 | kept mu  703680 of 1048576 | pairs  2026598400 | filter survivors 0 exact 0 closing 0 | 8 s
+   (17,44) N   748: words  3840 reps  384 x 10 | kept mu  703680 of 1048576 | pairs   270213120 | filter survivors 0 exact 0 closing 0 | 1 s
+   (17,52) N   884: words 14592 reps 1216 x 12 | kept mu  703680 of 1048576 | pairs   855674880 | filter survivors 0 exact 0 closing 0 | 3 s
+   (17,60) N  1020: words 14592 reps 1824 x  8 | kept mu  703680 of 1048576 | pairs  1283512320 | filter survivors 0 exact 0 closing 0 | 5 s
+   (17,84) N  1428: words 10752 reps  896 x 12 | kept mu  703680 of 1048576 | pairs   630497280 | filter survivors 0 exact 0 closing 0 | 2 s
+   (19, 7) N   133: words    48 reps    8 x  6 | kept mu 1013760 of 1889568 | pairs     8110080 | filter survivors 0 exact 0 closing 0 | 1 s
+   (19, 8) N   152: words  1280 reps  640 x  2 | kept mu 1013760 of 1889568 | pairs   648806400 | filter survivors 0 exact 0 closing 0 | 3 s
+   (19, 9) N   171: words    48 reps    8 x  6 | kept mu 1013760 of 1889568 | pairs     8110080 | filter survivors 0 exact 0 closing 0 | 1 s
+   (19,12) N   228: words  4096 reps 2048 x  2 | kept mu 1013760 of 1889568 | pairs  2076180480 | filter survivors 0 exact 0 closing 0 | 10 s
+   (19,14) N   266: words    48 reps    8 x  6 | kept mu 1013760 of 1889568 | pairs     8110080 | filter survivors 0 exact 0 closing 0 | 1 s
+   (19,18) N   342: words    48 reps    8 x  6 | kept mu 1013760 of 1889568 | pairs     8110080 | filter survivors 0 exact 0 closing 0 | 0 s
+   (19,20) N   380: words 19072 reps 4768 x  4 | kept mu 1013760 of 1889568 | pairs  4833607680 | filter survivors 0 exact 0 closing 0 | 21 s
+   (19,28) N   532: words 18432 reps 3072 x  6 | kept mu 1013760 of 1889568 | pairs  3114270720 | filter survivors 0 exact 0 closing 0 | 12 s
+   (19,36) N   684: words 17280 reps 2880 x  6 | kept mu 1013760 of 1889568 | pairs  2919628800 | filter survivors 0 exact 0 closing 0 | 11 s
+   (19,44) N   836: words  3840 reps  384 x 10 | kept mu 1013760 of 1889568 | pairs   389283840 | filter survivors 0 exact 0 closing 0 | 2 s
+   (19,52) N   988: words 14592 reps 1216 x 12 | kept mu 1013760 of 1889568 | pairs  1232732160 | filter survivors 0 exact 0 closing 0 | 4 s
+   (19,60) N  1140: words 14592 reps 1824 x  8 | kept mu 1013760 of 1889568 | pairs  1849098240 | filter survivors 0 exact 0 closing 0 | 6 s
+   (19,68) N  1292: words  6144 reps  384 x 16 | kept mu 1013760 of 1889568 | pairs   389283840 | filter survivors 0 exact 0 closing 0 | 2 s
+   (19,84) N  1596: words 10752 reps  896 x 12 | kept mu 1013760 of 1889568 | pairs   908328960 | filter survivors 0 exact 0 closing 0 | 3 s
+Proposition A.4.5: positive controls True rebuilt closing True negative controls True | orbit reduction exact True | main pairs (p, M) 26, pairs tested 30885388800, pairs with every nonzero class sum zero 0 | 208 s
+real 208.19
+user 798.72
+sys 11.39
+exit 0

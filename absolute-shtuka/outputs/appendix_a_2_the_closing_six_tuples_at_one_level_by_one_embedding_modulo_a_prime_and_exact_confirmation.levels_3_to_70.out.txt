@@ -1,0 +1,72 @@
+level   5: units   4 | screened 1.024e+03 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level   3: units   2 | screened 3.200e+01 | not rejected     16 | closing     32 | with complement halves   8 | irrational      0 | kappa {'25': 24, '121': 8} | 0.1 s
+level   6: units   2 | screened 3.200e+01 | not rejected     16 | closing     32 | with complement halves   8 | irrational      0 | kappa {'25': 24, '121': 8} | 0.1 s
+level   4: units   2 | screened 6.400e+01 | not rejected     64 | closing     64 | with complement halves   8 | irrational      0 | kappa {'0': 48, '256': 16} | 0.1 s
+level   7: units   6 | screened 7.776e+03 | not rejected      8 | closing     48 | with complement halves  48 | irrational      0 | kappa {'25': 48} | 0.1 s
+level   9: units   6 | screened 7.776e+03 | not rejected      8 | closing     48 | with complement halves  48 | irrational      0 | kappa {'1': 48} | 0.1 s
+level  10: units   4 | screened 1.024e+03 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level   8: units   4 | screened 2.048e+03 | not rejected    640 | closing   1280 | with complement halves  64 | irrational   1280 | kappa {'8': 768, '72': 384, '200': 128} | 0.6 s
+level  11: units  10 | screened 1.000e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  13: units  12 | screened 2.488e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  14: units   6 | screened 7.776e+03 | not rejected      8 | closing     48 | with complement halves  48 | irrational      0 | kappa {'25': 48} | 0.1 s
+level  15: units   8 | screened 3.277e+04 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  16: units   8 | screened 6.554e+04 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  17: units  16 | screened 1.049e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  18: units   6 | screened 7.776e+03 | not rejected      8 | closing     48 | with complement halves  48 | irrational      0 | kappa {'1': 48} | 0.1 s
+level  19: units  18 | screened 1.890e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  12: units   4 | screened 2.048e+03 | not rejected   2048 | closing   4096 | with complement halves  64 | irrational   2048 | kappa {'1': 384, '3': 768, '9': 384, '25': 384, '27': 384, '75': 384, '81': 448, '121': 64, '147': 384, '169': 192, '225': 192, '243': 128} | 2.1 s
+level  21: units  12 | screened 2.488e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  22: units  10 | screened 1.000e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  23: units  22 | screened 5.154e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.3 s
+level  24: units   8 | screened 6.554e+04 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  25: units  20 | screened 3.200e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  26: units  12 | screened 2.488e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  27: units  18 | screened 1.890e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  29: units  28 | screened 1.721e+07 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.7 s
+level  30: units   8 | screened 3.277e+04 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  32: units  16 | screened 2.097e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  20: units   8 | screened 6.554e+04 | not rejected   4768 | closing  19072 | with complement halves   0 | irrational   8192 | kappa {'1': 3840, '5': 2688, '25': 3072, '45': 3456, '81': 2304, '121': 1280, '125': 1920, '225': 384, '245': 128} | 4.7 s
+level  31: units  30 | screened 2.430e+07 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 1.0 s
+level  33: units  20 | screened 3.200e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  28: units  12 | screened 4.977e+05 | not rejected   3072 | closing  18432 | with complement halves  96 | irrational  11520 | kappa {'7': 5376, '25': 768, '49': 5760, '63': 5376, '81': 384, '175': 768} | 3.0 s
+level  34: units  16 | screened 1.049e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  35: units  24 | screened 7.963e+06 | not rejected      4 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.4 s
+level  38: units  18 | screened 1.890e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  39: units  24 | screened 7.963e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.4 s
+level  40: units  16 | screened 2.097e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  42: units  12 | screened 2.488e+05 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  37: units  36 | screened 6.047e+07 | not rejected     16 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 2.5 s
+level  36: units  12 | screened 4.977e+05 | not rejected   2880 | closing  17280 | with complement halves  96 | irrational  10368 | kappa {'1': 1152, '3': 3072, '9': 4224, '25': 768, '27': 2304, '75': 3072, '147': 1920, '169': 384, '225': 384} | 3.0 s
+level  45: units  24 | screened 7.963e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.4 s
+level  44: units  20 | screened 6.400e+06 | not rejected    384 | closing   3840 | with complement halves   0 | irrational   3840 | kappa {'11': 3840} | 0.7 s
+level  46: units  22 | screened 5.154e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.3 s
+level  48: units  16 | screened 2.097e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  41: units  40 | screened 1.024e+08 | not rejected     20 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 4.2 s
+level  50: units  20 | screened 3.200e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  43: units  42 | screened 1.307e+08 | not rejected     36 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 5.3 s
+level  51: units  32 | screened 3.355e+07 | not rejected     12 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 1.4 s
+level  52: units  24 | screened 1.593e+07 | not rejected   1216 | closing  14592 | with complement halves   0 | irrational   9216 | kappa {'9': 5376, '13': 6912, '117': 2304} | 1.9 s
+level  54: units  18 | screened 1.890e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.1 s
+level  49: units  42 | screened 1.307e+08 | not rejected     24 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 5.2 s
+level  47: units  46 | screened 2.060e+08 | not rejected     36 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 8.1 s
+level  56: units  24 | screened 1.593e+07 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.7 s
+level  58: units  28 | screened 1.721e+07 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.8 s
+level  57: units  36 | screened 6.047e+07 | not rejected     16 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 2.4 s
+level  55: units  40 | screened 1.024e+08 | not rejected     32 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 4.0 s
+level  60: units  16 | screened 2.097e+06 | not rejected   1824 | closing  14592 | with complement halves   0 | irrational   6912 | kappa {'1': 3072, '3': 3072, '5': 1536, '25': 3072, '45': 2304, '81': 1536} | 1.9 s
+level  62: units  30 | screened 2.430e+07 | not rejected      8 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.9 s
+level  63: units  36 | screened 6.047e+07 | not rejected      4 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 2.5 s
+level  53: units  52 | screened 3.802e+08 | not rejected    128 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 14.7 s
+level  64: units  32 | screened 6.711e+07 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 2.7 s
+level  66: units  20 | screened 3.200e+06 | not rejected      0 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.2 s
+level  65: units  48 | screened 2.548e+08 | not rejected    100 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 10.2 s
+level  68: units  32 | screened 6.711e+07 | not rejected    448 | closing   6144 | with complement halves   0 | irrational      0 | kappa {'1': 6144} | 3.2 s
+level  59: units  58 | screened 6.564e+08 | not rejected    160 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 25.9 s
+level  70: units  24 | screened 7.963e+06 | not rejected      4 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 0.4 s
+level  69: units  44 | screened 1.649e+08 | not rejected     32 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 6.1 s
+level  61: units  60 | screened 7.776e+08 | not rejected    196 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 30.1 s
+level  67: units  66 | screened 1.252e+09 | not rejected    380 | closing      0 | with complement halves   0 | irrational      0 | kappa {} | 44.7 s
+real 86.14
+user 237.48
+sys 12.00
+exit 0

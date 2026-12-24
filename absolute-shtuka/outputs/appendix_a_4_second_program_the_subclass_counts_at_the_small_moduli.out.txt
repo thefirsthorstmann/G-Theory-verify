@@ -1,0 +1,11 @@
+modulus    9: normal forms 1, bad forms 1, lifts tested 243, lifts passing Q 243, forms with a passing lift 1; kernel (1, 1, 243, 243, 1): AGREE
+modulus   27: normal forms 21, bad forms 16, lifts tested 3888, lifts passing Q 2881, forms with a passing lift 16; kernel (21, 16, 3888, 2881, 16): AGREE
+modulus   81: normal forms 1287, bad forms 43, lifts tested 10449, lifts passing Q 5, forms with a passing lift 5; kernel (1287, 43, 10449, 5, 5): AGREE
+modulus   25: normal forms 6, bad forms 6, lifts tested 18750, lifts passing Q 12293, forms with a passing lift 6; kernel (6, 6, 18750, 12293, 6): AGREE
+modulus  125: normal forms 2002, bad forms 176, lifts tested 550000, lifts passing Q 24, forms with a passing lift 24; kernel (2002, 176, 550000, 24, 24): AGREE
+modulus   49: normal forms 21, bad forms 20, lifts tested 336140, lifts passing Q 3361, forms with a passing lift 20; kernel (21, 20, 336140, 3361, 20): AGREE
+Table A.3 at 9, 27, 81, 25, 125 and 49: HOLDS
+real 2.83
+user 2.34
+sys 0.43
+exit 0

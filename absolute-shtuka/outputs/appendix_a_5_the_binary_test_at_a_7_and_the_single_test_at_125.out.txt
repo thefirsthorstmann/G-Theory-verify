@@ -1,0 +1,5 @@
+$ python3 -B appendix_a_5_the_binary_test_at_a_7_and_the_single_test_at_125.py
+(i) a = 7: binary tuples 33554432; passing the single binary test 0
+(ii) 125: method-1 codes chi 0 {'5': 803812, '1': 2082870, '2': 275828}, chi 1 {'1': 2350416, '5': 812094}; method 2 on 20,000 sampled: disagreements 0
+[wall-clock 95.6 s, exit status 0]
+[total wall-clock 95.6 s]

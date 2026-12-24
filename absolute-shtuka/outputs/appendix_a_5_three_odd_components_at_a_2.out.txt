@@ -1,0 +1,5 @@
+$ python3 -B checks/smoke/smoke_55_three_odd_components_one_combination.py
+input check: (7,11) survivors of Proposition A.5.5(ii), setting U: 150; pass the pair test again: True
+Z 3 chi(11:0, 7:0, 3:0): candidates 576, passing the three pairs 476, odd-triple codes {1: 142, 2: 334}, survive 0, methods agree True
+[wall-clock 9.1 s, exit status 0]
+[total wall-clock 9.1 s]

@@ -1,0 +1,22 @@
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 3 2 4
+p 3 e 2 modulus 9: normal forms 1, bad modulo 3: 1, lifts tested 243, lifts passing Q 243, bad normal forms with a passing lift 1
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 3 3 4
+p 3 e 3 modulus 27: normal forms 21, bad modulo 9: 16, lifts tested 3888, lifts passing Q 2881, bad normal forms with a passing lift 16
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 3 4 4
+p 3 e 4 modulus 81: normal forms 1287, bad modulo 27: 43, lifts tested 10449, lifts passing Q 5, bad normal forms with a passing lift 5
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 5 2 4
+p 5 e 2 modulus 25: normal forms 6, bad modulo 5: 6, lifts tested 18750, lifts passing Q 12293, bad normal forms with a passing lift 6
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 5 3 4
+p 5 e 3 modulus 125: normal forms 2002, bad modulo 25: 176, lifts tested 550000, lifts passing Q 24, bad normal forms with a passing lift 24
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 7 2 4
+p 7 e 2 modulus 49: normal forms 21, bad modulo 7: 20, lifts tested 336140, lifts passing Q 3361, bad normal forms with a passing lift 20
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 11 2 4
+p 11 e 2 modulus 121: normal forms 126, bad modulo 11: 100, lifts tested 16105100, lifts passing Q 116, bad normal forms with a passing lift 56
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 13 2 4
+p 13 e 2 modulus 169: normal forms 252, bad modulo 13: 178, lifts tested 66090154, lifts passing Q 79, bad normal forms with a passing lift 53
+# ./appendix_a_4_the_lifts_that_satisfy_q_kernel 17 2 4
+p 17 e 2 modulus 289: normal forms 792, bad modulo 17: 386, lifts tested 548064802, lifts passing Q 54, bad normal forms with a passing lift 54
+real 77.91
+user 283.26
+sys 2.86
+exit 0

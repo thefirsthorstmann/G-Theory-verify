@@ -1,0 +1,12 @@
+$ python3 -B appendix_a_5_the_pair_sieve_at_11_13_and_7_13_for_every_character.py
+pA 13 pB 11 chiA 0 chiB 0 needBA 0 needBB 0 reps 80 tested 8000000 survive 0 R1 6303577 R2 1696423 R3 0 R4 0
+pA 13 pB 11 chiA 0 chiB 1 needBA 0 needBB 0 reps 80 tested 8000000 survive 0 R1 7887680 R2 112320 R3 0 R4 0
+pA 13 pB 11 chiA 1 chiB 0 needBA 0 needBB 0 reps 80 tested 8000000 survive 0 R1 7928272 R2 71728 R3 0 R4 0
+pA 13 pB 11 chiA 1 chiB 1 needBA 0 needBB 0 reps 80 tested 8000000 survive 0 R1 8000000 R2 0 R3 0 R4 0
+pA 13 pB 7 chiA 0 chiB 0 needBA 0 needBB 0 reps 80 tested 622080 survive 0 R1 379377 R2 242703 R3 0 R4 0
+pA 13 pB 7 chiA 0 chiB 1 needBA 0 needBB 0 reps 80 tested 622080 survive 0 R1 532788 R2 89292 R3 0 R4 0
+pA 13 pB 7 chiA 1 chiB 0 needBA 0 needBB 0 reps 80 tested 622080 survive 0 R1 576946 R2 45134 R3 0 R4 0
+pA 13 pB 7 chiA 1 chiB 1 needBA 0 needBB 0 reps 80 tested 622080 survive 0 R1 621526 R2 554 R3 0 R4 0
+Proposition A.5.5(i), every character at (13, 11) and (13, 7): NOTHING SURVIVES
+[wall-clock 22.0 s, exit status 0]
+[total wall-clock 22.0 s]

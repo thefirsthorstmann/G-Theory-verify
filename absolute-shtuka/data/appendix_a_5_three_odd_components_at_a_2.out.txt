@@ -1,0 +1,25 @@
+plumbing: (7,11) survivors of output_S4, setting U: 150; pass the pair test again: True
+Z 3 chi(11:0, 7:0, 3:0): candidates 576, passing the three pairs 476, odd-triple codes {1: 142, 2: 334}, survive 0, methods agree True
+Z 3 chi(11:0, 7:0, 3:1): candidates 576, passing the three pairs 476, odd-triple codes {1: 260, 2: 216}, survive 0, methods agree True
+Z 3 chi(11:0, 7:1, 3:0): candidates 896, passing the three pairs 792, odd-triple codes {1: 734, 2: 58}, survive 0, methods agree True
+Z 3 chi(11:0, 7:1, 3:1): candidates 896, passing the three pairs 804, odd-triple codes {1: 776, 2: 28}, survive 0, methods agree True
+Z 3 chi(11:1, 7:0, 3:0): candidates 1792, passing the three pairs 1540, odd-triple codes {1: 1516, 2: 24}, survive 0, methods agree True
+Z 3 chi(11:1, 7:0, 3:1): candidates 1792, passing the three pairs 1552, odd-triple codes {1: 1552}, survive 0, methods agree True
+Z 3 chi(11:1, 7:1, 3:0): candidates 1536, passing the three pairs 1360, odd-triple codes {1: 1360}, survive 0, methods agree True
+Z 3 chi(11:1, 7:1, 3:1): candidates 1536, passing the three pairs 1360, odd-triple codes {1: 1360}, survive 0, methods agree True
+Z 5 chi(11:0, 7:0, 5:0): candidates 18432, passing the three pairs 1512, odd-triple codes {1: 1328, 2: 184}, survive 0, methods agree True
+Z 5 chi(11:0, 7:0, 5:1): candidates 18432, passing the three pairs 1528, odd-triple codes {1: 1524, 2: 4}, survive 0, methods agree True
+Z 5 chi(11:0, 7:1, 5:0): candidates 28672, passing the three pairs 3164, odd-triple codes {1: 3164}, survive 0, methods agree True
+Z 5 chi(11:0, 7:1, 5:1): candidates 28672, passing the three pairs 3302, odd-triple codes {1: 3302}, survive 0, methods agree True
+Z 5 chi(11:1, 7:0, 5:0): candidates 57344, passing the three pairs 5194, odd-triple codes {1: 5194}, survive 0, methods agree True
+Z 5 chi(11:1, 7:0, 5:1): candidates 57344, passing the three pairs 7182, odd-triple codes {1: 7182}, survive 0, methods agree True
+Z 5 chi(11:1, 7:1, 5:0): candidates 49152, passing the three pairs 5442, odd-triple codes {1: 5442}, survive 0, methods agree True
+Z 5 chi(11:1, 7:1, 5:1): candidates 49152, passing the three pairs 7230, odd-triple codes {1: 7230}, survive 0, methods agree True
+triple (3,7,11) at a = 2: TOTAL U 0, L 0
+triple (5,7,11) at a = 2: TOTAL U 0, L 0
+ALL METHOD AGREEMENTS: True
+
+real	68m28.645s
+user	125m42.572s
+sys	6m6.308s
+exit 0

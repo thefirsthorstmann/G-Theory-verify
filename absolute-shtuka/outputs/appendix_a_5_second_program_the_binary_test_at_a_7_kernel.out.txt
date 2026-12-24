@@ -1,0 +1,11 @@
+$ ./appendix_a_5_second_program_the_binary_test_at_a_7_kernel 1
+a = 3: classes mod 4; tuples (1, m2..m6) of odd residues: 32; passing the single binary test: 32; of those with class 0 occupied: 32
+a = 4: classes mod 8; tuples (1, m2..m6) of odd residues: 1024; passing the single binary test: 1024; of those with class 0 occupied: 1024
+a = 5: classes mod 16; tuples (1, m2..m6) of odd residues: 32768; passing the single binary test: 31744; of those with class 0 occupied: 31744
+a = 6: classes mod 32; tuples (1, m2..m6) of odd residues: 1048576; passing the single binary test: 675840; of those with class 0 occupied: 645120
+a = 7: classes mod 64; tuples (1, m2..m6) of odd residues: 33554432; passing the single binary test: 0; of those with class 0 occupied: 0
+[wall-clock 18.3 s, exit status 0]
+$ ./appendix_a_5_second_program_the_binary_test_at_a_7_kernel 2
+a = 7, all 2^30 tuples of odd residues mod 64 (no normalization): passing the single binary test: 0; with class 0 occupied: 0
+[wall-clock 100.6 s, exit status 0]
+[total wall-clock 119.0 s]

@@ -1,0 +1,9 @@
+$ python3 -B checks/smoke/smoke_64_every_word_m2_below_half_controls_and_126.py 3 /dev/stdout
+START 2026-12-24T00:15:47Z threads 3
+CONTROL N 36 units 12 words 124416 survivors 720 chunks 72 resumed 0; closing 720, list 720, equal as sets True; 2.6 s
+CONTROL N 52 units 24 words 3981312 survivors 304 chunks 288 resumed 0; closing 304, list 304, equal as sets True; 1.8 s
+CONTROL N 84 units 24 words 3981312 survivors 224 chunks 288 resumed 0; closing 224, list 224, equal as sets True; 2.8 s
+TARGET N 126 units 36 words 30233088 survivors 0 chunks 648 resumed 0; survivors 0; closing 0; first []; 1.4 s this start; 2026-12-24T00:15:56Z
+Proposition A.5.6(ii): controls hold as sets True | 126 closing 0
+[wall-clock 9.2 s, exit status 0]
+[total wall-clock 9.2 s]

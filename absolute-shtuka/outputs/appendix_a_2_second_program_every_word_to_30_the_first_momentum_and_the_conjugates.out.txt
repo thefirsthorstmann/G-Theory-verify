@@ -1,0 +1,71 @@
+PASS level  3: m_1 = 1 words        32, closing    16; times phi = 2: closing 32, irrational 0, complement halves 8, kappa {25: 24, 121: 8} | file (32, 0, 8) | 0.0 s
+PASS level  3: every one of the 64 six-tuples, no symmetry: closing 32, irrational 0, complement halves 8 | 0.0 s
+PASS level  4: m_1 = 1 words        32, closing    32; times phi = 2: closing 64, irrational 0, complement halves 8, kappa {0: 48, 256: 16} | file (64, 0, 8) | 0.0 s
+PASS level  4: every one of the 64 six-tuples, no symmetry: closing 64, irrational 0, complement halves 8 | 0.0 s
+PASS level  5: m_1 = 1 words      1024, closing     0; times phi = 4: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.0 s
+PASS level  5: every one of the 4096 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 0.0 s
+PASS level  6: m_1 = 1 words        32, closing    16; times phi = 2: closing 32, irrational 0, complement halves 8, kappa {25: 24, 121: 8} | file (32, 0, 8) | 0.0 s
+PASS level  6: every one of the 64 six-tuples, no symmetry: closing 32, irrational 0, complement halves 8 | 0.0 s
+PASS level  7: m_1 = 1 words      7776, closing     8; times phi = 6: closing 48, irrational 0, complement halves 48, kappa {25: 48} | file (48, 0, 48) | 0.0 s
+PASS level  7: every one of the 46656 six-tuples, no symmetry: closing 48, irrational 0, complement halves 48 | 0.1 s
+PASS level  8: m_1 = 1 words      1024, closing   320; times phi = 4: closing 1280, irrational 1280, complement halves 64, kappa {72: 384, 8: 768, 200: 128} | file (1280, 1280, 64) | 0.0 s
+PASS level  8: every one of the 4096 six-tuples, no symmetry: closing 1280, irrational 1280, complement halves 64 | 0.1 s
+PASS level  9: m_1 = 1 words      7776, closing     8; times phi = 6: closing 48, irrational 0, complement halves 48, kappa {1: 48} | file (48, 0, 48) | 0.0 s
+PASS level  9: every one of the 46656 six-tuples, no symmetry: closing 48, irrational 0, complement halves 48 | 0.1 s
+PASS level 10: m_1 = 1 words      1024, closing     0; times phi = 4: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.0 s
+PASS level 10: every one of the 4096 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 0.0 s
+PASS level 11: m_1 = 1 words    100000, closing     0; times phi = 10: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.2 s
+PASS level 11: every one of the 1000000 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 2.2 s
+PASS level 12: m_1 = 1 words      1024, closing  1024; times phi = 4: closing 4096, irrational 2048, complement halves 64, kappa {121: 64, 1: 384, 27: 384, 147: 384, 25: 384, 3: 768, 81: 448, 225: 192, 169: 192, 243: 128, 9: 384, 75: 384} | file (4096, 2048, 64) | 0.1 s
+PASS level 12: every one of the 4096 six-tuples, no symmetry: closing 4096, irrational 2048, complement halves 64 | 0.3 s
+PASS level 13: m_1 = 1 words    248832, closing     0; times phi = 12: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.6 s
+PASS level 13: every one of the 2985984 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 8.5 s
+PASS level 14: m_1 = 1 words      7776, closing     8; times phi = 6: closing 48, irrational 0, complement halves 48, kappa {25: 48} | file (48, 0, 48) | 0.0 s
+PASS level 14: every one of the 46656 six-tuples, no symmetry: closing 48, irrational 0, complement halves 48 | 0.1 s
+PASS level 15: m_1 = 1 words     32768, closing     0; times phi = 8: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.1 s
+PASS level 15: every one of the 262144 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 0.8 s
+PASS level 16: m_1 = 1 words     32768, closing     0; times phi = 8: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.1 s
+PASS level 16: every one of the 262144 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 0.7 s
+PASS level 17: m_1 = 1 words   1048576, closing     0; times phi = 16: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 3.3 s
+PASS level 18: m_1 = 1 words      7776, closing     8; times phi = 6: closing 48, irrational 0, complement halves 48, kappa {1: 48} | file (48, 0, 48) | 0.0 s
+PASS level 18: every one of the 46656 six-tuples, no symmetry: closing 48, irrational 0, complement halves 48 | 0.1 s
+PASS level 19: m_1 = 1 words   1889568, closing     0; times phi = 18: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 6.1 s
+PASS level 20: m_1 = 1 words     32768, closing  2384; times phi = 8: closing 19072, irrational 8192, complement halves 0, kappa {81: 2304, 1: 3840, 5: 2688, 25: 3072, 45: 3456, 225: 384, 121: 1280, 125: 1920, 245: 128} | file (19072, 8192, 0) | 0.2 s
+PASS level 20: every one of the 262144 six-tuples, no symmetry: closing 19072, irrational 8192, complement halves 0 | 1.9 s
+PASS level 21: m_1 = 1 words    248832, closing     0; times phi = 12: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 1.0 s
+PASS level 21: every one of the 2985984 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 13.0 s
+PASS level 22: m_1 = 1 words    100000, closing     0; times phi = 10: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.4 s
+PASS level 22: every one of the 1000000 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 3.1 s
+PASS level 23: m_1 = 1 words   5153632, closing     0; times phi = 22: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 29.0 s
+PASS level 24: m_1 = 1 words     32768, closing     0; times phi = 8: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.1 s
+PASS level 24: every one of the 262144 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 0.9 s
+PASS level 25: m_1 = 1 words   3200000, closing     0; times phi = 20: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 18.8 s
+PASS level 26: m_1 = 1 words    248832, closing     0; times phi = 12: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.9 s
+PASS level 26: every one of the 2985984 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 11.9 s
+PASS level 27: m_1 = 1 words   1889568, closing     0; times phi = 18: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 9.5 s
+PASS level 28: m_1 = 1 words    248832, closing  1536; times phi = 12: closing 18432, irrational 11520, complement halves 96, kappa {7: 5376, 49: 5760, 63: 5376, 25: 768, 175: 768, 81: 384} | file (18432, 11520, 96) | 1.2 s
+PASS level 28: every one of the 2985984 six-tuples, no symmetry: closing 18432, irrational 11520, complement halves 96 | 18.1 s
+PASS level 29: m_1 = 1 words  17210368, closing     0; times phi = 28: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 99.5 s
+PASS level 30: m_1 = 1 words     32768, closing     0; times phi = 8: closing 0, irrational 0, complement halves 0, kappa {} | file (0, 0, 0) | 0.1 s
+PASS level 30: every one of the 262144 six-tuples, no symmetry: closing 0, irrational 0, complement halves 0 | 1.0 s
+PASS level 20: 2384 closing words with m_1 = 1; non-closing images under each unit (u:count) 1:0 3:720 7:720 9:0 11:720 13:0 17:0 19:720
+PASS level 28: 1536 closing words with m_1 = 1; non-closing images under each unit (u:count) 1:0 3:1152 5:0 9:0 11:1152 13:0 15:1152 17:0 19:1152 23:1152 25:0 27:1152
+PASS level  4: the sign change carries the 32 closing words with m_1 = 1 onto the 32 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level  8: the sign change carries the 320 closing words with m_1 = 1 onto the 320 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level 12: the sign change carries the 1024 closing words with m_1 = 1 onto the 1024 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level 16: the sign change carries the 0 closing words with m_1 = 1 onto the 0 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level 20: the sign change carries the 2384 closing words with m_1 = 1 onto the 2384 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level 24: the sign change carries the 0 closing words with m_1 = 1 onto the 0 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level 28: the sign change carries the 1536 closing words with m_1 = 1 onto the 1536 with m_1 = N - 1, kappa, rationality and complement halves kept
+PASS level  7: sigma_u(T(m)) = T(+-u m) at all 12 units modulo 28; T(e m) = T(m); (N odd) on 40 seeded words
+PASS level 12: sigma_u(T(m)) = T(+-u m) at all 8 units modulo 24; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+PASS level 20: sigma_u(T(m)) = T(+-u m) at all 16 units modulo 40; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+PASS level 36: sigma_u(T(m)) = T(+-u m) at all 24 units modulo 72; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+PASS level 44: sigma_u(T(m)) = T(+-u m) at all 40 units modulo 88; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+PASS level 60: sigma_u(T(m)) = T(+-u m) at all 32 units modulo 120; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+PASS level 84: sigma_u(T(m)) = T(+-u m) at all 48 units modulo 168; T(e m) = T(m); T(-m) = T(m + N/2) on 40 seeded words
+ALL True 66 of 66 | 238.4 s
+real 239.06
+user 178.55
+sys 27.46
+exit 0

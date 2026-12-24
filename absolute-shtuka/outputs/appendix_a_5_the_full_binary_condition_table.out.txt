@@ -1,0 +1,39 @@
+$ python3 -B checks/smoke/smoke_44_control_2_and_the_components_3_and_5.py
+(2) closing words at their odd components, own eps and character: 134400 tests; rejected by method 1 0, by method 2 0; agree True
+a 0: binary representatives 1, passing the full single test 1; mode C: a 0 binary tuples 1 passing the single binary test 1
+a 1: binary representatives 1, passing the full single test 1; mode C: a 1 binary tuples 1 passing the single binary test 1
+a 2: binary representatives 1, passing the full single test 1; mode C: a 2 binary tuples 32 passing the single binary test 32
+a 3: binary representatives 4, passing the full single test 4; mode C: a 3 binary tuples 1024 passing the single binary test 1024
+a 4: binary representatives 22, passing the full single test 18; mode C: a 4 binary tuples 32768 passing the single binary test 31744
+a 5: binary representatives 217, passing the full single test 93; mode C: a 5 binary tuples 1048576 passing the single binary test 675840
+a 6: binary representatives 3399, passing the full single test 0; mode C: a 6 binary tuples 33554432 passing the single binary test 0
+a 0 Y   3 setting L: TOTAL       2 | chi 0: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 0 Y   3 setting U: TOTAL       2 | chi 0: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 0 Y   5 setting L: TOTAL       8 | chi 0: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 0 Y   5 setting U: TOTAL       8 | chi 0: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 1 Y   3 setting L: TOTAL       2 | chi 0: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 1 Y   3 setting U: TOTAL       2 | chi 0: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 1 of 1 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 1 Y   5 setting L: TOTAL       8 | chi 0: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 1 Y   5 setting U: TOTAL       8 | chi 0: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 4 of 4 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 2 Y   3 setting L: TOTAL      64 | chi 0: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 2 Y   3 setting U: TOTAL      64 | chi 0: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 32 of 32 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 2 Y   5 setting L: TOTAL     256 | chi 0: 128 of 128 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 128 of 128 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 2 Y   5 setting U: TOTAL     256 | chi 0: 128 of 128 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True; chi 1: 128 of 128 [R1 0 R2 0 R2p 0 R4 0] orient 1 agree True
+a 3 Y   3 setting L: TOTAL     248 | chi 0: 124 of 128 [R1 0 R2 0 R2p 4 R4 0] orient 0 agree True; chi 1: 124 of 128 [R1 4 R2 0 R2p 0 R4 0] orient 0 agree True
+a 3 Y   3 setting U: TOTAL     248 | chi 0: 124 of 128 [R1 0 R2 0 R2p 4 R4 0] orient 0 agree True; chi 1: 124 of 128 [R1 4 R2 0 R2p 0 R4 0] orient 0 agree True
+a 3 Y   5 setting L: TOTAL    6504 | chi 0: 3240 of 4096 [R1 72 R2 0 R2p 784 R4 0] orient 0 agree True; chi 1: 3264 of 4096 [R1 52 R2 0 R2p 780 R4 0] orient 0 agree True
+a 3 Y   5 setting U: TOTAL    6504 | chi 0: 3240 of 4096 [R1 72 R2 0 R2p 784 R4 0] orient 0 agree True; chi 1: 3264 of 4096 [R1 52 R2 0 R2p 780 R4 0] orient 0 agree True
+a 4 Y   3 setting L: TOTAL     864 | chi 0: 432 of 576 [R1 0 R2 0 R2p 144 R4 0] orient 0 agree True; chi 1: 432 of 576 [R1 22 R2 0 R2p 122 R4 0] orient 0 agree True
+a 4 Y   3 setting U: TOTAL     864 | chi 0: 432 of 576 [R1 0 R2 0 R2p 144 R4 0] orient 0 agree True; chi 1: 432 of 576 [R1 22 R2 0 R2p 122 R4 0] orient 0 agree True
+a 4 Y   5 setting L: TOTAL     728 | chi 0: 336 of 18432 [R1 6066 R2 468 R2p 11562 R4 0] orient 0 agree True; chi 1: 392 of 18432 [R1 7336 R2 0 R2p 10704 R4 0] orient 0 agree True
+a 4 Y   5 setting U: TOTAL     728 | chi 0: 336 of 18432 [R1 6066 R2 468 R2p 11562 R4 0] orient 0 agree True; chi 1: 392 of 18432 [R1 7336 R2 0 R2p 10704 R4 0] orient 0 agree True
+a 5 Y   3 setting L: TOTAL      48 | chi 0: 24 of 2976 [R1 384 R2 0 R2p 2568 R4 0] orient 0 agree True; chi 1: 24 of 2976 [R1 954 R2 0 R2p 1998 R4 0] orient 0 agree True
+a 5 Y   3 setting U: TOTAL      48 | chi 0: 24 of 2976 [R1 384 R2 0 R2p 2568 R4 0] orient 0 agree True; chi 1: 24 of 2976 [R1 954 R2 0 R2p 1998 R4 0] orient 0 agree True
+a 5 Y   5 setting L: TOTAL       0 | chi 0: 0 of 95232 [R1 50040 R2 7686 R2p 37506 R4 0] orient 0 agree True; chi 1: 0 of 95232 [R1 58020 R2 0 R2p 37212 R4 0] orient 0 agree True
+a 5 Y   5 setting U: TOTAL       0 | chi 0: 0 of 95232 [R1 50040 R2 7686 R2p 37506 R4 0] orient 0 agree True; chi 1: 0 of 95232 [R1 58020 R2 0 R2p 37212 R4 0] orient 0 agree True
+a 6 Y   3 setting L: TOTAL       0 | chi 0: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 6 Y   3 setting U: TOTAL       0 | chi 0: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 6 Y   5 setting L: TOTAL       0 | chi 0: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+a 6 Y   5 setting U: TOTAL       0 | chi 0: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True; chi 1: 0 of 0 [R1 0 R2 0 R2p 0 R4 0] orient 0 agree True
+[wall-clock 187.8 s, exit status 0]
+[total wall-clock 187.8 s]

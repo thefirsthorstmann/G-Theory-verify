@@ -1,0 +1,32 @@
+PASS modulus   2 (definition): 1 bad of 1 with mu_1 = 1; times phi = 1 | 0.0 s
+PASS modulus   4 (definition): 32 bad of 32 with mu_1 = 1; times phi = 64 | 0.0 s
+PASS modulus   8 (definition): 992 bad of 1024 with mu_1 = 1; times phi = 3968 | 0.0 s
+PASS modulus  16 (definition): 21120 bad of 32768 with mu_1 = 1; times phi = 168960 | 0.8 s
+PASS modulus  32 (definition): 0 bad of 1048576 with mu_1 = 1; times phi = 0 | 18.7 s
+PASS modulus   3 (classes): 32 bad of 32 with mu_1 = 1; times phi = 64 | 0.0 s
+PASS modulus   5 (classes): 1024 bad of 1024 with mu_1 = 1; times phi = 4096 | 0.0 s
+PASS modulus   7 (classes): 7744 bad of 7776 with mu_1 = 1; times phi = 46464 | 0.0 s
+PASS modulus  11 (classes): 93280 bad of 100000 with mu_1 = 1; times phi = 932800 | 0.2 s
+PASS modulus  13 (classes): 217280 bad of 248832 with mu_1 = 1; times phi = 2607360 | 0.4 s
+PASS modulus  17 (classes): 703680 bad of 1048576 with mu_1 = 1; times phi = 11258880 | 1.7 s
+PASS modulus  19 (classes): 1013760 bad of 1889568 with mu_1 = 1; times phi = 18247680 | 2.8 s
+PASS modulus  23 (classes): 1236480 bad of 5153632 with mu_1 = 1; times phi = 27202560 | 7.2 s
+PASS modulus  29 (classes): 264960 bad of 17210368 with mu_1 = 1; times phi = 7418880 | 22.9 s
+PASS modulus  31 (classes): 57600 bad of 24300000 with mu_1 = 1; times phi = 1728000 | 38.5 s
+PASS modulus  37 (classes): 0 bad of 60466176 with mu_1 = 1; times phi = 0 | 80.5 s
+PASS modulus   9 (classes): 7072 bad of 7776 with mu_1 = 1; times phi = 42432 | 0.0 s
+PASS modulus  25 (classes): 495360 bad of 3200000 with mu_1 = 1; times phi = 9907200 | 4.0 s
+PASS modulus  27 (classes): 126720 bad of 1889568 with mu_1 = 1; times phi = 2280960 | 2.4 s
+PASS modulus  3: the definition and the classes agree (32)
+PASS modulus  5: the definition and the classes agree (1024)
+PASS modulus  7: the definition and the classes agree (7744)
+PASS modulus  9: the definition and the classes agree (7072)
+PASS modulus 11: the definition and the classes agree (93280)
+PASS modulus 13: the definition and the classes agree (217280)
+PASS modulus 49: none of the 130153408 lifts of the 7744 bad tuples modulo 7 is bad | 222.8 s
+PASS modulus 81: none of the 30792960 lifts of the 126720 bad tuples modulo 27 is bad | 51.1 s
+ALL True 27 of 27 | 459.6 s
+real 460.06
+user 395.86
+sys 44.83
+exit 0

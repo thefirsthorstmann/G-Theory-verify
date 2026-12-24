@@ -1,0 +1,14 @@
+$ python3 -B appendix_a_5_the_single_component_test_and_the_candidate_lists.py
+X   3 = 3^1: representatives      1 | chi 0: reps surviving      1 (methods agree on all: True) | chi 1: reps surviving      1 (methods agree on all: True) | cand chi 0: 32 of 32 (sample agrees: True) | cand chi 1: 32 of 32 (sample agrees: True)
+X   5 = 5^1: representatives      4 | chi 0: reps surviving      4 (methods agree on all: True) | chi 1: reps surviving      4 (methods agree on all: True) | cand chi 0: 1024 of 1024 (sample agrees: True) | cand chi 1: 1024 of 1024 (sample agrees: True)
+X   7 = 7^1: representatives     10 | chi 0: reps surviving     10 (methods agree on all: True) | chi 1: reps surviving     10 (methods agree on all: True) | cand chi 0: 7776 of 7776 (sample agrees: True) | cand chi 1: 7776 of 7776 (sample agrees: True)
+X   9 = 3^2: representatives     10 | chi 0: reps surviving     10 (methods agree on all: True) | chi 1: reps surviving     10 (methods agree on all: True) | cand chi 0: 7776 of 7776 (sample agrees: True) | cand chi 1: 7776 of 7776 (sample agrees: True)
+X  11 = 11^1: representatives     42 | chi 0: reps surviving     38 (methods agree on all: True) | chi 1: reps surviving     38 (methods agree on all: True) | cand chi 0: 99104 of 100000 (sample agrees: True) | cand chi 1: 99104 of 100000 (sample agrees: True)
+X  13 = 13^1: representatives     80 | chi 0: reps surviving     68 (methods agree on all: True) | chi 1: reps surviving     70 (methods agree on all: True) | cand chi 0: 242112 of 248832 (sample agrees: True) | cand chi 1: 242784 of 248832 (sample agrees: True)
+X  25 = 5^2: representatives    504 | chi 0: reps surviving    246 (methods agree on all: True) | chi 1: reps surviving    250 (methods agree on all: True) | cand chi 0: 2299840 of 3200000 (sample agrees: True) | cand chi 1: 2303680 of 3200000 (sample agrees: True)
+X  27 = 3^3: representatives    335 | chi 0: reps surviving    170 (methods agree on all: True) | chi 1: reps surviving    161 (methods agree on all: True) | cand chi 0: 1383232 of 1889568 (sample agrees: True) | cand chi 1: 1347712 of 1889568 (sample agrees: True)
+X  49 = 7^2: representatives  10966 | chi 0: reps surviving     56 (methods agree on all: True) | chi 1: reps surviving     55 (methods agree on all: True)
+X  81 = 3^4: representatives  33566 | chi 0: reps surviving      1 (methods agree on all: True) | chi 1: reps surviving      1 (methods agree on all: True)
+ALL SINGLE-TEST AGREEMENTS: True
+[wall-clock 117.2 s, exit status 0]
+[total wall-clock 117.2 s]

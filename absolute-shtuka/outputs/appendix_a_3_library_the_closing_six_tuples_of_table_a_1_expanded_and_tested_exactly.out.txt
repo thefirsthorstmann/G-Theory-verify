@@ -1,0 +1,23 @@
+64-term form against the matrix product, 240 seeded words at 8 levels: largest difference 1.61e-12
+level   3:    16 representatives, expanded     32 (stated 32), not closing 0, kappa {25: 24, 121: 8} HOLDS
+level   4:    64 representatives, expanded     64 (stated 64), not closing 0, kappa {0: 48, 256: 16} HOLDS
+level   6:    16 representatives, expanded     32 (stated 32), not closing 0, kappa {25: 24, 121: 8} HOLDS
+level   7:     8 representatives, expanded     48 (stated 48), not closing 0, kappa {25: 48} HOLDS
+level   8:   640 representatives, expanded   1280 (stated 1280), not closing 0, kappa {8: 768, 72: 384, 200: 128} HOLDS
+level   9:     8 representatives, expanded     48 (stated 48), not closing 0, kappa {1: 48} HOLDS
+level  12:  2048 representatives, expanded   4096 (stated 4096), not closing 0, kappa {1: 384, 3: 768, 9: 384, 25: 384, 27: 384, 75: 384, 81: 448, 121: 64, 147: 384, 169: 192, 225: 192, 243: 128} HOLDS
+level  14:     8 representatives, expanded     48 (stated 48), not closing 0, kappa {25: 48} HOLDS
+level  18:     8 representatives, expanded     48 (stated 48), not closing 0, kappa {1: 48} HOLDS
+level  20:  4768 representatives, expanded  19072 (stated 19072), not closing 0, kappa {1: 3840, 5: 2688, 25: 3072, 45: 3456, 81: 2304, 121: 1280, 125: 1920, 225: 384, 245: 128} HOLDS
+level  28:  3072 representatives, expanded  18432 (stated 18432), not closing 0, kappa {7: 5376, 25: 768, 49: 5760, 63: 5376, 81: 384, 175: 768} HOLDS
+level  36:  2880 representatives, expanded  17280 (stated 17280), not closing 0, kappa {1: 1152, 3: 3072, 9: 4224, 25: 768, 27: 2304, 75: 3072, 147: 1920, 169: 384, 225: 384} HOLDS
+level  44:   384 representatives, expanded   3840 (stated 3840), not closing 0, kappa {11: 3840} HOLDS
+level  52:  1216 representatives, expanded  14592 (stated 14592), not closing 0, kappa {9: 5376, 13: 6912, 117: 2304} HOLDS
+level  60:  1824 representatives, expanded  14592 (stated 14592), not closing 0, kappa {1: 3072, 3: 3072, 5: 1536, 25: 3072, 45: 2304, 81: 1536} HOLDS
+level  68:   384 representatives, expanded   6144 (stated 6144), not closing 0, kappa {1: 6144} HOLDS
+level  84:   896 representatives, expanded  10752 (stated 10752), not closing 0, kappa {1: 2304, 9: 768, 25: 3072, 63: 4608} HOLDS
+Table A.1, the closing six-tuples expanded and tested exactly: HOLDS
+real 26.51
+user 24.65
+sys 1.44
+exit 0

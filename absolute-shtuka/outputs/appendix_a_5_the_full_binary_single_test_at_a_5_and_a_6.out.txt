@@ -1,0 +1,5 @@
+$ python3 -B appendix_a_5_the_full_binary_single_test_at_a_5_and_a_6.py
+a = 5: tuples 1048576, passing the full single binary test 675840
+a = 6: tuples 33554432, passing the full single binary test 0
+[wall-clock 68.3 s, exit status 0]
+[total wall-clock 68.3 s]

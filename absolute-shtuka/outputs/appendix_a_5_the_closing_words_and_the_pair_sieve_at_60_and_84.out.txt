@@ -1,0 +1,8 @@
+$ python3 -B appendix_a_5_the_closing_words_and_the_pair_sieve_at_60_and_84.py
+level 60: 14592 words, kappa {1: 3072, 3: 3072, 5: 1536, 25: 3072, 45: 2304, 81: 1536}; case pairs {('a', 'b'): 3840, ('a', 'c'): 1536, ('b', 'c'): 3072, ('c', 'a'): 3072, ('c', 'c'): 3072}; equal to the joint tables: True
+level 84: 10752 words, kappa {1: 2304, 9: 768, 25: 3072, 63: 4608}; case pairs {('a', 'a'): 3840, ('a', 'b'): 4608, ('a', 'c'): 2304}; equal to the joint tables: True
+method 1: mode X: 25344 pairs exit 0
+words tested 25344; rejected by method 1: 0; by method 2: 0 (distinct inputs 21760); methods agree: True
+CONTROL HOLDS
+[wall-clock 23.8 s, exit status 0]
+[total wall-clock 23.8 s]

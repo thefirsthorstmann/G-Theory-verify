@@ -1,0 +1,215 @@
+Table A.1 at the small levels: fresh exact enumeration (T and T^2 in Z[x]/Phi_4M, every unit six-tuple), started 2026-12-23T23:53:04Z
+  level 3: unit tuples 64, closing 32, kappa [25, 121], expected 32 [25, 121]: PASS (0.0 s)
+  level 3: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 4: unit tuples 64, closing 64, kappa [0, 256], expected 64 [0, 256]: PASS (0.0 s)
+  level 4: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 6: unit tuples 64, closing 32, kappa [25, 121], expected 32 [25, 121]: PASS (0.0 s)
+  level 6: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 7: unit tuples 46656, closing 48, kappa [25], expected 48 [25]: PASS (0.6 s)
+  level 7: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 8: unit tuples 4096, closing 1280, kappa [8, 72, 200], expected 1280 [8, 72, 200]: PASS (0.0 s)
+  level 8: closing words with T = 0: 0; with T a whole number: 0: PASS
+  level 8: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 9: unit tuples 46656, closing 48, kappa [1], expected 48 [1]: PASS (0.9 s)
+  level 9: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 12: unit tuples 4096, closing 4096, kappa [1, 3, 9, 25, 27, 75, 81, 121, 147, 169, 225, 243], expected 4096 [1, 3, 9, 25, 27, 75, 81, 121, 147, 169, 225, 243]: PASS (0.0 s)
+  level 12: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 14: unit tuples 46656, closing 48, kappa [25], expected 48 [25]: PASS (0.8 s)
+  level 14: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 16: unit tuples 262144, closing 0, kappa [], expected 0 []: PASS (3.2 s)
+  level 16: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 18: unit tuples 46656, closing 48, kappa [1], expected 48 [1]: PASS (1.3 s)
+  level 18: Lemma A.1.1 (64-term form) equals the matrix product on 60 seeded tuples: failures 0: PASS
+  level 7: fresh list equals the list of the meet-in-the-middle enumeration (tuples and kappa): PASS
+  level 9: fresh list equals the list of the meet-in-the-middle enumeration (tuples and kappa): PASS
+  level 12: fresh list equals the list of the meet-in-the-middle enumeration (tuples and kappa): PASS
+  level 7: fresh list equals the list of the exact matrix library (tuples and kappa): PASS
+  level 9: fresh list equals the list of the exact matrix library (tuples and kappa): PASS
+  level 12: fresh list equals the list of the exact matrix library (tuples and kappa): PASS
+  level 14: fresh list equals the list of the exact matrix library (tuples and kappa): PASS
+  level 18: fresh list equals the list of the exact matrix library (tuples and kappa): PASS
+  level 20: the list of the meet-in-the-middle enumeration equals the list of the exact matrix library (19072 words): PASS
+  level 28: the list of the meet-in-the-middle enumeration equals the list of the exact matrix library (18432 words): PASS
+Table A.1 at the small levels, verdict: PASS
+Lemma A.3.18(ii): closure of the closing lists under the units u = 1 (mod 4) and the cyclic shift
+  level 3: 32 words, |U image| 2: closed: PASS
+  level 4: 64 words, |U image| 1: closed: PASS
+  level 6: 32 words, |U image| 2: closed: PASS
+  level 7: 48 words, |U image| 6: closed: PASS
+  level 8: 1280 words, |U image| 2: closed: PASS
+  level 9: 48 words, |U image| 6: closed: PASS
+  level 12: 4096 words, |U image| 2: closed: PASS
+  level 14: 48 words, |U image| 6: closed: PASS
+  level 18: 48 words, |U image| 6: closed: PASS
+  level 20: 19072 words, |U image| 4: closed: PASS
+  level 28: 18432 words, |U image| 6: closed: PASS
+  level 36: 17280 words, |U image| 6: closed: PASS
+  level 44: 3840 words, |U image| 10: closed: PASS
+  level 52: 14592 words, |U image| 12: closed: PASS
+  level 60: 14592 words, |U image| 8: closed: PASS
+  level 68: 6144 words, |U image| 16: closed: PASS
+  level 84: 10752 words, |U image| 12: closed: PASS
+Lemma A.3.18(ii), verdict: PASS
+Table A.2: bad mu (mu_1 = 1) by the kernel's badlist mode, against the table of bad tuples
+  p 3: bad with mu_1 = 1: 32 (expected 32); normalized set 1, table 1 (expected 1), equal: True; exit 0: PASS (0.3 s)
+  p 5: bad with mu_1 = 1: 1024 (expected 1024); normalized set 6, table 6 (expected 6), equal: True; exit 0: PASS (0.0 s)
+  p 7: bad with mu_1 = 1: 7744 (expected 7744); normalized set 20, table 20 (expected 20), equal: True; exit 0: PASS (0.1 s)
+  p 23: bad with mu_1 = 1: 1236480 (expected 1236480); normalized set 447, table 447 (expected 447), equal: True; exit 0: PASS (7.0 s)
+  p 29: bad with mu_1 = 1: 264960 (expected 264960); normalized set 79, table 79 (expected 79), equal: True; exit 0: PASS (5.9 s)
+  p 31: bad with mu_1 = 1: 57600 (expected 57600); normalized set 17, table 17 (expected 17), equal: True; exit 0: PASS (6.7 s)
+Table A.2, verdict: PASS
+Remark A.3.21: classification at the level N on the stored lists, nonzero class sums in Z[x]/Phi_4N
+  level 12, p 3: case (c) words 0 (expected 0): PASS (0.1 s)
+  level 20, p 5: case (c) words 0 (expected 0): PASS (0.9 s)
+  level 28, p 7: case (c) words 0 (expected 0): PASS (1.8 s)
+  level 44, p 11: case (c) words 0 (expected 0): PASS (0.9 s)
+  level 52, p 13: case (c) words 0 (expected 0): PASS (4.9 s)
+  level 60, p 3: case (c) words 6144 (expected 6144): PASS (0.8 s)
+  level 60, p 5: case (c) words 7680 (expected 7680): PASS (1.3 s)
+  level 68, p 17: case (c) words 0 (expected 0): PASS (3.4 s)
+  level 84, p 3: case (c) words 0 (expected 0): PASS (0.8 s)
+  level 84, p 7: case (c) words 2304 (expected 2304): PASS (1.8 s)
+Remark A.3.21, verdict: PASS
+Theorem A.3.19, run started 2026-12-23T23:53:50Z
+  p 3 M 20 pM 60: ell 1000081 g 956967 reps 800 bad 32 pairs 25600 survivors(emb 1) 128 accepted 128, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, control (p 3, M 20): expanded lifts 6144, case-(c) words at 60 by the classification 6144, equal as sets True, kappa_N = kappa_M(m') on all True: PASS
+  p 5 M 12 pM 60: ell 1000033 g 363328 reps 356 bad 1024 pairs 364544 survivors(emb 1) 160 accepted 160, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, control (p 5, M 12): expanded lifts 7680, case-(c) words at 60 by the classification 7680, equal as sets True, kappa_N = kappa_M(m') on all True: PASS
+  p 7 M 12 pM 84: ell 1000033 g 363328 reps 356 bad 7744 pairs 2756864 survivors(emb 1) 32 accepted 32, exact re-verification all hold, exit 0, 0.1 s
+  Theorem A.3.19, control (p 7, M 12): expanded lifts 2304, case-(c) words at 84 by the classification 2304, equal as sets True, kappa_N = kappa_M(m') on all True: PASS
+Theorem A.3.19, positive controls, verdict: PASS
+  p 3 M 4 pM 12: ell 1000033 g 971018 reps 14 bad 32 pairs 448 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, negative control (p 3, M 4): accepted none: PASS
+  p 5 M 4 pM 20: ell 1000033 g 971018 reps 14 bad 1024 pairs 14336 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, negative control (p 5, M 4): accepted none: PASS
+  p 7 M 4 pM 28: ell 1000033 g 971018 reps 14 bad 7744 pairs 108416 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, negative control (p 7, M 4): accepted none: PASS
+  p 11 M 4 pM 44: ell 1000033 g 971018 reps 14 bad 93280 pairs 1305920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.1 s
+  Theorem A.3.19, negative control (p 11, M 4): accepted none: PASS
+  p 13 M 4 pM 52: ell 1000033 g 971018 reps 14 bad 217280 pairs 3041920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.3 s
+  Theorem A.3.19, negative control (p 13, M 4): accepted none: PASS
+  p 17 M 4 pM 68: ell 1000033 g 971018 reps 14 bad 703680 pairs 9851520 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 1.3 s
+  Theorem A.3.19, negative control (p 17, M 4): accepted none: PASS
+  p 3 M 28 pM 84: ell 1000273 g 730924 reps 536 bad 32 pairs 17152 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 0.0 s
+  Theorem A.3.19, negative control (p 3, M 28): accepted none: PASS
+Theorem A.3.19, negative controls, verdict: PASS
+  p 23 M 3 pM 69: ell 1000033 g 385966 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 69: closing 0 (level_069.json)
+  p 29 M 3 pM 87: ell 1000033 g 385966 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.1 s
+    the stored enumeration at 87: closing 0 (level_087.json)
+  p 23 M 4 pM 92: ell 1000033 g 971018 reps 14 bad 1236480 pairs 17310720 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.5 s
+    the stored enumeration at 92: closing 0 (level_092.json)
+  p 31 M 3 pM 93: ell 1000033 g 385966 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 93: closing 0 (level_093.json)
+  p 29 M 4 pM 116: ell 1000033 g 971018 reps 14 bad 264960 pairs 3709440 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.0 s
+    the stored enumeration at 116: closing 0 (level_116.json)
+  p 31 M 4 pM 124: ell 1000033 g 971018 reps 14 bad 57600 pairs 806400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 124: closing 0 (level_124.json)
+  p 23 M 6 pM 138: ell 1000033 g 879518 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 138: closing 0 (level_138.json)
+  p 23 M 7 pM 161: ell 1000133 g 317239 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 161: closing 0 (level_161.json)
+  p 29 M 6 pM 174: ell 1000033 g 879518 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.9 s
+    the stored enumeration at 174: closing 0 (level_174.json)
+  p 23 M 8 pM 184: ell 1000033 g 62186 reps 114 bad 1236480 pairs 140958720 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.4 s
+    the stored enumeration at 184: closing 0 (level_184.json)
+  p 31 M 6 pM 186: ell 1000033 g 879518 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 186: closing 0 (level_186.json)
+  p 29 M 7 pM 203: ell 1000133 g 317239 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.9 s
+    the stored enumeration at 203: closing 0 (level_203.json)
+  p 23 M 9 pM 207: ell 1000081 g 953873 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 207: closing 0 (level_207.json)
+  p 31 M 7 pM 217: ell 1000133 g 317239 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.5 s
+    the stored enumeration at 217: closing 0 (level_217.json)
+  p 29 M 8 pM 232: ell 1000033 g 62186 reps 114 bad 264960 pairs 30205440 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.1 s
+    the stored enumeration at 232: closing 0 (level_232.json)
+  p 31 M 8 pM 248: ell 1000033 g 62186 reps 114 bad 57600 pairs 6566400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 248: closing 0 (level_248.json)
+  p 29 M 9 pM 261: ell 1000081 g 953873 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.0 s
+    the stored enumeration at 261: not finished
+  p 23 M 12 pM 276: ell 1000033 g 363328 reps 356 bad 1236480 pairs 440186880 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 8.0 s
+    the stored enumeration at 276: closing 0 (level_276.json)
+  p 31 M 9 pM 279: ell 1000081 g 953873 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.3 s
+    the stored enumeration at 279: not finished
+  p 23 M 14 pM 322: ell 1000273 g 83384 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 322: not finished
+  p 29 M 12 pM 348: ell 1000033 g 363328 reps 356 bad 264960 pairs 94325760 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.0 s
+    the stored enumeration at 348: closing 0 (level_348.json)
+  p 31 M 12 pM 372: ell 1000033 g 363328 reps 356 bad 57600 pairs 20505600 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.7 s
+    the stored enumeration at 372: closing 0 (level_372.json)
+  p 29 M 14 pM 406: ell 1000273 g 83384 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.9 s
+    the stored enumeration at 406: not finished
+  p 23 M 18 pM 414: ell 1000081 g 957736 reps 4 bad 1236480 pairs 4945920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 3.2 s
+    the stored enumeration at 414: not finished
+  p 31 M 14 pM 434: ell 1000273 g 83384 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 434: not finished
+  p 23 M 20 pM 460: ell 1000081 g 956967 reps 800 bad 1236480 pairs 989184000 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 12.9 s
+    the stored enumeration at 460: not finished
+  p 29 M 18 pM 522: ell 1000081 g 957736 reps 4 bad 264960 pairs 1059840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.8 s
+    the stored enumeration at 522: not finished
+  p 31 M 18 pM 558: ell 1000081 g 957736 reps 4 bad 57600 pairs 230400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 558: not finished
+  p 29 M 20 pM 580: ell 1000081 g 956967 reps 800 bad 264960 pairs 211968000 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.1 s
+    the stored enumeration at 580: not finished
+  p 31 M 20 pM 620: ell 1000081 g 956967 reps 800 bad 57600 pairs 46080000 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 8.6 s
+    the stored enumeration at 620: not finished
+  p 23 M 28 pM 644: ell 1000273 g 730924 reps 536 bad 1236480 pairs 662753280 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 11.1 s
+    the stored enumeration at 644: not finished
+  p 29 M 28 pM 812: ell 1000273 g 730924 reps 536 bad 264960 pairs 142018560 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.3 s
+    the stored enumeration at 812: not finished
+  p 23 M 36 pM 828: ell 1000081 g 619633 reps 504 bad 1236480 pairs 623185920 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 8.8 s
+    the stored enumeration at 828: not finished
+  p 31 M 28 pM 868: ell 1000273 g 730924 reps 536 bad 57600 pairs 30873600 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.5 s
+    the stored enumeration at 868: not finished
+  p 23 M 44 pM 1012: ell 1000033 g 175732 reps 64 bad 1236480 pairs 79134720 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.3 s
+    the stored enumeration at 1012: not finished
+  p 29 M 36 pM 1044: ell 1000081 g 619633 reps 504 bad 264960 pairs 133539840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.6 s
+    the stored enumeration at 1044: not finished
+  p 31 M 36 pM 1116: ell 1000081 g 619633 reps 504 bad 57600 pairs 29030400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.2 s
+    the stored enumeration at 1116: not finished
+  p 23 M 52 pM 1196: ell 1000273 g 761522 reps 208 bad 1236480 pairs 257187840 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.0 s
+    the stored enumeration at 1196: not finished
+  p 29 M 44 pM 1276: ell 1000033 g 175732 reps 64 bad 264960 pairs 16957440 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.3 s
+    the stored enumeration at 1276: not finished
+  p 31 M 44 pM 1364: ell 1000033 g 175732 reps 64 bad 57600 pairs 3686400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.1 s
+    the stored enumeration at 1364: not finished
+  p 23 M 60 pM 1380: ell 1000081 g 108979 reps 316 bad 1236480 pairs 390727680 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.9 s
+    the stored enumeration at 1380: not finished
+  p 29 M 52 pM 1508: ell 1000273 g 761522 reps 208 bad 264960 pairs 55111680 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.1 s
+    the stored enumeration at 1508: not finished
+  p 23 M 68 pM 1564: ell 1002049 g 861857 reps 64 bad 1236480 pairs 79134720 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.2 s
+    the stored enumeration at 1564: not finished
+  p 31 M 52 pM 1612: ell 1000273 g 761522 reps 208 bad 57600 pairs 11980800 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 7.1 s
+    the stored enumeration at 1612: not finished
+  p 29 M 60 pM 1740: ell 1000081 g 108979 reps 316 bad 264960 pairs 83727360 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.8 s
+    the stored enumeration at 1740: not finished
+  p 31 M 60 pM 1860: ell 1000081 g 108979 reps 316 bad 57600 pairs 18201600 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.5 s
+    the stored enumeration at 1860: not finished
+  p 23 M 84 pM 1932: ell 1000273 g 206471 reps 160 bad 1236480 pairs 197836800 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 4.7 s
+    the stored enumeration at 1932: not finished
+  p 29 M 68 pM 1972: ell 1002049 g 861857 reps 64 bad 264960 pairs 16957440 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.0 s
+    the stored enumeration at 1972: not finished
+  p 31 M 68 pM 2108: ell 1002049 g 861857 reps 64 bad 57600 pairs 3686400 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.4 s
+    the stored enumeration at 2108: not finished
+  p 29 M 84 pM 2436: ell 1000273 g 206471 reps 160 bad 264960 pairs 42393600 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 5.3 s
+    the stored enumeration at 2436: not finished
+  p 31 M 84 pM 2604: ell 1000273 g 206471 reps 160 bad 57600 pairs 9216000 survivors(emb 1) 0 accepted 0, exact re-verification all hold, exit 0, 6.6 s
+    the stored enumeration at 2604: not finished
+Theorem A.3.19 at M = 4 and 8 (no lift), verdict: PASS
+Theorem A.3.19 at the stored enumeration's finished levels, verdict: PASS
+Theorem A.3.19 (no lift closes at any of the 51 pairs), verdict: PASS; found []
+Theorem A.3.19, run finished 2026-12-23T23:58:58Z; verdicts {'controls': True, 'negative controls': True, 'M = 4 and 8': True, "the stored enumeration's finished levels": True, 'the 51 pairs': True}
+The valuations of the proof of Lemma A.3.12 at the prime above 2 of Z[zeta_4N], N = 2^j (v(2) = 2N)
+  N 8: valuations of zeta_N^m + zeta_N^-m over odd m: [8]; v(2) = 16: PASS
+  N 16: valuations of zeta_N^m + zeta_N^-m over odd m: [8]; v(2) = 32: PASS
+  N 32: valuations of zeta_N^m + zeta_N^-m over odd m: [8]; v(2) = 64: PASS
+  N 64: valuations of zeta_N^m + zeta_N^-m over odd m: [8]; v(2) = 128: PASS
+  N 128: valuations of zeta_N^m + zeta_N^-m over odd m: [8]; v(2) = 256: PASS
+  N 32: v(T^2) on 200 seeded unit six-tuples: [48] (expected {48}, below v(2) = 64): PASS (0.1 s)
+  N 64: v(T^2) on 200 seeded unit six-tuples: [48] (expected {48}, below v(2) = 128): PASS (0.2 s)
+  N 128: v(T^2) on 200 seeded unit six-tuples: [48] (expected {48}, below v(2) = 256): PASS (0.5 s)
+Lemma A.3.12, the valuations, verdict: PASS
+real 355.99
+user 339.15
+sys 10.96
+exit 0

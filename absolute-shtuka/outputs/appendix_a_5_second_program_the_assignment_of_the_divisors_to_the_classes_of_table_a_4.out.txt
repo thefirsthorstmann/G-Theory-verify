@@ -1,0 +1,39 @@
+$ python3 -B appendix_a_5_second_program_the_assignment_of_the_divisors_to_the_classes_of_table_a_4.py
+PASS base: 1851 divisors above 120
+PASS 24 coarse cells and 37 full cells
+PASS every coarse empty cell is a full empty cell
+PASS Proposition A.5.5(ii): the setting-U pairs with 0 in all four characters are the 22
+PASS the coarse binary table: the setting-U empty cells are the 24
+PASS Proposition A.5.5(iv): the setting-U empty cells are the 37
+PASS Proposition A.5.5(v): the empty pairs of the triple join are the ten at a = 0 or 3 and (5, 9), (7, 9) at a <= 1: [(0, 5, 11), (0, 7, 11), (3, 3, 11), (3, 3, 13), (3, 5, 7), (3, 5, 9), (3, 5, 11), (3, 5, 13), (3, 7, 9), (3, 7, 11), (0, 5, 9), (0, 7, 9)]
+PASS Proposition A.5.5(vi): the pair (49, 81) is empty
+PASS Proposition A.5.5(vii): the five odd triples are empty
+PASS Proposition A.5.6(i): 54 levels above 120, each with phi(N) units and phi(N)^5 words, closing 0
+PASS Proposition A.5.6(ii): 540, 660, 780, 1260 with (phi/2) phi^4 words and 0 in both counts of survivors
+PASS every enumerated level above 120 is a divisor of the base
+   1 pair form                  first  639   excluded in all  639
+   2 component pairs            first  902   excluded in all 1398
+   3 binary coarse, 2^7, 125    first  226   excluded in all 1253
+   4 binary full                first   29   excluded in all 1158
+   5 triple join                first   27   excluded in all  247
+   6 pair (49, 81)              first    1   excluded in all  128
+   7 odd triples                first    6   excluded in all   25
+   8 enumerated                 first   20   excluded in all   54
+   9 enumerated, halved         first    1   excluded in all    4
+PASS class counts [639, 902, 226, 29, 27, 1, 6, 20, 1], sum 1851, every one of the 1,851 levels assigned
+PASS the combination's printed counts {'R1/R2 pair sieve 7.13 or 11.13': 639, 'R12 every word with m_2 < N/2 enumerated': 1, 'R3 every word enumerated': 20, 'R4 component': 902, 'R5 binary, a = 7 or 125': 226, 'R6 full binary': 29, 'R7 triple join': 27, 'R8 pair': 1, 'R9 odd triple': 6} are these, with 0 remaining
+PASS the twenty levels assigned to the enumeration: [128, 130, 132, 140, 150, 156, 168, 180, 195, 196, 210, 220, 240, 252, 260, 300, 308, 324, 390, 420]
+PASS the one level assigned to the halved enumeration: 540
+PASS the level assigned to the pair (49, 81): [15876]
+PASS the six levels assigned to the odd triples: [660, 780, 924, 1260, 1540, 4620]
+   number of rules excluding a level: {1: 257, 2: 551, 3: 671, 4: 327, 5: 44, 6: 1}
+PASS every level is excluded by at least one rule
+PASS the levels excluded by an enumeration alone are the twenty and 540
+PASS after the pair form: 1212 levels
+PASS data/excluded_by_binary_and_125_L.txt (838 levels) equals rule 3 on the 1,212
+PASS data/excluded_by_full_binary_L.txt (777 levels) equals rule 4 on the 1,212
+PASS the eleven levels of data/excluded_by_triple_join_L.txt are excluded by rule 5: [385, 616, 770, 1155, 1320, 1560, 1848, 2310, 2520, 3080, 9240]
+PASS data/remaining_after_every_exclusion_U.txt is empty
+ALL True 25 of 25
+[wall-clock 1.1 s, exit status 0]
+[total wall-clock 1.1 s]

@@ -1,0 +1,25 @@
+section_10_the_octahedral_lattice_realizes_the_least_displacement_at_2.py, imported: ALL True 5 of 5
+Check 4 with the 16 elements (+-1 +-i +-j +-k)/2: holds True | the same lines as the imported program's check 4: True
+    (7,3) d=2 r=3: zero residues 0 in Lambda, 0 in O^2
+    (14,3) d=2 r=17: zero residues 0 in Lambda, 0 in O^2
+    (7,5) d=4 r=5: zero residues 0 in Lambda, 0 in O^2
+    (14,5) d=4 r=5: zero residues 0 in Lambda, 0 in O^2
+    (9,2) d=1 r=11: zero residues 0 in Lambda, 0 in O^2
+    (18,11) d=1 r=29: zero residues 0 in Lambda, 0 in O^2
+    (9,5) d=5 r=5: zero residues 0 in Lambda, 0 in O^2
+    (18,5) d=5 r=5: zero residues 0 in Lambda, 0 in O^2
+Check 4 with the 8 frames of Q8 (+-1, +-i, +-j, +-k): holds False
+    (7,3) d=2 r=3: zero residues 192 in Lambda, 192 in O^2
+    (14,3) d=2 r=17: zero residues 192 in Lambda, 192 in O^2
+    (7,5) d=4 r=5: zero residues 192 in Lambda, 192 in O^2
+    (14,5) d=4 r=5: zero residues 192 in Lambda, 192 in O^2
+    (9,2) d=1 r=11: zero residues 96 in Lambda, 192 in O^2
+    (18,11) d=1 r=29: zero residues 96 in Lambda, 192 in O^2
+    (9,5) d=5 r=5: zero residues 192 in Lambda, 192 in O^2
+    (18,5) d=5 r=5: zero residues 192 in Lambda, 192 in O^2
+The frames of Q8 reduce to the identity on Lambda modulo pi: True | 1 + i times each vanishes modulo pi on O^2: True
+PLANTED CONTROL HOLDS - check 4 holds with the 16 elements (+-1 +-i +-j +-k)/2 and fails with the 8 frames of Q8
+real 3.32
+user 3.09
+sys 0.16
+exit 0

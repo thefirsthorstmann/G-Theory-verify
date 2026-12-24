@@ -1,0 +1,22 @@
+{
+ "level": 93,
+ "closing": 0,
+ "with_complement_halves": 0,
+ "kappa": {},
+ "margin": 1e-06,
+ "least_rejected_difference": 1.14125e-06,
+ "largest_survivor_difference": 0,
+ "seconds": 4.71,
+ "method": "engine A: meet in the middle over half-words of three letters in compiled C (4 threads), floating rejection by the Galois embeddings z -> z^a, a in [1, 5, 7, 11, 13, 17], and complex conjugation, margin 1e-06; every survivor decided exactly in Z[x]/Phi_372; unit symmetry, m1 in {1}, orbits expanded by 60 units; every listed closing tuple re-tested exactly",
+ "pairs_enumerated": 777600000,
+ "survivors_of_filter": 0,
+ "embeddings": [
+  1,
+  5,
+  7,
+  11,
+  13,
+  17
+ ],
+ "mode": 1
+}
