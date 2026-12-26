@@ -1,0 +1,96 @@
+Sym_I: 48 signed permutations
+Sym_Ga: 24 signed permutations
+Sym_Gb: 24 signed permutations
+Sym_Gc: 48 signed permutations
+
+n = 15: parity-allowed words 17920 of 262144
+    tail I : 105 orbits of parity-allowed words under Gamma_I; 2 close, kappa [(1, 1), (5, 1)]; union 288 words; the enumerated C_I(15) 288 words; equal: True
+        orbit of (1, 1, 4, 1, 4, 11) (least with first entry 1: (1, 1, 4, 1, 4, 11)): 192 words, kappa 1
+        orbit of (1, 1, 11, 1, 11, 11) (least with first entry 1: (1, 1, 11, 1, 11, 11)): 96 words, kappa 5
+    tail Ga: 199 orbits of parity-allowed words under Gamma_Ga; 1 close, kappa [(3, 1)]; union 96 words; the enumerated C_Ga(15) 96 words; equal: True
+        orbit of (1, 1, 13, 7, 14, 13) (least with first entry 1: (1, 1, 13, 7, 14, 13)): 96 words, kappa 3
+    tail Gb: 199 orbits of parity-allowed words under Gamma_Gb; 1 close, kappa [(3, 1)]; union 96 words; the enumerated C_Gb(15) 96 words; equal: True
+        orbit of (1, 1, 2, 14, 8, 13) (least with first entry 1: (1, 1, 2, 14, 8, 13)): 96 words, kappa 3
+    tail Gc: 105 orbits of parity-allowed words under Gamma_Gc; 4 close, kappa [(25, 1), (45, 2), (81, 1)]; union 432 words; the enumerated C_Gc(15) 432 words; equal: True
+        orbit of (1, 1, 1, 4, 11, 4) (least with first entry 1: (1, 1, 1, 4, 11, 4)): 96 words, kappa 45
+        orbit of (1, 1, 4, 1, 4, 4) (least with first entry 1: (1, 1, 4, 1, 4, 4)): 96 words, kappa 81
+        orbit of (1, 1, 7, 7, 11, 7) (least with first entry 1: (1, 1, 7, 7, 11, 7)): 192 words, kappa 25
+        orbit of (1, 4, 1, 4, 14, 4) (least with first entry 1: (1, 4, 1, 4, 14, 4)): 48 words, kappa 45
+
+n = 5: parity-allowed words 1408 of 4096
+    tail I : 25 orbits of parity-allowed words under Gamma_I; 12 close, kappa [(1, 5), (81, 4), (121, 3)]; union 464 words; the enumerated C_I(5) 464 words; equal: True
+        orbit of (1, 1, 1, 1, 1, 4) (least with first entry 1: (1, 1, 1, 1, 1, 4)): 48 words, kappa 1
+        orbit of (1, 1, 1, 2, 3, 2) (least with first entry 1: (1, 1, 1, 2, 3, 2)): 24 words, kappa 81
+        orbit of (1, 1, 1, 3, 2, 3) (least with first entry 1: (1, 1, 1, 3, 2, 3)): 24 words, kappa 121
+        orbit of (1, 1, 2, 1, 2, 3) (least with first entry 1: (1, 1, 2, 1, 2, 3)): 48 words, kappa 1
+        orbit of (1, 1, 2, 2, 3, 4) (least with first entry 1: (1, 1, 2, 2, 3, 4)): 48 words, kappa 1
+        orbit of (1, 1, 2, 3, 1, 3) (least with first entry 1: (1, 1, 2, 3, 1, 3)): 48 words, kappa 1
+        orbit of (1, 1, 2, 3, 3, 4) (least with first entry 1: (1, 1, 2, 3, 3, 4)): 48 words, kappa 81
+        orbit of (1, 1, 2, 3, 4, 2) (least with first entry 1: (1, 1, 2, 3, 4, 2)): 48 words, kappa 121
+        orbit of (1, 1, 3, 2, 4, 3) (least with first entry 1: (1, 1, 3, 2, 4, 3)): 48 words, kappa 81
+        orbit of (1, 2, 1, 2, 1, 2) (least with first entry 1: (1, 2, 1, 2, 1, 2)): 8 words, kappa 121
+        orbit of (1, 2, 1, 2, 4, 3) (least with first entry 1: (1, 2, 1, 2, 4, 3)): 48 words, kappa 1
+        orbit of (1, 2, 1, 3, 4, 3) (least with first entry 1: (1, 2, 1, 3, 4, 3)): 24 words, kappa 81
+    tail Ga: no closing word (the paragraph after Proposition 13.4.3); no check
+    tail Gb: no closing word (the paragraph after Proposition 13.4.3); no check
+    tail Gc: 25 orbits of parity-allowed words under Gamma_Gc; 15 close, kappa [(5, 4), (25, 2), (45, 4), (125, 3), (225, 1), (245, 1)]; union 728 words; the enumerated C_Gc(5) 728 words; equal: True
+        orbit of (1, 1, 1, 1, 4, 1) (least with first entry 1: (1, 1, 1, 1, 4, 1)): 24 words, kappa 225
+        orbit of (1, 1, 1, 2, 2, 2) (least with first entry 1: (1, 1, 1, 2, 2, 2)): 48 words, kappa 45
+        orbit of (1, 1, 1, 2, 2, 3) (least with first entry 1: (1, 1, 1, 2, 2, 3)): 96 words, kappa 25
+        orbit of (1, 1, 1, 2, 3, 2) (least with first entry 1: (1, 1, 1, 2, 3, 2)): 48 words, kappa 125
+        orbit of (1, 1, 2, 1, 2, 3) (least with first entry 1: (1, 1, 2, 1, 2, 3)): 48 words, kappa 5
+        orbit of (1, 1, 2, 2, 1, 2) (least with first entry 1: (1, 1, 2, 2, 1, 2)): 96 words, kappa 25
+        orbit of (1, 1, 2, 3, 1, 2) (least with first entry 1: (1, 1, 2, 3, 1, 2)): 48 words, kappa 5
+        orbit of (1, 1, 2, 3, 1, 3) (least with first entry 1: (1, 1, 2, 3, 1, 3)): 96 words, kappa 45
+        orbit of (1, 1, 2, 3, 3, 1) (least with first entry 1: (1, 1, 2, 3, 3, 1)): 24 words, kappa 5
+        orbit of (1, 1, 2, 4, 3, 2) (least with first entry 1: (1, 1, 2, 4, 3, 2)): 48 words, kappa 5
+        orbit of (1, 1, 3, 1, 3, 2) (least with first entry 1: (1, 1, 3, 1, 3, 2)): 48 words, kappa 125
+        orbit of (1, 1, 3, 2, 2, 1) (least with first entry 1: (1, 1, 3, 2, 2, 1)): 24 words, kappa 45
+        orbit of (1, 2, 1, 2, 1, 2) (least with first entry 1: (1, 2, 1, 2, 1, 2)): 48 words, kappa 45
+        orbit of (1, 2, 1, 2, 4, 2) (least with first entry 1: (1, 2, 1, 2, 4, 2)): 24 words, kappa 125
+        orbit of (1, 2, 4, 3, 1, 2) (least with first entry 1: (1, 2, 4, 3, 1, 2)): 8 words, kappa 245
+
+n = 9: parity-allowed words 6912 of 46656
+    tail I : 56 orbits of parity-allowed words under Gamma_I; 3 close, kappa [(1, 1), (25, 1), (169, 1)]; union 144 words; the enumerated C_I(9) 144 words; equal: True
+        orbit of (1, 1, 4, 4, 7, 7) (least with first entry 1: (1, 1, 4, 4, 7, 7)): 48 words, kappa 25
+        orbit of (1, 2, 1, 5, 7, 5) (least with first entry 1: (1, 2, 1, 5, 7, 5)): 72 words, kappa 1
+        orbit of (1, 2, 4, 8, 7, 5) (least with first entry 1: (1, 2, 4, 8, 7, 5)): 24 words, kappa 169
+    tail Ga: 106 orbits of parity-allowed words under Gamma_Ga; 7 close, kappa [(3, 2), (27, 1), (75, 2), (147, 2)]; union 324 words; the enumerated C_Ga(9) 324 words; equal: True
+        orbit of (1, 1, 1, 1, 7, 1) (least with first entry 1: (1, 1, 1, 1, 7, 1)): 72 words, kappa 3
+        orbit of (1, 1, 1, 7, 1, 1) (least with first entry 1: (1, 1, 1, 7, 1, 1)): 36 words, kappa 147
+        orbit of (1, 1, 4, 5, 7, 7) (least with first entry 1: (1, 1, 4, 5, 7, 7)): 24 words, kappa 75
+        orbit of (1, 1, 4, 7, 7, 4) (least with first entry 1: (1, 1, 4, 7, 7, 4)): 72 words, kappa 75
+        orbit of (1, 1, 7, 2, 4, 4) (least with first entry 1: (1, 1, 7, 2, 4, 4)): 24 words, kappa 147
+        orbit of (1, 1, 7, 4, 7, 5) (least with first entry 1: (1, 1, 7, 4, 7, 5)): 72 words, kappa 27
+        orbit of (1, 2, 4, 1, 7, 5) (least with first entry 1: (1, 2, 4, 1, 7, 5)): 24 words, kappa 3
+    tail Gb: 106 orbits of parity-allowed words under Gamma_Gb; 7 close, kappa [(3, 2), (27, 1), (75, 2), (147, 2)]; union 324 words; the enumerated C_Gb(9) 324 words; equal: True
+        orbit of (1, 1, 1, 1, 8, 7) (least with first entry 1: (1, 1, 1, 1, 8, 7)): 72 words, kappa 3
+        orbit of (1, 1, 2, 7, 4, 4) (least with first entry 1: (1, 1, 2, 7, 4, 4)): 24 words, kappa 75
+        orbit of (1, 1, 4, 7, 5, 7) (least with first entry 1: (1, 1, 4, 7, 5, 7)): 72 words, kappa 27
+        orbit of (1, 1, 5, 4, 7, 7) (least with first entry 1: (1, 1, 5, 4, 7, 7)): 24 words, kappa 147
+        orbit of (1, 1, 5, 7, 2, 4) (least with first entry 1: (1, 1, 5, 7, 2, 4)): 72 words, kappa 75
+        orbit of (1, 1, 7, 1, 1, 1) (least with first entry 1: (1, 1, 7, 1, 1, 1)): 36 words, kappa 147
+        orbit of (1, 2, 5, 8, 7, 5) (least with first entry 1: (1, 2, 5, 8, 7, 5)): 24 words, kappa 3
+    tail Gc: 56 orbits of parity-allowed words under Gamma_Gc; 4 close, kappa [(9, 3), (225, 1)]; union 288 words; the enumerated C_Gc(9) 288 words; equal: True
+        orbit of (1, 1, 2, 2, 4, 4) (least with first entry 1: (1, 1, 2, 2, 4, 4)): 48 words, kappa 9
+        orbit of (1, 1, 5, 2, 5, 2) (least with first entry 1: (1, 1, 5, 2, 5, 2)): 144 words, kappa 9
+        orbit of (1, 2, 5, 1, 4, 2) (least with first entry 1: (1, 2, 5, 1, 4, 2)): 72 words, kappa 9
+        orbit of (1, 2, 5, 1, 7, 5) (least with first entry 1: (1, 2, 5, 1, 7, 5)): 24 words, kappa 225
+
+n = 21: parity-allowed words 46080 of 2985984
+    tail I : 172 orbits of parity-allowed words under Gamma_I; 3 close, kappa [(1, 1), (9, 1), (25, 1)]; union 336 words; the enumerated C_I(21) 336 words; equal: True
+        orbit of (1, 2, 4, 8, 16, 11) (least with first entry 1: (1, 2, 4, 8, 16, 11)): 48 words, kappa 9
+        orbit of (1, 2, 10, 4, 5, 13) (least with first entry 1: (1, 2, 10, 4, 5, 13)): 144 words, kappa 1
+        orbit of (1, 4, 5, 2, 10, 13) (least with first entry 1: (1, 4, 5, 2, 10, 13)): 144 words, kappa 25
+    tail Ga: 322 orbits of parity-allowed words under Gamma_Ga; 1 close, kappa [(63, 1)]; union 144 words; the enumerated C_Ga(21) 144 words; equal: True
+        orbit of (1, 2, 13, 5, 11, 4) (least with first entry 1: (1, 2, 13, 5, 11, 4)): 144 words, kappa 63
+    tail Gb: 322 orbits of parity-allowed words under Gamma_Gb; 1 close, kappa [(63, 1)]; union 144 words; the enumerated C_Gb(21) 144 words; equal: True
+        orbit of (1, 2, 5, 4, 8, 10) (least with first entry 1: (1, 2, 5, 4, 8, 10)): 144 words, kappa 63
+    tail Gc: 172 orbits of parity-allowed words under Gamma_Gc; 1 close, kappa [(25, 1)]; union 48 words; the enumerated C_Gc(21) 48 words; equal: True
+        orbit of (1, 2, 17, 13, 16, 11) (least with first entry 1: (1, 2, 17, 13, 16, 11)): 48 words, kappa 25
+
+all checks passed
+real 12.99
+user 12.09
+sys 0.64
+exit 0

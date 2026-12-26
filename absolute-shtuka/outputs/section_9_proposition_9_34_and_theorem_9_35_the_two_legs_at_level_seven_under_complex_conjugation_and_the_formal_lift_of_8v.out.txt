@@ -1,0 +1,50 @@
+Proposition 9.34 and Theorem 9.35: the two legs at level 7 under complex conjugation, and the formal lift of 8V
+
+== A. Proposition 9.34: complex conjugation and the two legs
+PASS  level 7: c = (z -> z^27) commutes with the letters, sends pi to pibar, and c(F) = Q F Q^-1 for the 16 third turns, c(E(m)) = Q E(m) Q^-1 for the 6 momenta
+PASS  level 7: in all 192 walks the return V has trace -5/8 and determinant 1
+PASS  level 7: c(V) = Q V Q^-1 in all 192 walks; extended by omega -> omega, c(S) = Q S Q^-1 and c(P+-) = Q P+- Q^-1, since S = (16V +5)/omega
+PASS  level 7: X0 s(V) = V X0 in all 192 walks, so X0 s(P) = P X0: the step carries each slope line to itself
+PASS  level 14: c = (z -> z^27) commutes with the letters, sends pi to pibar, and c(F) = Q F Q^-1 for the 16 third turns, c(E(m)) = Q E(m) Q^-1 for the 12 momenta
+PASS  level 14: in all 384 walks the return V has trace -5/8 and determinant 1
+PASS  level 14: c(V) = Q V Q^-1 in all 384 walks; extended by omega -> omega, c(S) = Q S Q^-1 and c(P+-) = Q P+- Q^-1, since S = (16V +5)/omega
+PASS  level 14: X0 s(V) = V X0 in all 384 walks, so X0 s(P) = P X0: the step carries each slope line to itself
+PASS  level 9: c = (z -> z^35) commutes with the letters, sends pi to pibar, and c(F) = Q F Q^-1 for the 16 third turns, c(E(m)) = Q E(m) Q^-1 for the 12 momenta
+PASS  level 9: in all 384 walks the return V has trace 1/8 and determinant 1
+PASS  level 9: c(V) = Q V Q^-1 in all 384 walks; extended by omega -> omega, c(S) = Q S Q^-1 and c(P+-) = Q P+- Q^-1, since S = (16V -1)/omega
+PASS  level 9: X0 s(V) = V X0 in all 384 walks, so X0 s(P) = P X0: the step carries each slope line to itself
+PASS  level 18: c = (z -> z^35) commutes with the letters, sends pi to pibar, and c(F) = Q F Q^-1 for the 16 third turns, c(E(m)) = Q E(m) Q^-1 for the 12 momenta
+PASS  level 18: in all 384 walks the return V has trace 1/8 and determinant 1
+PASS  level 18: c(V) = Q V Q^-1 in all 384 walks; extended by omega -> omega, c(S) = Q S Q^-1 and c(P+-) = Q P+- Q^-1, since S = (16V -1)/omega
+PASS  level 18: X0 s(V) = V X0 in all 384 walks, so X0 s(P) = P X0: the step carries each slope line to itself
+PASS  n = 28: Phi_7 = (T^3+T+1)(T^3+T^2+1) mod 2, and the two factors are reciprocal, so zeta_7 -> zeta_7^-1, hence c, exchanges the two places over 2
+PASS  n = 36: Phi_9 is irreducible mod 2 (one place over 2), and 2^3 = 8 = -1 mod 9, so c fixes the place and acts on its residue field F_64 as the cube of the Frobenius
+PASS  n = 28: the decomposition group of a place over 2 is {1, 9, 11, 15, 23, 25}; its elements sending i to -i are 11, 15, 23
+PASS  level 7: none of z -> z^11, z^15, z^23 carries any walk to its Q-conjugate; each carries the walk m to the Q-conjugate of the walk -e m, with -e m / m in [3, 5, 13]
+PASS  level 14: none of z -> z^11, z^15, z^23 carries any walk to its Q-conjugate; each carries the walk m to the Q-conjugate of the walk -e m, with -e m / m in [5, 13, 17]
+PASS  level 7: the ratios 3, 5, 13 mod 14 are exactly the odd powers of each letter (3^1, 3^3, 3^5 and 5^1, 5^3, 5^5), so the image is the walk moved an odd number of steps, which the letter carries to the other place over 2
+   time 45.7 s
+
+== B. Theorem 9.35: the formal lift of 8V
+PASS  level 7, letter 3: F = A diag(d1, 1/d1) B with l, r and d1 pi units at 2, in all 96 walks
+PASS  level 7, letter 3: 8V X0 = X0 s(8V) in all 96 walks (8V is an endomorphism of the special fibre)
+PASS  level 7, letter 3: on the canonical closed form [t P + t^-1 (1 - P)] X0 the formal lift of 8V is the constant 8V (E_n = 0 for n = 1..6), for both idempotents, in a sample of 8 walks
+PASS  level 7, letter 3: on the crossing lift of Proposition 9.18 the formal lift of 8V has a coefficient that is not integral at 2, in every one of the 96 walks; first such order: {2: 96}; 2-adic denominator at that order: {1: 96}
+   time 68.1 s
+PASS  level 7, letter 5: F = A diag(d1, 1/d1) B with l, r and d1 pi units at 2, in all 96 walks
+PASS  level 7, letter 5: 8V X0 = X0 s(8V) in all 96 walks (8V is an endomorphism of the special fibre)
+PASS  level 7, letter 5: on the canonical closed form [t P + t^-1 (1 - P)] X0 the formal lift of 8V is the constant 8V (E_n = 0 for n = 1..6), for both idempotents, in a sample of 8 walks
+PASS  level 7, letter 5: on the crossing lift of Proposition 9.18 the formal lift of 8V has a coefficient that is not integral at 2, in every one of the 96 walks; first such order: {2: 96}; 2-adic denominator at that order: {1: 96}
+   time 93.8 s
+PASS  level 9, letter 2: F = A diag(d1, 1/d1) B with l, r and d1 pi units at 2, in all 192 walks
+PASS  level 9, letter 2: 8V X0 = X0 s(8V) in all 192 walks (8V is an endomorphism of the special fibre)
+PASS  level 9, letter 2: on the canonical closed form [t P + t^-1 (1 - P)] X0 the formal lift of 8V is the constant 8V (E_n = 0 for n = 1..6), for both idempotents, in a sample of 8 walks
+PASS  level 9, letter 2: on the crossing lift of Proposition 9.18 the formal lift of 8V has a coefficient that is not integral at 2, in every one of the 192 walks; first such order: {2: 192}; 2-adic denominator at that order: {1: 192}
+   time 139.5 s
+
+FAILS 0
+time 139.5 s
+real 139.90
+user 138.25
+sys 0.48
+exit 0

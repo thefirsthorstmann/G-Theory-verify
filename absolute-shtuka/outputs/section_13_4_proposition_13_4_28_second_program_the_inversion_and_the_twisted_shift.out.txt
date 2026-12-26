@@ -1,0 +1,17 @@
+p =  5: 4 half systems; the number of x in H with 1/x outside H is odd exactly when p = 1 (mod 4), and the product of sgn_H(1/x) is -(-1/p), for every H: True
+p =  7: 8 half systems; the number of x in H with 1/x outside H is odd exactly when p = 1 (mod 4), and the product of sgn_H(1/x) is -(-1/p), for every H: True
+p = 11: 32 half systems; the number of x in H with 1/x outside H is odd exactly when p = 1 (mod 4), and the product of sgn_H(1/x) is -(-1/p), for every H: True
+p = 13: 64 half systems; the number of x in H with 1/x outside H is odd exactly when p = 1 (mod 4), and the product of sgn_H(1/x) is -(-1/p), for every H: True
+p = 17: 256 half systems; the number of x in H with 1/x outside H is odd exactly when p = 1 (mod 4), and the product of sgn_H(1/x) is -(-1/p), for every H: True
+p = 5, H = {1, 2}, u = 2: s = +1 q at t = 1 and +1 q at t = 2 (a constant multiple: True); s_(k-1) s_(k+1) = q_(k-1) q_(k+1) at every place of all 64 placements: True
+p = 5, H = {1, 2}, u = 3: s = -1 q at t = 1 and -1 q at t = 2 (a constant multiple: True); s_(k-1) s_(k+1) = q_(k-1) q_(k+1) at every place of all 64 placements: True
+p =  5, generator u = 2: on 3,000 random pairs the scaled class sums at u c are +- the class sums at c, one sign per pair: True; sign + on 1565, sign - on 1435
+p =  7, generator u = 3: on 3,000 random pairs the scaled class sums at u c are +- the class sums at c, one sign per pair: True; sign + on 1634, sign - on 1366
+p = 11, generator u = 2: on 3,000 random pairs the scaled class sums at u c are +- the class sums at c, one sign per pair: True; sign + on 1442, sign - on 1558
+p = 13, generator u = 2: on 3,000 random pairs the scaled class sums at u c are +- the class sums at c, one sign per pair: True; sign + on 1531, sign - on 1469
+p = 17, generator u = 3: on 3,000 random pairs the scaled class sums at u c are +- the class sums at c, one sign per pair: True; sign + on 1596, sign - on 1404
+ALL HOLD: True
+real 1.43
+user 1.35
+sys 0.08
+exit 0

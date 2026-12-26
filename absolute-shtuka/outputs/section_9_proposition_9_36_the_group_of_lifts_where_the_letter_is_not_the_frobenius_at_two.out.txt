@@ -1,0 +1,48 @@
+Proposition 9.36: the group of lifts where the letter is not the Frobenius at 2
+
+== A. the letter's lift on O
+PASS  level 7 and 14, letter 5: s = (z -> z^5) has order 6 on O, fixes i, and its fixed space has rank 2 (O_F = Z_2[i]); D = 2
+PASS  level 7 and 14, letter 3: s = (z -> z^17) has order 6 on O, fixes i, and its fixed space has rank 2 (O_F = Z_2[i]); D = 4
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): s = (z -> z^29) has order 6 on O, fixes i, and its fixed space has rank 2 (O_F = Z_2[i]); D = 2
+PASS  level 9 and 18, letter 5: s = (z -> z^5) has order 6 on O, fixes i, and its fixed space has rank 2 (O_F = Z_2[i]); D = 32
+
+== B. elementary divisors of T on u A / u^(M+1) A
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = inf, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = 3, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion O_F/pi^1; divisors of valuation 1 at M = 10, 12: 1, 1; growing: 24, 24 (sums 119 -> 143)
+PASS  level 7 and 14, letter 5: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion O_F/pi^1; divisors of valuation 1 at M = 10, 12: 1, 1; growing: 24, 24 (sums 119 -> 143)
+   time 1.9 s
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = inf, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+PASS  level 7 and 14, letter 3: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion none; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144)
+   time 3.7 s
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = inf, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = 2, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = 1, predicted torsion O_F/pi^1; divisors of valuation 1 at M = 10, 12: 1, 1; growing: 24, 24 (sums 119 -> 143)
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = 1, predicted torsion O_F/pi^1; divisors of valuation 1 at M = 10, 12: 1, 1; growing: 24, 24 (sums 119 -> 143)
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = 2, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+PASS  level 9, letter 2, and level 18, letter 11 (the case of Proposition 9.32, control): v_pi(N(g_N) - N(g_P)) = 3, predicted torsion O_F/pi^2; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+   time 5.3 s
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = inf, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = 2, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = 3, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = 1, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+PASS  level 9 and 18, letter 5: v_pi(N(g_N) - N(g_P)) = 6, predicted torsion none; divisors of valuation 1 at M = 34, 36: 0, 0; growing: 24, 24 (sums 408 -> 432)
+   time 14.0 s
+
+== C. the walk's norm
+PASS  level 7: rho^2 = -231 in Z_2; nu = (-5 + rho)/16 has 2-adic valuation 3 for exactly one root; k = nu/8 is odd and v_2(1 + k^2) = 1, so N(h) = -k^-2 gives v_pi(N(h) - 1) = 2 and a = 2
+PASS  level 9: rho^2 = -255 in Z_2; nu = (1 + rho)/16 has 2-adic valuation 3 for exactly one root; k = nu/8 is odd and v_2(1 + k^2) = 1, so N(h) = -k^-2 gives v_pi(N(h) - 1) = 2 and a = 2
+
+FAILS 0
+time 14.0 s
+real 14.38
+user 14.22
+sys 0.12
+exit 0

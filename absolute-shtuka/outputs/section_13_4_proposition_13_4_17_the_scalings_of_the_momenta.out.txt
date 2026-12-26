@@ -1,0 +1,26 @@
+level 20: 262144 tuples, 4096 pairs (j, S), 19072 recorded closing tuples
+  u =  1 (1 mod 5, 1 mod 4): a map of pairs: True; (j, S) -> ('j', 'S') on 4096 of 4096 pairs; fixes S on 4096; tails kept; closing tuples kept closing: 19072
+  u =  3 (3 mod 5, 3 mod 4): a map of pairs: True; (j, S) -> ('j+1', "-S'") on 3840 of 4096 pairs; fixes S on 0; tails I<->Gc, Ga<->Gb; closing tuples kept closing: 13312
+  u =  7 (2 mod 5, 3 mod 4): a map of pairs: True; (j, S) -> ('j+1', "-S'") on 3840 of 4096 pairs; fixes S on 0; tails I<->Gc, Ga<->Gb; closing tuples kept closing: 13312
+  u =  9 (4 mod 5, 1 mod 4): a map of pairs: True; (j, S) -> ('j', 'S') on 4096 of 4096 pairs; fixes S on 4096; tails kept; closing tuples kept closing: 19072
+  u = 11 (1 mod 5, 3 mod 4): a map of pairs: True; (j, S) -> ('j', '-S') on 4096 of 4096 pairs; fixes S on 0; tails I<->Gc, Ga<->Gb; closing tuples kept closing: 13312
+  u = 13 (3 mod 5, 1 mod 4): a map of pairs: True; (j, S) -> ('j+1', "S'") on 3840 of 4096 pairs; fixes S on 256; tails kept; closing tuples kept closing: 19072
+  u = 17 (2 mod 5, 1 mod 4): a map of pairs: True; (j, S) -> ('j+1', "S'") on 3840 of 4096 pairs; fixes S on 256; tails kept; closing tuples kept closing: 19072
+  u = 19 (4 mod 5, 3 mod 4): a map of pairs: True; (j, S) -> ('j', '-S') on 4096 of 4096 pairs; fixes S on 0; tails I<->Gc, Ga<->Gb; closing tuples kept closing: 13312
+  the twisted shift fixes S exactly when the class-1 places are none, all, the odd or the even places: True
+  recorded closing tuples by tail: {'Gc': 11648, 'I': 7424}
+  n =  5, u = 17: nu(u m)/nu(m) over the units m mod n takes the values [-1, 1]
+  n =  9, u = 29: nu(u m)/nu(m) over the units m mod n takes the values [-1]
+  n = 15, u = 17: nu(u m)/nu(m) over the units m mod n takes the values [-1]
+  n = 21, u = 65: nu(u m)/nu(m) over the units m mod n takes the values [-1]
+  odd functions nu on (Z/5)^x with nu(u m) = e nu(m), u = 2 or 3: 0
+  changes of representatives f on the two classes that make the scaling by 17 fix S': 0 of 4
+  Rule 13.4.6: 298 closing pairs; the twisted shift maps each case to itself: True; the plain shift preserves the rule: False
+  the image of the recorded list under m -> (j, S) is the rule's set: True
+  orbits of the closing pairs: 32 under the dihedral group [2, 2, 3, 3, 6, 6, 6, 6, 6, 6, 6, 6, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]; 27 with the twisted shift [2, 2, 6, 6, 6, 6, 6, 6, 6, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 24, 24, 24]
+
+ALL CHECKS PASSED
+real 7.60
+user 7.45
+sys 0.13
+exit 0

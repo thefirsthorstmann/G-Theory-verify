@@ -1,0 +1,36 @@
+Level 84
+  N.12 congruence A(r) = K - 2L (mod 4), all classes, 720 x 64 pairs: failures 0
+  (-1)^L_r = g(r) Ps a_r a_2r (Lemma 21.7's monomial with Lemma 21.8's marks), r != 0: failures 0
+  candidates (L constant on the squares and on the non-squares): 2880 = 720 x 4; one per placement and tail on every placement: True
+  closing pairs: 168, all among the candidates: True
+  orbit representatives 14; rows: rational 32, character 24; kept by Lemma 21.3: rational 32, character 4
+Level 60, type X
+  class sizes K(0..4) on all 60 placements and 64 sign vectors: [(7, 6, 8, 12, 10)]
+  N.12 congruence, all classes: failures 0
+  N.12 on the pairs (1,4), (2,3) against Lemma 60.6's conditions, 60 x 64 pairs: disagreements 0
+  the 48 rows: branch fixed by L_1 + L_2 (mod 4 conditions): {'rational': 24, 'sqrt5': 24}; no row removed
+  Lemma 60.8 normal form: A(2) - A(3) failures 0, A(1) - A(4) failures 0 (on 48 rows)
+  A(2) = A(3) on 13 rows, by placement {(2, 3): 2, (2, 4): 5, (2, 5): 6}
+    D = {2,3}  +-++--  Ga  A(1) - A(4) = -8
+    D = {2,3}  -+++++  Ga  A(1) - A(4) = 4
+    D = {2,4}  ++++-+  Ga  A(1) - A(4) = 4
+    D = {2,4}  +-+-+-  Gb  A(1) - A(4) = 0
+    D = {2,4}  +---++  Ga  A(1) - A(4) = -4
+    D = {2,4}  -++-+-  Ga  A(1) - A(4) = 4
+    D = {2,4}  -+--++  Gb  A(1) - A(4) = 8
+    D = {2,5}  +-++--  Ga  A(1) - A(4) = 0
+    D = {2,5}  +--+-+  Gb  A(1) - A(4) = -4
+    D = {2,5}  -+++--  Gb  A(1) - A(4) = 4
+    D = {2,5}  -++--+  Gb  A(1) - A(4) = 0
+    D = {2,5}  -+-+-+  Ga  A(1) - A(4) = 8
+    D = {2,5}  ----+-  Gb  A(1) - A(4) = -4
+  real rows (both differences zero): 3
+    D = {2,4}  +-+-+-  Gb  A(0..4) = -5 -2 0 0 -2  does not close
+    D = {2,5}  +-++--  Ga  A(0..4) = -5 2 0 0 2  does not close
+    D = {2,5}  -++--+  Gb  A(0..4) = -1 0 0 0 0  closes
+  the family formulas of Lemma 60.8 for A(1) - A(4) agree on the 13 rows: True
+all checks passed
+real 9.33
+user 9.25
+sys 0.04
+exit 0

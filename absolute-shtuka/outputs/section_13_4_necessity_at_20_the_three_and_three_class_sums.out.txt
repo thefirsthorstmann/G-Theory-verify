@@ -1,0 +1,10 @@
+tail I: 1280 three-and-three words; the formulas for W0, W1, W2 fail on 0
+tail Gc: 1280 three-and-three words; the formulas for W0, W1, W2 fail on 0
+n = 21: 46080 / 2985984 = 1.54 per cent (exact 125/81)
+n = 15: 17920 / 262144 = 6.84 per cent (exact 875/128)
+n = 5: 1280 / 4096 = 31.25 per cent (exact 125/4)
+all checks passed
+real 1.63
+user 1.45
+sys 0.10
+exit 0

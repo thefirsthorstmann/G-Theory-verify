@@ -1,0 +1,33 @@
+HOLD  N1 pi^4 = -4 in Z[i]
+HOLD  N1 u = w - w^2 has u^2 = -3  [u = sqrt(3)*I]
+HOLD  N1 sigma(u) = w^2 - w^4 = -u (sigma: w -> w^2, w^3 = 1)
+HOLD  N1 u is a unit at 2: u^2 = -3 is odd
+HOLD  N2 p=2 n=0: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 1]
+HOLD  N2 p=2 n=1: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 1]
+HOLD  N2 p=2 n=2: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 2]
+HOLD  N2 p=2 n=3: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 4]
+HOLD  N2 p=2 n=4: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 8]
+HOLD  N2 p=2: (0, a_1, a_2, ...) + [eps] = (eps, a_1, a_2, ...) exactly
+HOLD  N2 p=3 n=0: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 1]
+HOLD  N2 p=3 n=1: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 1]
+HOLD  N2 p=3 n=2: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 2]
+HOLD  N2 p=3 n=3: c_n from ghost components = chain formula, full chain coefficient (-1)^n  [terms 4]
+HOLD  N2 p=3: (0, a_1, a_2, ...) + [eps] = (eps, a_1, a_2, ...) exactly
+HOLD  N3 slope one, J = 6: least exponent of the digit change at each position = chain value  [j=1 least=97/16 pred=97/16; j=2 least=129/32 pred=129/32; j=3 least=161/64 pred=161/64; j=4 least=193/128 pred=193/128; j=5 least=225/256 pred=225/256]
+HOLD  N3 slope two, J = 6: least exponent of the digit change at each position = chain value  [j=1 least=13/2 pred=13/2; j=2 least=5 pred=5; j=3 least=7/2 pred=7/2; j=4 least=21/8 pred=21/8; j=5 least=29/16 pred=29/16]
+  (N3 time 0.1 s)
+HOLD  N3b slope one, delta_1(T) + delta_1(T^(3/2)) truncated at -K: the digit at 0 changes from K-1 to K by least exponent K + 3/2 (K = 2..8), without bound  [7/2, 9/2, 11/2, 13/2, 15/2, 17/2, 19/2]
+HOLD  N3b slope two, delta_2(T, T) + delta_2(T^(3/2), T^(5/4)) truncated at -K: the digit at 0 keeps changing, by least exponents between 5/2 and 9/2 (K = 2..8), with no growth  [5/2, 15/4, 13/4, 29/8, 31/8, 63/16, 33/8]
+  (N3b time 6.6 s)
+HOLD  N4 slope one (delta_1(T)): Phi_K = K + 2 exactly for K = 1..60, without bound
+HOLD  N4 slope two (delta_2(T, T)): Phi_K < 3 and 3 - Phi_K -> 0 (K = 1..60), limit v0 + 2 v1 = 3  [Phi_1..6 = 2, 5/2, 5/2, 11/4, 11/4, 23/8; 3 - Phi_60 = 9.313e-10]
+HOLD  N4 slope one half: Phi_K >= 2^K for K = 1..30
+HOLD  N4 slope two closed form: sum_{l>=1} (2^-l v0 + 2^(1-l) v1) = v0 + 2 v1 (to 2^-190)
+HOLD  N5 Gauss norm multiplicative on W(R)[i] for r = 0, 1/4, 1/2, 1 on 24 seeded products (digits exact mod pi^8 and T^7)  [failures: []]
+  (N5 time 1.4 s)
+
+checks: 24, failed: 0, time 9.0 s
+real 9.47
+user 9.35
+sys 0.10
+exit 0

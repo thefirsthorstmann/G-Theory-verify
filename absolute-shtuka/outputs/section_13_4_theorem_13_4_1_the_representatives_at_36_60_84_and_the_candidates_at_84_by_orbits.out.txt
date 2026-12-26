@@ -1,0 +1,116 @@
+36: closing pairs 270 (270); orbits 14; one representative of each (classes j, sign vector s, orbit size, Z and E4 as a + b omega):
+      j = (0, 0, 0, 0, 0, 1)  s = +-++++   36  Z = 2 + -1 w,  E4 = 3 + 2 w
+      j = (0, 0, 0, 0, 0, 1)  s = ++-+++   18  Z = 2 + -1 w,  E4 = 3 + 2 w
+      j = (0, 0, 1, 1, 2, 2)  s = ------   12  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 0, 1, 1, 2, 2)  s = -+-+-+   12  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 0, 1, 1, 2, 2)  s = +-+-+-   12  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 0, 1, 1, 2, 2)  s = ++++++   12  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 0, 1, 2, 1, 2)  s = -++++-   36  Z = -2 + -2 w,  E4 = 0 + -2 w
+      j = (0, 0, 1, 2, 1, 2)  s = ++++-+   36  Z = 2 + 2 w,  E4 = 0 + 2 w
+      j = (0, 0, 1, 2, 2, 1)  s = +++-++   36  Z = 0 + -2 w,  E4 = 2 + 0 w
+      j = (0, 1, 0, 2, 1, 2)  s = ------   18  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 1, 0, 2, 1, 2)  s = ++++++   18  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 1, 2, 0, 1, 2)  s = ------    6  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 1, 2, 0, 1, 2)  s = -+-+-+   12  Z = 0 + 0 w,  E4 = 0 + 0 w
+      j = (0, 1, 2, 0, 1, 2)  s = ++++++    6  Z = 0 + 0 w,  E4 = 0 + 0 w
+60: closing pairs 228 (228); orbits 7; one representative of each (classes j, s, orbit size, branch, A(0..4)):
+      j = (0, 0, 0, 2, 2, 2)  s = -++-++   24  character [-3, -6, 0, 0, -6]
+      j = (0, 0, 1, 0, 3, 1)  s = +--+-+   48  rational  [-1, 0, 0, 0, 0]
+      j = (0, 0, 1, 1, 0, 3)  s = -++-++   48  rational  [1, -4, -4, -4, -4]
+      j = (0, 0, 2, 0, 2, 2)  s = --++--   24  character [1, 0, 2, 2, 0]
+      j = (0, 0, 2, 0, 2, 2)  s = -+++-+   48  rational  [1, 0, 0, 0, 0]
+      j = (0, 0, 2, 0, 2, 2)  s = -++++-   24  rational  [9, 0, 0, 0, 0]
+      j = (0, 2, 0, 2, 0, 2)  s = -++-++   12  character [-3, -6, 0, 0, -6]
+84: closing pairs 168 (168); orbits 5; one representative of each (classes j, s, orbit size, branch, A(0..6)):
+      j = (0, 1, 2, 3, 4, 5)  s = ------   12  rational  [-3, 2, 2, 2, 2, 2, 2]
+      j = (0, 1, 2, 3, 4, 5)  s = ++++++   12  rational  [1, -2, -2, -2, -2, -2, -2]
+      j = (0, 1, 2, 5, 3, 4)  s = +---++   72  character [-1, 2, 2, -4, 2, -4, -4]
+      j = (0, 1, 5, 2, 4, 3)  s = -+--+-   36  rational  [1, 2, 2, 2, 2, 2, 2]
+      j = (0, 2, 4, 1, 5, 3)  s = +----+   36  rational  [5, 0, 0, 0, 0, 0, 0]
+84, placements: the 168 closing pairs above (all 6^6 = 46,656 placements of classes with all 64 sign vectors) have six distinct classes: True; their placements are among the 720 permutations of the six classes
+84, six terms: at each of the 720 placements each r = 1, ..., 6 receives exactly six of the 43 sets J with a nonzero coefficient: True
+84, candidates: at each of the 720 placements the sign vectors whose six-term products (-1)^((6 - A(r))/2) are constant on {1, 2, 4} and on {3, 5, 6} number exactly four: True; candidates in all: 2880 (2880)
+84, candidates: each of the 168 closing pairs is one of the four candidates at its placement: True
+84, the group (72 elements: the shifts j -> j + h, h = 0, ..., 5, with the 12 rotations and reflections), at each of the 720 placements j and for each element g:
+      A at (g j, g s) equals A at (j, s) read at 3^h r, for all 64 sign vectors s: True
+      g carries the four candidates at j onto the four candidates at g j: True
+      g carries the closing pairs at j onto the closing pairs at g j: True
+84, orbits: the 720 placements fall into 14 orbits under the group, of sizes [12, 24, 36, 36, 36, 36, 36, 72, 72, 72, 72, 72, 72, 72]
+84, totals: closing candidates summed over all 720 placements: 168 (168); equal, as a set of pairs, to the 168 closing pairs above: True
+84, totals: the number of closing candidates is constant on each orbit: True; orbit size times the closing candidates at the first placement of the orbit, summed over the 14 orbits: 168 (168)
+84: one row per orbit, at its first placement in lexicographic order, with its four candidates, A(0..6) and the decision of the criterion:
+   placement j = (0, 1, 2, 3, 4, 5) (orbit 12):
+      s = ++++++  A(0..6) = [1, -2, -2, -2, -2, -2, -2]  closes, rational
+      s = +-+-+-  A(0..6) = [-3, 0, 0, 4, 0, 4, 4]  fails
+      s = -+-+-+  A(0..6) = [-3, 4, 4, 0, 4, 0, 0]  fails
+      s = ------  A(0..6) = [-3, 2, 2, 2, 2, 2, 2]  closes, rational
+   placement j = (0, 1, 2, 3, 5, 4) (orbit 72):
+      s = ++--++  A(0..6) = [5, -2, -2, 2, 2, 2, 2]  fails
+      s = +--+-+  A(0..6) = [1, 4, 0, 0, 0, 0, -4]  fails
+      s = -++-+-  A(0..6) = [1, -4, -4, 0, 4, 0, 4]  fails
+      s = --++--  A(0..6) = [1, -2, 2, 2, -2, 2, 2]  fails
+   placement j = (0, 1, 2, 4, 5, 3) (orbit 72):
+      s = ++-+--  A(0..6) = [3, -4, 0, -2, 0, 2, 2]  fails
+      s = +--+++  A(0..6) = [7, 2, 2, -4, -2, 4, 0]  fails
+      s = -++---  A(0..6) = [3, 2, -2, 0, 2, -4, 4]  fails
+      s = --+-++  A(0..6) = [3, 4, -4, 2, -4, 2, -2]  fails
+   placement j = (0, 1, 2, 5, 3, 4) (orbit 72):
+      s = ++-+-+  A(0..6) = [3, -4, 0, 2, 0, 2, -2]  fails
+      s = +---++  A(0..6) = [-1, 2, 2, -4, 2, -4, -4]  closes, character
+      s = -+++--  A(0..6) = [-1, -2, -6, 4, -2, 0, 0]  fails
+      s = --+-+-  A(0..6) = [-1, 0, 0, 2, -4, -2, 2]  fails
+   placement j = (0, 1, 2, 5, 4, 3) (orbit 36):
+      s = ++++++  A(0..6) = [5, 0, -4, -4, -4, -4, 0]  fails
+      s = +-+-+-  A(0..6) = [1, 6, -2, 2, 2, 2, -2]  fails
+      s = -+-+-+  A(0..6) = [1, -2, 2, 2, 2, -2, 6]  fails
+      s = ------  A(0..6) = [1, 0, 0, 4, 4, 0, 0]  fails
+   placement j = (0, 1, 3, 2, 5, 4) (orbit 72):
+      s = ++--+-  A(0..6) = [-1, -2, 2, 0, 2, 0, 0]  fails
+      s = +-+---  A(0..6) = [-1, 0, 0, -2, 0, -2, 2]  fails
+      s = -+-+++  A(0..6) = [3, 0, 0, -2, 0, -2, 2]  fails
+      s = --++-+  A(0..6) = [-1, -2, 2, 0, 2, 0, 0]  fails
+   placement j = (0, 1, 3, 5, 2, 4) (orbit 72):
+      s = +++-+-  A(0..6) = [-1, 0, 4, -2, 0, -2, 2]  fails
+      s = +--++-  A(0..6) = [-1, 2, 2, 0, 2, -4, 0]  fails
+      s = -++--+  A(0..6) = [-1, -2, -2, 4, -2, 4, 0]  fails
+      s = ---+-+  A(0..6) = [3, -4, 0, 2, 4, -2, -6]  fails
+   placement j = (0, 1, 3, 5, 4, 2) (orbit 72):
+      s = ++-+-+  A(0..6) = [1, -4, 0, 0, 0, 4, 0]  fails
+      s = +-+--+  A(0..6) = [1, 2, 2, 2, -2, -2, -2]  fails
+      s = -+-++-  A(0..6) = [1, -2, -2, 2, 2, 2, -2]  fails
+      s = --+-+-  A(0..6) = [5, 0, -4, 0, -4, 0, 0]  fails
+   placement j = (0, 1, 4, 2, 5, 3) (orbit 72):
+      s = +++---  A(0..6) = [-1, -6, 2, 0, -2, 0, 0]  fails
+      s = +-+-++  A(0..6) = [3, 0, 0, -2, 0, 2, -2]  fails
+      s = -+-+--  A(0..6) = [-1, 0, 0, -2, 0, -2, 2]  fails
+      s = ---+++  A(0..6) = [-1, 2, -6, 0, -2, 4, -4]  fails
+   placement j = (0, 1, 4, 3, 5, 2) (orbit 36):
+      s = ++++--  A(0..6) = [5, -2, 2, 2, 2, 2, -2]  fails
+      s = +-+-+-  A(0..6) = [1, 0, 4, -4, 4, 0, 4]  fails
+      s = -+-+-+  A(0..6) = [1, 4, 0, 4, -4, 4, 0]  fails
+      s = ----++  A(0..6) = [1, 2, -2, 2, 2, -2, 2]  fails
+   placement j = (0, 1, 4, 5, 2, 3) (orbit 24):
+      s = ++++++  A(0..6) = [7, -4, -4, -2, -4, -2, -2]  fails
+      s = +-+-+-  A(0..6) = [3, 2, 2, 0, 2, 0, 0]  fails
+      s = -+-+-+  A(0..6) = [3, -2, -2, 4, -2, 4, 4]  fails
+      s = ------  A(0..6) = [3, 0, 0, 2, 0, 2, 2]  fails
+   placement j = (0, 1, 5, 2, 4, 3) (orbit 36):
+      s = ++-+--  A(0..6) = [1, 0, -4, 0, 0, 0, 4]  fails
+      s = +-++-+  A(0..6) = [5, -2, -2, -6, -6, -2, -2]  fails
+      s = -+--+-  A(0..6) = [1, 2, 2, 2, 2, 2, 2]  closes, rational
+      s = --+-++  A(0..6) = [1, 4, 0, 0, 0, -4, 0]  fails
+   placement j = (0, 1, 5, 3, 4, 2) (orbit 36):
+      s = +++---  A(0..6) = [-3, 0, 0, 0, -4, 0, 0]  fails
+      s = +--+--  A(0..6) = [1, 2, 6, -2, -2, 6, 2]  fails
+      s = -++-++  A(0..6) = [-3, -6, -2, 2, 2, -2, -6]  fails
+      s = ---+++  A(0..6) = [-3, 0, 0, -4, 0, 0, 0]  fails
+   placement j = (0, 2, 4, 1, 5, 3) (orbit 36):
+      s = +--++-  A(0..6) = [1, 2, -2, 2, -2, 2, -2]  fails
+      s = +----+  A(0..6) = [5, 0, 0, 0, 0, 0, 0]  closes, rational
+      s = -++++-  A(0..6) = [1, -4, 4, 4, 4, 4, -4]  fails
+      s = -++--+  A(0..6) = [1, -2, 2, -2, 2, -2, 2]  fails
+ALL HOLD: True
+real 8.62
+user 8.43
+sys 0.13
+exit 0

@@ -1,0 +1,5 @@
+RUN n=9 type=O B=399 u1=8 lb=0
+NODES 40
+STROKES 0
+SECONDS 0
+END

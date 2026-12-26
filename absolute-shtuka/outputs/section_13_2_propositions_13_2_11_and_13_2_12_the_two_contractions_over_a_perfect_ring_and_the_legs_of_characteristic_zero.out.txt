@@ -1,0 +1,22 @@
+    (M, steps, least exponent of T in w): [(8, 2, '1/4'), (16, 4, '1/8'), (24, 6, '1/64'), (32, 8, '1/128'), (40, 10, '1/1024')]
+HOLD  M1 the backward contraction stops modulo pi^M after at most ceil(M/4) + 1 steps
+HOLD  M1 sigma(w) - pi^4 w = -y modulo pi^M, M = 8..40
+HOLD  M1 n-(w)^-1 diag(pi^4, 1) n-(y) sigma(n-(w)) = diag(pi^4, 1) modulo pi^M: b = pi^mu n-(y) is sigma-conjugate to pi^mu
+HOLD  M2 the least exponent of T in the conjugator decreases strictly with M (1/4, 1/8, 1/64, 1/128, 1/1024)
+
+HOLD  M3 backward step: the (2,1) entry is removed; successive differences gain pi^4 per iteration  [[4]]
+HOLD  M3 forward step: u is divisible by pi^4 and successive differences gain pi^4 per iteration  [[4]]
+HOLD  M3 the result is diagonal modulo pi^(M-4), M = 16, in 20 of 20 cases
+HOLD  M3 h^-1 diag(pi^4, 1) k sigma(h) = diag(pi^4, 1) diag(d1, d2) modulo pi^(M-4), h = n-(w) n+(u)
+
+HOLD  M4 at xi = pi - [T], prod_{j<m} sigma^-j(xi)^4 = T^(8 - 2^(3-m)) modulo pi for m = 1..10: no contraction
+HOLD  M4 at xi = pi - [T], prod_{j<m} sigma^j(xi)^4 = T^(4(2^m - 1)) modulo pi: the forward products tend to 0
+HOLD  M4 at xi = pi both products are pi^(4m): v_pi = 4m for m = 1..3
+
+checks: 11, failing: 0
+runtime 3.1 s
+ALL HOLD
+real 3.12
+user 2.99
+sys 0.04
+exit 0

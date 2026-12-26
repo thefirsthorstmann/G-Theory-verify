@@ -1,0 +1,63 @@
+Proposition 13.2.10: the walk's lattice at level 7 against the split mu-ordinary lattice, by direct computation
+section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py prefix executed; lines containing FAIL in its output: 0
+
+HOLD  J1 det V = 1 and tr V = -5/8 in all 96 cases  [96 cases]
+HOLD  J1 the discriminant of x^2 + (5/8) x + 1 is (25 - 256)/64 = -231/64
+HOLD  J2 W sigma(W) has elementary divisors pi^4, pi^-4 at both places (lower right entry of k a unit)  [{(4, -4): 192}]
+HOLD  J3 zeta pi^6 + zeta^-1 pi^-6 = -63i/8, 65/8, 63i/8, -65/8 for zeta = 1, i, -1, -i
+HOLD  J3 tr V = -5/8 equals none of them: alpha/pi^6 is not a root of unity of Q_2(i)
+
+HOLD  J4 P+: x^7 = 1, x + x^2 + x^4 = eta, v_2(eta) = 1
+HOLD  J4 P+: the image -y x^2 of zeta_28 is a root of Phi_28, and zeta_28^7 = y
+HOLD  J4 P+: sigma_9 acts as x -> x^2 and sigma_25 as x -> x^4 on the image
+HOLD  J4 P-: x^7 = 1, x + x^2 + x^4 = eta, v_2(eta) = 0
+HOLD  J4 P-: the image -y x^2 of zeta_28 is a root of Phi_28, and zeta_28^7 = y
+HOLD  J4 P-: sigma_9 acts as x -> x^2 and sigma_25 as x -> x^4 on the image
+
+    r = root of -231 = 981381 modulo 2^20; rho0 = 1002059 modulo 2^20
+HOLD  J7 rho0^3 = alpha/8 = (r - 5)/128 modulo 2^M, so rho = 2 rho0 is the cube root of alpha in Q_2  [rho0 = 587 mod 2^10, alpha/8 = 499 mod 2^10]
+
+HOLD  J4 for every case and both places, 8V from K equals i W' sigma(W') sigma^2(W') computed locally  [192/192]
+HOLD  J5 forward iteration: the line distance grows by exactly 4 at every step  [{(4,)}]
+HOLD  J5 backward iteration (sigma^-1, W^-1): the line distance grows by exactly 4 at every step  [{(4,)}]
+HOLD  J5 the tenth iterates lie within their last step of the lines of Pi_- (forward) and Pi_+ (backward)  [192/192]
+HOLD  J6 Pi_+ is an idempotent of trace 1 with Pi_+ W' = W' sigma(Pi_+)  [192/192]
+HOLD  J6 h0 in GL_2(O_P) and h0^-1 W' sigma(h0) = diag(pi^4 d1, unit) modulo 2^MCHK  [192/192]
+HOLD  J6 N(pi^2 a1) = pi^6 alpha and N(pi^2 a2) = pi^6 beta modulo 2^MCHK  [192/192]
+HOLD  J7 Hilbert 90: sigma(s_j) = v_j s_j with s_j units, both lines  [192/192]
+HOLD  J7 g_P^-1 W sigma(g_P) = diag(rho, rho^-1) modulo 2^MCHK (pi^(2 MCHK)) in every case  [192/192, MCHK = 30]
+    example (letter 3, P+, signs (1, 1, 1) unit 1 ): g_P modulo 2^3 in the basis x^a y^b (a<3, b<2):
+       [[4, 5, 2, 1, 0, 4], [2, 1, 7, 3, 2, 0]]
+       [[5, 3, 4, 6, 2, 5], [5, 4, 6, 4, 5, 5]]
+    forward line distances [1, 5, 9, 13, 17, 21]  backward [0, 4, 8, 12, 16, 20]
+
+HOLD  J8 gamma^4 is not 1 (gamma is not a root of unity of Q_2(i)), since rho0 is not +-1
+    v_pi(gamma^(2^k) - 1), k = 0..12: [1, 2, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28]
+    R_n = order of gamma modulo pi^n, n = 1..24: [1, 2, 4, 4, 4, 4, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64, 128, 128, 256, 256, 512, 512, 1024, 1024]
+HOLD  J8 v_pi(gamma - 1) = 1, v_pi(gamma^2 - 1) = 2 and v_pi(gamma^(2^k) - 1) = 2k + 4 for 2 <= k < 28  [[1, 2, 8, 10, 12, 14, 16, 18]]
+HOLD  J8 the reason: alpha/8 = 3 and rho0 = 3 modulo 8, so v_2(rho0^2 + 1) = 1 and v_2(rho0^4 - 1) = 4
+HOLD  J8 hence R_n = 1, 2 for n = 1, 2; R_n = 4 for 3 <= n <= 8; R_n = 2^ceil((n - 4)/2) for 8 <= n <= 40: the degree doubles every two orders of pi
+    Lang in W(F_16)[i]: sigma(s) = gamma s holds modulo pi^n for n = 8 ; degree over F_2 of each Artin-Schreier digit: [2, 4, 4, 4, 4, 4, 4]
+HOLD  J8 the Artin-Schreier equation for the digit at order 9 has no root in F_16 (in line with R_9 = 8 > 4)
+HOLD  J8 for n = 1..8, s modulo pi^n is fixed by sigma^(R_n) and not by sigma^(R_n/2)  [[(1, 1), (2, 2), (3, 4), (4, 4), (5, 4), (6, 4), (7, 4), (8, 4)]]
+HOLD  J8 Lang: s modulo pi^n is reached by finitely many Artin-Schreier steps in F_16, sigma(s) = gamma s modulo pi^n  [n = 8]
+HOLD  J8 s modulo pi^n is fixed by sigma^(R_n) and not by sigma^(R_n/2): its field of definition is F_(2^R_n)  [R_8 = 4, {1: False, 2: False, 4: True, 8: True}]
+
+HOLD  J9 control: v_pi(4 i rho0 + 4) = 5, so g_P alone does not reach pi^mu modulo pi^8
+HOLD  J9 s s^-1 = 1 in W(F_16)[i] / 2^14
+HOLD  J9 Frob^4 = identity on W(F_16): Frob(Frob^-1(w)) = w
+HOLD  J9 g^-1 W' sigma(g) = diag(pi^4, 1), i.e. g^-1 W sigma(g) = pi^mu, modulo pi^8 in all 192 cases (letter 3: g = g_P diag(s, s^-1); letter 5, sigma = Frob^-1: g = g_P diag(s^-1, s))  [192/192]
+    example g modulo 2^2 = pi^4 (letter 3, P+, signs (1, 1, 1) unit 1 ); each entry lists the 24
+    coefficients of x^a w^b y^c (a < 3, b < 4, c < 2) in lexicographic order of (a, b, c):
+       011113001013330020222200
+       211311003211310010113100
+       123111003213330001111300
+       303313000313110023313300
+
+checks: 33, failing: 0
+runtime 17.8 s
+ALL HOLD
+real 17.85
+user 17.46
+sys 0.15
+exit 0

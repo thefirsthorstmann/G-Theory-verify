@@ -1,0 +1,10 @@
+paths through four consecutive marks avoiding neighbours: [(2, 4, 1, 3), (3, 1, 4, 2)]
+lines with exactly five chords between gaps: 768 sequences; crossings of chords from 35 to 45
+a line through the twenty marks with the neighbour chord 1-2, every switch open: 16 curves
+closed switches on the vector, on the scalar, or both: never one stroke on this line (checked)
+all checks passed
+distinct closed lines among the 768 sequences: 384
+real 0.36
+user 0.32
+sys 0.03
+exit 0

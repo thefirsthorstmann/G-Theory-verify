@@ -1,0 +1,24 @@
+Proposition 13.1.44: over F_2, Proposition 13.1.39 at k = 1, 2 and 3.
+python 3.9.6, sympy 1.14.0
+Section 1. Over F_2, the restrictions of Proposition 13.1.39 at the first orders k = 1 and 2, with the components along I; phi and gamma of degree 2 with symbolic coefficients, computed over Z and read modulo 2.
+  ok    modulo 2, [eta, N0] = e3 I for eta = [[e1, e2], [e3, e1]]
+  ok    k = 1: the order-one family with y' = a'1 I + be N0 satisfies the commutation and the determinant conditions through order 1, modulo 2
+  ok    k = 1: the coefficient of T^0 at the order 2 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 + theta e3 g (a'1 I + be N0) psi1(g)^-1, modulo 2
+  ok    k = 1, e3 = 1 (so that a'1 = be = 0): with Z' = Q constant the coefficient of T at the order 2 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 + theta g K1 psi1(g)^-1 modulo 2, K1 = [eta + Q, N0] + [eta, N0] eta, whose lower left entry is 1
+  ok    k = 2: the jet (order 1: c1 N0, c'1 N0; order 2: the family with y' = a'2 I + be N0) satisfies the commutation and the determinant conditions through order 2, modulo 2
+  ok    k = 2: the coefficient of T^0 at the order 3 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 + c'1 e3 theta N0, modulo 2
+  ok    k = 2, e3 = 1 (so that c'1 = 0): with Z' = Q constant the coefficient of T at the order 3 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 + theta g ([eta + Q, N0] + c1 e3 N0) psi1(g)^-1 modulo 2, so that Q21 = 1 and Q11 + Q22 = c1
+  ok    k = 2, e3 = 1, c'1 = 0, with the order 3 solved: the coefficient of T^0 at the order 4 is s1^2 g (psi1(Z'') - Z'') psi1(g)^-1 + theta g ((1 + a'2) I + (be + c1) N0) psi1(g)^-1, modulo 2
+  ok    k = 2, e3 = 1, c'1 = 0: the condition det Y' = 0 at the order 4 reads a'2^2 = 0 modulo 2, so a'2 = 0 and the diagonal entries 1 + a'2 of the coefficient of T^0 at the order 4 are 1
+  ok    k = 3: the jet (orders 1 and 2 with components a2 I and a'2 I; order 3 the family with y' = a'3 I + be N0) satisfies the commutation through order 3, modulo 2
+  ok    k = 3: the coefficient of T^0 at the order 4 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 + c'1 e3 theta N0, modulo 2
+  ok    k = 3, e3 = 1 (so that c'1 = 0): with Z' = Q constant the coefficient of T at the order 4 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 + theta g ([eta + Q, N0] + c1 e3 N0) psi1(g)^-1 modulo 2, so that Q21 = 1 and Q11 + Q22 = c1
+  ok    k = 3, e3 = 1, c'1 = 0: at the order 4, tr Y' + det Y reads tr Q + a2^2 + c1 and det Y' reads a'2^2, modulo 2; with tr Q = c1 this gives a2 = a'2 = 0
+  ok    k = 3, e3 = 1, c'1 = a2 = 0, with the order 4 solved: the coefficient of T^0 at the order 5 is s1^2 g (psi1(Z'') - Z'') psi1(g)^-1 + theta g ((1 + a'2) I + (c'2 + c1) N0) psi1(g)^-1, modulo 2, whose diagonal is 1 once a'2 = 0
+  (110.8 s)
+
+14 checks, 0 failed, 0 sections stopped by an error; 110.8 s
+real 111.53
+user 110.46
+sys 0.56
+exit 0

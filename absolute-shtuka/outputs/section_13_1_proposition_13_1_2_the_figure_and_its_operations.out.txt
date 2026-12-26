@@ -1,0 +1,121 @@
+== 1. The figure as a structure of marks and edges ==
+PASS  eighteen distinct edges: nine arcs, three of the triangle, six of the line
+PASS  four edges meet at every mark
+PASS  the figure is connected, so by Euler one closed stroke draws every edge once
+   closed strokes starting at the reference mark: 34672 ; distinct strokes up to start and direction: 8668
+== 2. Self-identifications, by all 9! relabellings ==
+   fixing the reference mark, the triangle and the line: 24
+   ... and the circle, undirected: 2 ; oriented: 1
+   the circle (undirected), triangle and line, reference mark free: 2
+PASS  24, 2, 1 (the earlier counts), and 2 with the reference mark left free
+PASS  the non-trivial self-identification is the mirror x -> -x through the reference mark
+PASS  the mirror keeps the line's direction (Midy: x and -x stand three steps apart on the line)
+PASS  the maps commuting with the circle's step (the strides) are nine, one sending the reference mark to each mark
+== 3. Proposition 2.8: class A, the third turns, the mirror, the crossings ==
+PASS  class A is the orbit of 1-4-2-8-5-7 under the turns by a third
+   line 142857 : multiplications keeping it: [1, 8]
+   line 147528 : multiplications keeping it: [1]
+   line 174258 : multiplications keeping it: [1]
+PASS  the mirror fixes 142857 and exchanges 147528 and 174258
+   class A (self-crossings, crossings with the triangle): [(3, 12), (3, 12), (3, 12)]
+PASS  crossings by interleaving in the cyclic order agree with Proposition 2.8 for class A
+   class B (self-crossings, crossings with the triangle): [(7, 12), (7, 12), (7, 12)]
+PASS  crossings by interleaving in the cyclic order agree with Proposition 2.8 for class B
+== 4. Number-free forms: one closed line, strides, hexad, doubling ==
+PASS  for every self-map of a set of at most five marks (3413 maps): no proper non-empty set carried into itself <=> one closed line through all marks
+PASS  the circle's step carries no proper non-empty set of marks into itself
+PASS  hexad = marks whose stride is one closed line; triad = the rest (the third turn and the reference)
+PASS  m -> stride_m(m) is doubling, defined without number
+PASS  doubling: the hexad in one closed line 1,2,4,8,7,5; the triad 3 <-> 6; the reference fixed
+PASS  relabellings fixing the reference and carrying the step to a stride that is one closed line: six, the multiplications by units
+PASS  these six are the powers of doubling: one closed line of six symmetries (Gal(Q(zeta_9)/Q) after algebra)
+PASS  x3 is not a symmetry: it sends the nine marks three-to-one onto the triad
+== 5. The line's step, the legs, the partial steps ==
+PASS  the line's step is one closed line through the hexad
+PASS  the step taken twice splits the hexad into two closed lines {1,2,5}, {4,8,7}: two legs at level 7
+PASS  the line's step itself alternates the two (one orbit of two crossings)
+PASS  doubling is one closed line on the hexad: one leg at level 9
+PASS  F_A and F_B commute and their product is the step taken twice (F_7)
+PASS  F_9 = (4 5).F_7 (Proposition 10.4)
+PASS  neither F_A nor F_B is a power of the line's step
+PASS  the multiplications modulo 7, transported to the digits, are exactly the powers of the line's step
+PASS  no multiplication modulo 7 moves one leg of level 7 and fixes the other
+PASS  no multiplication modulo 63 acts as F_A on the seven-part (and trivially on the nine-part)
+== 6. Legs over 2 at the levels, two ways ==
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+   N = 7 : orbits of doubling on the units of the odd part = 2 ; factors of Phi mod 2 = 2 ; residue degree = 3
+PASS  level 7: places over 2 = orbits of doubling
+   N = 9 : orbits of doubling on the units of the odd part = 1 ; factors of Phi mod 2 = 1 ; residue degree = 6
+PASS  level 9: places over 2 = orbits of doubling
+   N = 14 : orbits of doubling on the units of the odd part = 2 ; factors of Phi mod 2 = 2 ; residue degree = 3
+PASS  level 14: places over 2 = orbits of doubling
+   N = 18 : orbits of doubling on the units of the odd part = 1 ; factors of Phi mod 2 = 1 ; residue degree = 6
+PASS  level 18: places over 2 = orbits of doubling
+   N = 63 : orbits of doubling on the units of the odd part = 6 ; factors of Phi mod 2 = 6 ; residue degree = 6
+PASS  level 63: places over 2 = orbits of doubling
+   (14 and 18 have the rings of 7 and 9: Phi_14(T) = Phi_7(-T), Phi_18(T) = Phi_9(-T))
+PASS  Phi_14(T) = Phi_7(-T), Phi_18(T) = Phi_9(-T)
+PASS  the partial degree maps at 63 are x29 and x37, and x29.x37 = x2
+PASS  six places over 2 at level 63 (cosets of <2>)
+PASS  the six places modulo the two partial steps: 2 = (one place at 9) x (two at 7)
+PASS  x10 generates exactly the multiplications that fix the nine-part
+PASS  the decimal step: identity on the nine marks, a generator modulo 7, and x10 = x2.x5
+== 7. The fibre at 2 of the products over F1 (geometric points) ==
+PASS  7 x 7: 36 geometric points, 12 closed points, 4 = 2 x 2 classes under the partial Frobenii
+PASS  the leg block P+ x P- is one class of nine points (Proposition 10.2)
+PASS  on the graph labels a = e2/e1 the partial Frobenii act as a -> 4a and a -> 2a
+PASS  9 x 7 x 7: 216 geometric points, 36 closed points, 4 = 1 x 2 x 2 classes
+== 8. The decimal step and the register theorem ==
+   bases to 400 with B = 1 mod 9 and B primitive mod 7: [10, 19, 73, 82, 136, 145, 199, 208, 262, 271, 325, 334, 388, 397]
+PASS  10, 19, 73, 82 lead the carriers (as the source states)
+   NOTE: both conditions name 9 and 7, so the stage 'ten' presupposes the stages 'nine' and 'seven'.
+PASS  7 is the least prime with full period in base ten (full reptend primes: [7, 17, 19, 23, 29, 47])
+PASS  the digits of 1/7 are 1,4,2,8,5,7, the units modulo 9
+   null model: (base, full-period prime below it) pairs tested: 6393 ; digit set = units mod (base-1): [(3, 2), (5, 3), (10, 7)]
+== 9. The prime 3 at level 9, and the step over Z ==
+PASS  Phi_9 = (T - 1)^6 modulo 3: 3 is totally ramified, one place, residue field F_3
+PASS  no automorphism zeta -> zeta^a of Z[zeta_9] is congruent to the cube map modulo 3
+PASS  level 9: the component idempotents sum to 1
+   level 9 : psi_3 on the idempotents: {1: 'e1+e3', 3: 'e9', 9: '0'}
+PASS  level 9: psi_3 kills the top component e_9
+   components where x3 is a bijection of the marks: [1] (Proposition 11.6(b) leaves level 1 open, and level 2 at 14 and 18)
+PASS  level 9: the open components are exactly those of Proposition 11.6(b)
+PASS  level 7: the component idempotents sum to 1
+   level 7 : psi_7 on the idempotents: {1: 'e1+e7', 7: '0'}
+PASS  level 7: psi_7 kills the top component e_7
+   components where x7 is a bijection of the marks: [1] (Proposition 11.6(b) leaves level 1 open, and level 2 at 14 and 18)
+PASS  level 7: the open components are exactly those of Proposition 11.6(b)
+PASS  level 18: the component idempotents sum to 1
+   level 18 : psi_3 on the idempotents: {1: 'e1+e3', 2: 'e2+e6', 3: 'e9', 6: 'e18', 9: '0', 18: '0'}
+PASS  level 18: psi_3 kills the top component e_18
+   components where x3 is a bijection of the marks: [1, 2] (Proposition 11.6(b) leaves level 1 open, and level 2 at 14 and 18)
+PASS  level 18: the open components are exactly those of Proposition 11.6(b)
+PASS  level 14: the component idempotents sum to 1
+   level 14 : psi_7 on the idempotents: {1: 'e1+e7', 2: 'e2+e14', 7: '0', 14: '0'}
+PASS  level 14: psi_7 kills the top component e_14
+   components where x7 is a bijection of the marks: [1, 2] (Proposition 11.6(b) leaves level 1 open, and level 2 at 14 and 18)
+PASS  level 14: the open components are exactly those of Proposition 11.6(b)
+PASS  Soule's ring Z[T]/(T^N - 1), N = 7, 9, 63: T -> T^p is congruent to the p-th power modulo p (p = 2, 3, 5, 7; random tests)
+PASS  psi_p descends to Z[zeta_N] exactly when p does not divide N (N = 7, 9, 63; p = 2, 3, 5, 7)
+PASS  over Z the p-th power map is not additive
+PASS  over Z the identity satisfies x^p = x mod p (Fermat): the only Frobenius lift of Z is the identity
+== 10. The realization map (not used by Definition F) ==
+PASS  cos 40 degrees has minimal polynomial 8x^3 - 6x + 1, irreducible over Q (degree 3)
+
+FAILURES: 0
+real 113.55
+user 109.36
+sys 1.26
+exit 0

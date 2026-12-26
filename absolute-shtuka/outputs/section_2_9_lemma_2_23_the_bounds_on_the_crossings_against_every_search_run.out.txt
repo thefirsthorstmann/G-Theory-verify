@@ -1,0 +1,31 @@
+  ok  v3_n12_C_full_lb0: n = 12, closed: one-stroke drawings 0
+  ok  v3_n12_O_B25_lb1: n = 12, open, 427 drawings (cap 25): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 4 at (X, TL, drawings) [(19, 12, 3), (20, 14, 3)]
+  ok  v3_n12_O_B25_lb2: n = 12, open, 427 drawings (cap 25): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 4 at (X, TL, drawings) [(19, 12, 3), (20, 14, 3)]
+  ok  v3_n12_O_full_lb0: n = 12, open, 2083 drawings (cap 399): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 4 at (X, TL, drawings) [(19, 12, 3), (20, 14, 3)]
+  ok  v3_n12_X_full_lb0: n = 12, crossed, 8557 drawings (cap 399): X >= n + 7 at every drawing; least X - n = 8
+  ok  v3_n15_C_full_lb0: n = 15, closed: one-stroke drawings 0
+  ok  v3_n15_O_B24_lb2: n = 15, open, 75 drawings (cap 24): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 5 at (X, TL, drawings) [(23, 12, 15), (24, 14, 12)]
+  ok  v3_n15_O_B28_lb1: n = 15, open, 4326 drawings (cap 28): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 5 at (X, TL, drawings) [(23, 12, 15), (24, 14, 12), (25, 16, 9)]
+  ok  v3_n15_O_B28_lb2: n = 15, open, 4326 drawings (cap 28): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 5 at (X, TL, drawings) [(23, 12, 15), (24, 14, 12), (25, 16, 9)]
+  ok  v3_n15_O_full_lb0: n = 15, open, 1530168 drawings (cap 399): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 5 at (X, TL, drawings) [(23, 12, 15), (24, 14, 12), (25, 16, 9)]
+  ok  v3_n15_X_B24_lb1: n = 15, crossed, 410 drawings (cap 24): X >= n + 7 at every drawing; least X - n = 7
+  ok  v3_n15_X_full_lb0: n = 15, crossed, 7783824 drawings (cap 399): X >= n + 7 at every drawing; least X - n = 7
+  ok  v3_n18_C_full_lb0: n = 18, closed: one-stroke drawings 0
+  ok  v3_n18_O_B15_lb2: n = 18, open, 0 drawings (cap 15): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = - at (X, TL, drawings) []
+  ok  v3_n18_O_B21_lb2: n = 18, open, 8 drawings (cap 21): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 3 at (X, TL, drawings) [(21, 6, 8)]
+  ok  v3_n18_O_B22_lb2: n = 18, open, 68 drawings (cap 22): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 3 at (X, TL, drawings) [(21, 6, 8), (22, 8, 12)]
+  ok  v3_n18_O_B27_lb2: n = 18, open, 9229 drawings (cap 27): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 3 at (X, TL, drawings) [(21, 6, 8), (22, 8, 12)]
+  ok  v3_n18_X_B26_lb1: n = 18, crossed, 48 drawings (cap 26): X >= n + 7 at every drawing; least X - n = 8
+  ok  v3_n21_O_B15_lb2: n = 21, open, 0 drawings (cap 15): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = - at (X, TL, drawings) []
+  ok  v3_n21_O_B24_lb2: n = 21, open, 64 drawings (cap 24): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 3 at (X, TL, drawings) [(24, 6, 64)]
+  ok  v3_n24_O_B15_lb2: n = 24, open, 0 drawings (cap 15): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = - at (X, TL, drawings) []
+  ok  v3_n27_O_B15_lb2: n = 27, open, 0 drawings (cap 15): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = - at (X, TL, drawings) []
+  ok  v3_n9_C_full_lb0: n = 9, closed: one-stroke drawings 0
+  ok  v3_n9_O_full_lb0: n = 9, open, 6 drawings (cap 399): X >= n + g - 3 and the port bound hold at every bin; least X - (n + g - 3) = 3 at (X, TL, drawings) [(15, 12, 3)]
+  ok  v3_n9_X_full_lb0: n = 9, crossed, 27 drawings (cap 399): X >= n + 7 at every drawing; least X - n = 9
+
+failures: 0 []
+real 0.17
+user 0.10
+sys 0.05
+exit 0

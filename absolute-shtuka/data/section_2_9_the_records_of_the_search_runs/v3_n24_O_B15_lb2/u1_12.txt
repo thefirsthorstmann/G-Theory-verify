@@ -1,0 +1,5 @@
+RUN n=24 type=O B=15 u1=12 lb=2
+NODES 18
+STROKES 0
+SECONDS 0
+END

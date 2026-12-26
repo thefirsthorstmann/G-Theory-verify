@@ -1,0 +1,26 @@
+weights of tail I : closed form equals the symbolic expansion (64 of 64)
+weights of tail Ga: closed form equals the symbolic expansion (64 of 64)
+weights of tail Gb: closed form equals the symbolic expansion (64 of 64)
+weights of tail Gc: closed form equals the symbolic expansion (64 of 64)
+closed form against the 2x2 product, 400 random words x 4 tails: max |difference| = 3.2e-14
+n =  5 tail I : |C| =  464 here,  464 in the enumerated sets: EQUAL
+n =  5 tail Ga: |C| =    0 here,    0 in the enumerated sets: EQUAL
+n =  5 tail Gb: |C| =    0 here,    0 in the enumerated sets: EQUAL
+n =  5 tail Gc: |C| =  728 here,  728 in the enumerated sets: EQUAL
+n =  9 tail I : |C| =  144 here,  144 in the enumerated sets: EQUAL
+n =  9 tail Ga: |C| =  324 here,  324 in the enumerated sets: EQUAL
+n =  9 tail Gb: |C| =  324 here,  324 in the enumerated sets: EQUAL
+n =  9 tail Gc: |C| =  288 here,  288 in the enumerated sets: EQUAL
+n = 15 tail I : |C| =  288 here,  288 in the enumerated sets: EQUAL
+n = 15 tail Ga: |C| =   96 here,   96 in the enumerated sets: EQUAL
+n = 15 tail Gb: |C| =   96 here,   96 in the enumerated sets: EQUAL
+n = 15 tail Gc: |C| =  432 here,  432 in the enumerated sets: EQUAL
+n = 21 tail I : |C| =  336 here,  336 in the enumerated sets: EQUAL
+n = 21 tail Ga: |C| =  144 here,  144 in the enumerated sets: EQUAL
+n = 21 tail Gb: |C| =  144 here,  144 in the enumerated sets: EQUAL
+n = 21 tail Gc: |C| =   48 here,   48 in the enumerated sets: EQUAL
+all checks passed
+real 7.33
+user 6.08
+sys 1.07
+exit 0

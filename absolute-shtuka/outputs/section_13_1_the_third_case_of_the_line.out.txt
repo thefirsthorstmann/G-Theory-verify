@@ -1,0 +1,33 @@
+Proposition 13.1.48: the third case of the line.
+python 3.9.6, sympy 1.14.0
+Section 1. The entries of the first-order system of the third case, in the order of the proof.
+  ok    the lower left entry of the coefficient of T^0 is s1^2 (psi1(r) - r), and that of T is s1^2 (psi1(c) - c) - 2 s1 (psi1(r) - r)
+  ok    with r and c constant: the coefficient of T^0 has upper left entry s1^2 (psi1(p) - p) + omega r and lower right entry s1^2 (psi1(t) - t) - omega r
+  ok    with r = 0 and c, p, t constant: the coefficient of T^0 has upper right entry s1^2 (psi1(q) - q) + omega (t - p) - y0' (2 s1 (a - psi1(a)) + phi c)
+  ok    and the coefficient of T has upper left entry s1^2 (psi1(a) - a) + omega c and upper right entry s1^2 (psi1(b) - b) - omega (psi1(a) + a) + phi (t - p) - 2 s1 (psi1(q) - q) - y0 (2 s1 (a - psi1(a)) + phi c) + y0' (a - psi1(a))
+  ok    for omega = 0 (phi' = s1 phi): y = a N' + b N0 with a, b constant (N' = diag(1, -1)) and y' = q N0 constant solve the system, with x = 0 and x' = 2 a phi N0, so the solution is not separated when a != 0
+  ok    k = 1: at the order k, tr Y' + det Y = tr y' - y0 y21, tr(Y Y') = y0 y'21 + y0' y21 and det Y' = -y0' y'21
+  ok    k = 2: at the order k, tr Y' + det Y = tr y' - y0 y21, tr(Y Y') = y0 y'21 + y0' y21 and det Y' = -y0' y'21
+  ok    phi = 1 + s1, phi' = s1: below the first order that is not separated, the constant coefficients are multiples of N0
+  ok    phi = 0, phi' = s1^2: below the first order that is not separated, the constant coefficients are multiples of N0
+  (0.5 s)
+Section 2. First-order solutions at restrictions of the third case.
+  phi = 1, phi' = 0, y0 = 1, y0' = 0, omega = -s1: 2 free constants, separated: True (0.9 s)
+  ok    phi = 1, phi' = 0, y0 = 1, y0' = 0 (omega = -s1, not of the form s1^2 (psi1(kappa) - kappa)): the restriction holds and every first-order solution of degree at most 3 is separated
+  phi = s1, phi' = 0, y0 = 0, y0' = 1, omega = -s1**2: 2 free constants, separated: True (0.7 s)
+  ok    phi = s1, phi' = 0, y0 = 0, y0' = 1 (omega = -s1**2, not of the form s1^2 (psi1(kappa) - kappa)): the restriction holds and every first-order solution of degree at most 3 is separated
+  phi = 0, phi' = s1, y0 = 1, y0' = 1, omega = s1: 2 free constants, separated: True (0.8 s)
+  ok    phi = 0, phi' = s1, y0 = 1, y0' = 1 (omega = s1, not of the form s1^2 (psi1(kappa) - kappa)): the restriction holds and every first-order solution of degree at most 3 is separated
+  phi = 1, phi' = 2*s1, y0 = 2, y0' = 0, omega = s1: 2 free constants, separated: True (0.8 s)
+  ok    phi = 1, phi' = 2*s1, y0 = 2, y0' = 0 (omega = s1, not of the form s1^2 (psi1(kappa) - kappa)): the restriction holds and every first-order solution of degree at most 3 is separated
+  phi = s1, phi' = s1**3, y0 = 1, y0' = -1, omega = s1**3 - s1**2: 2 free constants, separated: True (0.8 s)
+  ok    phi = s1, phi' = s1**3, y0 = 1, y0' = -1 (omega = s1**3 - s1**2, not of the form s1^2 (psi1(kappa) - kappa)): the restriction holds and every first-order solution of degree at most 3 is separated
+  phi = 1, phi' = s1, y0 = 1, y0' = 0, omega = 0: 4 free constants, separated: False (0.5 s)
+  ok    phi = 1, phi' = s1, y0 = 1, y0' = 0 (omega = 0): the restriction holds and some first-order solution is not separated
+  (4.9 s)
+
+15 checks, 0 failed, 0 sections stopped by an error; 4.9 s
+real 5.54
+user 5.31
+sys 0.13
+exit 0

@@ -1,0 +1,37 @@
+ok    test_the_models_of_t_c_are_the_cycles  (0.2 s)
+      -> 154
+ok    test_no_proper_part_carried_into_itself_is_the_return_without_a_start  (0.7 s)
+      -> {1: 1, 2: 1, 3: 2, 4: 6, 5: 24, 6: 120}
+ok    test_line_92s_first_premise_follows_from_its_second  (0.6 s)
+      -> True
+ok    test_nondegeneracy_has_four_equivalent_forms  (0.0 s)
+      -> True
+ok    test_lemma_2_4_and_proposition_2_5  (0.1 s)
+      -> {3: 0, 6: 0, 9: 59, 12: 20159}
+ok    test_least_action_selections_and_non_monotonicity  (0.1 s)
+      -> {'T_C': 1, 'T_C + nondegeneracy': 2, 'T_C drawn as a closed line': 3, 'T_C + requirement (3)': 9}
+ok    test_g_the_non_generators_form_a_triangle_only_at_nine  (0.5 s)
+      -> ([9], [8, 9, 16, 25, 27, 32, 49, 64, 81])
+ok    test_every_mark_off_the_triangle_generates_only_at_nine  (0.0 s)
+      -> [9]
+ok    test_three_orbit_sizes_with_triangles_in_the_middle_only_at_nine  (0.9 s)
+      -> [9]
+ok    test_local_minimality_under_two_moves  (0.2 s)
+      -> (20159, 4000)
+ok    test_the_figure_fixes_the_top_mark_and_the_bare_circle_fixes_none  (0.1 s)
+      -> (72, [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 8, 7, 6, 5, 4, 3, 2, 1)], {'142857': 0, '147528': 3, '174258': 6})
+ok    test_no_run_or_scaling_draws_a_line_of_class_a  (0.0 s)
+      -> [1, 2, 4, 8, 7, 5]
+ok    test_a_chord_between_neighbouring_marks_closes_with_its_arc  (1.9 s)
+      -> 16402
+ok    test_definition_2_2_reproduces_proposition_2_8  (0.0 s)
+      -> {'142857': 15, '147285': 19, '147528': 15, '148527': 19, '152847': 19, '174258': 15}
+ok    test_fewest_crossings_across_circles_an_independent_check_for_f8  (24.3 s)
+      -> (19, [(1, 3, 5, 7, 9, 11, 2, 6, 10), (1, 3, 5, 7, 10, 2, 6, 9, 11), (1, 3, 6, 10, 2, 5, 7, 9, 11)], 15, [(23, (1, 3, 6, 8, 4, 2, 13, 11, 9, 7, 12, 14)), (23, (1, 3, 6, 8, 13, 11, 9, 7, 4, 2, 12, 14))])
+ok    test_vector_first_or_circle_first  (0.0 s)
+      -> (8, (3, 9))
+16 of 16 passed in 29.5 s
+real 29.55
+user 28.92
+sys 0.23
+exit 0

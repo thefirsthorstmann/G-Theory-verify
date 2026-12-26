@@ -1,0 +1,21 @@
+the product lemma with its sign: the six terms of A(r) multiply to g(r) Ps a_r a_(2r) on 276480 of 276480 (pair, class) checks
+Lemma 13.4.15 (the pure pairs): a_(2r) a_(4r) = g(r) g(4r), the pair {2r, 4r} is a pair of sum -r, and its term is -Ps (-1)^[2r~4r] g(r) g(4r): 17280 of 17280 checks on the 2,880 candidates; the rest F_r = A(r) - c(r) a_r - rho_r takes the values {-2: 4608, 0: 8640, 2: 4032}
+the 2,880 candidates, with the sum rule, its residues, B and the prime above 7:
+  no range test: 168 close and pass, 216 pass without closing
+  the range test after Lemma 13.4.14: 168 close and pass, 72 pass without closing, the orbit of 123645 ++-+--: True
+  the sharpened range test: 168 close and pass, 0 pass without closing
+the orbit of 123645 ++-+--: 72 pairs, all of pairing type ADD with Ps = -1 and N = A(0)
+  12 pairs: extremal classes r = 1 (c a = -3, rho = -1) and 6 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  12 pairs: extremal classes r = 2 (c a = -3, rho = -1) and 5 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  12 pairs: extremal classes r = 3 (c a = -3, rho = -1) and 4 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  12 pairs: extremal classes r = 4 (c a = -3, rho = -1) and 3 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  12 pairs: extremal classes r = 5 (c a = -3, rho = -1) and 2 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  12 pairs: extremal classes r = 6 (c a = -3, rho = -1) and 1 (c a = +3, rho = +1); A(r) in [-6, -2] and A(-r) in [2, 6]; values -4 and 4
+  closing completions keeping c(r) a_r, the products, B, A(0) and N, per pair: {16: 72}
+  terms changed by the completions (class kind, term, changed by): {('extremal', 'mixed', 'none'): 144, ('extremal', 'pure', 'every'): 144, ('extremal', 'tau', 'every'): 144, ('other', 'mixed', 'some'): 288, ('other', 'pure', 'some'): 288, ('other', 'tau', 'some'): 288}
+
+ALL CHECKS PASSED
+real 9.93
+user 9.86
+sys 0.04
+exit 0

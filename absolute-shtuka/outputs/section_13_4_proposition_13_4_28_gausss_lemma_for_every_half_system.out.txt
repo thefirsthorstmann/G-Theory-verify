@@ -1,0 +1,17 @@
+p =  5: half systems 4; Gauss's lemma for every H and u: True; inversion product = (-1/p) for every H: False; largest group of plain scalings 2 (expected 2); a non-residue acts plainly for some H: False
+p =  7: half systems 8; Gauss's lemma for every H and u: True; inversion product = (-1/p) for every H: False; largest group of plain scalings 6 (expected 6); a non-residue acts plainly for some H: True; the quadratic residues make every scaling plain: True
+p = 11: half systems 32; Gauss's lemma for every H and u: True; inversion product = (-1/p) for every H: False; largest group of plain scalings 10 (expected 10); a non-residue acts plainly for some H: True; the quadratic residues make every scaling plain: True
+p = 13: half systems 64; Gauss's lemma for every H and u: True; inversion product = (-1/p) for every H: False; largest group of plain scalings 6 (expected 6); a non-residue acts plainly for some H: False
+p = 17: half systems 256; Gauss's lemma for every H and u: True; inversion product = (-1/p) for every H: False; largest group of plain scalings 2 (expected 2); a non-residue acts plainly for some H: False
+p = 5, H = {1, 2}, u = 2: s = +1 at t = 1 and -1 at t = 2: True; u^2 = -1 (mod 5): True
+p = 5, H = {1, 2}, u = 3: s = +1 at t = 1 and -1 at t = 2: False; u^2 = -1 (mod 5): True
+p =  5, generator u = 2: Lemma N.5's scaling formula on 3,000 random pairs: False; closing pairs 298, every one carried onto a closing pair: True
+p =  7, generator u = 3: Lemma N.5's scaling formula on 3,000 random pairs: False; closing pairs 288, every one carried onto a closing pair: True
+p = 11, generator u = 2: Lemma N.5's scaling formula on 3,000 random pairs: False; closing pairs 60, every one carried onto a closing pair: True
+p = 13, generator u = 2: Lemma N.5's scaling formula on 3,000 random pairs: False; closing pairs 228, every one carried onto a closing pair: True
+p = 17, generator u = 3: Lemma N.5's scaling formula on 3,000 random pairs: False; closing pairs 96, every one carried onto a closing pair: True
+ALL HOLD: False
+real 30.12
+user 29.88
+sys 0.17
+exit 0

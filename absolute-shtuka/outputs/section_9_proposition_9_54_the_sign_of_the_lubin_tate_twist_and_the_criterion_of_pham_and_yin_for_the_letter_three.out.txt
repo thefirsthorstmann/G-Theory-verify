@@ -1,0 +1,16 @@
+== A. the count of Proposition 9.53 and the sign of the twist
+  PASS  jump -2: dim_Q2 H^1_f(G_K, U+) = 24, dim_E = 6 = [K : E] dim U+ = 3 * 2; jump +2: 0
+
+== B. the Lubin-Tate series pi_0 X + X^4 and the cubic Kummer character
+  PASS  f(zeta X) = zeta f(X) for zeta in mu_3, so [zeta](X) = zeta X; f(X) = X (X^3 + pi_0), so the nonzero roots are the cube roots of -pi_0, among them -pi_0^(1/3); hence g(alpha)/alpha = g(pi_0^(1/3))/pi_0^(1/3) = kappa(g)
+
+== C. the criterion of Pham and Yin, Proposition 4.21, p = 2
+  PASS  letter 3: sums [1, 0, 1, 0, 1, 0], all <= p - 1 = 1, strict at 3 of the six j: the criterion applies
+  PASS  letter 5: sums [1, 1, 1, 1, 1, 1], equality at every j: the criterion does not apply
+
+FAILS 0
+time 0.0 s
+real 0.46
+user 0.38
+sys 0.07
+exit 0

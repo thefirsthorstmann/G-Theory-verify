@@ -1,0 +1,32 @@
+====================================================================================================
+Proposition 13.2.3: every lift of the square, and the minuscule lift at both places, through the two-legged model (exact)
+====================================================================================================
+reused: section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py sha256 eeffeed4eeef4980074ba1f9a165dfef076b358e15f11a933759e9c91fd3c838 (source up to its V5 loop)
+[HOLDS] C0 section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py's checks V1 to V4 hold again on the way: 8 held, 0 failing
+[HOLDS] C0 v(pi) = v(pibar) = 1 at P+ (and at P-): pi - u^(2^n) and pibar - u^(2^n) are Eisenstein, irreducible
+[HOLDS] C1 minuscule generic lift at P-: four pairwise coprime legs: 96 squares
+[HOLDS] C1 det of the numerator = (-i)^2 l lbar l2 l2bar, so det R' = (-i)^2 (l/lbar)(l2/l2bar)
+[HOLDS] C1 numerator nonzero modulo every leg: exponents (0,1) at pi-type legs, (-1,0) at conjugate legs
+[HOLDS] C1 numerator integral over Z[zeta_28][u], and R'(0) = W (numerator value pibar^2 W)
+[HOLDS] C2 generic lift of X, both places, both letters: the legs and their conjugates are four pairwise coprime polynomials, so R (det 1, denominator l1 l2) is integral and invertible at the conjugate legs: 4 (letter, place) pairs
+[HOLDS] C3 frame and translate lifts: legs coincide exactly at P+ (frame) and at P- (translate), elsewhere they are pi - u and pi - u^(2^n): 384 squares
+[HOLDS] C3 numerators integral, det R = 1, R(0) = W
+[HOLDS] C3 at the Frobenius-translate places the two legs are coprime and R is exactly one coroot at each
+[HOLDS] C3 each step of the chain (L0, X1 L0, R L0) is one coroot at its own leg
+[HOLDS] C3 at coinciding legs R has position (k,-k) with 0 <= k <= 2
+C3 tally (lift, letter, place, k or kind): count
+    ('frame', 3, '+', 2): 48
+    ('frame', 3, '-', 'one coroot at each of two coprime legs'): 48
+    ('frame', 5, '+', 2): 48
+    ('frame', 5, '-', 'one coroot at each of two coprime legs'): 48
+    ('translate', 3, '+', 'one coroot at each of two coprime legs'): 48
+    ('translate', 3, '-', 2): 48
+    ('translate', 5, '+', 'one coroot at each of two coprime legs'): 48
+    ('translate', 5, '-', 2): 48
+----------------------------------------------------------------------------------------------------
+claims failing: 0
+runtime 16.2 s
+real 16.31
+user 15.93
+sys 0.13
+exit 0

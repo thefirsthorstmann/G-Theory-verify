@@ -1,0 +1,14 @@
+u =  1 (1 mod 5, 1 mod 4): the pair of u m is (j + 0, 1 S): exceptions on all 262,144 tuples: 0
+u =  3 (3 mod 5, 3 mod 4): the pair of u m is (j + 1, -q_(k-1) q_(k+1) S): exceptions on all 262,144 tuples: 0
+u =  7 (2 mod 5, 3 mod 4): the pair of u m is (j + 1, -q_(k-1) q_(k+1) S): exceptions on all 262,144 tuples: 0
+u =  9 (4 mod 5, 1 mod 4): the pair of u m is (j + 0, 1 S): exceptions on all 262,144 tuples: 0
+u = 11 (1 mod 5, 3 mod 4): the pair of u m is (j + 0, -1 S): exceptions on all 262,144 tuples: 0
+u = 13 (3 mod 5, 1 mod 4): the pair of u m is (j + 1, q_(k-1) q_(k+1) S): exceptions on all 262,144 tuples: 0
+u = 17 (2 mod 5, 1 mod 4): the pair of u m is (j + 1, q_(k-1) q_(k+1) S): exceptions on all 262,144 tuples: 0
+u = 19 (4 mod 5, 3 mod 4): the pair of u m is (j + 0, -1 S): exceptions on all 262,144 tuples: 0
+
+ALL CHECKS PASSED
+real 16.67
+user 16.41
+sys 0.15
+exit 0

@@ -1,0 +1,10 @@
+(3/17) = (11/17) = (7/17) = -1 and (15/17) = (16/17) = (13/17) = (9/17) = 1: True
+the formulas for A(0), A(15), A(16), A(13), A(3) and A(11), with the tail I or Gc for every such sign datum: True
+the table of (A(3), A(11)) over the six positions of Y and the three choices of x*: True
+the cases left by A(3) and A(11), with A(7) and A(9): [((1, 2), 3, 2, 'Gc', 1, -3), ((2, 3), 5, 3, 'I', 5, 1)] : True
+A(15), A(16) and A(13) at their values force delta_z = 1 and exactly one -1 on X: True ; closing pairs on {1, 1, 1, 2, 2, 8}: 0
+ALL HOLD: True
+real 1.39
+user 1.29
+sys 0.08
+exit 0

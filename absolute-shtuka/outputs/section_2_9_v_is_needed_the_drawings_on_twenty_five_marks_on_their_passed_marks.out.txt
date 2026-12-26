@@ -1,0 +1,12 @@
+the eight reduce to one drawing on nine passed marks, V V S V S S V S V; vector places 0-3-1-8-6, scalar places 2-4-7-5
+on the nine-mark circle: 1 curve(s) with every switch open, 11 crossings
+kept by the mirror through the start of the nine-mark circle: True
+each of the forty drawings under the five turns reduces to it up to the maps of the nine-mark circle: checked
+fifteen-mark circle, pentagon at 0-3-6-9-12: 181439 lines; drawings in one stroke with at most 25 crossings: [(25, 285)]
+   settings at 25: [('open', 'open')]
+   classes under the ten maps: 31; kept by the mirror through 0: 5
+all checks passed; runtime 31 s
+real 30.91
+user 30.30
+sys 0.24
+exit 0

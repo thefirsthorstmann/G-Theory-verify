@@ -1,0 +1,33 @@
+1. twelve marks, 300 random admissible lines (seed 20261231): within four chords and within three chords, the enumeration equals the lines found by shared chords among all 20160 lines [11.1 s]
+2. fifteen marks, 1-3-14-12-9-7-4-2-6-8-11-13 (X = 25): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 13, to X = [23, 24]
+2. fifteen marks, 1-3-6-8-11-13-9-7-4-2-14-12 (X = 25): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 13, to X = [23, 24]
+2. fifteen marks, 1-3-6-8-4-2-14-12-9-7-11-13 (X = 25): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 13, to X = [23, 24]
+2. fifteen marks, 1-3-14-11-13-4-2-6-8-12-9-7 (X = 27): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 17, to X = [23, 24, 25, 26]
+2. fifteen marks, 1-3-14-12-8-11-13-4-2-6-9-7 (X = 27): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 17, to X = [23, 24, 25, 26]
+2. fifteen marks, 1-3-7-4-2-11-13-9-6-8-14-12 (X = 27): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 17, to X = [23, 24, 25, 26]
+   [13.1 s]
+   replayed descents: 500 [201.2 s]
+   replayed descents: 1000 [394.6 s]
+   replayed descents: 1500 [592.0 s]
+   replayed descents: 2000 [790.7 s]
+3. the replay of section_2_9_the_exchange_description_on_eighteen_marks.py's 2,000 descents on eighteen marks: X at the end: 21: 1972, 26: 27, 29: 1; distinct end lines: 20
+4. the 12 distinct end lines with more than 21 crossings, each tested by every exchange of at most four chords:
+   1-15-17-13-3-5-7-9-11-8-10-4-2-14-16 X = 26 (reached by 2 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [792.0 s]
+   1-15-17-13-3-5-8-10-7-9-11-4-2-14-16 X = 26 (reached by 2 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [793.2 s]
+   1-3-11-7-9-5-8-10-4-2-13-15-17-14-16 X = 26 (reached by 5 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [794.5 s]
+   1-3-11-7-9-5-8-10-4-2-14-16-13-15-17 X = 26 (reached by 1 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [795.7 s]
+   1-3-17-2-4-16-14-7-9-11-8-10-13-15-5 X = 26 (reached by 2 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [796.9 s]
+   1-3-17-2-4-16-14-8-10-7-9-11-13-15-5 X = 26 (reached by 2 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [798.1 s]
+   1-3-5-16-14-8-10-13-9-11-7-15-17-2-4 X = 26 (reached by 1 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [799.4 s]
+   1-3-5-2-4-16-14-8-10-13-9-11-7-15-17 X = 26 (reached by 2 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [800.6 s]
+   1-3-5-2-4-7-9-17-13-15-11-14-16-10-8 X = 26 (reached by 5 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [801.8 s]
+   1-3-5-7-9-17-13-15-11-14-16-10-8-2-4 X = 26 (reached by 1 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [803.0 s]
+   1-5-3-7-4-2-8-10-17-15-13-16-14-11-9 X = 26 (reached by 4 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 10; the lowest X reached 22 [804.2 s]
+   1-15-17-13-11-9-7-4-8-10-3-5-2-14-16 X = 29 (reached by 1 descents): lowering exchanges that keep one stroke: two chords 0, three chords 0, four chords 28; the lowest X reached 25 [805.5 s]
+   end lines with no lowering exchange of at most four chords: 0 of 12
+   end lines with 21 crossings: 8, reached by [236, 243, 244, 244, 246, 248, 253, 258] descents
+runtime 805.5 s
+real 805.68
+user 784.76
+sys 6.83
+exit 0

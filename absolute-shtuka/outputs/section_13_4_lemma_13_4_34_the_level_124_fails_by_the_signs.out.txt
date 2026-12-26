@@ -1,0 +1,10 @@
+the 15 parity multisets are the images u.{1,1,1,4,8,15}, u in (Z/31)^x: True
+K(0) = 2, K = 3 on W + 1 and W - 1 (16 residues), K = 1 on the other 14: True ; W = [3, 4, 11, 12, 19, 20, 27, 28]
+every arrangement (120) and sign datum: |M| = 3 on some residue of W + 1 and |M(1)| = 1: True
+for all 20 sets of places, the adjacency map hits d or d + (1,1,1) for every d: True
+pairs examined: 115200 ; satisfying the class conditions modulo 16: 0 ; exactly: 0
+ALL HOLD: True
+real 0.86
+user 0.79
+sys 0.07
+exit 0

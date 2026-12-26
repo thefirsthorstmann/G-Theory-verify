@@ -1,0 +1,31 @@
+84: j -> d = 3*5^j mod 7: [3, 1, 5, 4, 6, 2]; d(j+3) = -d(j)
+  132645 ++++++ -> j = (1, 0, 5, 4, 3, 2), S = ++++++: 84: (i) progression, S all +; case set 12 pairs, invariant, equal to the orbit: True
+  132645 ------ -> j = (1, 0, 5, 4, 3, 2), S = ------: 84: (i) progression, S all -; case set 12 pairs, invariant, equal to the orbit: True
+  124356 --++-- -> j = (1, 5, 3, 0, 2, 4), S = --++--: 84: (ii) steps 2 and 4; case set 36 pairs, invariant, equal to the orbit: True
+  125643 +--+-- -> j = (1, 5, 2, 4, 3, 0), S = +--+--: 84: (ii) steps 4 and odd; case set 36 pairs, invariant, equal to the orbit: True
+  123546 -+++-- -> j = (1, 5, 0, 2, 3, 4), S = -+++--: 84: (iii) edge and steps 4 and odd; case set 72 pairs, invariant, equal to the orbit: True
+  AEE pairings by entry steps {t1, t2}: {(1, 5): 36, (1, 2): 36, (4, 5): 36, (2, 4): 36}
+36: case labels and sizes: {'36: alternate places minus': 36, '36: constant signs': 72, '36: one minus, type 222': 72, '36: one minus, type 51': 54, '36: two adjacent minus': 36}
+  representatives of Theorem 9 (translated by j = -t) fall in: {'a': ['36: constant signs'], 'b': ['36: two adjacent minus'], 'c222': ['36: one minus, type 222'], 'c51': ['36: one minus, type 51'], 'd': ['36: alternate places minus']}
+  36: one minus, type 51: 54 pairs, invariant True, saturation of its representatives True
+  36: constant signs: 72 pairs, invariant True, saturation of its representatives True
+  36: alternate places minus: 36 pairs, invariant True, saturation of its representatives True
+  36: one minus, type 222: 72 pairs, invariant True, saturation of its representatives True
+  36: two adjacent minus: 36 pairs, invariant True, saturation of its representatives True
+  adjacent case: the reading holds from exactly one place of A on all 36 pairs: True
+60: case labels and sizes: {'60: X, D an axis': 48, '60: X, D an edge through the place opposite z': 48, '60: Y alternating': 12, '60: Y consecutive': 24, '60: Y pair and isolated': 96}
+  60: Y consecutive: 24 pairs, 2 representatives from A.3, invariant True, saturation True
+  60: X, D an axis: 48 pairs, 1 representatives from A.3, invariant True, saturation True
+  60: X, D an edge through the place opposite z: 48 pairs, 1 representatives from A.3, invariant True, saturation True
+  60: Y pair and isolated: 96 pairs, 4 representatives from A.3, invariant True, saturation True
+  60: Y alternating: 12 pairs, 3 representatives from A.3, invariant True, saturation True
+20: case labels and sizes: {'20: alternating': 40, '20: consecutive, middles equal': 72, '20: consecutive, middles unequal': 24, '20: one class': 18, '20: pair and isolated, equal': 96, '20: pair and isolated, unequal': 48}
+  P = [1, 2, 3] (consecutive): zeros of A.2: I 6, Gc 10; equal to the rule's case set on this P: True
+  P = [1, 3, 5] (alternate): zeros of A.2: I 10, Gc 10; equal to the rule's case set on this P: True
+  P = [1, 2, 4] (pair): zeros of A.2: I 4, Gc 8; equal to the rule's case set on this P: True
+  one class: the rule's case equals Lemma 20.2 (two minus signs of the same parity, tail I, or opposite, tail Gc)
+all checks passed
+real 2.92
+user 2.74
+sys 0.10
+exit 0

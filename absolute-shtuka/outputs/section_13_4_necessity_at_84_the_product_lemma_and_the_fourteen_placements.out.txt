@@ -1,0 +1,82 @@
+six-term formula equals Lemma 21.1's A on 46080 pairs; failures 0
+monomial identity a_r prod a_V prod a_U = Ps a_r a_2r: failures 0 of 384
+edge-mark rule equals the direct edge count on all 720 placements: failures 0
+closing pairs: 168 (rational 96, Gauss 72); product lemma fails on 0
+14 placement orbits, sizes [36, 72, 72, 72, 72, 36, 36, 72, 72, 72, 36, 36, 12, 24], total 720
+d = 123456 (orbit 36)  g(1..6) = -+--+-  kQ +  kN +
+    a(1..6) = +-+-+-  s = +-+-+-  Ps -  A(0..6) =  1  4  4  4  0 -4  0  neither
+    a(1..6) = +----+  s = +----+  Ps +  A(0..6) =  1 -2  2  2  2  2 -2  neither
+    a(1..6) = -++++-  s = -++++-  Ps +  A(0..6) =  5  2  2 -2 -2  2  2  neither
+    a(1..6) = -+-+-+  s = -+-+-+  Ps -  A(0..6) =  1  0 -4  0  4  4  4  neither
+d = 123465 (orbit 72)  g(1..6) = -++--+  kQ +  kN -
+    a(1..6) = +-+-+-  s = +-+--+  Ps -  A(0..6) = -1  0  0  2  0 -2  2  neither
+    a(1..6) = +----+  s = +---+-  Ps +  A(0..6) = -1 -2  2  0 -2  0  0  neither
+    a(1..6) = -++++-  s = -+++-+  Ps +  A(0..6) =  3 -2  2  0 -2  0  0  neither
+    a(1..6) = -+-+-+  s = -+-++-  Ps -  A(0..6) = -1  0  0  2  0 -2  2  neither
+d = 123546 (orbit 72)  g(1..6) = ++--+-  kQ -  kN +
+    a(1..6) = +-+++-  s = +-+++-  Ps +  A(0..6) =  3  0  0 -2 -4  2  2  neither
+    a(1..6) = +--+-+  s = +---++  Ps -  A(0..6) = -1 -6 -2  0 -2  4  0  neither
+    a(1..6) = -++-+-  s = -+++--  Ps -  A(0..6) = -1  2  2 -4  2 -4 -4  CLOSES, A = 3 g7
+    a(1..6) = -+---+  s = -+---+  Ps +  A(0..6) = -1  0 -4  2  0  2 -2  neither
+d = 123564 (orbit 72)  g(1..6) = -+-+++  kQ -  kN -
+    a(1..6) = +++--+  s = +++-+-  Ps +  A(0..6) =  1  4  0 -4  0  0  0  neither
+    a(1..6) = ++--+-  s = ++-+--  Ps -  A(0..6) =  1 -2  2  2 -2 -2  2  neither
+    a(1..6) = --++-+  s = --+-++  Ps -  A(0..6) =  1  2  2 -2 -2  2 -2  neither
+    a(1..6) = ---++-  s = ---+-+  Ps +  A(0..6) =  5  0  0  0  0 -4 -4  neither
+d = 123645 (orbit 72)  g(1..6) = +---+-  kQ +  kN +
+    a(1..6) = +++-+-  s = +++--+  Ps +  A(0..6) =  5  2  2 -2  2 -2  2  neither
+    a(1..6) = ++---+  s = ++-+--  Ps -  A(0..6) =  1  0 -4  0  0  4  0  neither
+    a(1..6) = --+++-  s = --+-++  Ps -  A(0..6) =  1  0  4 -4  0 -4  4  neither
+    a(1..6) = ---+-+  s = ---++-  Ps +  A(0..6) =  1  2  2  2  2 -2 -2  neither
+d = 123654 (orbit 36)  g(1..6) = --++--  kQ +  kN +
+    a(1..6) = +-++-+  s = +-++-+  Ps +  A(0..6) = -3 -2  2 -6 -6  2 -2  neither
+    a(1..6) = +--++-  s = +---++  Ps -  A(0..6) = -3  0 -4  0  0  0  0  neither
+    a(1..6) = -++--+  s = -+++--  Ps -  A(0..6) = -3  0  0  0  0 -4  0  neither
+    a(1..6) = -+--+-  s = -+--+-  Ps +  A(0..6) =  1  6 -2  2  2 -2  6  neither
+d = 124356 (orbit 36)  g(1..6) = -++++-  kQ -  kN -
+    a(1..6) = +++---  s = ++-+--  Ps -  A(0..6) =  1  2 -2  2 -2  2 -2  neither
+    a(1..6) = ++--++  s = ++--++  Ps +  A(0..6) =  1 -4  4  4  4  4 -4  neither
+    a(1..6) = --++--  s = --++--  Ps +  A(0..6) =  5  0  0  0  0  0  0  CLOSES, rational, A = 5
+    a(1..6) = ---+++  s = --+-++  Ps -  A(0..6) =  1 -2  2 -2  2 -2  2  neither
+d = 124365 (orbit 72)  g(1..6) = --+++-  kQ +  kN -
+    a(1..6) = +-++--  s = +-++--  Ps -  A(0..6) = -1  0  0  2 -4  2  2  neither
+    a(1..6) = +--+++  s = +-+-++  Ps +  A(0..6) = -1 -2  2  4 -2  0  0  neither
+    a(1..6) = -++---  s = -+-+--  Ps +  A(0..6) =  3  2 -6  0 -2 -4  4  neither
+    a(1..6) = -+--++  s = -+--++  Ps -  A(0..6) = -1  4  0 -2  4 -2 -2  neither
+d = 125346 (orbit 72)  g(1..6) = --++-+  kQ +  kN -
+    a(1..6) = +-+++-  s = +-+++-  Ps +  A(0..6) =  3 -2  2  0 -2  0  0  neither
+    a(1..6) = +--+-+  s = +---++  Ps -  A(0..6) = -1  0  0 -2  0  2 -6  neither
+    a(1..6) = -++-+-  s = -+++--  Ps -  A(0..6) = -1 -4  4 -2  0 -6  2  neither
+    a(1..6) = -+---+  s = -+---+  Ps +  A(0..6) = -1  2 -2  0 -2  0  0  neither
+d = 125463 (orbit 72)  g(1..6) = +-+--+  kQ +  kN -
+    a(1..6) = +++-+-  s = +++--+  Ps +  A(0..6) =  7  2 -2  0  2 -4  4  neither
+    a(1..6) = ++---+  s = ++--+-  Ps -  A(0..6) =  3 -4 -4 -2  4  2  2  neither
+    a(1..6) = --+++-  s = --++-+  Ps -  A(0..6) =  3  0  0  2 -4 -2  2  neither
+    a(1..6) = ---+-+  s = ---++-  Ps +  A(0..6) =  3 -2  2  4  2  0 -4  neither
+d = 125643 (orbit 36)  g(1..6) = -+--+-  kQ +  kN +
+    a(1..6) = +-+-+-  s = +-+--+  Ps -  A(0..6) =  1  0 -4  0  0  0  4  neither
+    a(1..6) = +----+  s = +--+--  Ps +  A(0..6) =  1  2  2  2  2  2  2  CLOSES, rational, A = -1
+    a(1..6) = -++++-  s = -++-++  Ps +  A(0..6) =  5 -2 -2 -6 -6 -2 -2  neither
+    a(1..6) = -+-+-+  s = -+-++-  Ps -  A(0..6) =  1  4  0  0  0 -4  0  neither
+d = 132546 (orbit 36)  g(1..6) = ------  kQ -  kN -
+    a(1..6) = ++++++  s = ++++++  Ps +  A(0..6) =  5 -4 -4  0  0 -4 -4  neither
+    a(1..6) = ++-+--  s = +-+-+-  Ps -  A(0..6) =  1  2  2  6 -2  2 -2  neither
+    a(1..6) = --+-++  s = -+-+-+  Ps -  A(0..6) =  1 -2  2 -2  6  2  2  neither
+    a(1..6) = ------  s = ------  Ps +  A(0..6) =  1  0  4  0  0  4  0  neither
+d = 132645 (orbit 12)  g(1..6) = ++++++  kQ +  kN +
+    a(1..6) = ++++++  s = ++++++  Ps +  A(0..6) =  1 -2 -2 -2 -2 -2 -2  CLOSES, rational, A = 3
+    a(1..6) = ++-+--  s = +-+-+-  Ps -  A(0..6) = -3  4  4  0  4  0  0  neither
+    a(1..6) = --+-++  s = -+-+-+  Ps -  A(0..6) = -3  0  0  4  0  4  4  neither
+    a(1..6) = ------  s = ------  Ps +  A(0..6) = -3  2  2  2  2  2  2  CLOSES, rational, A = -5
+d = 134526 (orbit 24)  g(1..6) = --+-++  kQ -  kN +
+    a(1..6) = ++++++  s = ++++++  Ps +  A(0..6) =  7 -4 -4 -2 -4 -2 -2  neither
+    a(1..6) = ++-+--  s = +-+-+-  Ps -  A(0..6) =  3 -2 -2  4 -2  4  4  neither
+    a(1..6) = --+-++  s = -+-+-+  Ps -  A(0..6) =  3  2  2  0  2  0  0  neither
+    a(1..6) = ------  s = ------  Ps +  A(0..6) =  3  0  0  2  0  2  2  neither
+candidate rows printed: 56 (four per placement orbit)
+closing candidates 5; their orbits contain 168 pairs; equal to the closing set: True
+all checks passed
+real 14.18
+user 13.93
+sys 0.11
+exit 0

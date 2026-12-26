@@ -1,0 +1,91 @@
+== 1. The matrices of Proposition 13.1.16 ==
+   M(infinity) = [[1, 0], [2, 1]], L = N A^-1 = [[-1, 1], [-1, 1]], K = A N A^-2 = [[-2, 1], [-4, 2]]
+PASS  M(infinity) = A^2 = [[1, 0], [2, 1]], the identity modulo 2
+PASS  M' = M M(infinity)^-1 = X2 X1
+PASS  X2 = I + L v and X1 = I + K u
+PASS  L = [[-1, 1], [-1, 1]] and K = [[-2, 1], [-4, 2]]
+PASS  K^2 = L^2 = 0: the residues are square-zero
+PASS  X1^-1 = I - K u and X2^-1 = I - L v: each factor is invertible away from its own leg, with inverse polynomial in u or v
+PASS  det X1 = det X2 = det M' = 1
+PASS  X1 and X2 are the identity at infinity
+PASS  X1 involves T and s1 only, X2 involves T and s2 only
+   (T - s1)(T - s2)[X1, X2] = [[3, -2], [4, -3]]
+PASS  (T - s1)(T - s2)[X1, X2] = [[3, -2], [4, -3]], a constant non-zero matrix
+PASS  it is the identity matrix modulo 2, so X1 and X2 do not commute over F_2 either
+PASS  (T - s1)(T - s2)(M' - I) = K (T - s2) + L (T - s1) + L K
+PASS  Lafforgue's relation: the toric Frobenius s -> s^2 carries M_1(T - s) to M_1(T - s^2)
+PASS  over F_2, X1 = I + A N u and X2 = I + N A v
+PASS  M' reduces to M modulo 2
+
+== 2. The uniqueness step in the proof of Proposition 13.1.16(b) ==
+PASS  Step 1: M' X1^-1 = X2, so the intermediate lattice X2 O^2 equals M' O^2 away from T = s1, and O^2 away from T = s2 (X2 and X2^-1 polynomial in v)
+   Groebner basis of (T - s1, T - s2): [T - s2, s1 - s2]; modulo 2: [T + s2, s1 + s2]
+PASS  Step 1: the leg loci meet along T = s1 = s2, cut out by two equations with leading terms T and s1: codimension two (dimension 2 in the 4-dimensional P^1 over Z[s1, s2]; 1 in 3 over F_2)
+PASS  Step 3: psi2 fixes u = 1/(T - s1), since it fixes T and s1
+PASS  Step 3: in the box of degree 4 in s1 and s2 and degree 3 in u, psi2(A1) = I + K u has the unique solution A1 = I + K u (psi2 is injective on monomials and fixes constants)
+PASS  Step 3: psi2 sends distinct monomials s1^a s2^b u^k to distinct monomials s1^a s2^(2b) u^k
+PASS  Step 2: a function regular on both charts of the projective line over A is constant: R[T] and R[1/T] meet in R (box of degree 5), so an automorphism of O^2 equal to I at infinity is I
+PASS  the conclusion: psi1(X2) = X2, so A2 = X2 and A1 = X1 would need X1 X2 = X2 X1 = M', which fails over Z and over F_2
+
+== 3. Square-zero residues and commuting ==
+PASS  det(I + R u) = 1 + tr(R) u + det(R) u^2
+PASS  Cayley-Hamilton: R^2 = tr(R) R - det(R) I, so tr R = det R = 0 gives R^2 = 0
+PASS  PQ + QP = tr(PQ) I for traceless 2 x 2 matrices, in every characteristic
+PASS  c x (Jx)^T is square-zero
+PASS  XY = c d w x (Jy)^T with w = (Jx)^T y
+PASS  tr(XY) = -c d w^2
+PASS  [X, Y] x = -c d w^2 x: if X and Y commute then c d w = 0 over a domain, and XY = 0
+PASS  a square-zero [[p, q], [r, -p]] with q != 0 is -q x (Jx)^T with x = (1, -p/q)
+PASS  and with q = 0 (so p = 0) it is r x (Jx)^T with x = (0, 1)
+   F_2: 4 square-zero 2 x 2 matrices, 0 commuting pairs with non-zero product
+PASS  over F_2 commuting square-zero 2 x 2 matrices have product zero (all pairs enumerated)
+   F_4: 16 square-zero 2 x 2 matrices, 0 commuting pairs with non-zero product
+PASS  over F_4 commuting square-zero 2 x 2 matrices have product zero (all pairs enumerated)
+PASS  (I + R1 u)(I + R2 v) - (I + R2 v)(I + R1 u) = u v [R1, R2]: residues free of the other leg variable commute exactly when the factors do
+
+== 4. The points of the diagonal fixed by both partial Frobenii ==
+PASS  s1^2 - s1 and s2^2 - s2 vanish at s1 = s2 = 0: psi1 and psi2 preserve the ideal of that point and induce the identity on its quotient Z
+PASS  s1^2 - s1 and s2^2 - s2 vanish at s1 = s2 = 1: psi1 and psi2 preserve the ideal of that point and induce the identity on its quotient Z
+PASS  for a general polynomial f of degree at most 4 in each variable, psi1(f) and psi2(f) agree with f at (0, 0) and at (1, 1)
+PASS  at s1 = s2 = 0 the restricted twists, I + R1/(T - z) and I + R2/(T - z) with z = 0, commute exactly when R1 and R2 do
+PASS  at s1 = s2 = 1 the restricted twists, I + R1/(T - z) and I + R2/(T - z) with z = 1, commute exactly when R1 and R2 do
+   L K = [[-2, 1], [-2, 1]], trace -1
+PASS  L K = N A^-2 = [[-2, 1], [-2, 1]], of trace -1: non-zero over Z and modulo 2
+PASS  on the diagonal s1 = s2 = s, M' = I + (K + L)/(T - s) + L K/(T - s)^2
+PASS  M' on the diagonal has a pole of order exactly 2 at T = s over Q and over F_2, with determinant 1: relative position exactly 2 alpha at every point of the diagonal
+PASS  at s1 = s2 = 0, M' (and M modulo 2) has relative position exactly 2 alpha at T = 0
+PASS  at s1 = s2 = 1, M' (and M modulo 2) has relative position exactly 2 alpha at T = 1
+PASS  M = M_1(T - s)^2 on the diagonal over F_2 has relative position exactly 2 alpha (Proposition 13.1.9)
+
+== 5. A family with independent legs that meets the one-module form ==
+PASS  psi1 fixes A2 = I + N0 v and psi2 fixes A1 = I + N0 u (each involves T and its own leg variable only)
+PASS  A1 psi1(A2) = A2 psi2(A1): the two partial twists commute
+PASS  their product is I + N0 (u + v)
+PASS  determinant 1 and value I at infinity
+PASS  (T - s1)(T - s2) times the product is polynomial
+PASS  over Q, relative position exactly alpha at T = s1 and at T = s2 off the diagonal (simple pole, determinant 1)
+PASS  over F_2 as well: the entry u + v = (2T - s1 - s2)/((T - s1)(T - s2)) has a simple pole at T = s1 with residue a unit off the diagonal
+PASS  on the diagonal the product is I + 2 N0/(T - s): relative position alpha over Q, and the identity over F_2 (the two modifications cancel)
+PASS  over F_2 the product restricted to the diagonal is exactly I
+
+== 6. The commutation as equations on the residues, and the general solution of its linear part ==
+PASS  with R1~ = psi2(R1) and R2~ = psi1(R2): (T - s1)(T - s2)(A1 psi1(A2) - A2 psi2(A1)) = T (R1 + R2~ - R2 - R1~) + (-s2 R1 - s1 R2~ + R1 R2~ + s2 R1~ + s1 R2 - R2 R1~)
+   n =  2: solution space of the linear part has dimension 7 over Q and 7 over F_2; predicted 7
+   n =  3: solution space of the linear part has dimension 9 over Q and 9 over F_2; predicted 9
+   n =  4: solution space of the linear part has dimension 14 over Q and 14 over F_2; predicted 14
+   n =  5: solution space of the linear part has dimension 16 over Q and 16 over F_2; predicted 16
+   n =  6: solution space of the linear part has dimension 23 over Q and 23 over F_2; predicted 23
+   n =  7: solution space of the linear part has dimension 25 over Q and 25 over F_2; predicted 25
+   n =  8: solution space of the linear part has dimension 34 over Q and 34 over F_2; predicted 34
+   n =  9: solution space of the linear part has dimension 36 over Q and 36 over F_2; predicted 36
+   n = 10: solution space of the linear part has dimension 47 over Q and 47 over F_2; predicted 47
+PASS  the linear part (psi2 - 1) R1 = (psi1 - 1) R2 has exactly the solutions R1 = (psi1 - 1) G + P1(s1), R2 = (psi2 - 1) G + P2(s2), s1 s2 | G, in every box n = 2, ..., 10, over Q and over F_2
+PASS  for G = g s1 s2: R1 = P1(s1) + s2 (s1^2 - s1) g is linear in s2, and R1^2 = P1^2 + s2 (s1^2 - s1)(P1 g + g P1) + s2^2 (s1^2 - s1)^2 g^2
+PASS  and D = (psi1 - 1)(psi2 - 1)(g s1 s2) = g s1 s2 (s1 - 1)(s2 - 1)
+
+FAILURES: 0
+CHECKS: 58
+real 11.55
+user 11.43
+sys 0.10
+exit 0

@@ -1,0 +1,72 @@
+(a) the residue at 36 is m + (-1)^m (2m^2 + c) mod 3, zero exactly at (m, c) = (0,0), (1,2), (2,2), (3,6), (6,0), 16 vectors: True
+(b) F0^T = D F0 D^-1 with D = diag(1, -i): True ; rotation and reversal keep T, and sigma_u T(m) = +-T(u m), at the eight levels: True
+(c) level 20: 27 orbits, 298 closing pairs; one representative of each (classes, sign datum, orbit size, tail, branch, A(0..4)):
+      (1, 1, 1, 1, 1, 1) -+-+++  12 I  rational  [4, 3, 3, 3, 3]
+      (1, 1, 1, 1, 1, 1) -++-++   6 Gc rational  [-12, 3, 3, 3, 3]
+      (1, 1, 1, 2, 2, 2) ---+-+   6 Gc character [0, 3, -3, -3, 3]
+      (1, 1, 1, 2, 2, 2) --+--+  12 I  rational  [-4, 5, 5, 5, 5]
+      (1, 1, 1, 2, 2, 2) --+-+-  24 Gc rational  [-4, 1, 1, 1, 1]
+      (1, 1, 1, 2, 2, 2) --++--  12 I  rational  [-4, -3, -3, -3, -3]
+      (1, 1, 1, 2, 2, 2) -+-+++   6 I  rational  [12, 1, 1, 1, 1]
+      (1, 1, 1, 2, 2, 2) -++-++  12 Gc character [0, -5, 5, 5, -5]
+      (1, 1, 1, 2, 2, 2) -++++-  12 Gc character [0, 3, -3, -3, 3]
+      (1, 1, 1, 2, 2, 2) +-+---   6 Gc character [0, -1, 1, 1, -1]
+      (1, 1, 1, 2, 2, 2) +++-+-   6 I  rational  [-4, 5, 5, 5, 5]
+      (1, 1, 2, 1, 2, 2) ----++  12 I  rational  [4, -5, -5, -5, -5]
+      (1, 1, 2, 1, 2, 2) --+-+-  24 Gc rational  [4, -1, -1, -1, -1]
+      (1, 1, 2, 1, 2, 2) --++++  12 Gc character [0, 5, -5, -5, 5]
+      (1, 1, 2, 1, 2, 2) -+---+  12 Gc character [0, 1, -1, -1, 1]
+      (1, 1, 2, 1, 2, 2) -+++-+  12 I  rational  [4, 3, 3, 3, 3]
+      (1, 1, 2, 1, 2, 2) +---+-  12 Gc character [0, 1, -1, -1, 1]
+      (1, 1, 2, 1, 2, 2) +-+---  24 Gc character [0, -3, 3, 3, -3]
+      (1, 1, 2, 1, 2, 2) +-+++-  12 I  rational  [4, 3, 3, 3, 3]
+      (1, 1, 2, 1, 2, 2) ++----  12 I  rational  [-12, -1, -1, -1, -1]
+      (1, 1, 2, 1, 2, 2) ++++--  12 Gc character [0, 1, -1, -1, 1]
+      (1, 2, 1, 2, 1, 2) ------   2 Gc character [0, 7, -7, -7, 7]
+      (1, 2, 1, 2, 1, 2) ----++  12 I  rational  [-4, -3, -3, -3, -3]
+      (1, 2, 1, 2, 1, 2) --+--+   6 I  rational  [-4, 5, 5, 5, 5]
+      (1, 2, 1, 2, 1, 2) --++++  12 Gc character [0, 3, -3, -3, 3]
+      (1, 2, 1, 2, 1, 2) -++-++   6 Gc character [0, -5, 5, 5, -5]
+      (1, 2, 1, 2, 1, 2) ++++++   2 I  rational  [12, 1, 1, 1, 1]
+(c) level 28: 13 orbits, 288 closing pairs; one representative of each (classes, sign datum, orbit size, tail, branch, A(0..6)):
+      (1, 1, 1, 1, 1, 2) --++-+  36 Gb character [0, 1, 1, -1, 1, -1, -1]
+      (1, 1, 2, 2, 3, 3) --++-+  12 Gb character [0, 3, 3, -3, 3, -3, -3]
+      (1, 1, 2, 2, 3, 3) -+-+--  36 Gc rational  [-6, 1, 1, 1, 1, 1, 1]
+      (1, 1, 2, 2, 3, 3) -++---  12 I  rational  [2, -3, -3, -3, -3, -3, -3]
+      (1, 1, 2, 2, 3, 3) +--+++  12 Gc rational  [-6, 1, 1, 1, 1, 1, 1]
+      (1, 1, 2, 2, 3, 3) ++--+-  12 Ga character [0, -1, -1, 1, -1, 1, 1]
+      (1, 1, 2, 3, 2, 3) +-+-+-  36 Gb character [0, 3, 3, -3, 3, -3, -3]
+      (1, 1, 2, 3, 2, 3) +-++++  36 Gb character [0, -1, -1, 1, -1, 1, 1]
+      (1, 1, 2, 3, 2, 3) ++-++-  36 Gc rational  [-6, 1, 1, 1, 1, 1, 1]
+      (1, 1, 2, 3, 3, 2) ++--+-  36 Ga character [0, -3, -3, 3, -3, 3, 3]
+      (1, 2, 3, 1, 2, 3) --+--+   6 I  rational  [10, 1, 1, 1, 1, 1, 1]
+      (1, 2, 3, 1, 2, 3) -+++--  12 Gb character [0, -5, -5, 5, -5, 5, 5]
+      (1, 2, 3, 1, 2, 3) ++-++-   6 Gc rational  [-6, 1, 1, 1, 1, 1, 1]
+(c) level 44: 1 orbits, 60 closing pairs; one representative of each (classes, sign datum, orbit size, tail, branch, A(0..10)):
+      (1, 1, 3, 5, 1, 4) ++---+  60 Gb character [0, -1, 1, -1, -1, -1, 1, 1, 1, -1, 1]
+(c) level 52: 7 orbits, 228 closing pairs; one representative of each (classes, sign datum, orbit size, tail, branch, A(0..12)):
+      (1, 2, 3, 5, 6, 4) -++---  36 I  rational  [-4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+      (1, 2, 3, 6, 4, 5) ---+-+  24 Gc character [0, 1, -1, 1, 1, -1, -1, -1, -1, 1, 1, -1, 1]
+      (1, 2, 4, 5, 3, 6) -+-+--  12 Gc character [0, -1, 1, -1, -1, 1, 1, 1, 1, -1, -1, 1, -1]
+      (1, 2, 4, 5, 3, 6) +-+-++  12 I  rational  [4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      (1, 2, 5, 6, 3, 4) +---+-  72 Gc character [0, -1, 1, -1, -1, 1, 1, 1, 1, -1, -1, 1, -1]
+      (1, 2, 6, 4, 3, 5) +-++-+  36 Gc character [0, -3, 3, -3, -3, 3, 3, 3, 3, -3, -3, 3, -3]
+      (1, 3, 2, 5, 6, 4) --++--  36 I  rational  [-4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+(c) level 68: 2 orbits, 96 closing pairs; one representative of each (classes, sign datum, orbit size, tail, branch, A(0..16)):
+      (1, 1, 4, 1, 4, 4) -+++-+  48 I  rational  [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      (1, 1, 4, 1, 4, 4) +-+++-  48 I  rational  [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+(c) every representative satisfies the equalities of its branch, and the orbits cover the closing pairs: True
+(d) at 19: the norm gamma_1 gamma_7 gamma_8 to F_8 differs from 1: True ; gamma_1 lies in neither F_2 nor F_8: True
+    p = 19: f = 9; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [7, 73]; binary digits of each D (the number of factors gamma in gamma_1^D): [3, 3]
+    p = 23: f = 11; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [23, 89]; binary digits of each D (the number of factors gamma in gamma_1^D): [4, 4]
+    p = 29: f = 14; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [129]; binary digits of each D (the number of factors gamma in gamma_1^D): [2]
+    p = 37: f = 18; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [3591, 37449]; binary digits of each D (the number of factors gamma in gamma_1^D): [6, 6]
+    p = 47: f = 23; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [47]; binary digits of each D (the number of factors gamma in gamma_1^D): [5]
+    p = 53: f = 26; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [8193]; binary digits of each D (the number of factors gamma in gamma_1^D): [2]
+    p = 59: f = 29; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [233, 1103, 2089]; binary digits of each D (the number of factors gamma in gamma_1^D): [5, 6, 4]
+    p = 61: f = 30; maximal divisors D of 2^f - 1 that divide a number with at most six binary digits 1: [1953, 2387, 42129, 17043521, 34636833]; binary digits of each D (the number of factors gamma in gamma_1^D): [6, 6, 6, 5, 6]
+ALL HOLD: True
+real 36.79
+user 36.29
+sys 0.32
+exit 0

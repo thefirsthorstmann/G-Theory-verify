@@ -1,0 +1,30 @@
+====================================================================================================
+Proposition 13.2.3: the walk at level 7 as a point of the special fibre of the two-legged model (exact)
+====================================================================================================
+[HOLDS] V1 eta^2 + eta + 2 = 0 and eta * eta-bar = 2
+[HOLDS] V1 v+(eta) = 2, v-(eta) = 0, v(pi) = 1 and v(2) = 2 at P+, v(pi) = 1 at P-: {'eta_p': 2, 'eta_m': 0, 'pi_p': 1, 'pi_m': 1, 'two_p': 2, 'c_p': 2, 'd_p': 0, 'c_m': 0, 'd_m': 2}
+[HOLDS] V1 at P+ zeta7 reduces to a root of x^3 + x + 1 (the paper's P+), at P- to a root of x^3 + x^2 + 1
+[HOLDS] V2 each third turn F = A diag(eps1/pi, eps2 pi) B, det F = 1, eps1 eps2 = 1
+[HOLDS] V2 eps1 a fourth root of unity; alpha, beta, eps2 in Z[i] (A, B unipotent over Z[i])
+[HOLDS] V3 for b = 3, 5, eight third turns, six units, at P+ and P-: Y1 = F E_z(a) and Y2 = sigma(Y1) are one coroot (tree distance 2), the square W = Y1 Y2 is twice the coroot (distance 4), determinants 1: 96 cases x 2 places; tally [48] per (letter, place)
+[HOLDS] V3 hence Y1 L0 is the midpoint of L0 and W L0 (d = 2 + 2 = 4 in a tree), and the chain (L0, Y1 L0, W L0) lies in the convolution of two open one-coroot cells over the open cell of (2,-2)
+[HOLDS] V4 Phi^6 = W sigma^2(W) sigma^4(W) has det 1 and v(trace) = -6 at both places: eigenvalue valuations -6 and 6, Newton point of Phi^2 = (2,-2) = Hodge point: {(3, True, -6): 48, (3, False, -6): 48, (5, True, -6): 48, (5, False, -6): 48}
+[HOLDS] V5 generic lift, both places, both letters: numerators integral over Z[zeta_28][u]: 192 squares
+[HOLDS] V5 det R = 1 (det of the numerator = l1^2 l2^2)
+[HOLDS] V5 the two legs are coprime (no common root) and both take the value pi at u = 0
+[HOLDS] V5 R is exactly one coroot at each leg (numerator nonzero modulo each leg, det 1)
+[HOLDS] V5 R(0) = W, the walk's square
+[HOLDS] V5 the chain (L0, X+ L0, R L0): each step one coroot at its own leg, no other denominator
+[HOLDS] V6 minuscule generic lift at P+: four pairwise coprime legs: 96 squares
+[HOLDS] V6 det R' = (-i)^2 (l/lbar)(l2/l2bar), so exponent sums +1 at pi-type and -1 at conj-type legs
+[HOLDS] V6 numerator nonzero modulo every leg: exponents (0,1) at pi-type legs, (-1,0) at conj-type legs
+[HOLDS] V6 R'(0) = W (value pibar^2 W of the numerator at u = 0)
+[HOLDS] V7 X = A diag(eps1/l, eps2 l) B E_z(m) is integral and invertible at u = pibar (l(pibar) = 2i != 0): coweight ((1,-1),(0,0)) for the restricted group: 8 turns x 12 momenta
+[HOLDS] V1 norm cross-check v+(x) + v-(x) = v_2(N(x))/3 for every element valued: 3081 of 3081
+----------------------------------------------------------------------------------------------------
+claims failing: 0
+runtime 14.1 s
+real 14.17
+user 13.87
+sys 0.12
+exit 0

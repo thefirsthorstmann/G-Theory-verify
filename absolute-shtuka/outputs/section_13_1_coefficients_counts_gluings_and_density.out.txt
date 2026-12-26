@@ -1,0 +1,53 @@
+Theorems 13.1.23, 13.1.28 and 13.1.33, Corollary 13.1.25, Propositions 13.1.39 and 13.1.42: coefficients, counts, gluings and density.
+python 3.9.6, sympy 1.14.0
+Section 1. The coefficients of d^7 and d^6 in det M (Theorem 13.1.28).
+  ok    det M is monic of degree 8 in d, and its coefficient of d^7 is 2 (tr X - tr Y) for generic X, X', Y, Y'
+  ok    for X and Y of trace zero, the coefficient of d^7 vanishes and that of d^6 is tr(X Y) + 2 (tr X' + det X) + 2 (tr Y' + det Y)
+  (22.0 s)
+Section 2. The census of separated twists over F_2 (Theorem 13.1.23).
+  twists per leg: 436; with x'22 of degree at most two: 388
+  ok    436 twists per leg in the box of Theorem 13.1.23
+  ok    in that box x'22 = x'11 + det X, and some twists have x'22 of degree above two
+  the box of Theorem 13.1.23: 12778 commuting pairs, 871 with one twist I
+  ok    the box of Theorem 13.1.23: 12,778 commuting pairs, 871 with one twist I
+  every entry of degree at most two: 12682 commuting pairs, 775 with one twist I
+  ok    every entry of degree at most two: 12,682 commuting pairs, 775 with one twist I
+  (34.6 s)
+Section 3. The factors of Corollary 13.1.25(b) and a gluing.
+  ok    M1(t) = A + N/t and N^2 = N
+  ok    M1(t)^2 = A^2 + (A N + N A)/t + N/t^2
+  ok    the simple-pole coefficient (A N + N A) A^-2 = [-3, 2, -5, 3] of M1(t)^2 A^-2 has determinant 1, so it is not square-zero, over Z and modulo 2
+  ok    a constant conjugate of it has determinant 1 as well: det(P R adj P) = det(P)^2 det R
+  ok    over F_2, M1(t)^2 A M1(t)^2 = A, with u = 1/t: the product glued by A has no pole on the diagonal
+<site-packages>/sympy/matrices/matrixbase.py:2049: SymPyDeprecationWarning: 
+
+non-Expr objects in a Matrix is deprecated. Matrix represents
+a mathematical matrix. To represent a container of non-numeric
+entities, Use a list of lists, TableForm, NumPy array, or some
+other data structure instead.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#deprecated-non-expr-in-matrix
+for details.
+
+This has been deprecated since SymPy version 1.9. It
+will be removed in a future version of SymPy.
+
+  out = self.from_dok(self.rows, self.cols, fdok)
+  ok    over F_2, without the gluing, M1(t)^4 has a pole of order four in u = 1/t (relative position 4 alpha), the restriction of Phi2 to the diagonal
+  (34.8 s)
+Section 4. An example over F_2 with A0 = s1^2 C and C not unipotent (the case of Proposition 13.1.42).
+  ok    over F_2: tr X0 = 0, tr X0' = -det X0, tr(X0 X0') = 0 and det X0' = 0
+  ok    A0 = s1^2 C with det C = 1 and tr C = 1 over F_2, so (C - I)^2 is not zero
+  (34.9 s)
+Section 5. The density behind the checks for gamma of degree three (Theorem 13.1.33 and Proposition 13.1.39).
+  2 x 2 minors for degree three: [s1**4*(s1 - 1), s1**5*(s1 - 1)*(s1 + 1), s1**7*(s1 - 1)]
+  ok    degree three without constant term: a 2 x 2 minor is s1^4 (s1 - 1), non-zero for s1 not 0 or 1
+  ok    degree two without constant term: the determinant is s1^4 (s1 - 1)
+  ok    an unknown entry of degree one: (1, s1) and (1, s1^2) have determinant s1 (s1 - 1)
+  (34.9 s)
+
+17 checks, 0 failed, 0 sections stopped by an error; 34.9 s
+real 35.37
+user 34.87
+sys 0.28
+exit 0

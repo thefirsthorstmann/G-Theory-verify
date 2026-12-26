@@ -1,0 +1,89 @@
+== 0. The composition law of the monomial semilinear endomorphisms ==
+PASS  (a, e, d) o (a', e', d') = (a a', a e' + e d', d d') agrees with the action on a test element of R[u] (324 pairs)
+
+== 1. The phi-compatible automorphisms of (R[[u]], (u)) ==
+PASS  among the 28 roots of unity t of R, t^2 = sigma_2(t) exactly for the seventh roots of unity
+PASS  u -> alpha u + t u^(1+r) is never phi-compatible: the cross term 2 alpha t u^(2+r) has no partner (alpha in mu_7, r = 1..12, t in {1, i, zeta})
+PASS  Gamma = {(a, e, 1)} is closed under composition and has 42 elements
+PASS  Gamma is not abelian
+PASS  every element of Gamma commutes with phi
+PASS  (a, e) -> (x -> a x + e) is an isomorphism onto the affine group of Z/7
+PASS  T = {(1, e, 1)}, the coordinate changes u -> zeta^e u, is normal in Gamma
+PASS  the letters act on T by multiplication: sigma_a tau_e sigma_a^-1 = tau_(a e)
+PASS  T has exactly 7 complements in Gamma, the conjugates of the letters by T (Schur-Zassenhaus: 6 and 7 coprime)
+   section 10: the order 42 arises as 7 x 6, the seventh roots of unity times the letters, and is not read.
+
+== 2. The letter lifts, their centralizers and the lifted mirror ==
+PASS  b = 3: the mirror sigma_6 = sigma_b^3, and sigma_b = sigma_2^2 sigma_-1
+PASS  b = 3: for each of the seven lifts, the centralizer in Gamma is a complement of T, its element over the mirror is mu = (6, -j/b, 1), an involution, and sigma~ = phi^2 o mu
+PASS  b = 3: T acts simply transitively on the seven lifts by conjugation, so each is u -> u^4 in a unique coordinate
+PASS  b = 3: only the lift u -> u^4 commutes with every letter
+PASS  b = 5: the mirror sigma_6 = sigma_b^3, and sigma_b = sigma_2^1 sigma_-1
+PASS  b = 5: for each of the seven lifts, the centralizer in Gamma is a complement of T, its element over the mirror is mu = (6, -j/b, 1), an involution, and sigma~ = phi^1 o mu
+PASS  b = 5: T acts simply transitively on the seven lifts by conjugation, so each is u -> u^2 in a unique coordinate
+PASS  b = 5: only the lift u -> u^2 commutes with every letter
+
+== 3. The Div^1 criterion as a statement about the mirror ==
+   norms to Q: {'1': 1, 'i': 1, 'zeta + zeta^-1': 1, '1 + i zeta': 1, '2 + zeta': 1849, '1 + zeta + zeta^2': 1}
+PASS  every base direction has odd norm, so it is a unit at both places over 2 and its leg is a characteristic-zero untilt
+   test family: 140 directions, closed under the letters and under T
+PASS  the family is closed under sigma_3, sigma_6 and zeta
+   b = 3: 980 data; one point of Div^1: 56; Lemma H up to isomorphism: 14; Lemma H in the given coordinate: 2
+PASS  b = 3: one point of Div^1 <=> mu fixes lambda <=> the mirror lifts to a symmetry of (sigma~, lambda), on every datum
+PASS  b = 3: Lemma H holds in some coordinate <=> the whole centralizer of sigma~ fixes lambda
+PASS  b = 3: Lemma H in the coordinate => Lemma H up to isomorphism => one point of Div^1
+PASS  b = 3: T acts freely on the data
+PASS  b = 3: one point of Div^1 holds on data where Lemma H fails even up to isomorphism (56 against 14)
+PASS  b = 3: a class fixed by every letter contains a lift satisfying Lemma H, and conversely (2 fixed classes of 140)
+   b = 5: 980 data; one point of Div^1: 56; Lemma H up to isomorphism: 14; Lemma H in the given coordinate: 2
+PASS  b = 5: one point of Div^1 <=> mu fixes lambda <=> the mirror lifts to a symmetry of (sigma~, lambda), on every datum
+PASS  b = 5: Lemma H holds in some coordinate <=> the whole centralizer of sigma~ fixes lambda
+PASS  b = 5: Lemma H in the coordinate => Lemma H up to isomorphism => one point of Div^1
+PASS  b = 5: T acts freely on the data
+PASS  b = 5: one point of Div^1 holds on data where Lemma H fails even up to isomorphism (56 against 14)
+PASS  b = 5: a class fixed by every letter contains a lift satisfying Lemma H, and conversely (2 fixed classes of 140)
+
+== 4. The 49 monomial data (c0, c) = (zeta^j, zeta^l) ==
+PASS  b = 3: one point of Div^1 exactly when delta = zeta^(j + 2bl) = 1
+PASS  b = 3: the 49 data form 7 classes of 7, and delta is a complete invariant of the class
+PASS  b = 3: exactly one class has one point of Div^1, the class of (c0, c) = (1, 1), which satisfies Lemma H
+PASS  b = 3: the letters fix the one-point class and permute the six two-point classes simply transitively
+PASS  b = 5: one point of Div^1 exactly when delta = zeta^(j + 2bl) = 1
+PASS  b = 5: the 49 data form 7 classes of 7, and delta is a complete invariant of the class
+PASS  b = 5: exactly one class has one point of Div^1, the class of (c0, c) = (1, 1), which satisfies Lemma H
+PASS  b = 5: the letters fix the one-point class and permute the six two-point classes simply transitively
+   section 10: 49 - 7 = 42 two-point data arise as 7 x 6 and are not read.
+
+== 5. H^1 of the letters with values in Z/7 ==
+PASS  every 1-cocycle of the letters in Z/7 (multiplication action) is a coboundary: H^1 = 0, 7 cocycles of 7^6 maps
+
+== 6. Independence: lifts of the same walk on both sides of Lemma H ==
+   b = 3, (j, c) = (0, 1), the paper's frame lift           H1 True  H2 True  H up to isomorphism True  one point True  reduces to the walk True
+   b = 3, (j, c) = (0, zeta + zeta^-1)                      H1 True  H2 False H up to isomorphism False one point True  reduces to the walk True
+   b = 3, (j, c) = (2b, zeta^-1)                            H1 False H2 False H up to isomorphism True  one point True  reduces to the walk True
+   b = 3, (j, c) = (0, zeta^-1)                             H1 True  H2 False H up to isomorphism False one point False reduces to the walk True
+   b = 3, (j, c) = (1, 1), the frame lift with c0 = zeta    H1 False H2 True  H up to isomorphism False one point False reduces to the walk True
+PASS  b = 3: Lemma H holds for the first model only, up to isomorphism for the first and third, one point of Div^1 for the first three; all five reduce to the walk
+   b = 5, (j, c) = (0, 1), the paper's frame lift           H1 True  H2 True  H up to isomorphism True  one point True  reduces to the walk True
+   b = 5, (j, c) = (0, zeta + zeta^-1)                      H1 True  H2 False H up to isomorphism False one point True  reduces to the walk True
+   b = 5, (j, c) = (2b, zeta^-1)                            H1 False H2 False H up to isomorphism True  one point True  reduces to the walk True
+   b = 5, (j, c) = (0, zeta^-1)                             H1 True  H2 False H up to isomorphism False one point False reduces to the walk True
+   b = 5, (j, c) = (1, 1), the frame lift with c0 = zeta    H1 False H2 True  H up to isomorphism False one point False reduces to the walk True
+PASS  b = 5: Lemma H holds for the first model only, up to isomorphism for the first and third, one point of Div^1 for the first three; all five reduce to the walk
+
+== 7. The letters on the figure: shifts of the line, and the mirror as the one symmetry ==
+PASS  1/7 = 0.142857...: digits 1 4 2 8 5 7, remainders 1 3 2 6 4 5 (the powers of 10 mod 7)
+PASS  multiplying every remainder by a letter a shifts the line's digits by s(a), the exponent with 10^s = a mod 7
+PASS  the mirror a = 6 = -1 is the shift by three, and d -> 9 - d on the digits (Midy's theorem), the map x -> -x on the nine marks
+PASS  the turns by a third (shifts by 2 and 4) are the letters 2 and 4, the decomposition group of 2; the mirror lies outside it and exchanges the two places over 2
+PASS  of the six shifts, exactly the identity and the mirror extend to a symmetry of the nine-mark circle keeping the triangle (x -> x and x -> -x)
+
+== 8. Under c0 = 1 and a mirror-fixed direction the second leg is exactly the Frobenius translate ==
+PASS  b = 3: sigma~(lambda) = phi^2(lambda) exactly when the direction is fixed by the mirror (8 of 140 directions)
+PASS  b = 5: sigma~(lambda) = phi^1(lambda) exactly when the direction is fixed by the mirror (8 of 140 directions)
+
+FAILURES: 0
+real 2.57
+user 2.45
+sys 0.03
+exit 0

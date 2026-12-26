@@ -1,0 +1,51 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+Lemma 13.4.31(i): for 7 <= f <= 30, no sum of one to six powers of 2 is divisible by 2^f - 1: True
+odd primes below 10,000 with f <= 6: [3, 5, 7, 11, 13, 17, 31], with f = [1, 2, 3, 5, 6, 4, 5]: True
+p =  3: f =  1, g = 1, field components 1 of degree 2; multisets 1, passing 1 (stated 1); Lemma 13.4.30 on 1 multisets: True
+p =  5: f =  2, g = 1, field components 1 of degree 4; multisets 7, passing 3 (stated 3); Lemma 13.4.30 on 7 multisets: True
+p =  7: f =  3, g = 1, field components 2 of degree 3; multisets 28, passing 4 (stated 4); Lemma 13.4.30 on 28 multisets: True
+p = 11: f =  5, g = 1, field components 1 of degree 10; multisets 210, passing 5 (stated 5); Lemma 13.4.30 on 210 multisets: True
+   p = 11: {1, 1, 1, 3, 4, 5}, the classes of 1, 1, 1, 4, 8, 16, passes: True
+p = 13: f =  6, g = 1, field components 1 of degree 12; multisets 462, passing 1 (stated 1); Lemma 13.4.30 on 462 multisets: True
+p = 17: f =  4, g = 2, field components 2 of degree 8; multisets 1716, passing 12 (stated 12); Lemma 13.4.30 on 1716 multisets: True
+p = 19: f =  9, g = 1, field components 1 of degree 18; multisets 3003, passing 0 (stated 0); Lemma 13.4.30 on 3003 multisets: True
+   table: f = 9, g = 1, 2^f - 1 = 511 = {7: 1, 73: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 511 (stated 511): True
+p = 23: f = 11, g = 1, field components 2 of degree 11; multisets 8008, passing 0 (stated 0); Lemma 13.4.30 on 8008 multisets: True
+   table: f = 11, g = 1, 2^f - 1 = 2047 = {23: 1, 89: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 2047 (stated 2047): True
+p = 29: f = 14, g = 1, field components 1 of degree 28; multisets 27132, passing 0 (stated 0); Lemma 13.4.30 on 27132 multisets: True
+   table: f = 14, g = 1, 2^f - 1 = 16383 = {3: 1, 43: 1, 127: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 16383 (stated 16383): True
+p = 31: f =  5, g = 3, field components 6 of degree 5; multisets 38760, passing 15 (stated 15); Lemma 13.4.30 on 38760 multisets: True
+   p = 31: {1, 1, 1, 4, 8, 15}, the classes of 1, 1, 1, 4, 8, 16, passes, and the 15 passing multisets are u.{1, 1, 1, 4, 8, 15}: True
+   table: f = 5, g = 3, 2^f - 1 = 31 = {31: 1}; Omega = [[4, 24, 30], [23, 13, 20], [6, 19, 22]] in fields of 32 elements, determinant 1130 (stated 1130), prime to 2^f - 1: True
+p = 37: f = 18, g = 1, field components 1 of degree 36; multisets 100947, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 18, g = 1, 2^f - 1 = 262143 = {3: 3, 7: 1, 19: 1, 73: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 87381 (stated 87381): True
+p = 41: f = 10, g = 2, field components 2 of degree 20; multisets 177100, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 10, g = 2, 2^f - 1 = 1023 = {3: 1, 11: 1, 31: 1}; Omega = [[237, 238], [1, 711]] in fields of 1024 elements, determinant 168269 (stated 168269), prime to 2^f - 1: True
+p = 43: f =  7, g = 3, field components 3 of degree 14; multisets 230230, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 7, g = 3, 2^f - 1 = 127 = {127: 1}; Omega = [[1, 39, 72], [1, 15, 54], [1, 20, 57]] in fields of 128 elements, determinant 18 (stated 18), prime to 2^f - 1: True
+p = 47: f = 23, g = 1, field components 2 of degree 23; multisets 376740, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 23, g = 1, 2^f - 1 = 8388607 = {47: 1, 178481: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 8388607 (stated 8388607): True
+p = 53: f = 26, g = 1, field components 1 of degree 52; multisets 736281, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 26, g = 1, 2^f - 1 = 67108863 = {3: 1, 2731: 1, 8191: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 67108863 (stated 67108863): True
+p = 59: f = 29, g = 1, field components 1 of degree 58; multisets 1344904, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 29, g = 1, 2^f - 1 = 536870911 = {233: 1, 1103: 1, 2089: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 536870911 (stated 536870911): True
+p = 61: f = 30, g = 1, field components 1 of degree 60; multisets 1623160, passing 0 (stated 0); Lemma 13.4.30 on 3000 multisets: True
+   table: f = 30, g = 1, 2^f - 1 = 1073741823 = {3: 2, 7: 1, 11: 1, 31: 1, 151: 1, 331: 1}; psi_p irreducible and as printed: True; order of y in F_2[y]/(psi_p) = 1073741823 (stated 1073741823): True
+seconds: 30
+ALL HOLD: True
+real 31.04
+user 28.72
+sys 1.86
+exit 0

@@ -1,0 +1,37 @@
+Remark 13.1.43: the open cases at k = 1, with bounded degree.
+python 3.9.6, sympy 1.14.0
+Section 1. At one restriction of each open case: the first-order solutions, and whether those that are not separated extend to the orders 2 and 3 at the first order k = 1, with entries of degree at most four.
+  the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): 4 free constants in the first-order solutions of degree at most 3
+    basis vector o1q3_0: holds through order 1: True; rank 154, augmented 155
+    basis vector o1y3_0: holds through order 1: True; rank 153, augmented 154
+    seeded combination 1: holds through order 1: True; rank 154, augmented 155
+    seeded combination 2: holds through order 1: True; rank 154, augmented 155
+    seeded combination 3: holds through order 1: True; rank 154, augmented 155
+  ok    the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): the restriction holds, some first-order solution is not separated, and none of the 5 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (21.7 s)
+  the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1y3_0: holds through order 1: True; rank 154, augmented 155
+    seeded combination 1: holds through order 1: True; rank 154, augmented 155
+    seeded combination 2: holds through order 1: True; rank 154, augmented 155
+    seeded combination 3: holds through order 1: True; rank 154, augmented 155
+  ok    the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): the restriction holds, some first-order solution is not separated, and none of the 4 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (18.3 s)
+  the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1q3_0: holds through order 1: True; rank 153, augmented 154
+    seeded combination 1: holds through order 1: True; rank 153, augmented 154
+    seeded combination 2: holds through order 1: True; rank 153, augmented 154
+    seeded combination 3: holds through order 1: True; rank 153, augmented 154
+  ok    the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): the restriction holds, some first-order solution is not separated, and none of the 4 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (16.8 s)
+  A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1y1_0: holds through order 1: True; rank 157, augmented 158
+    basis vector o1y2_0: holds through order 1: True; rank 157, augmented 158
+    basis vector o1y3_0: holds through order 1: True; rank 157, augmented 158
+    seeded combination 1: holds through order 1: True; rank 157, augmented 158
+    seeded combination 2: holds through order 1: True; rank 157, augmented 158
+    seeded combination 3: holds through order 1: True; rank 157, augmented 158
+  ok    A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: the restriction holds, some first-order solution is not separated, and none of the 6 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (35.8 s)
+  (92.6 s)
+
+4 checks, 0 failed, 0 sections stopped by an error; 92.6 s
+real 93.56
+user 89.17
+sys 1.27
+exit 0

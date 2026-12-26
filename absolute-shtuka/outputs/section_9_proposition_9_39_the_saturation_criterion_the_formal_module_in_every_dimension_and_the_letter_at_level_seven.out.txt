@@ -1,0 +1,22 @@
+== A. the saturation criterion at levels 9 and 18
+PASS  A1 level 9: rho^2 = -255; v_2(1 + rho) = 7 for exactly one root up to sign of the top bit; k odd, v_2(k^2 + 1) = 1; v_pi(N(h)^(+-1) - 1) = 2 and (N(h)^(+-1) - 1)/pi^2 = 1 mod pi
+PASS  A1 level 7: rho^2 = -231; v_2(-5 + rho) = 7 for exactly one root up to sign of the top bit; k odd, v_2(k^2 + 1) = 1; v_pi(N(h)^(+-1) - 1) = 2 and (N(h)^(+-1) - 1)/pi^2 = 1 mod pi
+PASS  A2 all 512 units mod pi^10: w^2 = 1 and w^6 = 1 mod pi^2; w = 1 mod pi^2 implies w^2 = 1 mod pi^4
+PASS  A3 levels 9 and 7: for all 2048 cases (unit w mod pi^10, sign of the Frobenius), theta = w^12 N(h)^(+-1) has v_pi(theta - 1) = 2 exactly, so a(Art_K(pi_0)) = 1
+PASS  A4 c in 1 + 4Z (mod 2^14): v_pi(c - 1) >= 4, with equality exactly when c = 5 mod 8; so chi_cyc theta^-1 = 1 mod pi^2 exactly and H^0(K, T^vee(1)) = O_F/(pi^2)
+PASS  A5 ord_9(2) = 6, ord_7(2) = 3, [K:Q_2] = 12, [K:F] = 6 (even); rank H^1(K,T) = 12, rank H^1_f(K,T) = 6; dim H^1(K,F_2) = 14, dim H^1(K,T)/pi = 13, dim H^1_f(K,T)/pi = 7; the annihilator of one nonzero class has dimension 13
+== B. formal modules
+PASS  B1 M = [[i,1],[0,-i]]: M^2 = -1; A = 1 + M = [[1+i,1],[0,1-i]] satisfies A^2 - 2A + 2 = 0; its entry 1 is a unit, so A is not pi times an integral matrix
+PASS  B2 J = [[0,-1],[1,0]]: J^2 = -1; J - 1 is nonzero mod 2 (J is not scalar mod pi) and (J - 1)^2 = 0 mod 2
+PASS  B2 twisted torus: min over chi_cyc(g) in 1 + 4Z (mod 2^14) and psi(g) = +-1 of v_pi(chi_cyc(g) psi(g) - 1) is 2, so its torsion over K is O_F/(pi^2); rank 2 [K:Q_2]/2 = 12 over O_F
+== C. the letters at level 7 (and 14), n = 28
+PASS  C1 decomposition group at a place over 2 = {1,9,11,15,23,25}; the element fixing i and acting as Frobenius on zeta_7 is 9, of order 3
+      letter  5: exchanges places True, fixes i True, square 25, half-steps  9 and  9, acts on zeta_7 as x -> x^2, u -> u^2
+      letter 17: exchanges places True, fixes i True, square  9, half-steps 25 and 25, acts on zeta_7 as x -> x^4, u -> u^4
+PASS  C1 letters 5 (D = 2, j = 1) and 17 (the letter 3, D = 4, j = 2): both exchange the places, fix i, and after iota = 9^j o letter^-1 both half-steps are 9^j, a Frobenius lift with u -> u^(2^j)
+PASS  C2 F_64 = F_2[x]/(x^6+x+1): for each r in F_8^*, a^3 = r has three solutions, differing by F_4^*; a omega != a; N_{F_64/F_2}(omega^2) = 1
+FAILS 0   (0.0 s)
+real 0.08
+user 0.07
+sys 0.01
+exit 0

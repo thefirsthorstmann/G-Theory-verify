@@ -1,0 +1,144 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+== 0. Arithmetic and the two places over 2 ==
+PASS  v_P(2) = 2 and v_P(1 + i) = 1 at both places over 2
+PASS  g = 1 + 2(zeta + zeta^2 + zeta^4) satisfies g^2 = -7
+PASS  theta = zeta + zeta^2 + zeta^4 satisfies theta^2 + theta + 2 = 0
+PASS  theta generates P+ (valuation 2 = one prime of Q(sqrt-7) ramified by i), unit at P-
+PASS  1 - zeta^j is a unit at 2 for j = 1..6 (so the graphs are disjoint integrally away from 7)
+
+== 1. R7 (x) R7 as the product of its six graphs ==
+PASS  the map Q[x,y]/(x^7-1, y^7-1) -> Q(zeta_7)^6, p -> (p(zeta, zeta^a))_a, has rank 36 = dim Q(zeta_7) (x) Q(zeta_7)
+PASS  (sigma_c (x) 1) acts on components as f -> (a -> sigma_c(f(a/c))), c = 2 and 4
+PASS  (1 (x) sigma_c) acts on components as f -> (a -> f(c a)), c = 2 and 4
+   on the graph of sigma_a: (place of P+ of factor 1, place of P- of factor 2) = {1: ('P+', 'P-'), 2: ('P+', 'P-'), 3: ('P+', 'P+'), 4: ('P+', 'P-'), 5: ('P+', 'P+'), 6: ('P+', 'P+')}
+PASS  the leg P+ of the first factor and the leg P- of the second are apart on the graphs of 1, 2, 4 and coincide on those of 3, 5, 6
+
+== 2. The structure at 2 of level 7 and its commutant ==
+   b = 3, m = 1: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 1: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 1: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 3, m = 2: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 2: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 2: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 3, m = 3: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 3: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 3: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 3, m = 4: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 4: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 4: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 3, m = 5: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 5: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 5: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 3, m = 6: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 3, m = 6: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 3, m = 6: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 1: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 1: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 1: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 2: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 2: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 2: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 3: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 3: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 3: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 4: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 4: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 4: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 5: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 5: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 5: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+   b = 5, m = 6: 8 tr V = -5, det V = 1, ed(C) = [(-2, 2), (-2, 2)], ed(V) = [(-6, 6), (-6, 6)]
+PASS  b = 5, m = 6: 8 tr V = -5 and det V = 1 (Lemma 6.6)
+PASS  b = 5, m = 6: C moves the standard lattice by twice the coroot, V by six coroots, at both places
+PASS  b = 3, m = 1: the commutant of Phi_2 has dimension 8 and is spanned by I, V, g, gV, i, iV, ig, igV
+PASS  b = 3, m = 2: the commutant of Phi_2 has dimension 8 and is spanned by I, V, g, gV, i, iV, ig, igV
+PASS  b = 5, m = 1: the commutant of Phi_2 has dimension 8 and is spanned by I, V, g, gV, i, iV, ig, igV
+PASS  b = 5, m = 3: the commutant of Phi_2 has dimension 8 and is spanned by I, V, g, gV, i, iV, ig, igV
+
+== 3. Translations along the axis of V, two ways ==
+PASS  theta embeds at P+ as the root of x^2 + x + 2 of positive valuation; g = sqrt(-7) has opposite signs at P+ and P-
+PASS  w^2 + 5w + 64 has roots w1 (a unit) and w2 (valuation 6) in Z_2 (Newton polygon)
+PASS  b = 3, m = 1: (16V + 5)/g squares to 33
+PASS  b = 3, m = 1: varpi = (5 + sqrt33)/2 satisfies varpi^2 = 5 varpi + 2 and has determinant -2
+PASS  b = 3, m = 1: L = varpi/(1+i) commutes with Phi_2 and has determinant i
+PASS  b = 3, m = 1: the coefficients of L on I and 8V lie in Q(i, sqrt-7) (fixed by sigma_c)
+   b = 3, m = 1: translations (t at P+, t at P-): V (-12, -12), L (2, -2)
+PASS  b = 3, m = 1: V translates by -12 at both places; L by +2 at one place and -2 at the other
+   b = 3, m = 1: Phi_2' = L^-1 has ed [(-1, 1), (-1, 1)]; Phi_1 = L C has ed [(-1, 1), (-3, 3)] (at P+, P-)
+PASS  b = 3, m = 1: Phi_2' carries one coroot at each place; Phi_1 carries one at one place and three at the other, as the translations predict
+PASS  b = 3, m = 1: the field computation in F gives the same translations of L, (2, -2)
+PASS  b = 3, m = 4: (16V + 5)/g squares to 33
+PASS  b = 3, m = 4: varpi = (5 + sqrt33)/2 satisfies varpi^2 = 5 varpi + 2 and has determinant -2
+PASS  b = 3, m = 4: L = varpi/(1+i) commutes with Phi_2 and has determinant i
+PASS  b = 3, m = 4: the coefficients of L on I and 8V lie in Q(i, sqrt-7) (fixed by sigma_c)
+   b = 3, m = 4: translations (t at P+, t at P-): V (-12, -12), L (2, -2)
+PASS  b = 3, m = 4: V translates by -12 at both places; L by +2 at one place and -2 at the other
+   b = 3, m = 4: Phi_2' = L^-1 has ed [(-1, 1), (-1, 1)]; Phi_1 = L C has ed [(-1, 1), (-3, 3)] (at P+, P-)
+PASS  b = 3, m = 4: Phi_2' carries one coroot at each place; Phi_1 carries one at one place and three at the other, as the translations predict
+PASS  b = 3, m = 4: the field computation in F gives the same translations of L, (2, -2)
+PASS  b = 5, m = 2: (16V + 5)/g squares to 33
+PASS  b = 5, m = 2: varpi = (5 + sqrt33)/2 satisfies varpi^2 = 5 varpi + 2 and has determinant -2
+PASS  b = 5, m = 2: L = varpi/(1+i) commutes with Phi_2 and has determinant i
+PASS  b = 5, m = 2: the coefficients of L on I and 8V lie in Q(i, sqrt-7) (fixed by sigma_c)
+   b = 5, m = 2: translations (t at P+, t at P-): V (-12, -12), L (2, -2)
+PASS  b = 5, m = 2: V translates by -12 at both places; L by +2 at one place and -2 at the other
+   b = 5, m = 2: Phi_2' = L^-1 has ed [(-1, 1), (-1, 1)]; Phi_1 = L C has ed [(-1, 1), (-3, 3)] (at P+, P-)
+PASS  b = 5, m = 2: Phi_2' carries one coroot at each place; Phi_1 carries one at one place and three at the other, as the translations predict
+PASS  b = 5, m = 2: the field computation in F gives the same translations of L, (2, -2)
+
+== 4. The partial twists on the six graphs ==
+   b = 3, L = I (trivial unfolding): Phi_1 ed [(-2, 2), (-2, 2)], Phi_2' ed [(0, 0), (0, 0)] (P+, P-)
+PASS  b = 3, L = I (trivial unfolding): the partial twists commute and multiply to Phi_2 on all six graphs
+   b = 3, L = V: Phi_1 ed [(-8, 8), (-8, 8)], Phi_2' ed [(-6, 6), (-6, 6)] (P+, P-)
+PASS  b = 3, L = V: the partial twists commute and multiply to Phi_2 on all six graphs
+   b = 3, L = varpi/pi: Phi_1 ed [(-1, 1), (-3, 3)], Phi_2' ed [(-1, 1), (-1, 1)] (P+, P-)
+PASS  b = 3, L = varpi/pi: the partial twists commute and multiply to Phi_2 on all six graphs
+PASS  b = 3: with L_a chosen independently on each graph (M1(a) = L_a C, M2(a) = L_(ca)^-1) the partial twists still commute and multiply to Phi_2
+PASS  b = 3: on the graphs of 3, 5, 6 the legs P+ (factor 1) and P- (factor 2) both sit at P+, while Phi_2 is modified at P- by twice the coroot
+   b = 5, L = I (trivial unfolding): Phi_1 ed [(-2, 2), (-2, 2)], Phi_2' ed [(0, 0), (0, 0)] (P+, P-)
+PASS  b = 5, L = I (trivial unfolding): the partial twists commute and multiply to Phi_2 on all six graphs
+   b = 5, L = V: Phi_1 ed [(-8, 8), (-8, 8)], Phi_2' ed [(-6, 6), (-6, 6)] (P+, P-)
+PASS  b = 5, L = V: the partial twists commute and multiply to Phi_2 on all six graphs
+   b = 5, L = varpi/pi: Phi_1 ed [(-1, 1), (-3, 3)], Phi_2' ed [(-1, 1), (-1, 1)] (P+, P-)
+PASS  b = 5, L = varpi/pi: the partial twists commute and multiply to Phi_2 on all six graphs
+PASS  b = 5: with L_a chosen independently on each graph (M1(a) = L_a C, M2(a) = L_(ca)^-1) the partial twists still commute and multiply to Phi_2
+PASS  b = 5: on the graphs of 3, 5, 6 the legs P+ (factor 1) and P- (factor 2) both sit at P+, while Phi_2 is modified at P- by twice the coroot
+
+== 5. The class of the prime over 2 in Q(sqrt-231) ==
+PASS  (5 + sqrt-231)/2 has norm 64 (q^6 principal; 5 odd, so it is prime to its conjugate at 2)
+PASS  q^1 is not principal: x^2 + 231 y^2 = 4 * 2^1 has no solution with y != 0
+PASS  q^2 is not principal: x^2 + 231 y^2 = 4 * 2^2 has no solution with y != 0
+PASS  q^3 is not principal: x^2 + 231 y^2 = 4 * 2^3 has no solution with y != 0
+PASS  q^4 is not principal: x^2 + 231 y^2 = 4 * 2^4 has no solution with y != 0
+PASS  q^5 is not principal: x^2 + 231 y^2 = 4 * 2^5 has no solution with y != 0
+PASS  q^0 r is not principal (no element of norm 7 * 2^0)
+PASS  q^1 r is not principal (no element of norm 7 * 2^1)
+PASS  q^2 r is not principal (no element of norm 7 * 2^2)
+PASS  q^3 r is not principal (no element of norm 7 * 2^3)
+PASS  q^4 r is not principal (no element of norm 7 * 2^4)
+PASS  q^5 r is not principal (no element of norm 7 * 2^5)
+
+== 6. Search: translation sums of S-units of F = Q(i, sqrt7, sqrt33) ==
+   box: A coefficients in [-8, 8], G in [-1, 1]: 6681680 pairs, 1264 S-units with G != 0, distinct translations 33, 24.7 s
+   translations found: [(-24, 0), (-14, 2), (-12, 0), (-10, -2), (-8, -4), (-6, -6), (-6, 0), (-6, 6), (-4, -8), (-4, 4), (-2, -10), (-2, -4), (-2, 2), (-2, 14), (0, -12), (0, -6), (0, 0), (0, 6), (0, 12), (2, -14), (2, -2), (2, 4), (2, 10), (4, -4), (4, 8), (6, -6), (6, 0), (6, 6), (8, 4), (10, 2), (12, 0), (14, -2), (24, 0)]
+   translation sums t+ + t- found: [-24, -12, -6, 0, 6, 12, 24]
+PASS  every S-unit found has t+ + t- divisible by 6, as the norm to Q(sqrt-231) requires
+PASS  no S-unit found has translation (2, 2), or any sum 4
+
+FAILURES: 0
+real 29.69
+user 28.70
+sys 0.38
+exit 0

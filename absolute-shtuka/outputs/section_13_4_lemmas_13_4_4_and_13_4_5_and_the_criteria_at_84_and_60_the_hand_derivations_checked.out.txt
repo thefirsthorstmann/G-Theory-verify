@@ -1,0 +1,10 @@
+(a) gamma_k = -chi_k theta_(k-1) theta_(k+1) at every place, for all 64 patterns chi: True
+(b) 8 tr(X Z X Z X Z G) = c_G sum_J (-1)^E(J) gamma_J x^sigma_J for the four tails: True
+(c) the weight of J = J' + N is (-1)^E(N) gamma_N times (-1)^E(J') delta_J' with delta_k = eps_(k-1) eps_(k+1) gamma_k: True
+(d) Lemma 13.4.5: S from the momenta equals delta read through the half systems at 28, 44, 52, 68, the scaling by u = 1 (mod 4) fixes S and multiplies the classes by u, and s = S at 20, 36, 60, 84 (20,000 seeded six-tuples at each): True
+(e) the complement relations and B = A - Pi s * conj(A) at 60 (types Y and X) and 84, every placement and sign vector: True
+ALL HOLD: True
+real 28.82
+user 28.25
+sys 0.23
+exit 0

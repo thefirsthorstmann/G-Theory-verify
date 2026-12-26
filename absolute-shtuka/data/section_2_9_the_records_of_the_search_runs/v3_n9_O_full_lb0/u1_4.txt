@@ -1,0 +1,24 @@
+RUN n=9 type=O B=399 u1=4 lb=0
+NODES 40
+STROKES 4
+H 15 2
+W 15 -2 2
+M 15 2 2
+LM 15 2 2
+TL 15 12 2
+TM 15 4 2
+ONE 15 0 2
+P6 15 1
+H 19 2
+W 19 -2 1
+W 19 2 1
+M 19 4 2
+LM 19 4 2
+TL 19 12 2
+TM 19 4 2
+ONE 19 0 2
+BEST 15 path 1 4 2 8 5 7 w -2 gaps 2 2 2 cc 4 4 4 3 2 4 3 2 4
+BEST 15 path 1 4 7 5 2 8 w -2 gaps 2 2 2 cc 4 4 4 4 3 2 4 3 2
+TRUNC 0
+SECONDS 0
+END

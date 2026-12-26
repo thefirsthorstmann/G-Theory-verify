@@ -1,0 +1,29 @@
+Proposition 13.2.4: the walk's cell in the local model, the jet tangent spaces, and the comparison at finite order
+section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py prefix executed; lines containing FAIL in its output: 0
+
+HOLD  H1 W and W^-1 have elementary divisors pi^2, pi^-2 at both places in all cases: the walk's point lies in the open cell Gr_(2,-2), not in Gr_(1,-1) or Gr_(0,0)  [96 cases x 2 places]
+HOLD  H1 the Hermite form of W L0 and of W^-1 L0 has a + c = 0, |a| <= 2 and min(a, -a, v(beta)) = -2
+H1 tally of Hermite shapes (lattice, a, v(beta) or None for beta = 0 mod pi^a, image in P^1): {(letter b, place): count}
+     ('W', 2, -2, 'G_m') {(3, '+'): 48, (3, '-'): 48, (5, '+'): 48, (5, '-'): 48}
+     ('W^-1', 2, -2, 'G_m') {(3, '+'): 48, (3, '-'): 48, (5, '+'): 48, (5, '-'): 48}
+
+HOLD  H2 q = 2: strata (0,0), (1,-1), (2,-2) have 1, (q+1)q, (q+1)q^3 points, total 1+q+...+q^4; the open cell splits by a into q^4, (q-1)q^2, (q-1)q, q-1, 1  [1, 6, 24; total 31; by a {-2: 1, -1: 1, 0: 2, 1: 4, 2: 16}]
+HOLD  H2 q = 8: strata (0,0), (1,-1), (2,-2) have 1, (q+1)q, (q+1)q^3 points, total 1+q+...+q^4; the open cell splits by a into q^4, (q-1)q^2, (q-1)q, q-1, 1  [1, 72, 4608; total 4681; by a {-2: 1, -1: 7, 0: 56, 1: 448, 2: 4096}]
+
+HOLD  H3 shape t^mu a = 2, v(beta) = None: dim Lie L^4G 16, Lie L+G cap Ad(b^-1) Lie L+G of codimension 4 (Def = 4), T at b L0 = 4, jet order 4 (not 3), trivialized jet space 20 -> T_y surjective, kernel 16, torsor fibre 16  [{'rL': 16, 'rm': 16, 'rp': 16, 'inter': 12, 'defo': 4, 'tang': 4, 'mjet': (4, 4), 'w_in_L': True, 'tsht': 20, 'ker': 16, 'img': 4, 'fibre': 16}]
+HOLD  H3 shape W a = 2, v(beta) = -2: dim Lie L^4G 16, Lie L+G cap Ad(b^-1) Lie L+G of codimension 4 (Def = 4), T at b L0 = 4, jet order 4 (not 3), trivialized jet space 20 -> T_y surjective, kernel 16, torsor fibre 16  [{'rL': 16, 'rm': 16, 'rp': 16, 'inter': 12, 'defo': 4, 'tang': 4, 'mjet': (4, 4), 'w_in_L': True, 'tsht': 20, 'ker': 16, 'img': 4, 'fibre': 16}]
+HOLD  H3 shape W^-1 a = 2, v(beta) = -2: dim Lie L^4G 16, Lie L+G cap Ad(b^-1) Lie L+G of codimension 4 (Def = 4), T at b L0 = 4, jet order 4 (not 3), trivialized jet space 20 -> T_y surjective, kernel 16, torsor fibre 16  [{'rL': 16, 'rm': 16, 'rp': 16, 'inter': 12, 'defo': 4, 'tang': 4, 'mjet': (4, 4), 'w_in_L': True, 'tsht': 20, 'ker': 16, 'img': 4, 'fibre': 16}]
+
+H4 shape t^mu a = 2, v(beta) = None; Psi(1 + eps X) b against the bound t^-2 L0: E11: inside t^-2 L0 for n <= 9; E12: inside t^-2 L0 for n <= 9; E21: leaves at n = 5 (pole 6); E22: inside t^-2 L0 for n <= 9
+H4 shape W a = 2, v(beta) = -2; Psi(1 + eps X) b against the bound t^-2 L0: E11: inside t^-2 L0 for n <= 9; E12: inside t^-2 L0 for n <= 9; E21: leaves at n = 5 (pole 6); E22: inside t^-2 L0 for n <= 9
+H4 shape W^-1 a = 2, v(beta) = -2; Psi(1 + eps X) b against the bound t^-2 L0: E11: inside t^-2 L0 for n <= 9; E12: inside t^-2 L0 for n <= 9; E21: leaves at n = 5 (pole 6); E22: inside t^-2 L0 for n <= 9
+HOLD  H4 at n = 2 (first order) phi_b(u) = 1 for u = 1 + eps X, so Psi(u) = u for every shape
+HOLD  H4 for n = 2..9 the Dwork product is finite and Psi(k^-1 u phi_b(k)) = k^-1 Psi(u) (sigma-conjugation becomes left multiplication)
+HOLD  H4 b = t^mu, u = 1 + eps E21: the pole order of Psi(u) b is at most 2 for n <= 4 = q^2, is 6 for n = 5..8 and 10 at n = 9, so Psi leaves the bound at the order q^2 + 1  [{2: 2, 3: 2, 4: 2, 5: 6, 6: 6, 7: 6, 8: 6, 9: 10}]
+
+checks: 10; checks failing: 0; time 16.0 s
+ALL HOLD
+real 16.09
+user 15.72
+sys 0.13
+exit 0

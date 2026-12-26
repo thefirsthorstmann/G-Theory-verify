@@ -1,0 +1,8 @@
+F0 sends z -> y -> x -> z: True ; Q_+ sends y to -x and Q_- sends y to x: True
+m = chi n + 8 b (mod 4n), so E(m) = +-Q_chi Z(m 8^-1), for every unit m at the eight levels 4n: True
+screen: 8 tr W = +-T_G(beta) on 300 seeded six-tuples at each of the eight levels 4n: True
+ALL HOLD: True
+real 1.08
+user 0.99
+sys 0.08
+exit 0

@@ -1,0 +1,151 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+PASS  the generators of P+ and P- in Z[i, theta] taken from section_13_1_corollary_13_1_5_the_one_sided_unfoldings_and_the_letter_five.py have valuations (1, 0) and (0, 1)
+
+== 1. The class number of Q(zeta_28) is one (Minkowski's bound, checked cold) ==
+PASS  disc Phi_28 = 2^12 7^10, the discriminant of Z[zeta_28] = Z[zeta_7] (x) Z[i]
+PASS  disc(Z[zeta_7])^2 disc(Z[i])^6 = disc(Z[zeta_28]), so Z[zeta_7][i] = Z[zeta_28] and R_7 (x) Z[i] = Z[zeta_28][1/7]
+   Minkowski bound (12!/12^12)(4/pi)^6 sqrt|d| < 246.204 (pi > 3.14159; sqrt|d| = 2^6 7^5 exactly)
+PASS  every ideal class of Q(zeta_28) contains an integral ideal of norm at most 246
+   primes with a prime ideal of norm <= 246 (p, f, p^f): [(2, 3, 8), (7, 2, 49), (13, 2, 169), (29, 1, 29), (113, 1, 113), (197, 1, 197)]
+PASS  the prime ideals of norm <= 246 lie over 2, 7, 13, 29, 113, 197, of norms 8, 49, 169, 29, 113, 197
+   elements of exact norm 8, 49, 169, 29, 113, 197 (coefficients of 1, z, ..., z^11, z = zeta_28):
+     norm 8: (1, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0)
+     norm 49: (1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+     norm 169: (1, 1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+     norm 29: (1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0)
+     norm 113: (1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0)
+     norm 197: (1, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0)
+   (0.0 s)
+PASS  each of these norms is the exact absolute norm of an element (resultant with Phi_28), so every prime of norm <= 246 is principal (its Galois conjugates are) and h(Q(zeta_28)) = 1
+
+== 2. Every element of the commutant invertible over Z[zeta_28][1/14] has determinant of even valuation at P+ and at P- ==
+   reduced forms of discriminant -132: [(1, 0, 33), (2, 2, 17), (3, 0, 11), (6, 6, 7)]
+   forms representing 2: [(2, 2, 17)]  forms representing 7: [(6, 6, 7)]
+PASS  Cl(Q(sqrt-33)) has order 4 and exponent 2; the prime over 2 and the primes over 7 lie in two distinct non-trivial classes, which are independent
+   N(g+) = 98
+   N(g+/sqrt-7) = 2
+   N(g-) = 2
+   N(eta) = 1
+   N(1+i) = 4
+   N(sqrt-7) = 49
+PASS  sqrt-7 = i sqrt7 and its inverse
+PASS  g+ = (g+/sqrt-7) sqrt-7 with g+/sqrt-7 and g- of norm 2 (generators of the primes P+ and P- of F0 over 2; the prime over 7 is (sqrt-7), of norm 49), and eta = (3 + sqrt7)/(1 + i) has norm 1
+PASS  eta and (g+/sqrt-7) g-/(1 + i) are units of F0, and g+/sqrt-7 and g- are integral (integral characteristic polynomials)
+   Hilbert symbols (n, 33) at the places of F0 over 3, 3, 11, 11 (1 = non-trivial):
+     i            (0, 0, 0, 0)
+     sqrt-7       (0, 0, 0, 0)
+     1+i          (1, 1, 1, 1)
+     eta          (1, 1, 0, 0)
+     g+           (1, 0, 0, 1)
+     g+/sqrt-7    (1, 0, 0, 1)
+     g-           (1, 0, 1, 0)
+     unit u       (1, 1, 0, 0)
+   symbols of n with both valuations odd: [(1, 1, 1, 1), (0, 0, 1, 1)] ; with exactly one odd: [(1, 0, 0, 1), (0, 1, 0, 1), (1, 0, 1, 0), (0, 1, 1, 0)]
+PASS  i and sqrt-7 are local norms at all four places, and eta is not, so i and eta generate the units of F0 modulo squares
+PASS  every {2,7}-unit of F0 with odd valuation at both places over 2 fails to be a local norm from K = F0(sqrt33) at both places over 11
+PASS  every {2,7}-unit of F0 with odd valuation at exactly one place over 2 fails to be a local norm from K somewhere (a second proof besides Cl(Q(sqrt-33)))
+   determinant valuations at (P+, P-) of the three S-units of section_13_1_corollary_13_1_5_the_one_sided_unfoldings_and_the_letter_five.py before scaling: {(2, -2): (8, 12), (0, 6): (2, 12), (2, 4): (6, 8)}
+PASS  the explicit S-units have determinant of even valuation at both places, as proved
+
+== 3. Families on lattices of the datum's generic fibre over R7 (x) R7, letter 3 ==
+PASS  S-unit with translation (2, -2): in the commutant, determinant a unit at 2
+PASS  S-unit with translation (0, 6): in the commutant, determinant a unit at 2
+PASS  S-unit with translation (2, 4): in the commutant, determinant a unit at 2
+PASS  the twist Q of the letter 3 and its step V have determinant 1 and denominators powers of 2: both are isomorphisms of the standard lattice at every odd place
+PASS  8V has characteristic polynomial w^2 + 5w + 64, of discriminant -231 = -3 7 11
+   w^2 + 5w + 64 at w = x - 1: [1, 3, 60] ; at w = x + 3: [1, 11, 88]
+PASS  Eisenstein at 3 and at 11 (both unramified in Q(zeta_28)): the order Z[zeta_28][V] is maximal at every odd prime other than 7, so every V-stable lattice at such a prime is free of rank one over it
+   Lambda_place: translation (0, 12), det valuations (0, 0), denominators of entries [2, 7], |N(det)| = 1/13841287201
+   Lambda_equal: translation (6, 6), det valuations (0, 0), denominators of entries [2, 7], |N(det)| = 1/684375166571500149069971016475029073861656567929830694323100654407833221808533066171413712544046001452274401914981868928799404253601
+PASS  Lambda_place has translation (0, 12) and Lambda_equal (6, 6), both of determinant a unit at 2
+PASS  both lie in GL_2(Z[zeta_28][1/14]): entries with denominators dividing a power of 14, determinant of norm +-2^a 7^b
+PASS  approximate eigen-idempotents of V built
+   place split over U, graph 1: E at (0, 0); Psi_1 ed (P+, P-) = [(-2, 2), (0, 0)], Psi_2 ed = [(0, 0), (-2, 2)]
+   place split over U, graph 2: E at (0, -4); Psi_1 ed (P+, P-) = [(-2, 2), (0, 0)], Psi_2 ed = [(0, 0), (-2, 2)]
+   place split over U, graph 4: E at (0, -8); Psi_1 ed (P+, P-) = [(-2, 2), (0, 0)], Psi_2 ed = [(0, 0), (-2, 2)]
+   place split over U: class of each lattice, (x+ + x-)/2 mod 3: {1: 0, 2: 1, 4: 2}
+PASS  over the graphs of 1, 2, 4 a free module carries commuting partial twists, Psi_1 modified only at P+ (two coroots) and Psi_2 only at P- (two coroots), product Phi_2; its three graphs carry the three classes
+   equal split over all six graphs, graph 1: E at (0, 0); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs, graph 2: E at (-2, -2); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs, graph 3: E at (0, 0); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs, graph 4: E at (-4, -4); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs, graph 5: E at (-4, -4); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs, graph 6: E at (-2, -2); Psi_1 ed (P+, P-) = [(-1, 1), (-1, 1)], Psi_2 ed = [(-1, 1), (-1, 1)]
+   equal split over all six graphs: class of each lattice, (x+ + x-)/2 mod 3: {1: 0, 2: 1, 3: 0, 4: 2, 5: 2, 6: 1}
+PASS  over all six graphs a free module carries commuting partial twists each moving the lattice by one coroot at each place over 2, product Phi_2; each orbit of graphs carries the three classes
+PASS  the lattices at (0, -4), (0, -8), (-2, -2), (-4, -4) are not isomorphic to the datum's: an isomorphism would be an S-unit of translation sum not divisible by 6 (Theorem 13.1.4)
+PASS  V moves every lattice at P- (translation length 12), so Phi_2 is an isomorphism at P- of no lattice; on the graphs of 3, 5, 6 the place split fails for every lattice family
+
+== 4. A fibre of the canonical lift with a conjugate pair of legs over 29 ==
+PASS  mu = nu/conj(nu) has mu conj(mu) = 1 (nu of norm 29)
+PASS  N(pi) = 2^6 and N(nu) = N(conj nu), so N(pi mu) = 2^6: the trace criterion of Proposition 13.1.7 holds
+   the primes over 29 are (29, z - r) for r of order 28 mod 29: [2, 3, 8, 10, 11, 14, 15, 18, 19, 21, 26, 27]
+   nu vanishes at r = [21] ; conj(nu) at r = [18]
+PASS  mu has valuation +1 at one prime over 29 and -1 at its complex conjugate, 0 elsewhere: a conjugate pair of one-coroot modifications
+   kappa = N_(Q(zeta_28)/Q(i))(mu) = 20*xs**7/29 + 21/29
+PASS  kappa lies in Q(i) and kappa conj(kappa) = 1
+
+== 5. The point of the open cell of 2 alpha, at first and second order, for the walks and for the residue family ==
+   ed of the walk's two-step at P+ and P- over all letters and momenta: {(-2, 2)}
+   first digit of the line (1 : x) of pi^2 Z mod pi^4, over all walks and both places: {(1, 0, 0)}
+   second digit: {(1, 0, 0)}
+   all digit vectors (x0, x1, x2, x3), F_8 = F_2[t]/(t^3 + t + 1) or (t^3 + t^2 + 1) by place:
+      (3, 1, 'P+') [(1, 0, 0), (1, 0, 0), (0, 1, 1), (1, 0, 1)]
+      (3, 1, 'P-') [(1, 0, 0), (1, 0, 0), (0, 0, 1), (0, 1, 0)]
+      (3, 2, 'P+') [(1, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, 1)]
+      (3, 2, 'P-') [(1, 0, 0), (1, 0, 0), (1, 1, 1), (0, 0, 1)]
+      (3, 3, 'P+') [(1, 0, 0), (1, 0, 0), (1, 0, 1), (1, 1, 0)]
+      (3, 3, 'P-') [(1, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1)]
+      (3, 4, 'P+') [(1, 0, 0), (1, 0, 0), (0, 0, 1), (1, 1, 0)]
+      (3, 4, 'P-') [(1, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, 1)]
+      (3, 5, 'P+') [(1, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1)]
+      (3, 5, 'P-') [(1, 0, 0), (1, 0, 0), (0, 1, 1), (0, 0, 1)]
+      (3, 6, 'P+') [(1, 0, 0), (1, 0, 0), (1, 1, 1), (1, 0, 1)]
+      (3, 6, 'P-') [(1, 0, 0), (1, 0, 0), (1, 0, 1), (0, 1, 0)]
+      (5, 1, 'P+') [(1, 0, 0), (1, 0, 0), (0, 1, 1), (1, 0, 1)]
+      (5, 1, 'P-') [(1, 0, 0), (1, 0, 0), (0, 0, 1), (0, 1, 0)]
+      (5, 2, 'P+') [(1, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, 1)]
+      (5, 2, 'P-') [(1, 0, 0), (1, 0, 0), (1, 1, 1), (0, 0, 1)]
+      (5, 3, 'P+') [(1, 0, 0), (1, 0, 0), (1, 0, 1), (1, 1, 0)]
+      (5, 3, 'P-') [(1, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1)]
+      (5, 4, 'P+') [(1, 0, 0), (1, 0, 0), (0, 0, 1), (1, 1, 0)]
+      (5, 4, 'P-') [(1, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, 1)]
+      (5, 5, 'P+') [(1, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1)]
+      (5, 5, 'P-') [(1, 0, 0), (1, 0, 0), (0, 1, 1), (0, 0, 1)]
+      (5, 6, 'P+') [(1, 0, 0), (1, 0, 0), (1, 1, 1), (1, 0, 1)]
+      (5, 6, 'P-') [(1, 0, 0), (1, 0, 0), (1, 0, 1), (0, 1, 0)]
+   residue family at the diagonal: t^2 M_1(t)^2 mod 2 = [[T**2 + T, 1], [T, T**2 + T + 1]]
+PASS  every walk's two-step Z = Y sigma_b(Y) has relative position exactly 2 alpha at P+ and at P-
+PASS  every walk's point of the open cell of 2 alpha lies over the point (1 : 1) of P^1(F_8), as the residue family's point at the diagonal does (column space of N = [[0, 1], [0, 1]])
+   residue family: second column of t^2 M_1(t)^2 mod (2, t^4), coefficients low to high: [[1], [1, 1, 1]]
+   walks whose second digit equals the residue family's (1 + t + t^2 = 1 + t mod t^2, second digit 1): 24 of 24
+   distinct second digits of the walks: [(1, 0, 0)]
+
+== 6. The family M over the toric Lambda-ring Z[s1, s2] ==
+   M at T = infinity over Z: [[1, 0], [2, 1]]
+PASS  over Z, M(infinity) = [[1, 0], [2, 1]]; M' = M M(infinity)^-1 has determinant 1 and value the identity at infinity
+PASS  (T - s1)(T - s2) M' is polynomial over Z[s1, s2, T], and M' reduces to M modulo 2
+   [M_1(T - s1), M_1(T - s2)] = [[(s1 - s2)/((-T + s1)*(-T + s2)), 0], [(s1 - s2)/((-T + s1)*(-T + s2)), -(s1 - s2)/((-T + s1)*(-T + s2))]]
+PASS  the two one-leg factors commute only on the diagonal s1 = s2, so the factorization gives no pair of commuting partial twists on one module
+PASS  the toric Frobenius lift psi_2(s) = s^2 carries M_1(T - s) to M_1(T - s^2), Lafforgue's partial Frobenius relation, over Z
+PASS  M' = X2 X1 with X2 = M_1(T - s2) A^-1 modified only at T = s2 and X1 = A M_1(T - s1) A^-2 only at T = s1, both the identity at infinity
+   (T - s1)(T - s2) [X1, X2] = [3, -2, 4, -3]
+PASS  (T - s1)(T - s2)[X1, X2] is a constant matrix, non-zero over Z and modulo 2: X1 and X2 do not commute, so no pair of commuting partial twists on O^2 with the identity at infinity has product M' (or M over F_2)
+
+FAILURES: 0
+real 3.52
+user 3.42
+sys 0.09
+exit 0

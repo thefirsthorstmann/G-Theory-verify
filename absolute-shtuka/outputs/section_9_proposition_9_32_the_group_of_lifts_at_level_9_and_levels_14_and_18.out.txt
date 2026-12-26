@@ -1,0 +1,129 @@
+== 1. Level 9 with the letter 2: the walk, its return, and the involution S (exact, in K9' = K9(sqrt -255)) ==
+PASS  for the letter 2, the sixteen third turns and the twelve unit momenta modulo 18 (192 cases), the return V = (F E_z(m) sigma_2)^6 has trace 1/8 and determinant 1
+PASS  S = (16 V - 1)/sqrt(-255) satisfies S^2 = 1 and F E_z(m) sigma_2(S) = S F E_z(m), with the letter fixing sqrt(-255): the two eigenlines of the return are stable under the walk
+PASS  complex conjugation iota of K9 (zeta_9 -> zeta_9^-1, i -> -i) carries each walk to itself up to the constant Q = i sigma_y = [[0, 1], [-1, 0]]: iota(F E_z(m)) = Q F E_z(m) Q^-1 and iota(V) = Q V Q^-1, in all 192 cases
+PASS  extended to K9' by fixing sqrt(-255), iota carries S to Q S Q^-1, so it keeps the idempotent e_p = (1 + S)/2 up to Q; it sends pi = 1 + i to pi-bar = 1 - i; at the place over 2 it acts on W(F_64) as phi^3 (8 = 2^3 modulo 9) and on i by i -> -i, so it commutes with sigma~ = (phi, u -> u^2)
+PASS  8 = 2^3 modulo 9 and iota(pi) = pi-bar
+
+== 2. The canonical lift at p in its eigenbasis: f_P = lambda g_P and f_N = lambda^-1 g_N with constant g's ==
+PASS  e_p, 1 - e_p and pi F E_z(m) are integral at p in all 192 cases
+PASS  a column of e_p and a column of 1 - e_p with a unit entry form a basis (p, n) of O_P^2, O_P = W(F_64)[i], in all 192 cases
+PASS  pi F E_z(m) phi(p) = (pi alpha) p and pi F E_z(m) phi(n) = (pi beta) n with constants: the canonical lift X = [t e_p + t^-1 (1 - e_p)] F E_z(m), t = lambda/pi, acts by f_P = lambda g_P on p and by f_N = lambda^-1 g_N on n, with g_P = alpha/pi and g_N = pi beta constant
+PASS  v(pi alpha) = 2 and v(pi beta) = 0: g_P and g_N are units of O_P
+PASS  N(g_P) = (1 + rho) i / 128 and N(g_N) = -i (1 - rho)/2 = N(g_P)^-1 in all 192 cases (norm from O_P to O_F = Z_2[i]); (1 + rho)/128 = 1 mod 64, so N(g_P) = i mod 64
+   precision given up in the embeddings: 1 bits of 256
+   all group computations modulo 2^208
+PASS  (1 + rho)/128 is an odd 2-adic integer congruent to 1 modulo 64
+
+== 3. The group of lifts modulo pi and its pi-torsion, from the residues of g_P and g_N ==
+   residues: 6 distinct values of gamma = gP/gN modulo pi over the 192 cases
+PASS  g_P and g_N are units: their residues are nonzero in F_64 in all 192 cases
+PASS  the kernel of T modulo pi: gamma u^2 (gamma = gP/gN modulo pi) is killed, and among the 4,096 series a1 u + a2 u^2 exactly 0 and gamma u^2 are killed to order u^5, in all 192 cases (with the recursion proved for Proposition 9.32: z_j for j >= 3 is forced to 0, so the kernel is {0, gamma u^2}, of order 2)
+
+== 4. The torsion of the group of lifts: its exponent a, by lifting the kernel element gamma u^2 ==
+   leg u = pi: torsion exponents over the 192 cases: [2]   obstruction vectors (u^1, u^2-u^3, trace at u^4): [(0, 11, 1), (0, 12, 1), (0, 25, 1), (0, 27, 1)]
+PASS  at every stage T(y_k) = 0 modulo pi^k at every valid position (the lifting is consistent)
+PASS  the torsion of the group of lifts with leg u = pi is O_F/pi^2 in all 192 cases: gamma u^2 lifts to y_2 with T(y_2) = 0 mod pi^2, and the class of T(y_2)/pi^2 in G/pi G is nonzero
+PASS  leg u = pi-bar, with the canonical lift for that leg (g_P' = i g_P, g_N' = -i g_N, norms -i(1 + rho)/128 and its inverse): the torsion is O_F/pi^2 in all 192 cases, as for u = pi
+PASS  in all 192 cases and for both legs, the obstruction at stage 2 is (0, gP^2/gN modulo pi, *): its first two components are those the hand proof gives, so the torsion is O_F/pi^2 by the proof and not only by the computation
+PASS  N(h) = N(g_N)/N(g_P) = -((1 + rho)/128)^-2 satisfies v_pi(N(h) - 1) = 2 exactly in all 192 cases: N(h) is 1 modulo pi^2 and not modulo pi^3
+PASS  every unit u of Z_2[i] has u^2 = 1 modulo pi^2 (all 32 units modulo 8), and (1 + pi)^2 - 1 = 2 + 4i has valuation 2: on inertia the square of the Lubin-Tate character reaches 1 + pi^2 and no closer, so H^0(K, (F/O_F)(chi_LT^2 psi)) = O_F/pi^2 whenever psi(Frob) = 1 modulo pi^2
+   control g_P (1 + pi^2)             turn  0 m  1: torsion exponent 2
+   control g_P (1 + pi^2)             turn  5 m  2: torsion exponent 2
+   control g_P (1 + pi^2)             turn 10 m  4: torsion exponent 2
+   control g_P (1 + pi^2)             turn 15 m  5: torsion exponent 2
+   control g_P (1 + pi^3)             turn  0 m  1: torsion exponent 2
+   control g_P (1 + pi^3)             turn  5 m  2: torsion exponent 2
+   control g_P (1 + pi^3)             turn 10 m  4: torsion exponent 2
+   control g_P (1 + pi^3)             turn 15 m  5: torsion exponent 2
+   control g_P (1 + pi^4)             turn  0 m  1: torsion exponent 2
+   control g_P (1 + pi^4)             turn  5 m  2: torsion exponent 2
+   control g_P (1 + pi^4)             turn 10 m  4: torsion exponent 2
+   control g_P (1 + pi^4)             turn 15 m  5: torsion exponent 2
+   control pi, pi-bar's constants     turn  0 m  1: torsion exponent 2
+   control pi, pi-bar's constants     turn  5 m  2: torsion exponent 2
+   control pi, pi-bar's constants     turn 10 m  4: torsion exponent 2
+   control pi, pi-bar's constants     turn 15 m  5: torsion exponent 2
+   control pi-bar, pi's constants     turn  0 m  1: torsion exponent 2
+   control pi-bar, pi's constants     turn  5 m  2: torsion exponent 2
+   control pi-bar, pi's constants     turn 10 m  4: torsion exponent 2
+   control pi-bar, pi's constants     turn 15 m  5: torsion exponent 2
+PASS  controls: the exponent stays 2 for one leg with the other leg's constants and for g_P scaled by 1 + pi^2, 1 + pi^3 and 1 + pi^4 (norm ratios = 1 modulo pi^2)
+   control g_P (1 + pi zeta_9^3), N(c) - 1 of valuation 1: torsion exponents [1, 1, 1]
+PASS  control: with g_P scaled by c = 1 + pi zeta_9^3, whose norm is 1 + pi modulo pi^2, the exponent drops to 1, as the twist chi^2 psi of the pieces would then be 1 modulo pi and not modulo pi^2
+   random unit constants: 13 pairs with N(g_P/g_N) = 1 mod pi^2, 11 without
+PASS  for 24 pairs of random unit constants (any leg u = pi), the torsion exponent is 2 when N(g_P/g_N) = 1 modulo pi^2 and 1 otherwise: never 3 or more
+
+== 5. Cross-check on the truncations: elementary divisors of T_M on u A / u^(M+1) A over O_F ==
+   turn  0 m  1 leg pi     M =  2:   6 unit divisors; nonzero: [4, 4, 4, 4, 4, 4] (sum 24)
+   turn  0 m  1 leg pi     M =  4:  11 unit divisors; nonzero: [2, 2, 2, 2, 2, 2, 2, 4, 6, 6, 6, 6, 6] (sum 48)
+   turn  0 m  1 leg pi     M =  6:  23 unit divisors; nonzero: [2, 4, 4, 4, 4, 4, 4, 6, 8, 8, 8, 8, 8] (sum 72)
+   turn  0 m  1 leg pi     M =  8:  35 unit divisors; nonzero: [2, 6, 6, 6, 6, 6, 6, 8, 10, 10, 10, 10, 10] (sum 96)
+   turn  0 m  1 leg pi     M = 10:  47 unit divisors; nonzero: [2, 8, 8, 8, 8, 8, 8, 10, 12, 12, 12, 12, 12] (sum 120)
+   turn  0 m  1 leg pi     M = 12:  59 unit divisors; nonzero: [2, 10, 10, 10, 10, 10, 10, 12, 14, 14, 14, 14, 14] (sum 144)
+   turn  0 m  1 leg pi     M = 14:  71 unit divisors; nonzero: [2, 12, 12, 12, 12, 12, 12, 14, 16, 16, 16, 16, 16] (sum 168)
+   turn  0 m  1 leg pi     M = 16:  83 unit divisors; nonzero: [2, 14, 14, 14, 14, 14, 14, 16, 18, 18, 18, 18, 18] (sum 192)
+   turn  0 m  1 leg pi-bar M =  2:   6 unit divisors; nonzero: [4, 4, 4, 4, 4, 4] (sum 24)
+   turn  0 m  1 leg pi-bar M =  4:  11 unit divisors; nonzero: [2, 2, 2, 2, 2, 2, 2, 4, 6, 6, 6, 6, 6] (sum 48)
+   turn  0 m  1 leg pi-bar M =  6:  23 unit divisors; nonzero: [2, 4, 4, 4, 4, 4, 4, 6, 8, 8, 8, 8, 8] (sum 72)
+   turn  0 m  1 leg pi-bar M =  8:  35 unit divisors; nonzero: [2, 6, 6, 6, 6, 6, 6, 8, 10, 10, 10, 10, 10] (sum 96)
+   turn  0 m  1 leg pi-bar M = 10:  47 unit divisors; nonzero: [2, 8, 8, 8, 8, 8, 8, 10, 12, 12, 12, 12, 12] (sum 120)
+   turn  0 m  1 leg pi-bar M = 12:  59 unit divisors; nonzero: [2, 10, 10, 10, 10, 10, 10, 12, 14, 14, 14, 14, 14] (sum 144)
+   turn  0 m  1 leg pi-bar M = 14:  71 unit divisors; nonzero: [2, 12, 12, 12, 12, 12, 12, 14, 16, 16, 16, 16, 16] (sum 168)
+   turn  0 m  1 leg pi-bar M = 16:  83 unit divisors; nonzero: [2, 14, 14, 14, 14, 14, 14, 16, 18, 18, 18, 18, 18] (sum 192)
+   turn  7 m  5 leg pi     M =  2:   6 unit divisors; nonzero: [4, 4, 4, 4, 4, 4] (sum 24)
+   turn  7 m  5 leg pi     M =  4:  11 unit divisors; nonzero: [2, 2, 2, 2, 2, 2, 2, 4, 6, 6, 6, 6, 6] (sum 48)
+   turn  7 m  5 leg pi     M =  6:  23 unit divisors; nonzero: [2, 4, 4, 4, 4, 4, 4, 6, 8, 8, 8, 8, 8] (sum 72)
+   turn  7 m  5 leg pi     M =  8:  35 unit divisors; nonzero: [2, 6, 6, 6, 6, 6, 6, 8, 10, 10, 10, 10, 10] (sum 96)
+   turn  7 m  5 leg pi     M = 10:  47 unit divisors; nonzero: [2, 8, 8, 8, 8, 8, 8, 10, 12, 12, 12, 12, 12] (sum 120)
+   turn  7 m  5 leg pi     M = 12:  59 unit divisors; nonzero: [2, 10, 10, 10, 10, 10, 10, 12, 14, 14, 14, 14, 14] (sum 144)
+   turn  7 m  5 leg pi     M = 14:  71 unit divisors; nonzero: [2, 12, 12, 12, 12, 12, 12, 14, 16, 16, 16, 16, 16] (sum 168)
+   turn  7 m  5 leg pi     M = 16:  83 unit divisors; nonzero: [2, 14, 14, 14, 14, 14, 14, 16, 18, 18, 18, 18, 18] (sum 192)
+   turn  7 m  5 leg pi-bar M =  2:   6 unit divisors; nonzero: [4, 4, 4, 4, 4, 4] (sum 24)
+   turn  7 m  5 leg pi-bar M =  4:  11 unit divisors; nonzero: [2, 2, 2, 2, 2, 2, 2, 4, 6, 6, 6, 6, 6] (sum 48)
+   turn  7 m  5 leg pi-bar M =  6:  23 unit divisors; nonzero: [2, 4, 4, 4, 4, 4, 4, 6, 8, 8, 8, 8, 8] (sum 72)
+   turn  7 m  5 leg pi-bar M =  8:  35 unit divisors; nonzero: [2, 6, 6, 6, 6, 6, 6, 8, 10, 10, 10, 10, 10] (sum 96)
+   turn  7 m  5 leg pi-bar M = 10:  47 unit divisors; nonzero: [2, 8, 8, 8, 8, 8, 8, 10, 12, 12, 12, 12, 12] (sum 120)
+   turn  7 m  5 leg pi-bar M = 12:  59 unit divisors; nonzero: [2, 10, 10, 10, 10, 10, 10, 12, 14, 14, 14, 14, 14] (sum 144)
+   turn  7 m  5 leg pi-bar M = 14:  71 unit divisors; nonzero: [2, 12, 12, 12, 12, 12, 12, 14, 16, 16, 16, 16, 16] (sum 168)
+   turn  7 m  5 leg pi-bar M = 16:  83 unit divisors; nonzero: [2, 14, 14, 14, 14, 14, 14, 16, 18, 18, 18, 18, 18] (sum 192)
+PASS  the length of coker T_M is 12 M (the diagonal blocks are pi^2 g_P, of determinant pi^12 times a unit)
+PASS  from M = 10 on, coker T_M has exactly 13 nonzero elementary divisors, one of them 2: twelve growing with M and the torsion O_F/pi^2, as G = O_F^12 + O_F/pi^2 predicts
+PASS  for M = 4, ..., 16 the nonzero divisors are exactly 2 once, M - 2 six times, M once and M + 2 five times, for both walks and both legs
+   control, E-height 1 (lambda in place of lambda^2), M =  4: nonzero divisors [1, 3, 4, 4, 4, 4, 4] (sum 24)
+   control, E-height 1 (lambda in place of lambda^2), M =  8: nonzero divisors [1, 7, 8, 8, 8, 8, 8] (sum 48)
+   control, E-height 1 (lambda in place of lambda^2), M = 12: nonzero divisors [1, 11, 12, 12, 12, 12, 12] (sum 72)
+   control, E-height 1 (lambda in place of lambda^2), M = 16: nonzero divisors [1, 15, 16, 16, 16, 16, 16] (sum 96)
+PASS  control, E-height 1, M = 4, 8, 12, 16: the nonzero divisors are exactly 1, M - 1 and M five times: rank 6 and torsion O_F/pi, as the hand count gives for height one
+PASS  control: with E-height 1 the number of nonzero divisors stabilizes at 7 (six growing, as for a p-divisible group, plus torsion if present)
+
+== 6. Level 18: ordinarity at the place over 2, the canonical lift, and the group of lifts with the letter 11 ==
+PASS  zeta_36 = i zeta_9^7: its fourth power is zeta_9, its ninth power i, its 18th power -1
+PASS  level 18, letters 11 and 5, sixteen third turns, twelve unit momenta modulo 36 (384 cases): the return Phi^6 has trace 1/8 and determinant 1, the characteristic polynomial of level 9's return (Lemma 6.6: Phi^6 = -V)
+PASS  each step F E_z(m) has determinant 1 and least valuation -1 at the place over 2: elementary divisors pi^-1 and pi, Hodge slopes -1/2 and 1/2 per step; with the Newton slopes -3 and 3 of the return (eigenvalues (1 +- sqrt -255)/16), level 18 is ordinary at its one place over 2
+PASS  S = (16 Phi^6 - 1)/sqrt(-255) has S^2 = 1 and F E_z(m) sigma_b(S) = S F E_z(m) in all 384 cases
+   level 18 at p: min v(e_p) 0, v(e_p F E_z(m)) from 1 to 1, min v((1 - e_p) F E_z(m)) -1
+PASS  at p, e_p is integral, e_p F E_z(m) has valuation exactly 1 and (1 - e_p) F E_z(m) at least -1 (both letters, sixteen turns, six momenta below 18): the closed form X = [t e_p + t^-1 (1 - e_p)] F E_z(m) is a canonical lift at level 18
+PASS  Proposition 9.18's factors at level 18: C = B E_z(m) A has determinant 1 and entries in Z[zeta_36], and pi Y0^-1 is integral, so the local-global theorem applies with R18 = Z[zeta_9, i][1/3], whose one place over 2 is that of level 9
+   level 18, letter 11, leg u = pi: torsion exponents [2, 2, 2, 2]
+PASS  the group of lifts at level 18 with the letter 11 has torsion O_F/pi^2 in the four cases computed, as at level 9 (its rank is 12 by the same count modulo pi)
+
+== 7. Level 14: ordinarity at the two places over 2 and the canonical lift ==
+PASS  zeta_28 = -i zeta_7^2: its fourth power is zeta_7, its seventh power i, its 14th power -1
+PASS  the Teichmuller lift T of the root of y^3 + y + 1 has T^7 = 1 modulo 2^256
+PASS  -231 has a 2-adic square root rho7 = 5 mod 2^7
+PASS  level 14, letters 3 and 5, sixteen third turns, twelve unit momenta modulo 28 (384 cases): the return Phi^6 has trace -5/8 and determinant 1, the characteristic polynomial of level 7's return
+PASS  each step has determinant 1 and least valuation -1 at both places over 2 (Hodge slopes -1/2, 1/2 per step); with the Newton slopes -3, 3 of (-5 +- sqrt -231)/16, level 14 is ordinary at both
+PASS  S = (16 Phi^6 + 5)/sqrt(-231) has S^2 = 1 and F E_z(m) sigma_b(S) = S F E_z(m) in all 384 cases
+   level 14 at (P+, p): min v(e_p) 0, v(e_p F E_z(m)) from 1 to 1, min v((1 - e_p) F E_z(m)) -1
+   level 14 at (P-, p): min v(e_p) 0, v(e_p F E_z(m)) from 1 to 1, min v((1 - e_p) F E_z(m)) -1
+PASS  at both places (P+-, p), e_p is integral, e_p F E_z(m) has valuation exactly 1 and (1 - e_p) F E_z(m) at least -1 (both letters, sixteen turns, six momenta below 14): the closed form is a lift canonical at both places
+PASS  Proposition 9.18's factors at level 14: C = B E_z(m) A has determinant 1 and entries in Z[zeta_28], and pi Y0^-1 is integral, so the local-global theorem applies with R14 = Z[zeta_7, i][1/7], whose two places over 2 are those of level 7
+PASS  at levels 7 and 14 complex conjugation carries each walk F E_z(m) to Q F E_z(m) Q^-1 (sixteen turns, all unit momenta), sends pi to pi-bar, and exchanges the two places over 2 (6 = -1 is not a power of 2 modulo 7)
+
+FAILURES: 0
+runtime 84.7 s
+real 84.81
+user 83.49
+sys 0.28
+exit 0

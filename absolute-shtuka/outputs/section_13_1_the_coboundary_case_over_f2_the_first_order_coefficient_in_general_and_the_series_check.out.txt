@@ -1,0 +1,13 @@
+det M at the restriction (d free) = d^8: True ; transposed: True
+(a) general direction, form 1: s1**6*phi*c + s1**6*y0*c + s1**6*y0*ch
+(a) general direction, form 2: s1**6*phi*ch
+(b) k = 1: below s2^k zero: True True; coefficient of s2^k: s1**6*s2*phi*c | s1**6*s2*phi*c  (1.8 s)
+(b) k = 2: below s2^k zero: True True; coefficient of s2^k: s1**6*s2**2*phi*c | s1**6*s2**2*phi*c  (11.6 s)
+(b) k = 3: below s2^k zero: True True; coefficient of s2^k: s1**6*s2**3*phi*c | s1**6*s2**3*phi*c  (22.0 s)
+(b) k = 4: below s2^k zero: True True; coefficient of s2^k: s1**6*s2**4*phi*c | s1**6*s2**4*phi*c  (91.9 s)
+(b) k = 5: below s2^k zero: True True; coefficient of s2^k: s1**6*s2**5*phi*c | s1**6*s2**5*phi*c  (152.9 s)
+152.9 s
+real 153.34
+user 151.28
+sys 0.94
+exit 0

@@ -1,0 +1,60 @@
+1. without S: every triangle through the start, with V, C, U', P4 and P5, under three readings of P6
+   7 marks, R0, no P6: 12 drawings meet the premises other than P5; the fewest 9, on 3:
+    2-4-7 with 1-5-3-6; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    2-5-7 with 1-3-6-4; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    3-5-7 with 1-4-2-6; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+   7 marks, R1, the mirror keeps the scalar: 4 drawings meet the premises other than P5; the fewest 9, on 1:
+    2-5-7 with 1-3-6-4; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+   7 marks, R2, the mirror keeps the scalar and the vector: 4 drawings meet the premises other than P5; the fewest 9, on 1:
+    2-5-7 with 1-3-6-4; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+   8 marks, R0, no P6: 282 drawings meet the premises other than P5; the fewest 8, on 3:
+    1-2-8 with 3-5-7-4-6; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    1-7-8 with 2-4-6-3-5; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    6-7-8 with 1-3-5-2-4; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+   8 marks, R1, the mirror keeps the scalar: 26 drawings meet the premises other than P5; the fewest 8, on 1:
+    1-7-8 with 2-4-6-3-5; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+   8 marks, R2, the mirror keeps the scalar and the vector: 18 drawings meet the premises other than P5; the fewest 8, on 1:
+    1-7-8 with 2-4-6-3-5; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+   9 marks, R0, no P6: 2712 drawings meet the premises other than P5; the fewest 8, on 6:
+    1-3-9 with 4-6-8-5-7; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    1-7-9 with 2-4-6-3-5; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    2-3-9 with 4-6-8-5-7; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    2-8-9 with 3-5-7-4-6; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    6-7-9 with 1-3-5-2-4; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+    6-8-9 with 1-3-5-2-4; vector crossed, scalar open; 8 crossings (5 of chords); second engine: 1 curve, 8 crossings
+   9 marks, R1, the mirror keeps the scalar: 48 drawings meet the premises other than P5; the fewest 9, on 6:
+    2-5-9 with 1-6-3-8; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    2-6-9 with 1-4-8-5; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    2-7-9 with 1-3-8-6; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    2-7-9 with 1-4-8-5; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    3-7-9 with 1-4-8-5; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    4-7-9 with 1-6-3-8; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+   9 marks, R2, the mirror keeps the scalar and the vector: 32 drawings meet the premises other than P5; the fewest 9, on 2:
+    2-7-9 with 1-3-8-6; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+    2-7-9 with 1-4-8-5; vector open, scalar open; 9 crossings (9 of chords); second engine: 1 curve, 9 crossings
+
+2. the two engines on every drawing considered on nine marks under R0
+   30906 drawings (each line with each of the nine settings): curves and crossings agree on all; 2712 in one stroke
+
+3. the drawings that Proposition 2.29 gives on nine marks without S
+   R1 on nine marks equals the six reported: True; every switch open in all six: True; all at 9: True
+   R2 on nine marks equals the two on 9-2-7: True ([('2-7-9', '1-3-8-6'), ('2-7-9', '1-4-8-5')])
+
+4. the reading section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py used
+   section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py, without S on nine marks, prints 6 drawings: [('2-5-9', '1-6-3-8'), ('2-6-9', '1-4-8-5'), ('2-7-9', '1-3-8-6'), ('2-7-9', '1-4-8-5'), ('3-7-9', '1-4-8-5'), ('4-7-9', '1-6-3-8')]
+   equal to R1: True; equal to R2: False
+   section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py's test for P6 is applied to: ['line'] (the scalar's variable in its loop is "line")
+   on 7 marks R1 and R2 leave the same drawings: True
+   on 8 marks R1 and R2 leave the same drawings: True
+
+5. where else the reading can matter
+   the mirror through the start keeps the triangle 3-6-9, the vector of Theorem 2.27 and of the other items: True
+   the mirror through the start keeps the pentagon 25-5-10-15-20 (the item on V): True
+   the mirror through the start keeps the pentagram 25-10-20-5-15: True
+   7 marks: the triangles through the start that the mirror keeps: ['1-6-7', '2-5-7', '3-4-7'] (of 15)
+   8 marks: the triangles through the start that the mirror keeps: ['1-7-8', '2-6-8', '3-5-8'] (of 21)
+   9 marks: the triangles through the start that the mirror keeps: ['1-8-9', '2-7-9', '3-6-9', '4-5-9'] (of 28)
+real 4.53
+user 4.39
+sys 0.05
+exit 0

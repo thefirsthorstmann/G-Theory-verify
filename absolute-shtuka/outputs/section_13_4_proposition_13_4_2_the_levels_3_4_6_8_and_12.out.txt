@@ -1,0 +1,9 @@
+level  3:   32 closing tuples = the recorded list; kappa {25: 24, 121: 8}; every hand criterion holds on all 64 tuples
+level  4:   64 closing tuples = the recorded list; kappa {0: 48, 256: 16}; every hand criterion holds on all 64 tuples
+level  6:   32 closing tuples = the recorded list; kappa {25: 24, 121: 8}; every hand criterion holds on all 64 tuples
+level  8: 1280 closing tuples = the recorded list; kappa {8: 768, 72: 384, 200: 128}; every hand criterion holds on all 4096 tuples
+level 12: 4096 closing tuples = the recorded list; kappa {1: 384, 3: 768, 9: 384, 25: 384, 27: 384, 75: 384, 81: 448, 121: 64, 147: 384, 169: 192, 225: 192, 243: 128}; every hand criterion holds on all 4096 tuples
+real 5.84
+user 5.54
+sys 0.14
+exit 0

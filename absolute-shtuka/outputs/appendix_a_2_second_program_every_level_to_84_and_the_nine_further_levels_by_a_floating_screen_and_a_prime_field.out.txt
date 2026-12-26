@@ -1,4 +1,4 @@
-threads 7 kernel sha256 27612a8c32d90a098dc4c3c6ed38195b3e5019beaa56a0d24df26655e86c5335
+threads 7 kernel sha256 49d40cff5ac0e0b72f859769d3d6e7542de79bc670bd21d3cd815f66c0dd8fe7
 Proposition A.2.1: N=3 units 2 reps 1 words 32 survivors 16 near 0 total 32 first program 32 kappa equal True max_err 2.416e-13 ok True 0.0 s
 Proposition A.2.1: N=4 units 2 reps 2 words 64 survivors 64 near 0 total 64 first program 64 kappa equal True max_err 2.274e-13 ok True 0.0 s
 Proposition A.2.1: N=5 units 4 reps 1 words 1024 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
@@ -16,7 +16,7 @@ Proposition A.2.1: N=16 units 8 reps 2 words 65536 survivors 0 near 0 total 0 fi
 Proposition A.2.1: N=17 units 16 reps 1 words 1048576 survivors 12 near 12 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=18 units 6 reps 1 words 7776 survivors 8 near 0 total 48 first program 48 kappa equal True max_err 7.105e-15 ok True 0.0 s
 Proposition A.2.1: N=19 units 18 reps 1 words 1889568 survivors 24 near 24 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=20 units 8 reps 2 words 65536 survivors 4768 near 0 total 19072 first program 19072 kappa equal True max_err 2.558e-13 ok True 0.2 s
+Proposition A.2.1: N=20 units 8 reps 2 words 65536 survivors 4768 near 0 total 19072 first program 19072 kappa equal True max_err 2.558e-13 ok True 0.1 s
 Proposition A.2.1: N=21 units 12 reps 1 words 248832 survivors 4 near 4 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=22 units 10 reps 1 words 100000 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=23 units 22 reps 1 words 5153632 survivors 8 near 8 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
@@ -33,65 +33,65 @@ Proposition A.2.1: N=33 units 20 reps 1 words 3200000 survivors 18 near 18 total
 Proposition A.2.1: N=34 units 16 reps 1 words 1048576 survivors 12 near 12 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=35 units 24 reps 1 words 7962624 survivors 96 near 96 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=36 units 12 reps 2 words 497664 survivors 2880 near 0 total 17280 first program 17280 kappa equal True m1_1 1440 expected 1440 max_err 1.705e-13 ok True 0.1 s
-Proposition A.2.1: N=37 units 36 reps 1 words 60466176 survivors 412 near 412 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
+Proposition A.2.1: N=37 units 36 reps 1 words 60466176 survivors 412 near 412 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=38 units 18 reps 1 words 1889568 survivors 20 near 20 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=39 units 24 reps 1 words 7962624 survivors 96 near 96 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=40 units 16 reps 2 words 2097152 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=41 units 40 reps 1 words 102400000 survivors 806 near 806 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=42 units 12 reps 1 words 248832 survivors 12 near 12 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=43 units 42 reps 1 words 130691232 survivors 1056 near 1056 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=44 units 20 reps 2 words 6400000 survivors 384 near 0 total 3840 first program 3840 kappa equal True max_err 8.882e-14 ok True 0.1 s
+Proposition A.2.1: N=44 units 20 reps 2 words 6400000 survivors 384 near 0 total 3840 first program 3840 kappa equal True max_err 8.882e-14 ok True 0.0 s
 Proposition A.2.1: N=45 units 24 reps 1 words 7962624 survivors 56 near 56 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=46 units 22 reps 1 words 5153632 survivors 24 near 24 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=47 units 46 reps 1 words 205962976 survivors 1498 near 1498 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.2 s
+Proposition A.2.1: N=47 units 46 reps 1 words 205962976 survivors 1498 near 1498 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=48 units 16 reps 2 words 2097152 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=49 units 42 reps 1 words 130691232 survivors 962 near 962 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.2 s
+Proposition A.2.1: N=49 units 42 reps 1 words 130691232 survivors 962 near 962 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=50 units 20 reps 1 words 3200000 survivors 28 near 28 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=51 units 32 reps 1 words 33554432 survivors 272 near 272 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=52 units 24 reps 2 words 15925248 survivors 1408 near 192 total 14592 first program 14592 kappa equal True m1_1 608 expected 608 max_err 2.132e-13 ok True 0.1 s
-Proposition A.2.1: N=53 units 52 reps 1 words 380204032 survivors 3080 near 3080 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.4 s
+Proposition A.2.1: N=53 units 52 reps 1 words 380204032 survivors 3080 near 3080 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.2 s
 Proposition A.2.1: N=54 units 18 reps 1 words 1889568 survivors 8 near 8 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=55 units 40 reps 1 words 102400000 survivors 872 near 872 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=56 units 24 reps 2 words 15925248 survivors 320 near 320 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=57 units 36 reps 1 words 60466176 survivors 448 near 448 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
+Proposition A.2.1: N=57 units 36 reps 1 words 60466176 survivors 448 near 448 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=58 units 28 reps 1 words 17210368 survivors 156 near 156 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=59 units 58 reps 1 words 656356768 survivors 5144 near 5144 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.6 s
+Proposition A.2.1: N=59 units 58 reps 1 words 656356768 survivors 5144 near 5144 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.4 s
 Proposition A.2.1: N=60 units 16 reps 2 words 2097152 survivors 1824 near 0 total 14592 first program 14592 kappa equal True max_err 1.847e-13 ok True 0.1 s
-Proposition A.2.1: N=61 units 60 reps 1 words 777600000 survivors 5856 near 5856 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.7 s
+Proposition A.2.1: N=61 units 60 reps 1 words 777600000 survivors 5856 near 5856 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.5 s
 Proposition A.2.1: N=62 units 30 reps 1 words 24300000 survivors 224 near 224 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=63 units 36 reps 1 words 60466176 survivors 440 near 440 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=64 units 32 reps 2 words 67108864 survivors 288 near 288 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
+Proposition A.2.1: N=63 units 36 reps 1 words 60466176 survivors 440 near 440 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
+Proposition A.2.1: N=64 units 32 reps 2 words 67108864 survivors 288 near 288 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=65 units 48 reps 1 words 254803968 survivors 2112 near 2112 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.2 s
 Proposition A.2.1: N=66 units 20 reps 1 words 3200000 survivors 12 near 12 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=67 units 66 reps 1 words 1252332576 survivors 9828 near 9828 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.2 s
+Proposition A.2.1: N=67 units 66 reps 1 words 1252332576 survivors 9828 near 9828 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.8 s
 Proposition A.2.1: N=68 units 32 reps 2 words 67108864 survivors 960 near 576 total 6144 first program 6144 kappa equal True max_err 1.599e-14 ok True 0.1 s
-Proposition A.2.1: N=69 units 44 reps 1 words 164916224 survivors 1294 near 1294 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.2 s
+Proposition A.2.1: N=69 units 44 reps 1 words 164916224 survivors 1294 near 1294 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=70 units 24 reps 1 words 7962624 survivors 76 near 76 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=71 units 70 reps 1 words 1680700000 survivors 12776 near 12776 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.9 s
-Proposition A.2.1: N=72 units 24 reps 2 words 15925248 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=73 units 72 reps 1 words 1934917632 survivors 14828 near 14828 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.9 s
-Proposition A.2.1: N=74 units 36 reps 1 words 60466176 survivors 442 near 442 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
+Proposition A.2.1: N=71 units 70 reps 1 words 1680700000 survivors 12776 near 12776 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.0 s
+Proposition A.2.1: N=72 units 24 reps 2 words 15925248 survivors 0 near 0 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
+Proposition A.2.1: N=73 units 72 reps 1 words 1934917632 survivors 14828 near 14828 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.1 s
+Proposition A.2.1: N=74 units 36 reps 1 words 60466176 survivors 442 near 442 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
 Proposition A.2.1: N=75 units 40 reps 1 words 102400000 survivors 822 near 822 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
 Proposition A.2.1: N=76 units 36 reps 2 words 120932352 survivors 768 near 768 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=77 units 60 reps 1 words 777600000 survivors 5982 near 5982 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.7 s
+Proposition A.2.1: N=77 units 60 reps 1 words 777600000 survivors 5982 near 5982 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.4 s
 Proposition A.2.1: N=78 units 24 reps 1 words 7962624 survivors 64 near 64 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
-Proposition A.2.1: N=79 units 78 reps 1 words 2887174368 survivors 22264 near 22264 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 2.6 s
-Proposition A.2.1: N=80 units 32 reps 2 words 67108864 survivors 512 near 512 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=81 units 54 reps 1 words 459165024 survivors 3644 near 3644 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.5 s
+Proposition A.2.1: N=79 units 78 reps 1 words 2887174368 survivors 22264 near 22264 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 1.7 s
+Proposition A.2.1: N=80 units 32 reps 2 words 67108864 survivors 512 near 512 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.0 s
+Proposition A.2.1: N=81 units 54 reps 1 words 459165024 survivors 3644 near 3644 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.4 s
 Proposition A.2.1: N=82 units 40 reps 1 words 102400000 survivors 800 near 800 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 0.1 s
-Proposition A.2.1: N=83 units 82 reps 1 words 3707398432 survivors 28416 near 28416 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 3.1 s
+Proposition A.2.1: N=83 units 82 reps 1 words 3707398432 survivors 28416 near 28416 total 0 first program 0 kappa equal True max_err 0.000e+00 ok True 2.2 s
 Proposition A.2.1: N=84 units 24 reps 2 words 15925248 survivors 1216 near 320 total 10752 first program 10752 kappa equal True m1_1 448 expected 448 max_err 1.776e-13 ok True 0.1 s
-Proposition A.2.2: N=124 units 60 reps 2 words 1555200000 (2 phi(N)^5: True) survivors 10496 closing 0 p 1073742289 max_err 0.000e+00 ok True 2.0 s
-Proposition A.2.2: N=128 units 64 reps 2 words 2147483648 (2 phi(N)^5: True) survivors 16672 closing 0 p 1073750017 max_err 0.000e+00 ok True 2.0 s
-Proposition A.2.2: N=148 units 72 reps 2 words 3869835264 (2 phi(N)^5: True) survivors 31616 closing 0 p 1073748289 max_err 0.000e+00 ok True 3.9 s
-Proposition A.2.2: N=164 units 80 reps 2 words 6553600000 (2 phi(N)^5: True) survivors 53312 closing 0 p 1073742113 max_err 0.000e+00 ok True 5.6 s
-Proposition A.2.2: N=172 units 84 reps 2 words 8364238848 (2 phi(N)^5: True) survivors 66976 closing 0 p 1073747153 max_err 0.000e+00 ok True 6.9 s
-Proposition A.2.2: N=188 units 92 reps 2 words 13181630464 (2 phi(N)^5: True) survivors 105984 closing 0 p 1073745457 max_err 0.000e+00 ok True 10.1 s
-Proposition A.2.2: N=212 units 104 reps 2 words 24333058048 (2 phi(N)^5: True) survivors 188288 closing 0 p 1073751169 max_err 0.000e+00 ok True 16.4 s
-Proposition A.2.2: N=236 units 116 reps 2 words 42006833152 (2 phi(N)^5: True) survivors 316352 closing 0 p 1073747137 max_err 0.000e+00 ok True 27.4 s
-Proposition A.2.2: N=244 units 120 reps 2 words 49766400000 (2 phi(N)^5: True) survivors 427712 closing 0 p 1073765921 max_err 0.000e+00 ok True 32.8 s
+Proposition A.2.2: N=124 units 60 reps 2 words 1555200000 (2 phi(N)^5: True) survivors 10496 closing 0 p 1073742289 max_err 0.000e+00 ok True 0.9 s
+Proposition A.2.2: N=128 units 64 reps 2 words 2147483648 (2 phi(N)^5: True) survivors 16672 closing 0 p 1073750017 max_err 0.000e+00 ok True 1.4 s
+Proposition A.2.2: N=148 units 72 reps 2 words 3869835264 (2 phi(N)^5: True) survivors 31616 closing 0 p 1073748289 max_err 0.000e+00 ok True 2.6 s
+Proposition A.2.2: N=164 units 80 reps 2 words 6553600000 (2 phi(N)^5: True) survivors 53312 closing 0 p 1073742113 max_err 0.000e+00 ok True 3.8 s
+Proposition A.2.2: N=172 units 84 reps 2 words 8364238848 (2 phi(N)^5: True) survivors 66976 closing 0 p 1073747153 max_err 0.000e+00 ok True 5.4 s
+Proposition A.2.2: N=188 units 92 reps 2 words 13181630464 (2 phi(N)^5: True) survivors 105984 closing 0 p 1073745457 max_err 0.000e+00 ok True 7.6 s
+Proposition A.2.2: N=212 units 104 reps 2 words 24333058048 (2 phi(N)^5: True) survivors 188288 closing 0 p 1073751169 max_err 0.000e+00 ok True 16.2 s
+Proposition A.2.2: N=236 units 116 reps 2 words 42006833152 (2 phi(N)^5: True) survivors 316352 closing 0 p 1073747137 max_err 0.000e+00 ok True 23.0 s
+Proposition A.2.2: N=244 units 120 reps 2 words 49766400000 (2 phi(N)^5: True) survivors 427712 closing 0 p 1073765921 max_err 0.000e+00 ok True 35.6 s
 Proposition A.2.1, every level from 3 to 84: True; Proposition A.2.2, the nine further levels: True, 1217408 words passed the screen and none closes
-real 126.85
-user 725.77
-sys 13.71
+real 109.40
+user 709.80
+sys 8.05
 exit 0

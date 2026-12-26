@@ -1,0 +1,18 @@
+1. exactly one proper sub-return through the start exactly at n = p^2 (n = 2 to 400)
+2. every two chords of a closed line through p marks share a mark exactly at p = 3 (p = 3 to 8)
+3. one placement under the six maps keeping the circle and 3-6-9: the empty set and all six marks only
+4. all premises: ['1-4-2-8-5-7']
+5. without U (open or closed, not all open), meeting C, P3, P4, N, P6: 1379 figures; [('1-2-4-5-7-8', 'CCCCCCOCO'), ('1-2-4-5-7-8', 'CCCCCCOOC'), ('1-2-4-5-7-8', 'CCCCCOOCC'), ('1-2-4-5-7-8', 'CCCCOCOCC'), ('1-2-4-5-7-8', 'CCCOCCCCO'), ('1-2-4-5-7-8', 'CCCOCCCOC')]
+6. without P3 (every switch crossed), meeting C, U, P4, N, P6: ['1-2-4-8-7-5', '1-2-5-8-7-4']
+7. without P4 (every switch open), meeting C, N, P6, with the number of curves: [('1-2-4-5-7-8', 4), ('1-2-4-8-7-5', 3), ('1-2-5-4-7-8', 4), ('1-2-5-8-7-4', 3), ('1-2-7-8-4-5', 4), ('1-2-7-8-5-4', 4), ('1-4-2-7-5-8', 2), ('1-4-2-8-5-7', 1), ('1-4-7-2-5-8', 2), ('1-5-7-2-4-8', 2), ('1-7-4-5-2-8', 3), ('1-7-5-4-2-8', 3)]
+8. without N: ['1-4-2-8-5-7', '1-5-2-8-4-7'] ; without P6: ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+9. without S: eighteen marks, 0-6-12 with 3-7-4-8-5-9-13-10-14-11-15-1-16-2-17 : one stroke, every switch open, N, the mirror keeps it, 48 crossings
+10. without C: 3-6-9 with 1-4-8-5: N True, mirror True, 9 crossings
+10. without C: 3-6-9 with 2-4-7-5: N True, mirror True, 9 crossings
+
+runtime 0.2 s
+exit 0
+real 0.22
+user 0.19
+sys 0.02
+exit 0

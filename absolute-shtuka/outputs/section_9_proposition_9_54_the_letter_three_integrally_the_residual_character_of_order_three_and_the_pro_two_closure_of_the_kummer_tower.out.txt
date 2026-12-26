@@ -1,0 +1,30 @@
+== A. the uniformizer of K, mu_3 in O_E, and X^3 - pi_0
+  PASS  minimal polynomial of pi_0 = 1 + i is x**2 - 2*x + 2, Eisenstein at 2; N(pi_0) = 2: pi_0 is a uniformizer of Q_2(i)
+  PASS  order of 2 mod 9 = 6, mod 7 = 3, mod 3 = 2; 3 | 2^2 - 1 and 9 | 2^6 - 1 = 63: K/Q_2(i) is unramified of degree 6 and mu_3 lies in W(F_4)
+  PASS  x^3 - 1 = (x - 1)(x^2 + x + 1); x^2 + x + 1 has no root mod 2 and its derivative 2x + 1 is a unit: its roots in W(F_4) are the primitive cube roots of unity
+  PASS  X^3 - pi_0 has unit leading coefficient, middle coefficients 0 and constant term -pi_0 of valuation 1 in K: Eisenstein over O_K, so K(pi_0^(1/3)) is totally ramified of degree 3, cyclic since mu_3 lies in K
+
+== B. the residual realization of L, q = 4 and q = 2
+  PASS  q = 4: x = u^(-1/3) solves x^q u = x, and x^3 = u^-1 (q - 1 = 3)
+  PASS  E(u)^2 - u^2 = pi_0 * (-2*u + 1 + I), coefficients in Z[i]: N(lambda P) modulo pi has Frobenius u^2 B
+  PASS  omega^3 = 1, omega^4 = omega, and squaring permutes mu_3: cube roots of pi_0^(1/2^n) can be chosen compatibly, and g in G_K,pi multiplies them all by the same g(pi_0^(1/3))/pi_0^(1/3)
+  PASS  q = 2 (the letter 5): x = u^-1 solves x^2 u = x and lies in k((u)), fixed by G_K,pi: trivial residual character
+
+== C. the scalar kappa^2 in F_4
+  PASS  w^3 = 1, w^2 = (1, 1) is not 1, w^2 - 1 = (0, 1) = w is a unit; kappa^2 for kappa = w, w^2 is (1, 1), (0, 1), never 1
+
+== D. the Galois closure of the Kummer tower has 2-power degree at every level
+  PASS  |(Z/2^n)^x| = 2^(n-1) (n <= 40); 5 has order 2^(n-2) and -1 is not a power of 5 (3 <= n <= 40); 2^n * 2^(n-1) is prime to 3: Gal(K(mu_2^oo, pi_0^(1/2^oo))/K) is pro-2
+
+== E. the Lang recursion for phi_q(u) = u^4
+  PASS  for n = 1, ..., 12 the u^n coefficient of B(u) phi_q(Y(u)) involves phi_q(Y_m) only with 4m <= n, hence m < n: Y_n is determined by Y_0, ..., Y_(n-1)
+
+== F. the count
+  PASS  rank I_3 (x) O_E = [K : E] dim U+ = 6; rank G_3 = 12; complement of rank 6
+
+FAILS 0
+time 0.8 s
+real 2.10
+user 1.04
+sys 0.14
+exit 0

@@ -1,0 +1,145 @@
+1. coefficients n_0 = n_1 = sP+sQ+sR, n_3 = sQ+sR, n_5 = sP+sR; e_0 = #PP+#QQ+#RR+#PQ, e_1 = #PP+#PQ+#PR+#QR, e_3 = #PP+#RR+#QR, e_5 = #PR; #PQ = #PR = #QR = #PP+#QQ+#RR (mod 2); hence e_0 = 0, e_1 = #PP+delta, e_3 = #PP+#RR+delta, e_5 = delta; on all 90 placements: True
+2. the conditions modulo 4 force the stated pair products, on all 90 placements, both families: True
+3. the five orbit representatives (values at places 1..6):
+   (1, 1, 2, 2, 3, 3) (orbit 12): P = [1, 2], Q = [3, 4], R = [5, 6]; #PP = 1, #QQ = 1, #RR = 1, delta = 1, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = -1, -1, +1
+           M(0) = 4uP uQ uR -2
+           M(1) = 2uP uQ +2uR +1
+           M(3) = -2uP uR -2uQ +1
+           M(5) = 2uQ uR +2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = +-+-++ (I), M(0), M(1), M(3), M(5) = 2, 5, -3, 5 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +-+--- (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +--+++ (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +--+-- (I), M(0), M(1), M(3), M(5) = 2, -3, 5, 5 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -++-++ (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -++--- (I), M(0), M(1), M(3), M(5) = 2, -3, -3, -3 CLOSES, (b; a) = (2; -3), nu = -1, kappa 25
+           (uP, uQ, uR) = (-1, -1, +1): alpha = -+-+++ (I), M(0), M(1), M(3), M(5) = 2, 5, 5, -3 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = -+-+-- (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+       Ga/Gb: pi_P, pi_Q, pi_R = +1, +1, -1
+           M(0) = 0
+           M(1) = -2uP uQ +2uQ -1
+           M(3) = -2uP uR +2uP +1
+           M(5) = 2uQ uR +2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = +++++- (Gb), M(0), M(1), M(3), M(5) = 0, -1, 1, 5 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = ++++-+ (Ga), M(0), M(1), M(3), M(5) = 0, -1, 5, -3 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = ++--+- (Ga), M(0), M(1), M(3), M(5) = 0, -1, 1, 1 CLOSES, y = -1, kappa 7
+           (uP, uQ, uR) = (+1, -1, -1): alpha = ++---+ (Gb), M(0), M(1), M(3), M(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = --+++- (Ga), M(0), M(1), M(3), M(5) = 0, 3, 1, 5 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = --++-+ (Gb), M(0), M(1), M(3), M(5) = 0, 3, -3, -3 CLOSES, y = 3, kappa 63
+           (uP, uQ, uR) = (-1, -1, +1): alpha = ----+- (Gb), M(0), M(1), M(3), M(5) = 0, -5, 1, 1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = -----+ (Ga), M(0), M(1), M(3), M(5) = 0, -5, -3, 1 
+   (1, 1, 2, 3, 2, 3) (orbit 36): P = [1, 2], Q = [3, 5], R = [4, 6]; #PP = 1, #QQ = 0, #RR = 0, delta = 1, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, -1, -1
+           M(0) = 4uP uQ uR -2
+           M(1) = -2uP uQ -1
+           M(3) = 2uP uR +2uP +2uQ -1
+           M(5) = -2uQ uR -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = ++++-- (Gc), M(0), M(1), M(3), M(5) = 2, -3, 5, -3 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +++--+ (Gc), M(0), M(1), M(3), M(5) = -6, -3, 1, 5 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = ++-++- (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+           (uP, uQ, uR) = (+1, -1, -1): alpha = ++--++ (Gc), M(0), M(1), M(3), M(5) = 2, 1, -3, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = --++-- (I), M(0), M(1), M(3), M(5) = -6, 1, -3, -3 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = --+--+ (I), M(0), M(1), M(3), M(5) = 2, 1, 1, 5 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = ---++- (I), M(0), M(1), M(3), M(5) = 2, -3, -7, 1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = ----++ (I), M(0), M(1), M(3), M(5) = -6, -3, -3, 1 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, +1, +1
+           M(0) = 0
+           M(1) = -2uP uQ +2uQ -2uR +1
+           M(3) = 2uP uR -1
+           M(5) = 2uQ uR -2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = +-++++ (Gb), M(0), M(1), M(3), M(5) = 0, -1, 1, 1 CLOSES, y = -1, kappa 7
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +-+-+- (Gb), M(0), M(1), M(3), M(5) = 0, 3, -3, -3 CLOSES, y = 3, kappa 63
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +--+-+ (Gb), M(0), M(1), M(3), M(5) = 0, -1, 1, -3 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +----- (Gb), M(0), M(1), M(3), M(5) = 0, 3, -3, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -+++++ (Ga), M(0), M(1), M(3), M(5) = 0, 3, -3, 5 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -++-+- (Ga), M(0), M(1), M(3), M(5) = 0, 7, 1, 1 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = -+-+-+ (Ga), M(0), M(1), M(3), M(5) = 0, -5, -3, 1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = -+---- (Ga), M(0), M(1), M(3), M(5) = 0, -1, 1, 5 
+   (1, 1, 2, 3, 3, 2) (orbit 18): P = [1, 2], Q = [3, 6], R = [4, 5]; #PP = 1, #QQ = 0, #RR = 1, delta = 0, e1 = 1
+       I/Gc: pi_P, pi_Q, pi_R = -1, -1, +1
+           M(0) = -2
+           M(1) = 4uP uQ +2uR +1
+           M(3) = -1
+           M(5) = 2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = +-+++- (I), M(0), M(1), M(3), M(5) = -2, 7, -1, 3 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +-+--- (Gc), M(0), M(1), M(3), M(5) = -2, 3, -1, -1 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +--+++ (Gc), M(0), M(1), M(3), M(5) = -2, -1, -1, 3 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +----+ (I), M(0), M(1), M(3), M(5) = -2, -5, -1, -1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -++++- (Gc), M(0), M(1), M(3), M(5) = -2, -1, -1, 3 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -++--- (I), M(0), M(1), M(3), M(5) = -2, -5, -1, -1 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = -+-+++ (I), M(0), M(1), M(3), M(5) = -2, 7, -1, 3 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = -+---+ (Gc), M(0), M(1), M(3), M(5) = -2, 3, -1, -1 
+       Ga/Gb: pi_P, pi_Q, pi_R = +1, +1, -1
+           M(0) = 0
+           M(1) = 2uQ -1
+           M(3) = 2uP -2uQ -1
+           M(5) = 2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = ++++-+ (Ga), M(0), M(1), M(3), M(5) = 0, 1, -1, 3 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +++-++ (Gb), M(0), M(1), M(3), M(5) = 0, 1, -1, 3 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = ++-+-- (Gb), M(0), M(1), M(3), M(5) = 0, -3, 3, 3 CLOSES, y = -3, kappa 63
+           (uP, uQ, uR) = (+1, -1, -1): alpha = ++--+- (Ga), M(0), M(1), M(3), M(5) = 0, -3, 3, 3 CLOSES, y = -3, kappa 63
+           (uP, uQ, uR) = (-1, +1, +1): alpha = --++-+ (Gb), M(0), M(1), M(3), M(5) = 0, 1, -5, -1 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = --+-++ (Ga), M(0), M(1), M(3), M(5) = 0, 1, -5, -1 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = ---+-- (Ga), M(0), M(1), M(3), M(5) = 0, -3, -1, -1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = ----+- (Gb), M(0), M(1), M(3), M(5) = 0, -3, -1, -1 
+   (1, 2, 1, 3, 2, 3) (orbit 18): P = [1, 3], Q = [2, 5], R = [4, 6]; #PP = 0, #QQ = 0, #RR = 0, delta = 0, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, +1, +1
+           M(0) = 2
+           M(1) = 2uQ +2uR +1
+           M(3) = 2uP +2uQ +1
+           M(5) = -2uP -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = ++++++ (I), M(0), M(1), M(3), M(5) = 2, 5, 5, -3 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = +++-+- (I), M(0), M(1), M(3), M(5) = 2, 1, 5, 1 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +-++-+ (Gc), M(0), M(1), M(3), M(5) = 2, 1, 1, -3 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +-+--- (Gc), M(0), M(1), M(3), M(5) = 2, -3, 1, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -+-+++ (I), M(0), M(1), M(3), M(5) = 2, 5, 1, 1 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -+--+- (I), M(0), M(1), M(3), M(5) = 2, 1, 1, 5 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = ---+-+ (Gc), M(0), M(1), M(3), M(5) = 2, 1, -3, 1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = ------ (Gc), M(0), M(1), M(3), M(5) = 2, -3, -3, 5 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, -1, -1
+           M(0) = 0
+           M(1) = -1
+           M(3) = -4uP uR +1
+           M(5) = 1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = ++-+-- (Gb), M(0), M(1), M(3), M(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = ++---+ (Gb), M(0), M(1), M(3), M(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +--++- (Ga), M(0), M(1), M(3), M(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +---++ (Ga), M(0), M(1), M(3), M(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -+++-- (Gb), M(0), M(1), M(3), M(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -++--+ (Gb), M(0), M(1), M(3), M(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = --+++- (Ga), M(0), M(1), M(3), M(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = --+-++ (Ga), M(0), M(1), M(3), M(5) = 0, -1, -3, 1 
+   (1, 2, 3, 1, 2, 3) (orbit 6): P = [1, 4], Q = [2, 5], R = [3, 6]; #PP = 0, #QQ = 0, #RR = 0, delta = 0, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, +1, +1
+           M(0) = 8uP uQ uR +2
+           M(1) = 2uQ +2uR +1
+           M(3) = 2uP -2uQ +1
+           M(5) = -2uP -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = ++++++ (I), M(0), M(1), M(3), M(5) = 10, 5, 1, -3 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = ++-++- (Gc), M(0), M(1), M(3), M(5) = -6, 1, 1, 1 CLOSES, a = 1, (-6a; a), kappa 49
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +-++-+ (Gc), M(0), M(1), M(3), M(5) = -6, 1, 5, -3 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +--+-- (I), M(0), M(1), M(3), M(5) = 10, -3, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -++-++ (Gc), M(0), M(1), M(3), M(5) = -6, 5, -3, 1 
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -+--+- (I), M(0), M(1), M(3), M(5) = 10, 1, -3, 5 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = --+--+ (I), M(0), M(1), M(3), M(5) = 10, 1, 1, 1 CLOSES, (b; a) = (10; 1), nu = 1, kappa 81
+           (uP, uQ, uR) = (-1, -1, -1): alpha = ------ (Gc), M(0), M(1), M(3), M(5) = -6, -3, 1, 5 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, -1, -1
+           M(0) = 0
+           M(1) = 4uP uQ -1
+           M(3) = -4uP uR +1
+           M(5) = 4uQ uR +1
+           (uP, uQ, uR) = (+1, +1, +1): alpha = +++--- (Ga), M(0), M(1), M(3), M(5) = 0, 3, -3, 5 
+           (uP, uQ, uR) = (+1, +1, -1): alpha = ++---+ (Gb), M(0), M(1), M(3), M(5) = 0, 3, 5, -3 
+           (uP, uQ, uR) = (+1, -1, +1): alpha = +-+-+- (Gb), M(0), M(1), M(3), M(5) = 0, -5, -3, -3 
+           (uP, uQ, uR) = (+1, -1, -1): alpha = +---++ (Ga), M(0), M(1), M(3), M(5) = 0, -5, 5, 5 CLOSES, y = -5, kappa 175
+           (uP, uQ, uR) = (-1, +1, +1): alpha = -+++-- (Gb), M(0), M(1), M(3), M(5) = 0, -5, 5, 5 CLOSES, y = -5, kappa 175
+           (uP, uQ, uR) = (-1, +1, -1): alpha = -+-+-+ (Ga), M(0), M(1), M(3), M(5) = 0, -5, -3, -3 
+           (uP, uQ, uR) = (-1, -1, +1): alpha = --+++- (Ga), M(0), M(1), M(3), M(5) = 0, 3, 5, -3 
+           (uP, uQ, uR) = (-1, -1, -1): alpha = ---+++ (Gb), M(0), M(1), M(3), M(5) = 0, 3, -3, 5 
+4. consistency: the full class-sum search at the five representatives finds the same closing data: True
+   closing (placement, sign datum) pairs over all 90 placements: {'Gc': 90, 'I': 18, 'Ga/Gb': 144} ; words (x 4 sign vectors eps): {'Gc': 360, 'I': 72, 'Ga/Gb': 576}
+ALL HOLD: True
+real 0.95
+user 0.92
+sys 0.02
+exit 0

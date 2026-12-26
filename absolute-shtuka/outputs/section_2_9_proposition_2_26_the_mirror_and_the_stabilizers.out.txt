@@ -1,0 +1,26 @@
+  ok  relabellings keeping the reference mark, the triangle and the line (backtracking): computed 24 | expected 24
+  ok  ... and the circle, undirected (backtracking): computed 2 | expected 2
+  ok  ... and the circle, directed (backtracking): computed 1 | expected 1
+  ok  the two with the circle are the identity and x -> -x: computed [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 8, 7, 6, 5, 4, 3, 2, 1)] | expected [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 8, 7, 6, 5, 4, 3, 2, 1)]
+  ok  brute force over 9!: no circle / circle / directed circle: computed (24, 2, 1) | expected (24, 2, 1)
+  ok  both circle-keeping relabellings keep the direction of the line: computed [True, True] | expected [True, True]
+Stabilizers
+  142857: units [1, 8] | turns and reflections [(1, 0), (-1, 0)] | maps ux+t [(1, 0), (8, 0)]
+  ok  stabilizer of 142857 under the units: computed [1, 8] | expected [1, 8]
+  147528: units [1] | turns and reflections [(1, 0), (-1, 6)] | maps ux+t [(1, 0), (8, 6)]
+  ok  stabilizer of 147528 under the units: computed [1] | expected [1]
+  174258: units [1] | turns and reflections [(1, 0), (-1, 3)] | maps ux+t [(1, 0), (8, 3)]
+  ok  stabilizer of 174258 under the units: computed [1] | expected [1]
+  147285: units [1] | turns and reflections [(1, 0), (-1, 3)] | maps ux+t [(1, 0), (8, 3)]
+  148527: units [1] | turns and reflections [(1, 0), (-1, 6)] | maps ux+t [(1, 0), (8, 6)]
+  152847: units [1, 8] | turns and reflections [(1, 0), (-1, 0)] | maps ux+t [(1, 0), (8, 0)]
+  the mirror x -> -x on the lines: {'142857': '1-4-2-8-5-7', '147528': '1-7-4-2-5-8', '174258': '1-4-7-5-2-8', '147285': '1-4-8-5-2-7', '148527': '1-4-7-2-8-5', '152847': '1-5-2-8-4-7'}
+  ok  mirror swaps 147528 and 174258, fixes 142857: computed ('1-4-2-8-5-7', '1-7-4-2-5-8', '1-4-7-5-2-8') | expected ('1-4-2-8-5-7', '1-7-4-2-5-8', '1-4-7-5-2-8')
+  ok  8 = 2^3 = -1 mod 9: computed (8, 8) | expected (8, 8)
+  ok  A is the orbit of 142857 under the turns by a third: computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+
+failures: 0 []
+real 0.11
+user 0.09
+sys 0.01
+exit 0

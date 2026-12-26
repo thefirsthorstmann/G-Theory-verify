@@ -1,0 +1,20 @@
+Proposition 13.1.35: the restriction has separated legs; the orders k + 1 and k + 2 for k >= 2.
+python 3.9.6, sympy 1.14.0
+Section 1. The orders k + 1 and k + 2 at a first order k >= 2, for k = 2, 3, 4.
+  ok    k = 2: a b~ - b a~ vanishes modulo s2^(k+1)
+  k = 2: coefficient of s2^(k+2) T^0 s1: [0, -8*mu, 8*mu, 0] (7.7 s)
+  ok    k = 2: it is 8 mu J, whatever the coefficients of the orders k + 1 and k + 2
+  ok    k = 3: a b~ - b a~ vanishes modulo s2^(k+1)
+  k = 3: coefficient of s2^(k+2) T^0 s1: [0, -8*mu, 8*mu, 0] (7.3 s)
+  ok    k = 3: it is 8 mu J, whatever the coefficients of the orders k + 1 and k + 2
+  ok    k = 4: a b~ - b a~ vanishes modulo s2^(k+1)
+  k = 4: coefficient of s2^(k+2) T^0 s1: [0, -8*mu, 8*mu, 0] (6.7 s)
+  ok    k = 4: it is 8 mu J, whatever the coefficients of the orders k + 1 and k + 2
+  ok    k = 2: the jet also satisfies the determinant conditions through the order 2
+  (21.8 s)
+
+7 checks, 0 failed, 0 sections stopped by an error; 21.8 s
+real 22.28
+user 22.03
+sys 0.14
+exit 0

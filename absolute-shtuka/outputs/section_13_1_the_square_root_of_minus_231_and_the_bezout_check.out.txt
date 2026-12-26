@@ -1,0 +1,12 @@
+== 1. the Bezout check, with sympy's convention read off
+PASS  sympy gcdex(3, 5) = (2, -1, 1) = (s, t, g) with 3 s + 5 t = g = 1; the program of the leg space read it as (g, s, t)
+PASS  for all distinct primes p, q < 100: s p + t q = 1 with (s, t, g) = gcdex(p, q)
+== 2. the square root of -231 used in part B of the program of the leg space
+PASS  t of the program of the leg space is congruent to 5 modulo 128 (t mod 128 = 5): the root fixed in Proposition 9.18'
+PASS  at the root -t, with e+ and e- exchanged, the eight matrices of part B of the program of the leg space are integral at 2 for all 96 walks
+
+FAILS: 0
+real 8.95
+user 8.80
+sys 0.10
+exit 0

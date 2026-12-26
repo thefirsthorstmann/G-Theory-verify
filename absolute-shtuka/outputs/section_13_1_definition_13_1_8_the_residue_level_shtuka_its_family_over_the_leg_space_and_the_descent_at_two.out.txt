@@ -1,0 +1,65 @@
+== A. the datum's third-turn lattice at a place over 2, modulo pi^2, and its residue counterpart
+PASS  det F0 = 1
+PASS  pi F0 = i N0 with N0 = [[1,1],[i,-i]]
+PASS  2 = -i pi^2, so Z[i]/2 = Z[i]/pi^2
+PASS  i = 1 + pi - 2, so i = 1 + pi modulo 2
+PASS  pi^2 e1 = pi^2 (1,i) - i (0,pi^2), so (1,i), (0,pi^2) is a basis of O(1,i) + pi^2 O^2
+PASS  F0 O^2 = pi^-1 (O(1,i) + pi^2 O^2): both inclusions with Gaussian-integer coefficients
+PASS  the reduction is a ring map: pi -> e, 2 -> 0, i^2 -> 1 = -1
+PASS  F0: the line of pi F0 modulo pi^2 is spanned by (1, 1 + e), d = 1
+PASS  all sixteen third turns: pi F has unit entries, rank one modulo pi, a free line modulo pi^2
+REPORT  third turns with d = 1: 8 of 16; with d = 0: 8
+REPORT  d = [a0 = a3] + [a1 = -a2] mod 2 holds for all 16: True
+PASS  M1(t) = [[1, 1/t],[1, 1 + 1/t]] has determinant 1 (over Z, hence over F_2)
+PASS  M1 is regular at t = oo with value [[1,0],[1,1]]
+PASS  det(t M1) = t^2 modulo 2
+PASS  t M1 has columns (t, t) = t (1, 1+t) - (0, t^2) and (1, 1+t): t M1 spans F[[t]](1, 1+t) + t^2 F[[t]]^2
+REPORT  residue side: M1(t) O^2 = t^-1 (O(1, 1+t) + t^2 O^2), the image of F0 O^2 under pi -> t, i -> 1 + t
+== B. the family M(T; s1, s2) = M1(T - s2) M1(T - s1) over Z[s1, s2] and modulo 2
+PASS  det M = 1 over Z[s1, s2] (identically in T)
+PASS  (T - s1)(T - s2) M has polynomial entries in Z[T, s1, s2]: at most simple poles along each graph
+PASS  M at T = oo equals [[1,0],[2,1]] over Z
+PASS  M at T = oo equals I modulo 2: the standard level structure at oo is preserved
+REPORT  residue matrix at T = s1: [[0, (s1 - s2 + 1)/(s1 - s2)], [0, (2*s1 - 2*s2 + 1)/(s1 - s2)]]
+REPORT  residue matrix at T = s2: [[1, (s1 - s2 - 1)/(s1 - s2)], [1, (s1 - s2 - 1)/(s1 - s2)]]
+PASS  at T = s1 the residue has the entry 1/(s1 - s2), a unit off the diagonal: relative position exactly the coroot there
+PASS  at T = s2 the residue has the entry 1: relative position exactly the coroot there
+PASS  on the diagonal s1 = s2 = s: (T - s)^2 M at T = s is [[0,1],[0,1]] mod 2, a pole of order exactly 2: twice the coroot
+REPORT  (T - s1)(T - s2) M modulo 2: [[T**2 + T*s1 + T*s2 + T + s1*s2 + s1, s1 + s2 + 1], [T + s1, T**2 + T*s1 + T*s2 + T + s1*s2 + s1 + 1]]
+== C. GF(64) = F_2[u]/(u^6 + u^3 + 1), the legs, and the datum's residue shtuka
+PASS  every nonzero element of F_2[u]/(u^6+u^3+1) is invertible: it is GF(64)
+PASS  u has order 9: S = V(Phi_9) = Spec F_64 is level 9's point over 2
+PASS  T^3+T+1 and T^3+T^2+1 each have three roots in F_64
+PASS  zeta, a root of T^3+T+1, is a primitive 7th root of unity
+PASS  P+ = {zeta, zeta^2, zeta^4}: one Frobenius orbit
+PASS  P- = {zeta^3, zeta^6, zeta^5}: x- = sigma_3(x+) = zeta^3 and the mirror zeta^6 = zeta^-1 lie on P-
+PASS  digits d(r) = floor(10 r/7): P+ carries {1,2,5}, P- carries {4,7,8}; (zeta, zeta^3) is the chord 1-4
+PASS  datum's residue shtuka M = M1(T - zeta^3) M1(T - zeta): det N = D^2, so det M = 1
+PASS  N(zeta) != 0: pole of order exactly 1 at x+, relative position the coroot
+PASS  N(zeta^3) != 0: pole of order exactly 1 at x-, relative position the coroot
+PASS  M = N/D with deg N <= 2 = deg D and leading coefficient I: M(oo) = I
+== D. the six-fold Frobenius composite over F_64
+PASS  det of the six-fold composite is 1
+PASS  each of the six points of V(Phi_7) carries two of the twelve modifications
+PASS  at each of the six points the composite has a pole of order exactly 2: the two coroots add, relative position twice the coroot
+PASS  the six-fold composite equals I at T = oo
+PASS  the trace of the six-fold composite lies in F_2(T) (numerator over F_2, denominator Phi_7(T)^2)
+REPORT  trace numerator over F_2, low degree first: [0, 0, 0, 0, 1, 0, 0, 0, 1]
+PASS  the denominator of the six-fold composite is Phi_7(T)^2 = (T^3+T+1)^2 (T^3+T^2+1)^2
+== E. hypotheses of Varshavsky's Proposition 2.16 that are arithmetic
+PASS  sum of the coweights (2,-2) lies in Z(1,-1) = X_*(T^sc): (alpha, alpha) is admissible; its class in pi_1(GL_2) = Z is 0
+PASS  <2 rho, alpha> = 2 for GL_2, so the open stratum has relative dimension 2 + 2 = 4 over the leg space
+PASS  |GL_2(F_2)| = 6, the Galois group of FBun_D over FBun for D = {oo}
+== F. the descent at 2: the idempotents P+- are 2-integral and intertwined by W
+PASS  theta = (1 + omega)/2 is a root of x^2 - x + 58 (discriminant -231, odd), and -231 = 1 mod 8, so omega lies in Z_2
+PASS  192 walks: 8 V0 has 2-integral coordinates in the power basis of Z[zeta_28] (V0 has no omega part)
+PASS  192 walks: P+ = (1 + S)/2 and P- = (1 - S)/2 are 2-integral at every place over 2 of Q(zeta_28, omega)
+PASS  192 walks: P+ and P- are nonzero orthogonal idempotents with P+ + P- = 1
+PASS  96 walks with b = 3: W sigma_9(P+-) = P+- W, W = Y sigma_3(Y), sigma_9 = sigma_3^2 acting as phi on W(F_8)[i]
+PASS  sigma_3^2 = sigma_9: zeta_7 -> zeta_7^2 (Frobenius of W(F_8)) and i -> i
+
+FAILS: 0
+real 14.91
+user 14.51
+sys 0.20
+exit 0

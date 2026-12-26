@@ -1,0 +1,60 @@
+Part 1. Nine and twelve marks, every line, the three switch types, against the C runs
+  ok  n = 9, switch O: histogram of crossings over the one-stroke drawings: {15: 3, 19: 3}
+  ok  n = 9, switch X: histogram of crossings over the one-stroke drawings: {18: 3, 19: 6, 20: 3, 21: 6, 22: 6, 28: 3}
+  ok  n = 9, switch C: histogram of crossings over the one-stroke drawings: {}
+  ok  n = 12, switch O: histogram equals the C run: {19: 3, 20: 9, 21: 25, 22: 51, 23: 42, 24: 108, 25: 189, 26: 141, 27: 204, 28: 198, 29: 168, 30: 229, 31: 96, 32: 162, 33: 126, 34: 114, 35: 114, 36: 50, 37: 15, 38: 12, 39: 18, 42: 9}
+  ok  n = 12, switch O: mirror-symmetric lines equal the C run: {19: 1, 20: 1, 21: 1, 22: 1, 24: 2, 25: 5, 26: 3, 27: 6, 28: 4, 29: 2, 30: 5, 31: 2, 32: 4, 33: 2, 34: 4, 35: 4, 37: 1, 38: 2, 39: 2, 42: 1}
+  ok  n = 12, switch X: histogram equals the C run: {20: 3, 21: 19, 22: 51, 23: 78, 24: 89, 25: 117, 26: 174, 27: 269, 28: 387, 29: 411, 30: 443, 31: 537, 32: 636, 33: 670, 34: 666, 35: 639, 36: 578, 37: 588, 38: 378, 39: 327, 40: 354, 41: 267, 42: 219, 43: 120, 44: 114, 45: 108, 46: 60, 47: 108, 48: 60, 49: 18, 50: 36, 51: 30, 53: 3}
+  ok  n = 12, switch X: mirror-symmetric lines equal the C run: {20: 1, 21: 1, 22: 3, 23: 2, 24: 3, 25: 1, 26: 2, 27: 5, 28: 3, 29: 7, 30: 3, 31: 5, 32: 4, 33: 8, 34: 8, 35: 3, 36: 4, 37: 4, 38: 4, 39: 5, 40: 4, 41: 1, 42: 3, 43: 2, 44: 2, 45: 2, 46: 4, 47: 2, 50: 2, 51: 2, 53: 1}
+  ok  n = 12, switch C: histogram equals the C run: {}
+  ok  n = 12, switch C: mirror-symmetric lines equal the C run: {}
+Part 2. Twelve, fifteen and eighteen marks, every switch open, an independent bounded search
+  ok  n = 12, open: one-stroke drawings with at most 25 crossings, by crossings: {19: 3, 20: 9, 21: 25, 22: 51, 23: 42, 24: 108, 25: 189}
+  ok  n = 12, open: leaves where the search and the engine disagree: 0
+     fewest 19 at: ['1-3-5-7-10-2-6-9-11', '1-3-5-7-9-11-2-6-10', '1-3-6-10-2-5-7-9-11']
+  ok  n = 12, open: the bounded search equals the exhaustive one up to 25: {19: 3, 20: 9, 21: 25, 22: 51, 23: 42, 24: 108, 25: 189}
+  ok  n = 15, open: one-stroke drawings with at most 24 crossings, by crossings: {23: 15, 24: 60}
+  ok  n = 15, open: leaves where the search and the engine disagree: 0
+     fewest 23 at: ['1-3-13-11-8-6-4-2-7-9-12-14', '1-3-13-11-9-7-4-2-6-8-12-14', '1-3-14-12-8-6-4-2-7-9-11-13', '1-3-6-8-13-11-9-7-4-2-12-14', '1-3-6-8-4-2-13-11-9-7-12-14', '1-3-7-4-2-13-11-9-6-8-12-14', '1-3-7-9-11-13-2-14-12-8-6-4', '1-3-7-9-11-13-8-6-4-2-14-12', '1-3-7-9-11-14-12-8-6-4-2-13', '1-3-7-9-12-8-6-4-2-13-11-14', '1-3-7-9-13-11-8-6-4-2-12-14', '1-3-7-9-6-4-2-13-11-8-12-14', '1-3-8-6-4-2-13-11-7-9-12-14', '1-3-8-6-4-2-14-12-7-9-11-13', '1-4-2-13-11-9-7-3-6-8-12-14']
+  ok  n = 18, open: one-stroke drawings with at most 21 crossings, by crossings: {21: 8}
+  ok  n = 18, open: leaves where the search and the engine disagree: 0
+     fewest 21 at: ['1-3-5-2-4-7-9-11-8-10-13-15-17-14-16', '1-3-5-2-4-7-9-11-8-10-14-16-13-15-17', '1-3-5-2-4-8-10-7-9-11-13-15-17-14-16', '1-3-5-2-4-8-10-7-9-11-14-16-13-15-17', '1-3-5-7-9-11-8-10-13-15-17-14-16-2-4', '1-3-5-7-9-11-8-10-14-16-13-15-17-2-4', '1-3-5-8-10-7-9-11-13-15-17-14-16-2-4', '1-3-5-8-10-7-9-11-14-16-13-15-17-2-4']
+Part 3. Each line the C runs report at the fewest is a one-stroke drawing with that many crossings
+  ok  v3_n15_O_full_lb0: 15 lines at 23 crossings re-judged by the engine: True
+  ok  v3_n18_O_B27_lb2: 8 lines at 21 crossings re-judged by the engine: True
+  ok  v3_n15_X_full_lb0: 6 lines at 22 crossings re-judged by the engine: True
+  ok  v3_n18_X_B26_lb1: 48 lines at 26 crossings re-judged by the engine: True
+  ok  v3_n12_O_full_lb0: 3 lines at 19 crossings re-judged by the engine: True
+  ok  v3_n12_X_full_lb0: 3 lines at 20 crossings re-judged by the engine: True
+Part 4. The proved bounds hold in every run
+  ok  v3_n12_C_full_lb0: no one-stroke drawing: 0
+  ok  v3_n12_O_B25_lb1: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n12_O_B25_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n12_O_full_lb0: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n12_X_full_lb0: X >= n + 7 at every drawing: []
+  ok  v3_n15_C_full_lb0: no one-stroke drawing: 0
+  ok  v3_n15_O_B24_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n15_O_B28_lb1: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n15_O_B28_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n15_O_full_lb0: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n15_X_B24_lb1: X >= n + 7 at every drawing: []
+  ok  v3_n15_X_full_lb0: X >= n + 7 at every drawing: []
+  ok  v3_n18_C_full_lb0: no one-stroke drawing: 0
+  ok  v3_n18_O_B15_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n18_O_B21_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n18_O_B22_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n18_O_B27_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n18_X_B26_lb1: X >= n + 7 at every drawing: []
+  ok  v3_n21_O_B15_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n21_O_B24_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n24_O_B15_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n27_O_B15_lb2: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n9_C_full_lb0: no one-stroke drawing: 0
+  ok  v3_n9_O_full_lb0: X >= 2g + ceil((n - 3 - g)/2) >= 3 + ceil(n/2) at every drawing: []
+  ok  v3_n9_X_full_lb0: X >= n + 7 at every drawing: []
+
+failures: 0 []
+real 1199.10
+user 1187.79
+sys 5.31
+exit 0

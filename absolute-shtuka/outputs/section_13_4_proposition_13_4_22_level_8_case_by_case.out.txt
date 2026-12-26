@@ -1,0 +1,13 @@
+the table of the four values per axis: True
+case (i): 512 assignments of kinds and residues, the stated outcome on every one: True
+case (ii): 512 assignments of kinds and residues, the stated outcome on every one: True
+case (iii): 1536 assignments of kinds and residues, the stated outcome on every one: True
+case (iv): 1536 assignments of kinds and residues, the stated outcome on every one: True
+Proposition 13.4.2's rule equals 'S = 0 or C = 0' read from the table, on all 4,096: True
+case (iv): sign(q1) sign(q2) = u_s u_t eta_s eta_t in all 12 position cases with #E + #L even: True
+C = 0 and S = 0 from the table agree with the exact word on all 4,096 tuples: True
+ALL HOLD: True
+real 6.19
+user 6.09
+sys 0.09
+exit 0

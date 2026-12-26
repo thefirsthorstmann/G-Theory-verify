@@ -1,0 +1,57 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+== 0. the ring Z[zeta_28] and pi = 1 + i
+PASS  pi (1 - i)/2 = 1, pi^2 = 2i, (2i)(-i/2) = 1 in Q(zeta_28), with i = zeta_28^7
+PASS  sigma_17 (the letter 3) and sigma_9 = sigma_17^2 fix i, hence pi
+PASS  sigma_9^3 = 1 on Q(zeta_28); sigma_17 restricts to sigma_3 on Q(zeta_7), sigma_9 to the Frobenius sigma_2
+PASS  t^2 = -231 modulo 2^96 with t odd; t and -t approximate the two square roots of -231 in Z_2 modulo 2^95
+== A. the datum's crossing Y and two-step Q over Z[zeta_28][1/2], for the 96 walks with the letter 3
+PASS  96 walks: 16 third turns times the momenta 1, 3, 5, 9, 11, 13
+PASS  det Y = det Q = 1 for all 96 walks
+PASS  Y and Q have coordinates (power basis of Z[zeta_28], its ring of integers) with denominators powers of 2
+PASS  pi Y, 2Q and 2 adj(Q) = 2 Q^-1 are integral: Q lies in GL_2(Z[zeta_28][1/2])
+PASS  Y and pi Q are not 2-integral: the crossing and the two-step are modified over 2
+== B. the idempotents and the legs of the family at 2
+PASS  e+ + e- = 1, e+ e- = e- e+ = 0, tr e+- = 1, det e+- = 0: complementary idempotents of rank one
+PASS  Y sigma_17(e+-) = e+- Y for all 96 walks, so X(u1) sigma_17(X)(u2) = (c e+ + c^-1 e-) Q, c = lambda1 lambda2/pi^2
+PASS  for each walk and each square root of -231, the four matrices of X and the four of Z are integral together or not
+PASS  for each walk exactly one square root of -231 in Z_2 makes e+ Y/pi, pi e- Y, pi Y^-1 e+, Y^-1 e-/pi, e+ Q/pi^2, pi^2 e- Q, pi^2 Q^-1 e+ and Q^-1 e-/pi^2 integral at 2 (counts: root t 96, root -t 0)
+      With that root lambda X(u) = lambda^2 (e+ Y/pi) + pi e- Y and lambda1 lambda2 Z(u1, u2) = (lambda1 lambda2)^2 (e+ Q/pi^2)
+      + pi^2 e- Q, with their adjugates, have 2-integral polynomial entries; at u = 0 they are pi Y and pi^2 Q.
+== C. the zero end and the infinity end
+PASS  Z[zeta_28]/(pi) = F_2[T]/(Phi_28, T^7 + 1) = F_2[T]/(Phi_7) = F_8 x F_8, (T^3+T+1)(T^3+T^2+1): the places P+ and P-
+PASS  8V has characteristic polynomial w^2 + 5w + 64 for all 96 walks (no omega part)
+PASS  Newton polygon of w^2 + 5w + 64 at 2: the roots have valuations 0 and 6 (5 is a unit), so V = 8V/8 has eigenvalues of valuations -3 and 3
+PASS  V = Q sigma_9(Q) sigma_9^2(Q) = Phi_2^3, a linear map since sigma_9^3 = 1
+PASS  Q sigma_9(e+-) = e+- Q: the identification h = alpha e+ + alpha^-1 e- intertwines Q sigma_9 with Z(u1, u2) phi
+== D. the graphs through (P+, P-) and their Frobenius shifts
+PASS  zeta = x is a root of T^3 + T + 1 in F_8 = F_2[x]/(x^3+x+1)
+PASS  zeta^3 is a root of T^3 + T^2 + 1 (the place P-)
+PASS  the nine geometric pairs (zeta^(2^s), zeta^(3 2^t)) over (P+, P-) lie three each on Gamma_3, Gamma_5, Gamma_6
+PASS  with P- identified with P+ by complex conjugation (zeta -> zeta^-1), Gamma_a is the graph of Frob^j with -a = 2^j mod 7: j = 2, 1, 0 for a = 3, 5, 6, which are Proposition 9.29's k = 2 (letter 3) and k = 1 (letter 5), and the mirror
+PASS  relative to the base point (zeta, zeta^3) the shift on Gamma_a is constant, {3: 0, 5: 2, 6: 1}, and differs from the conjugation labelling by one constant: the identification of the residue fields is a choice, and the shifts are 2, 1, 0 up to it
+PASS  psi_2 x 1 maps Gamma_a to Gamma_(4a): 3 -> 5 -> 6 -> 3, lowering the shift by one (2 -> 1 -> 0 -> 2)
+== E. the prime diagonal: arithmetic facts used in the proof
+FAIL  for distinct primes p, q < 100 there are integers a, b with a p + b q = 1 (so p and q are never both topologically nilpotent in a nonzero separated ring)
+PASS  every odd residue is a unit modulo 2^n, n <= 16: W_n(F_2) = Z/2^n, the case of Remark 13.1.17
+== F. the identification near the infinity end
+PASS  alpha_N = prod_{k<N} phi^k(c) with c = (1 - x1)(1 - x2), x_j = u_j/pi, phi(x_j) = pi x_j^2: c phi(alpha_N) = alpha_(N+1), N <= 4
+PASS  alpha_N = 1 at x1 = x2 = 0: the identification is the identity at the infinity end, where [a_j] = 0
+
+FAILS: 1
+   for distinct primes p, q < 100 there are integers a, b with a p + b q = 1 (so p and q are never both topologically nilpotent in a nonzero separated ring)
+real 19.63
+user 19.25
+sys 0.14
+exit 0

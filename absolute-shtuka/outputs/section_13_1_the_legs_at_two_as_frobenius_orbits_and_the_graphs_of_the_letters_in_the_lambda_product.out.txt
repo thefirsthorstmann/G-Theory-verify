@@ -1,0 +1,31 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+== A. the six marks of 1/7 and multiplication by p
+  PASS  x3 = [(1, 4, 2, 8, 5, 7)] (the shift), x2 = [(1, 2, 5), (4, 8, 7)], x5 = [(1, 7, 5, 8, 2, 4)] (reversed), x4 = [(1, 5, 2), (4, 7, 8)]; turning points alternate between {1,2,5} and {4,8,7}; level 9, x2 = [(1, 2, 4, 8, 7, 5)]
+
+== B. orbits of multiplication by p and the primes of Z[zeta_N] over p
+  PASS  (p, orbits, factors of Phi_7 mod p) = [(2, 2, 2), (3, 1, 1), (13, 3, 3), (29, 6, 6), (43, 6, 6)], all equal to 6/ord_7(p); Phi_7 mod 2 = [(1, 0, 1, 1), (1, 1, 0, 1)]; Phi_9 irreducible mod 2
+
+== C. the leg ideal (u - (1 + i))
+  PASS  N(1 + i) = 2: at every prime not over 2 the constant term -(1 + i) of u - (1 + i) is a unit, so the twist has no leg there
+
+== D. Borger's product of Spec Z[mu_7] with itself
+  PASS  Phi_7(y) = prod (y - x^a) mod Phi_7(x); norms of x^a - x^b are powers of 7; (P+, P-) lies on the graphs [3, 5, 6], (P+, P+) on [1, 2, 4]; psi_2 (x) 1 cycles the graphs [(3, 5, 6), (1, 4, 2)]; psi_2 (x) psi_2 fixes each; at level 9 all graphs pass through (P, P)
+
+FAILS 0
+time 0.1 s
+real 0.55
+user 0.46
+sys 0.08
+exit 0

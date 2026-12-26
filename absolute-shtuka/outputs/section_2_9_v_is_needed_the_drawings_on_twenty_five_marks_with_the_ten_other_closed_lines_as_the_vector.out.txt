@@ -1,0 +1,18 @@
+closed lines through the five marks: 12; other than the pentagon and the pentagram: 10, in 2 orbits of sizes [5, 5] under the turns
+25-10-5-20-15: kept by the mirror through 25 and by no turn; its own crossings 2
+25-5-15-10-20: kept by the mirror through 25 and by no turn; its own crossings 1
+25-10-5-20-15, scalar through 4 marks: 45 sets, 90 lines; drawings in one stroke with at most 11 crossings: [(11, 8)]
+   at 11: settings [('open', 'open')]; scalars ['6-11-19-14', '6-12-19-13', '7-11-18-14', '7-12-18-13', '8-11-17-14', '8-12-17-13', '9-11-16-14', '9-12-16-13']
+   kept by the mirror through 25: 8 of 8
+25-10-5-20-15, scalar through 6 marks: 120 sets, 7080 lines; drawings in one stroke with at most 11 crossings: none
+25-10-5-20-15, scalar through 8 marks: 210 sets, 528990 lines; drawings in one stroke with at most 11 crossings: none
+25-5-15-10-20, scalar through 4 marks: 45 sets, 90 lines; drawings in one stroke with at most 11 crossings: none
+25-5-15-10-20, scalar through 6 marks: 120 sets, 7080 lines; drawings in one stroke with at most 11 crossings: none
+25-5-15-10-20, scalar through 8 marks: 210 sets, 528990 lines; drawings in one stroke with at most 11 crossings: none
+pentagram, five chords between gaps: 768 sequences, 384 lines; crossings of chords from 40 to 60
+pentagram sides crossed by the 190 chords of the twenty marks: {'within a gap': [0], 'between gaps': [2, 4]}
+runtime 93 s
+real 93.21
+user 90.01
+sys 0.94
+exit 0

@@ -1,0 +1,28 @@
+====================================================================================================
+Theorem 13.2.2: the special fibre, the bound through GL_4, and the canonical lift in the open cell (exact)
+====================================================================================================
+reused: section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py sha256 eeffeed4eeef4980074ba1f9a165dfef076b358e15f11a933759e9c91fd3c838 (source up to its V5 loop)
+[HOLDS] D0 section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py's checks V1 to V4 hold again on the way: 8 held, 0 failing
+[HOLDS] D1 the special fibre Gr^W_{<=(2,-2)} over F_q has 1 + q + q^2 + q^3 + q^4 points, cells 1, (q+1)q, (q+1)q^3 (dimensions 0, 2, 4): q=2: 31 lattices, cells 1, 6, 24; q=4: 341 lattices, cells 1, 20, 320; q=8: 4681 lattices, cells 1, 72, 4608
+[HOLDS] D2 the O-lattice pi^-k O + pi^k O has W-position (0,0,0,0), (1,0,0,-1), (1,1,-1,-1), (2,1,-1,-2), (2,2,-2,-2) for k = 0, ..., 4: {0: (0, 0, 0, 0), 1: (1, 0, 0, -1), 2: (1, 1, -1, -1), 3: (2, 1, -1, -2), 4: (2, 2, -2, -2)}
+[HOLDS] D2 exactly k <= 2 lie below 2nu = (2,0,0,-2) and exactly k <= 1 below nu = (1,0,0,-1): below 2nu: [0, 1, 2]; below nu: [0, 1]
+[HOLDS] D2 conjugate legs over one Z_2-untilt: (k1, k2, -k2, -k1) lies below (2,0,0,-2) exactly when k1 + k2 <= 2
+[HOLDS] D3 an integer r0 = 5 mod 128 with r0^2 = -231 modulo 2^64 (so it agrees with the 2-adic root to 2^63): r0 mod 2^12 = 2437, v_2(r0 - 5) = 7
+[HOLDS] D3 alpha + beta = -5/8, alpha beta = 1, (alpha - beta) * (-8r/231) = 1 in L
+[HOLDS] D3 with r read as the root = 5 mod 128, v(alpha) = 6 and v(beta) = -6 at both places (alpha is the slope of the positive line): alpha [(6, True), (6, True)], beta [(-6, True), (-6, True)]
+[HOLDS] D3 tr V = -5/8 and det V = 1 for all 96 crossings: 96 of 96
+[HOLDS] D3 8V is integral at both places for all 96: 96 of 96
+[HOLDS] D3 Pi+ is an idempotent of trace one, Pi+ Pi- = 0, and V Pi+ = alpha Pi+, exactly in M_2(L): 96, 96 of 96
+[HOLDS] D3 Pi+ Y = Y sigma(Pi+) exactly, for the extension of the letter that fixes r: 96 of 96
+[HOLDS] D3 A+ sigma(A+) = Pi+ W, A+ sigma(A-) = 0, A- sigma(A+) = 0, A- sigma(A-) = Pi- W, exactly: 96 of 96
+[HOLDS] D3 Pi+ W + Pi- W = W (the value of the canonical square at u = 0): 96 of 96
+[HOLDS] D3 at both places the least valuations of Pi+, Pi-, A+, A-, Pi+ W, Pi- W are 0, 0, 1, -1, 2, -2: table {(0, 0, 1, -1, 2, -2): 192}
+[HOLDS] D3 none of these valuations can change under the approximation of r (each is below v(b) + 126): 96 of 96
+[HOLDS] D4 at the zero of the first leg the second leg has valuation 1, so the two legs have no common zero (letter coordinate, both leg ideals; paper's coordinate where the letter moves u): b=3, pi - u: v = [1, 1]; b=3, pi - i u: v = [1, 1]; b=5, pi - u: v = [1, 1]; b=5, pi - i u: v = [1, 1]; paper's coordinate b=3, n=1: v = [1, 1]; paper's coordinate b=5, n=2: v = [1, 1]
+----------------------------------------------------------------------------------------------------
+time 28.7 s; checks failing: 0
+ALL CHECKS HOLD
+real 28.87
+user 27.98
+sys 0.33
+exit 0

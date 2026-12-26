@@ -1,0 +1,3 @@
+# sha256 of the two helper modules that the programs of Section 14.4 import by path, as they stand in this folder (written at the build of version 8 of the archive, 24 December 2026; rewritten the same day after the docstrings of the two modules were edited and the paths of the notes they read were changed)
+b02bd8a5665dbe2abae36a85901b1929ebb3119028dd0730a2dda0f8849552eb  section_14_4_library_the_crossings_of_the_line_stated_as_a_description.py
+3a369cb099c96503033ac66589931c55fa40693dd95b0f7bad38475f33bc8908  section_14_4_library_the_premise_ledger_and_its_count.py

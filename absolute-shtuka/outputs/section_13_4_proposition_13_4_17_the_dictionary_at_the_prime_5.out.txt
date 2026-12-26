@@ -1,0 +1,14 @@
+the dictionary at 5: 4,096 pairs (c, S2), each the image of [64] tuples; the closing tuples map onto 298 pairs, and closing is a property of the pair (exceptions: 0)
+  S2_k = S_k sgn(h_k/h_(k-1)) sgn(h_(k+1)/h_k) and c = 2^j: exceptions 0; sgn(h_k/h_(k-1)) = -1 only for the classes (2, 1) at (k-1, k)
+  u =  1: a map of pairs True; fixes S2 and multiplies the classes by u: True; keeps the closing pairs: True
+  u =  9: a map of pairs True; fixes S2 and multiplies the classes by u: True; keeps the closing pairs: True
+  u = 13: a map of pairs True; fixes S2 and multiplies the classes by u: True; keeps the closing pairs: True
+  u = 17: a map of pairs True; fixes S2 and multiplies the classes by u: True; keeps the closing pairs: True
+  rotations permute S2 and keep the closing pairs: True; the plain reflection keeps them: False; the reflection with the twist at the edges between the classes is the reflection of the tuples (exceptions on all 262,144 tuples: 0) and keeps them: True
+  orbits of the closing pairs under the rotations, the twisted reflection and the plain shift: 27 [2, 2, 6, 6, 6, 6, 6, 6, 6, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 24, 24, 24]
+
+ALL CHECKS PASSED
+real 14.39
+user 14.17
+sys 0.19
+exit 0

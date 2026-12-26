@@ -1,0 +1,120 @@
+Lemma 13.1.32 to Proposition 13.1.34: the restrictions f N0 have separated legs for every f, over Z and F_2.
+python 3.9.6, sympy 1.14.0
+Section 1. The chain lemma: (psi1(gamma) - gamma) / s1 is not of the form psi1(kappa) - kappa.
+  ok    degree 1: the constant term is -gamma_1
+  ok    degree 2: the sum of the coefficients along the chain of 3 is gamma_2
+  ok    degree 3: the sum of the coefficients along the chain of 5 is gamma_3
+  ok    degree 4: the sum of the coefficients along the chain of 7 is gamma_4
+  ok    degree 5: the sum of the coefficients along the chain of 9 is gamma_5
+  ok    degree 6: the sum of the coefficients along the chain of 11 is gamma_6
+  ok    degree 7: the sum of the coefficients along the chain of 13 is gamma_7
+  ok    degree 8: the sum of the coefficients along the chain of 15 is gamma_8
+  ok    degree 9: the sum of the coefficients along the chain of 17 is gamma_9
+  ok    degree 10: the sum of the coefficients along the chain of 19 is gamma_10
+  ok    degree 11: the sum of the coefficients along the chain of 21 is gamma_11
+  ok    degree 12: the sum of the coefficients along the chain of 23 is gamma_12
+  ok    300 random non-constant gamma over Z: none is a coboundary case
+  ok    300 random non-constant gamma over F_2: none is a coboundary case modulo 2
+  (1.8 s)
+Section 2. The frame identities for gamma of degree 4 with symbolic coefficients.
+  ok    f = s1^2 rho
+  ok    V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    g^-1 psi1(g) = I + s1 rho N0
+  ok    V psi1(g zeta g^-1) - g zeta g^-1 V = -s1 g (psi1(zeta) - zeta) psi1(g)^-1, zeta generic of degree 2
+  ok    x = g eta g^-1 - psi1(g eta g^-1), eta constant: g^-1 x psi1(g) = s1 rho [eta, N0]
+  ok    and g^-1 x N0 psi1(g) = -s1 rho eta21 N0
+  ok    modulo 2, for eta = [[e1, e2], [e3, e1]]: g eta g^-1 = eta + e3 (gamma I + gamma^2 N0)
+  (2.1 s)
+Section 3. First order k >= 2: the orders k + 1 and k + 2, gamma of degree 3 with symbolic coefficients.
+  ok    k = 2: the jet holds through order k
+  ok    k = 2: at order k + 1, (L) holds with X_(k+1) = Y_(k+1) - psi1(Y_(k+1)), and (E3) is s1^2 X'_(k+1)
+  ok    k = 2: (E2) at order k + 1 is -s1 g (psi1(Z') - Z' + c'_1 e3 rho N0) psi1(g)^-1 + s1 X'_(k+1)
+  ok    k = 2: (E1) at order k + 1, Z' = Q constant, is -s1 g (psi1(Z) - Z + rho ([eta + Q, N0] + c1 e3 N0)) psi1(g)^-1 + X'_(k+1)
+  ok    k = 2: the determinant conditions at order k + 1 (tr Y' + det Y gives tr Q - c1 e3, tr(Y Y') gives c'_1 e3)
+  ok    k = 2: at order k + 2, (L) holds and (E3) is s1^2 X'_(k+2)
+  ok    k = 2: (E2) at order k + 2 is -s1 g (psi1(W') - W' + rho ((c'_2 e3 + c'_1 h21) N0 + [Q, N0])) psi1(g)^-1 + s1 X'_(k+2), with c'_2 read as be for k = 2
+  ok    k = 2: tr(Y Y') at order k + 2 is c1 Q21 + c'_2 e3 + c'_1 h21
+  ok    k = 2: e1 and e3 lie in the ideal of the conditions K = 0 and the determinant conditions
+  ok    k = 2: 2 e1 = (upper right entry of K at order k + 2) - (tr(Y Y') at order k + 2), given the order k + 1 conditions Q21 = -e3, Q11 - Q22 = -2 e1 - c1 e3
+  ok    k = 3: the jet holds through order k
+  ok    k = 3: at order k + 1, (L) holds with X_(k+1) = Y_(k+1) - psi1(Y_(k+1)), and (E3) is s1^2 X'_(k+1)
+  ok    k = 3: (E2) at order k + 1 is -s1 g (psi1(Z') - Z' + c'_1 e3 rho N0) psi1(g)^-1 + s1 X'_(k+1)
+  ok    k = 3: (E1) at order k + 1, Z' = Q constant, is -s1 g (psi1(Z) - Z + rho ([eta + Q, N0] + c1 e3 N0)) psi1(g)^-1 + X'_(k+1)
+  ok    k = 3: the determinant conditions at order k + 1 (tr Y' + det Y gives tr Q - c1 e3, tr(Y Y') gives c'_1 e3)
+  ok    k = 3: at order k + 2, (L) holds and (E3) is s1^2 X'_(k+2)
+  ok    k = 3: (E2) at order k + 2 is -s1 g (psi1(W') - W' + rho ((c'_2 e3 + c'_1 h21) N0 + [Q, N0])) psi1(g)^-1 + s1 X'_(k+2), with c'_2 read as be for k = 2
+  ok    k = 3: tr(Y Y') at order k + 2 is c1 Q21 + c'_2 e3 + c'_1 h21
+  ok    k = 3: (E1) at order k + 2, W' = U constant, is -s1 g (psi1(W) - W + rho ((c2 e3 + c1 h21) N0 + [h + U, N0])) psi1(g)^-1 + X'_(k+2)
+  ok    k = 3: e1 and e3 lie in the ideal of the conditions K = 0 and the determinant conditions
+  ok    k = 3: 2 e1 = (upper right entry of K at order k + 2) - (tr(Y Y') at order k + 2), given the order k + 1 conditions Q21 = -e3, Q11 - Q22 = -2 e1 - c1 e3
+  ok    k = 4: the jet holds through order k
+  ok    k = 4: at order k + 1, (L) holds with X_(k+1) = Y_(k+1) - psi1(Y_(k+1)), and (E3) is s1^2 X'_(k+1)
+  ok    k = 4: (E2) at order k + 1 is -s1 g (psi1(Z') - Z' + c'_1 e3 rho N0) psi1(g)^-1 + s1 X'_(k+1)
+  ok    k = 4: (E1) at order k + 1, Z' = Q constant, is -s1 g (psi1(Z) - Z + rho ([eta + Q, N0] + c1 e3 N0)) psi1(g)^-1 + X'_(k+1)
+  ok    k = 4: the determinant conditions at order k + 1 (tr Y' + det Y gives tr Q - c1 e3, tr(Y Y') gives c'_1 e3)
+  ok    k = 4: at order k + 2, (L) holds and (E3) is s1^2 X'_(k+2)
+  ok    k = 4: (E2) at order k + 2 is -s1 g (psi1(W') - W' + rho ((c'_2 e3 + c'_1 h21) N0 + [Q, N0])) psi1(g)^-1 + s1 X'_(k+2), with c'_2 read as be for k = 2
+  ok    k = 4: tr(Y Y') at order k + 2 is c1 Q21 + c'_2 e3 + c'_1 h21
+  ok    k = 4: (E1) at order k + 2, W' = U constant, is -s1 g (psi1(W) - W + rho ((c2 e3 + c1 h21) N0 + [h + U, N0])) psi1(g)^-1 + X'_(k+2)
+  ok    k = 4: e1 and e3 lie in the ideal of the conditions K = 0 and the determinant conditions
+  ok    k = 4: 2 e1 = (upper right entry of K at order k + 2) - (tr(Y Y') at order k + 2), given the order k + 1 conditions Q21 = -e3, Q11 - Q22 = -2 e1 - c1 e3
+  (37.9 s)
+Section 4. First order k = 1: the orders 2 and 3, gamma of degree 3 with symbolic coefficients.
+  ok    the order-one family holds through order 1
+  ok    order 2: (L) holds with X_2 = Y_2 - psi1(Y_2) + X_1, and (E3) is s1^2 X'_2
+  ok    order 2: (E2) is -s1 g (psi1(Z') - Z' + be e3 rho N0) psi1(g)^-1 + s1 X'_2
+  ok    order 2: (E1), Z' = Q constant, is -s1 g (psi1(Z) - Z + rho ([eta + Q, N0] - [eta, N0] eta)) psi1(g)^-1 + X'_2
+  ok    order 2: tr Y' + det Y gives tr Q + det eta, tr(Y Y') gives be e3, det Y' gives 0
+  ok    order 3: (L) holds and (E3) is s1^2 X'_3
+  ok    order 3: (E2) is -s1 g (psi1(W') - W' - rho ([eta, N0] Q - be (h21 + 2 e3) N0 - [Q, N0])) psi1(g)^-1 + s1 X'_3
+  ok    order 3: tr(Y Y') is tr(eta Q) + be h21
+  elimination ideal in e1, e3: [e1*(e1**2 + 2*e1 + 2), e3]
+  ok    the elimination ideal is generated by e3 and e1 (e1^2 + 2 e1 + 2)
+  ok    e1^2 + 2 e1 + 2 has no rational root (discriminant -4)
+  (48.7 s)
+Section 5. Cross-check by the order-by-order solver of the program of Theorem 13.1.28, for gamma = s1^2 + s1^3 and s1 - 2 s1^4.
+  ok    gamma = s1**3 + s1**2: the order-1 solutions are the four-parameter family y = g eta g^-1, y' = be N0
+  gamma = s1**3 + s1**2, k = 1: 130 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (49.9 s)
+  ok    gamma = s1**3 + s1**2, k = 1: the jet with the order-one family at order k holds through order k
+  ok    gamma = s1**3 + s1**2, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2))
+  gamma = s1**3 + s1**2, k = 2: 67 conditions at orders 3 and 4; elimination ideal [e1, e3] (8.0 s)
+  ok    gamma = s1**3 + s1**2, k = 2: the jet with the order-one family at order k holds through order k
+  ok    gamma = s1**3 + s1**2, k = 2: the ideal is (e1, e3)
+  gamma = s1**3 + s1**2, k = 3: 56 conditions at orders 4 and 5; elimination ideal [e1, e3] (5.7 s)
+  ok    gamma = s1**3 + s1**2, k = 3: the jet with the order-one family at order k holds through order k
+  ok    gamma = s1**3 + s1**2, k = 3: the ideal is (e1, e3)
+  ok    gamma = -2*s1**4 + s1: the order-1 solutions are the four-parameter family y = g eta g^-1, y' = be N0
+  gamma = -2*s1**4 + s1, k = 1: 161 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (70.2 s)
+  ok    gamma = -2*s1**4 + s1, k = 1: the jet with the order-one family at order k holds through order k
+  ok    gamma = -2*s1**4 + s1, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2))
+  gamma = -2*s1**4 + s1, k = 2: 82 conditions at orders 3 and 4; elimination ideal [e1, e3] (9.8 s)
+  ok    gamma = -2*s1**4 + s1, k = 2: the jet with the order-one family at order k holds through order k
+  ok    gamma = -2*s1**4 + s1, k = 2: the ideal is (e1, e3)
+  gamma = -2*s1**4 + s1, k = 3: 65 conditions at orders 4 and 5; elimination ideal [e1, e3] (6.7 s)
+  ok    gamma = -2*s1**4 + s1, k = 3: the jet with the order-one family at order k holds through order k
+  ok    gamma = -2*s1**4 + s1, k = 3: the ideal is (e1, e3)
+  (199.7 s)
+Section 6. Over F_2: the deviation conditions with the components along I.
+  gamma = s1, k = 1: 67 conditions modulo 2 (11.3 s)
+  ok    gamma = s1, k = 1: e3 lies in the radical of the conditions over F_2
+  gamma = s1, k = 2: 46 conditions modulo 2 (4.3 s)
+  ok    gamma = s1, k = 2: e3 lies in the radical of the conditions over F_2
+  gamma = s1, k = 3: 41 conditions modulo 2 (3.7 s)
+  ok    gamma = s1, k = 3: e3 lies in the radical of the conditions over F_2
+  gamma = s1, k = 4: 42 conditions modulo 2 (3.9 s)
+  ok    gamma = s1, k = 4: e3 lies in the radical of the conditions over F_2
+  gamma = s1^2 + s1^3, k = 2: 129 conditions modulo 2 (62.1 s)
+  ok    gamma = s1^2 + s1^3, k = 2: no solution over F_2 with e3 = 1
+  (285.1 s)
+Section 7. The first-order system at a restriction (X0, X0', 0, 0), for X0 and X0' of degree at most one.
+  ok    the coefficient of s2 in a b~ - b a~ is T^3 (x + psi1(y) - y) + T^2 (x' - s1 x + B0 psi1(y) + psi1(y') - y B0 - y') + T (A0 psi1(y) - y A0 + B0 psi1(y') - y' B0) + (A0 psi1(y') - y' A0), with A0 = s1^2 - s1 X0 + X0' and B0 = X0 - 2 s1
+  ok    A0 is (T - s1)^2 A1 restricted to s2 = 0 and evaluated at T = 0
+  ok    at a restriction with constant Y0 and Y0', the coefficient of s2 in a b~ - b a~ is a0 psi1(b1) - b1 a0 + a1 b0
+  ok    for separated coefficients below the order 3, the third component of C for the truncated pair is the sum of s2^j ([X0', Y'_j] + s1 [X0', Y_j] - [X0', Y_(j-1)]) minus s2^3 [X0', Y_2]
+  (286.8 s)
+
+86 checks, 0 failed, 0 sections stopped by an error; 286.8 s
+real 287.49
+user 284.87
+sys 1.06
+exit 0

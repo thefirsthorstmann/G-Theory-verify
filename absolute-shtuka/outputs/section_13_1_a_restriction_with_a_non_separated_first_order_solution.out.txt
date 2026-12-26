@@ -1,0 +1,28 @@
+Proposition 13.1.35: a restriction other than f N0 with a non-separated first-order solution.
+python 3.9.6, sympy 1.14.0
+Section 1. The restriction X0 = 2 s1 H, X0' = 2 s1^2 E, with A2 restricted to I.
+  ok    the determinant conditions hold: tr X0 = 0, tr X0' = -det X0, tr(X0 X0') = 0, det X0' = 0
+  ok    the restriction satisfies (L), (E1), (E2), (E3) on the line
+  ok    A0 = s1^2 C with C = [[1, 2], [2, 5]], det C = 1
+  ok    K = C - 3 I has trace zero, K^2 = 8 I, [C, K] = 0
+  ok    [X0, K] = -8 s1 J and [E, H] != 0
+  ok    below the first order that is not separated, constant coefficients with Y_(j-1) = 0 satisfy the relations of Proposition 13.1.34(c) only when Y_j = Y'_j = 0 (so, by induction, all vanish)
+  (0.1 s)
+Section 2. The first-order solutions with entries of degree at most 4.
+  free constants: 1; y = [-y3_0, y3_0, y3_0, y3_0], x' = [0, -4*s1*y3_0, 4*s1*y3_0, 0]
+  ok    one free constant
+  ok    the solutions are mu (0, 8 s1 J, K, 0), with mu = y12 / 2
+  ok    for symbolic mu the jet (X0, X0' + 8 mu s1 s2 J, mu s2 K, 0) holds through order 1
+  ok    for mu != 0 the coefficient of s2 in X' is 8 mu s1 J, which is not zero, so the jet is not separated
+  (1.6 s)
+Section 3. The order 2 at the first order k = 1.
+  ok    a b~ - b a~ vanishes modulo s2^2 (the first-order solution)
+  coefficient of s2^2 T s1, diagonal: -16*mu**2, 16*mu**2
+  ok    its diagonal entries are -16 mu^2 and 16 mu^2, whatever the second-order coefficients
+  (2.9 s)
+
+12 checks, 0 failed, 0 sections stopped by an error; 2.9 s
+real 3.37
+user 3.29
+sys 0.07
+exit 0

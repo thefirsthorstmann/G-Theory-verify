@@ -1,0 +1,144 @@
+Propositions 13.1.37 to 13.1.39 and Remark 13.1.41: the restrictions with all four matrices multiples of N0, and with A0 = s1^2 C.
+python 3.9.6, sympy 1.14.0
+Section 1. Restrictions whose four matrices are multiples of N0: X0 = phi N0, X0' = phi' N0 (Proposition 13.1.37).
+  ok    A0 psi1(z) - z A0 for A0 = s1^2 I + omega N0 has entries s1^2 (psi1(a) - a) + omega psi1(c), s1^2 (psi1(b) - b) + omega (psi1(d) - a), s1^2 (psi1(c) - c), s1^2 (psi1(d) - d) - omega c
+  phi = 0, phi' = s1, omega = s1: omega / s1^2 in the image of 1 - psi1: False; 2 free constants (1.8 s)
+  ok    phi = 0, phi' = s1: omega / s1^2 is not in the image of 1 - psi1; the first-order solutions of degree at most 5 are (0, 0, e2 N0, be N0), two constants, all separated
+  phi = s1, phi' = s1**3, omega = s1**3 - s1**2: omega / s1^2 in the image of 1 - psi1: False; 2 free constants (1.4 s)
+  ok    phi = s1, phi' = s1**3: omega / s1^2 is not in the image of 1 - psi1; the first-order solutions of degree at most 5 are (0, 0, e2 N0, be N0), two constants, all separated
+  phi = 0, phi' = s1**2, omega = s1**2: omega / s1^2 in the image of 1 - psi1: False; 2 free constants (1.2 s)
+  ok    phi = 0, phi' = s1**2: omega / s1^2 is not in the image of 1 - psi1; the first-order solutions of degree at most 5 are (0, 0, e2 N0, be N0), two constants, all separated
+  phi = 1, phi' = 2*s1, omega = s1: omega / s1^2 in the image of 1 - psi1: False; 2 free constants (1.4 s)
+  ok    phi = 1, phi' = 2*s1: omega / s1^2 is not in the image of 1 - psi1; the first-order solutions of degree at most 5 are (0, 0, e2 N0, be N0), two constants, all separated
+  phi = s1, phi' = 2*s1**2, omega = s1**2: omega / s1^2 in the image of 1 - psi1: False; 2 free constants (1.3 s)
+  ok    phi = s1, phi' = 2*s1**2: omega / s1^2 is not in the image of 1 - psi1; the first-order solutions of degree at most 5 are (0, 0, e2 N0, be N0), two constants, all separated
+  over F_2, phi = 0, phi' = s1: null space of dimension 4 (5.1 s)
+  ok    over F_2, phi = 0, phi' = s1: every first-order solution of degree at most 4 is separated, with y and y' in the span of I and N0
+  over F_2, phi = s1, phi' = s1**3: null space of dimension 4 (5.1 s)
+  ok    over F_2, phi = s1, phi' = s1**3: every first-order solution of degree at most 4 is separated, with y and y' in the span of I and N0
+  ok    with X0 = phi N0, X0' = phi' N0 of degree 2 with symbolic coefficients and separated order-1 coefficients c1 N0, c'1 N0: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 is the first-order expression in the coefficients of order 2
+  (18.5 s)
+Section 2. Restrictions with A0 = s1^2 C: the identities (Proposition 13.1.38).
+  ok    with X0' = s1^2 (C - I) + s1 X0 and tr X0 = 0: s1^2 I - s1 X0 + X0' = s1^2 C, tr X0' + det X0 = s1^2 (tr C - 2) + det X0, tr(X0 X0') = s1^2 tr(X0 C) - 2 s1 det X0, det X0' = s1^2 det(X0 + s1 (C - I))
+  ok    for C0 and W of trace zero with tr(C0 W) = 0: det [C0, W] = 4 det C0 det W
+  ok    a square-zero matrix n (J n)^T is orthogonal to C0 exactly when c n1^2 - 2 a n1 n2 - b n2^2 = 0, a binary form of discriminant -4 det C0
+  ok    for det C = 1 and t = tr C, -4 det(C - (t/2) I) = t^2 - 4
+  ok    t^2 - 4 is not a square for the integers 3 <= |t| <= 100000
+  ok    t = -1: C = [-2, -3, 1, 1], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = 0: C = [-1, -2, 1, 1], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = 1: C = [-1, -3, 1, 2], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = 3: C = [0, -1, 1, 3], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = 4: C = [1, -2, -1, 3], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = 6: C = [1, 2, 2, 5], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = -2, M constant: C = [-1, 1, 0, -1], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  ok    t = -2, M not constant: C = [-1, 1, 0, -1], det C = 1; X0 = s1 M, X0' = s1^2 (C - I) + s1 X0 satisfy the determinant conditions
+  (18.9 s)
+Section 3. The obstructions at the examples of Section 2.
+  ok    t = -1: Q0 = [C0, M(0)] = [0, -9, -3, 0] is invertible
+  ok    t = -1: the relations below the first order that is not separated have only the zero solution
+  t = -1: first-order solutions of degree at most 3: 1 free constant(s) (1.0 s)
+  ok    t = -1: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = -1, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = -1, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = -1, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = -1, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = -1: 16.1 s)
+  ok    t = 0: Q0 = [C0, M(0)] = [0, -4, -2, 0] is invertible
+  ok    t = 0: the relations below the first order that is not separated have only the zero solution
+  t = 0: first-order solutions of degree at most 3: 1 free constant(s) (0.8 s)
+  ok    t = 0: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = 0, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = 0, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = 0, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = 0, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = 0: 15.1 s)
+  ok    t = 1: Q0 = [C0, M(0)] = [1, 0, -1, -1] is invertible
+  ok    t = 1: the relations below the first order that is not separated have only the zero solution
+  t = 1: first-order solutions of degree at most 3: 1 free constant(s) (1.0 s)
+  ok    t = 1: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = 1, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = 1, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = 1, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = 1, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = 1: 18.9 s)
+  ok    t = 3: Q0 = [C0, M(0)] = [1, 2, -1, -1] is invertible
+  ok    t = 3: the relations below the first order that is not separated have only the zero solution
+  t = 3: first-order solutions of degree at most 3: 1 free constant(s) (1.3 s)
+  ok    t = 3: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = 3, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = 3, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = 3, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = 3, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = 3: 23.8 s)
+  ok    t = 4: Q0 = [C0, M(0)] = [0, -4, 2, 0] is invertible
+  ok    t = 4: the relations below the first order that is not separated have only the zero solution
+  t = 4: first-order solutions of degree at most 3: 1 free constant(s) (1.2 s)
+  ok    t = 4: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = 4, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = 4, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = 4, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = 4, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = 4: 22.8 s)
+  ok    t = 6: Q0 = [C0, M(0)] = [0, -8, 8, 0] is invertible
+  ok    t = 6: the relations below the first order that is not separated have only the zero solution
+  t = 6: first-order solutions of degree at most 3: 1 free constant(s) (1.5 s)
+  ok    t = 6: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = 6, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = 6, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = 6, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = 6, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = 6: 21.9 s)
+  ok    t = -2, M constant: Q0 = [C0, M(0)] = [8, -4, 0, -8] is invertible
+  ok    t = -2, M constant: the relations below the first order that is not separated have only the zero solution
+  t = -2, M constant: first-order solutions of degree at most 3: 1 free constant(s) (1.5 s)
+  ok    t = -2, M constant: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = -2, M constant, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = -2, M constant, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = -2, M constant, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = -2, M constant, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = -2, M constant: 20.5 s)
+  ok    t = -2, M not constant: Q0 = [C0, M(0)] = [8, -4, 0, -8] is invertible
+  ok    t = -2, M not constant: X0 is not a polynomial multiple of a constant matrix (its entries are not proportional)
+  t = -2, M not constant: first-order solutions of degree at most 3: 1 free constant(s) (2.0 s)
+  ok    t = -2, M not constant: the first-order solutions are mu (0, [C0, X0], C0, 0), one constant, not separated for mu != 0
+  ok    t = -2, M not constant, k = 1: a b~ - b a~ vanishes modulo s2^2, and its coefficient of s2^2 T^0 is s1^2 (C psi1(y'_2) - y'_2 C)
+  ok    t = -2, M not constant, k = 1, y'_2 = nu C0 + tau I: Q0^-1 times the coefficient of s2^2 T s1 is -(nu + mu) I + mu^2 C0, so mu = 0
+  ok    t = -2, M not constant, k = 2: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  ok    t = -2, M not constant, k = 3: a b~ - b a~ vanishes modulo s2^(k+1), and its coefficient of s2^(k+2) T^0 s1 is mu Q0, whatever the coefficients of the orders k + 1 and k + 2
+  (t = -2, M not constant: 19.4 s)
+  (177.5 s)
+Section 4. tr C = 2: C = I + N with N square-zero, and the restriction falls under Proposition 13.1.37.
+  ok    for C = I + nu N0 and X0 = phi N0: X0' = (nu s1^2 + s1 phi) N0, and omega = phi' - s1 phi = nu s1^2
+  ok    a matrix of trace zero with det 0 and tr(M N0) = 0 is a multiple of N0
+  (177.5 s)
+Section 5. A0 = s1^2 I with X0 = phi N0 and X0' = s1 phi N0, phi of degree 2 with symbolic coefficients (Proposition 13.1.39).
+  ok    the restriction satisfies the determinant conditions, and A0 = s1^2 I - s1 X0 + X0' = s1^2 I
+  ok    k = 2: the jet (lower orders c_j N0, c'_j N0; order k (0, phi [eta, N0], eta, be N0)) satisfies a b~ - b a~ = 0 through the order k
+  ok    k = 2: at the order k + 1, the coefficient of T^0 is s1^2 (psi1(y') - y') - c'_1 phi e3 N0
+  ok    k = 2: with y' = Q constant, the coefficient of T at the order k + 1 is s1^2 (psi1(y) - y) - phi ([eta + Q, N0] + c1 e3 N0)
+  ok    k = 2: with the order k + 1 solved (y = h, y' = Q constant, x = 0, x' = phi [h, N0]), the coefficient of T^0 at the order k + 2 is s1^2 (psi1(y') - y') + phi ([eta, N0] - (c'_2 - c1) e3 N0 - c'_1 h21 N0), with c'_2 read as be for k = 2
+  ok    k = 2: the determinant conditions give tr Q = c1 e3 and c'_1 e3 = 0 at the order k + 1, and tr(Y Y') = c1 Q21 + c'_2 e3 + c'_1 h21 at the order k + 2
+  ok    k = 2: e1 and e3 lie in the ideal of these conditions
+  ok    k = 3: the jet (lower orders c_j N0, c'_j N0; order k (0, phi [eta, N0], eta, be N0)) satisfies a b~ - b a~ = 0 through the order k
+  ok    k = 3: at the order k + 1, the coefficient of T^0 is s1^2 (psi1(y') - y') - c'_1 phi e3 N0
+  ok    k = 3: with y' = Q constant, the coefficient of T at the order k + 1 is s1^2 (psi1(y) - y) - phi ([eta + Q, N0] + c1 e3 N0)
+  ok    k = 3: with the order k + 1 solved (y = h, y' = Q constant, x = 0, x' = phi [h, N0]), the coefficient of T^0 at the order k + 2 is s1^2 (psi1(y') - y') + phi ([eta, N0] - (c'_2 - c1) e3 N0 - c'_1 h21 N0), with c'_2 read as be for k = 2
+  ok    k = 3: the determinant conditions give tr Q = c1 e3 and c'_1 e3 = 0 at the order k + 1, and tr(Y Y') = c1 Q21 + c'_2 e3 + c'_1 h21 at the order k + 2
+  ok    k = 3: e1 and e3 lie in the ideal of these conditions
+  ok    k = 1: the order-one family holds through order 1
+  ok    k = 1: the coefficient of T^0 at the order 2 is s1^2 (psi1(y') - y') - be phi e3 N0
+  ok    k = 1: with y' = Q constant, the coefficient of T at the order 2 is s1^2 (psi1(y) - y) - phi ([eta + Q, N0] - [eta, N0] eta)
+  ok    k = 1: with the order 2 solved (y = h, y' = Q constant, x = 0, x' = phi ([eta, N0] + [h, N0])), the coefficient of T^0 at the order 3 is s1^2 (psi1(y') - y') + phi K2, K2 = [eta, N0] (I - eta + Q) + be ([eta, N0] + [h, N0]) N0 - be N0 [eta, N0]
+  ok    k = 1: tr Y' + det Y at the order 2 is tr Q + det eta, and tr(Y Y') at the order 3 is tr(eta Q) + be h21
+  k = 1: elimination ideal in e1, e3: [e1*(e1**2 + 2*e1 + 2), e3]
+  ok    k = 1: the elimination ideal is generated by e3 and e1 (e1^2 + 2 e1 + 2)
+  (197.6 s)
+Section 6. The third case of the line: the first-order system with Y0 = y0 N0 and Y0' = y0' N0 constant.
+  ok    the restriction (multiples of N0 for all four matrices) commutes, and the coefficient of s2 in a b~ - b a~ has the coefficients of T^3, T^2, T and 1: x + psi1(y) - y; x' - s1 x + B0 psi1(y) + psi1(y') - y B0 - y' + y0 x N0; A0 psi1(y) - y A0 + B0 psi1(y') - y' B0 + y0 (x' - s1 x) N0 + y0' x N0; A0 psi1(y') - y' A0 + y0' (x' - s1 x) N0
+  (198.9 s)
+
+100 checks, 0 failed, 0 sections stopped by an error; 198.9 s
+real 199.62
+user 196.52
+sys 1.04
+exit 0

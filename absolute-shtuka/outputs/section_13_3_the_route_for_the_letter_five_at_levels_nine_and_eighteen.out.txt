@@ -1,0 +1,18 @@
+== A. phi^5 on W(F_64)[i]
+  PASS  5 is prime to 6, sigma^5 generates Z/6 (orbit [0, 1, 2, 3, 4, 5]): fixed ring of phi^5 is O_F; sigma^5 = x -> x^32 on F_64; 5 does not divide 6, so F_32 is not in F_64
+
+== B. the unramified extension K' = K(zeta_31)
+  PASS  order of 2 mod 31 = 5; residue field of K' is F_(2^30); fixed field of x -> x^32 on it is F_(2^5) = F_32
+
+== C. induction from phi^5 to phi keeps the cokernel of the linearization
+  PASS  det of the induced linearization = (u - 3)**2, det of L = (u - 3)**2: same cokernel up to the four identity blocks
+
+== D. the residual character for q = 32
+  PASS  x = u^(-1/31) solves x^32 u = x; 31 is prime and divides no 2^n * 2^(n-1): the closure of the Kummer tower (pro-2) cannot kill a character of order 31
+
+FAILS 0
+time 0.1 s
+real 0.46
+user 0.39
+sys 0.07
+exit 0

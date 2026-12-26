@@ -1,0 +1,15 @@
+definitions of the program of the leg space over the integers (lines 1-285) executed; its part-0 checks gave 0 failures
+PASS  part 0 of the program of the leg space (the ring Z[zeta_28], pi = 1 + i, the automorphisms, the root t) passes
+PASS  the 2-adic root t of -231 is 5 modulo 128 (Proposition 9.18')
+PASS  96 walks: 16 third turns times the momenta 1, 3, 5, 9, 11, 13
+PASS  e+ and e- are integral at every place over 2 (omega -> t) for all 96 walks: g_v has entries in A^(2)
+PASS  e+ = (e+ Q/pi^2)(pi^2 Q^-1) and pi^2 Q^-1 = i (2 Q^-1) for all 96 walks
+PASS  (16V + 5)^2 = -231 exactly for all 96 walks, so S^2 = 1 and e+- are the spectral projectors of V
+PASS  Q sigma_9(V) = V Q, Y sigma_17(V) = V Y and V = Q sigma_9(Q) sigma_9^2(Q) exactly for all 96 walks
+PASS  g_v Z(xi) = Z(v xi) phi_A(g_v) holds with alpha = v phi(alpha), for all 96 walks and both samples
+PASS  it fails with alpha = v phi(alpha) + 1, for all 96 walks and both samples (the condition is needed)
+FAILS: 0
+real 25.33
+user 25.07
+sys 0.17
+exit 0

@@ -1,0 +1,9 @@
+type-222 vectors: 90; by pairing (6 assignments each): {'EEE': 12, 'DDE': 36, 'AEE': 18, 'ADD': 18, 'AAA': 6}
+(pairing, six sums take each value twice): {('EEE', True): 12, ('DDE', False): 36, ('AEE', False): 18, ('ADD', True): 18, ('AAA', True): 6}
+distinct values on the odd places: {('EEE', True): 12, ('AEE', False): 18, ('AAA', True): 6}
+counts: case (a) 36, case (d) 18
+all checks passed
+real 0.05
+user 0.03
+sys 0.01
+exit 0

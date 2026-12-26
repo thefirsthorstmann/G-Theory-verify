@@ -1,0 +1,89 @@
+V1: the restated switches pair the same ends as Definition 2.2, with "forward" either way round
+  ok  V1 marks and switches compared, disagreements (forward as the paper): computed (810432, 0) | expected (810432, 0)
+  ok  V1 with forward reversed (every fifth drawing), disagreements: computed 0 | expected 0
+V2, V3: the selections of Proposition 2.8 and P6 by the second engine
+  the paper's naming:
+  ok      P1 triangles through the reference mark: computed 1 | expected 1
+  ok      lines (not the polygon): computed 59 | expected 59
+  ok      one stroke, every switch open: computed 6 | expected 6
+  ok      fewest crossings: computed [15] | expected [15]
+  ok      crossings of the six: computed [15, 15, 15, 19, 19, 19] | expected [15, 15, 15, 19, 19, 19]
+  ok      selected lines (P1 to P5): computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  ok      mirrors: computed 1 | expected 1
+  ok      selected by P6: computed ['1-4-2-8-5-7'] | expected ['1-4-2-8-5-7']
+  ok      setting figures: computed 4956 | expected 4956
+  ok      without P1: one stroke, open: computed 216 | expected 216
+  ok      without P1: fewest, number at the fewest: computed (11, 9) | expected (11, 9)
+  ok      drawings: computed 30016 | expected 30016
+  ok      containing the triangle: computed 70 | expected 70
+  ok      of these one stroke, open: computed 10 | expected 10
+  ok      their fewest and the lines: computed (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']) | expected (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'])
+  ok      all drawings, one stroke, open: computed 1445 | expected 1445
+  ok      their fewest and the selection: computed (9, ['1-3-5-7-9-2-4-6-8']) | expected (9, ['1-3-5-7-9-2-4-6-8'])
+  random names 1:
+  ok      P1 triangles through the reference mark: computed 1 | expected 1
+  ok      lines (not the polygon): computed 59 | expected 59
+  ok      one stroke, every switch open: computed 6 | expected 6
+  ok      fewest crossings: computed [15] | expected [15]
+  ok      crossings of the six: computed [15, 15, 15, 19, 19, 19] | expected [15, 15, 15, 19, 19, 19]
+  ok      selected lines (P1 to P5): computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  ok      mirrors: computed 1 | expected 1
+  ok      selected by P6: computed ['1-4-2-8-5-7'] | expected ['1-4-2-8-5-7']
+  ok      setting figures: computed 4956 | expected 4956
+  ok      without P1: one stroke, open: computed 216 | expected 216
+  ok      without P1: fewest, number at the fewest: computed (11, 9) | expected (11, 9)
+  ok      drawings: computed 30016 | expected 30016
+  ok      containing the triangle: computed 70 | expected 70
+  ok      of these one stroke, open: computed 10 | expected 10
+  ok      their fewest and the lines: computed (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']) | expected (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'])
+  ok      all drawings, one stroke, open: computed 1445 | expected 1445
+  ok      their fewest and the selection: computed (9, ['1-3-5-7-9-2-4-6-8']) | expected (9, ['1-3-5-7-9-2-4-6-8'])
+  random names 2:
+  ok      P1 triangles through the reference mark: computed 1 | expected 1
+  ok      lines (not the polygon): computed 59 | expected 59
+  ok      one stroke, every switch open: computed 6 | expected 6
+  ok      fewest crossings: computed [15] | expected [15]
+  ok      crossings of the six: computed [15, 15, 15, 19, 19, 19] | expected [15, 15, 15, 19, 19, 19]
+  ok      selected lines (P1 to P5): computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  ok      mirrors: computed 1 | expected 1
+  ok      selected by P6: computed ['1-4-2-8-5-7'] | expected ['1-4-2-8-5-7']
+  ok      setting figures: computed 4956 | expected 4956
+  ok      without P1: one stroke, open: computed 216 | expected 216
+  ok      without P1: fewest, number at the fewest: computed (11, 9) | expected (11, 9)
+  ok      drawings: computed 30016 | expected 30016
+  ok      containing the triangle: computed 70 | expected 70
+  ok      of these one stroke, open: computed 10 | expected 10
+  ok      their fewest and the lines: computed (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']) | expected (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'])
+  ok      all drawings, one stroke, open: computed 1445 | expected 1445
+  ok      their fewest and the selection: computed (9, ['1-3-5-7-9-2-4-6-8']) | expected (9, ['1-3-5-7-9-2-4-6-8'])
+  random names 3:
+  ok      P1 triangles through the reference mark: computed 1 | expected 1
+  ok      lines (not the polygon): computed 59 | expected 59
+  ok      one stroke, every switch open: computed 6 | expected 6
+  ok      fewest crossings: computed [15] | expected [15]
+  ok      crossings of the six: computed [15, 15, 15, 19, 19, 19] | expected [15, 15, 15, 19, 19, 19]
+  ok      selected lines (P1 to P5): computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  ok      mirrors: computed 1 | expected 1
+  ok      selected by P6: computed ['1-4-2-8-5-7'] | expected ['1-4-2-8-5-7']
+  ok      setting figures: computed 4956 | expected 4956
+  ok      without P1: one stroke, open: computed 216 | expected 216
+  ok      without P1: fewest, number at the fewest: computed (11, 9) | expected (11, 9)
+  ok      drawings: computed 30016 | expected 30016
+  ok      containing the triangle: computed 70 | expected 70
+  ok      of these one stroke, open: computed 10 | expected 10
+  ok      their fewest and the lines: computed (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']) | expected (15, ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'])
+  ok      all drawings, one stroke, open: computed 1445 | expected 1445
+  ok      their fewest and the selection: computed (9, ['1-3-5-7-9-2-4-6-8']) | expected (9, ['1-3-5-7-9-2-4-6-8'])
+  reversed naming (labels read counterclockwise):
+  ok      one stroke, every switch open: computed 6 | expected 6
+  ok      fewest crossings: computed [15] | expected [15]
+  ok      selected lines (P1 to P5): computed ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'] | expected ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  ok      selected by P6: computed ['1-4-2-8-5-7'] | expected ['1-4-2-8-5-7']
+  ok      without P1: fewest, number at the fewest: computed (11, 9) | expected (11, 9)
+  ok      their fewest and the selection: computed (9, ['1-3-5-7-9-2-4-6-8']) | expected (9, ['1-3-5-7-9-2-4-6-8'])
+
+failures: 0 []
+real 41.45
+user 40.39
+sys 0.47
+exit 0

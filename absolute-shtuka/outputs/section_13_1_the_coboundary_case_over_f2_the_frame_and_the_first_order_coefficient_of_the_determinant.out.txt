@@ -1,0 +1,17 @@
+(a) T^3 coefficient zero: True ; T^2 coefficient zero: True
+(a) g x g^ = X: True
+(a) g w g^ = W: True
+(a) g C1 g^ = E3: True
+(a) g C0 g^ = E4: True
+    E3 [['s1**2*a + s1**2*ah + phi*rh', 's1**2*b + s1**2*bh + gam*y0*rh + gam*yp0*ch + gh*y0*rh + gh*yp0*ch + phi*y0*ch + phi*p + phi*th + y0*p + y0*ph + yp0*a + yp0*ah'], ['s1**2*c + s1**2*ch', 's1**2*d + s1**2*dh + phi*r + y0*r + y0*rh + yp0*c + yp0*ch']]
+    E4 [['s1**2*p + s1**2*ph', 's1**2*q + s1**2*qh + gam*yp0*rh + gh*yp0*rh + phi*yp0*ch + yp0*p + yp0*ph'], ['s1**2*r + s1**2*rh', 's1**2*t + s1**2*th + yp0*r + yp0*rh']]
+    X [['gam*ch + gh*ch + a + ah', 'gam*a + gam*dh + gh*a + gh*dh + b + bh'], ['c + ch', 'gam*c + gh*c + d + dh']]
+    W [['gam*rh + gh*rh + phi*ch + p + ph', 'gam*y0*ch + gam*p + gam*th + gh*y0*ch + gh*p + gh*th + phi*a + phi*dh + y0*a + y0*ah + q + qh'], ['r + rh', 'gam*r + gh*r + phi*c + y0*c + y0*ch + t + th']]
+(b) det M at the restriction, with d free: dd**8
+(b) first-order coefficient of det M - delta^8 (d = s1): s1**6*phi*c
+(b) first-order coefficient, transposed form (d = s1): s1**6*phi*c
+0.1 s
+real 0.50
+user 0.42
+sys 0.07
+exit 0

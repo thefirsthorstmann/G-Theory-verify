@@ -94,7 +94,7 @@ published since. Each concept DOI resolves to the latest version of its record.
 | 20 | *QED on Discrete Terms* | [10.5281/zenodo.23741222](https://doi.org/10.5281/zenodo.23741222) (2026-10-28) | [10.5281/zenodo.22119528](https://doi.org/10.5281/zenodo.22119528) |
 | 21 | *The Proton and Neutron Masses on Discrete Terms* | [10.5281/zenodo.23785126](https://doi.org/10.5281/zenodo.23785126) (2026-10-29) | [10.5281/zenodo.22217669](https://doi.org/10.5281/zenodo.22217669) |
 | 22 | *G-Theory — The Falsification Schedule* | [10.5281/zenodo.23785195](https://doi.org/10.5281/zenodo.23785195) (2026-10-29) | [10.5281/zenodo.22119549](https://doi.org/10.5281/zenodo.22119549) |
-| 23 | *The Absolute Shtuka on Discrete Terms* | [10.5281/zenodo.25505048](https://doi.org/10.5281/zenodo.25505048) (2026-12-21) | [10.5281/zenodo.25237675](https://doi.org/10.5281/zenodo.25237675) |
+| 23 | *The Absolute Shtuka on Discrete Terms* | [10.5281/zenodo.25643628](https://doi.org/10.5281/zenodo.25643628) (2026-12-25) | [10.5281/zenodo.25237675](https://doi.org/10.5281/zenodo.25237675) |
 
 Begin at the piano; it asks nothing but a moment's listening.
 

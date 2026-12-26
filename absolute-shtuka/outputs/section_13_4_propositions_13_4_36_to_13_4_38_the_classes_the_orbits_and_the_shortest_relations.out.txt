@@ -1,0 +1,89 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+Part 1: the closing pairs at the levels 4p
+p =  5 (level 20): closing pairs 298; multisets that satisfy Lemma 13.4.30: 3, of which 3 carry closing pairs ({(1, 1, 1, 1, 1, 1): 9, (1, 1, 1, 2, 2, 2): 280, (2, 2, 2, 2, 2, 2): 9}); each merges to a union of orbits of doubling: True: True
+      character branch, tail Gc, A(0) = 0, A(1) = -5: 18
+      character branch, tail Gc, A(0) = 0, A(1) = -3: 24
+      character branch, tail Gc, A(0) = 0, A(1) = -1: 6
+      character branch, tail Gc, A(0) = 0, A(1) = 1: 36
+      character branch, tail Gc, A(0) = 0, A(1) = 3: 30
+      character branch, tail Gc, A(0) = 0, A(1) = 5: 12
+      character branch, tail Gc, A(0) = 0, A(1) = 7: 2
+      rational branch, tail Gc, A(0) = -12, A(1) = 3: 6
+      rational branch, tail Gc, A(0) = -4, A(1) = 1: 24
+      rational branch, tail Gc, A(0) = 4, A(1) = -1: 24
+      rational branch, tail I, A(0) = -12, A(1) = -1: 12
+      rational branch, tail I, A(0) = -4, A(1) = -3: 24
+      rational branch, tail I, A(0) = -4, A(1) = 5: 24
+      rational branch, tail I, A(0) = 4, A(1) = -5: 12
+      rational branch, tail I, A(0) = 4, A(1) = 3: 36
+      rational branch, tail I, A(0) = 12, A(1) = 1: 8
+   orbits under the dihedral group and the scalings (order 24): 27, sizes {2: 2, 6: 7, 12: 15, 24: 3}, closing pairs carried onto closing pairs: True: True
+p =  7 (level 28): closing pairs 288; multisets that satisfy Lemma 13.4.30: 4, of which 4 carry closing pairs ({(1, 1, 1, 1, 1, 2): 12, (1, 1, 2, 2, 3, 3): 252, (1, 3, 3, 3, 3, 3): 12, (2, 2, 2, 2, 2, 3): 12}); each merges to a union of orbits of doubling: True: True
+      character branch, tail Ga, A(0) = 0, A(1) = -5: 6
+      character branch, tail Ga, A(0) = 0, A(1) = -3: 24
+      character branch, tail Ga, A(0) = 0, A(1) = -1: 18
+      character branch, tail Ga, A(0) = 0, A(1) = 1: 24
+      character branch, tail Ga, A(0) = 0, A(1) = 3: 18
+      character branch, tail Gb, A(0) = 0, A(1) = -5: 6
+      character branch, tail Gb, A(0) = 0, A(1) = -3: 24
+      character branch, tail Gb, A(0) = 0, A(1) = -1: 18
+      character branch, tail Gb, A(0) = 0, A(1) = 1: 24
+      character branch, tail Gb, A(0) = 0, A(1) = 3: 18
+      rational branch, tail Gc, A(0) = -6, A(1) = 1: 66
+      rational branch, tail Gc, A(0) = 6, A(1) = -1: 24
+      rational branch, tail I, A(0) = 2, A(1) = -3: 12
+      rational branch, tail I, A(0) = 10, A(1) = 1: 6
+   orbits under the dihedral group and the scalings (order 36): 13, sizes {6: 2, 12: 5, 36: 6}, closing pairs carried onto closing pairs: True: True
+p = 11 (level 44): closing pairs 60; multisets that satisfy Lemma 13.4.30: 5, of which 5 carry closing pairs ({(1, 1, 1, 3, 4, 5): 12, (1, 2, 2, 2, 3, 5): 12, (1, 2, 4, 4, 4, 5): 12, (1, 2, 3, 3, 3, 4): 12, (2, 3, 4, 5, 5, 5): 12}); each merges to a union of orbits of doubling: True: True
+      character branch, tail Ga, A(0) = 0, A(1) = -1: 18
+      character branch, tail Ga, A(0) = 0, A(1) = 1: 12
+      character branch, tail Gb, A(0) = 0, A(1) = -1: 18
+      character branch, tail Gb, A(0) = 0, A(1) = 1: 12
+   orbits under the dihedral group and the scalings (order 60): 1, sizes {60: 1}, closing pairs carried onto closing pairs: True, free: True: True
+p = 13 (level 52): closing pairs 228; multisets that satisfy Lemma 13.4.30: 1, of which 1 carry closing pairs ({(1, 2, 3, 4, 5, 6): 228}); each merges to a union of orbits of doubling: True: True
+      character branch, tail Gc, A(0) = 0, A(1) = -3: 36
+      character branch, tail Gc, A(0) = 0, A(1) = -1: 60
+      character branch, tail Gc, A(0) = 0, A(1) = 1: 48
+      rational branch, tail I, A(0) = -4, A(1) = -1: 36
+      rational branch, tail I, A(0) = 4, A(1) = 1: 48
+   orbits under the dihedral group and the scalings (order 72): 7, sizes {12: 2, 24: 1, 36: 3, 72: 1}, closing pairs carried onto closing pairs: True: True
+p = 17 (level 68): closing pairs 96; multisets that satisfy Lemma 13.4.30: 12, of which 4 carry closing pairs ({(1, 1, 1, 4, 4, 4): 24, (2, 2, 2, 8, 8, 8): 24, (3, 3, 3, 5, 5, 5): 24, (6, 6, 6, 7, 7, 7): 24}); each merges to a union of orbits of doubling: True: True
+   the eight idle multisets are the scalings of {1, 1, 1, 2, 2, 8}; pairs on each satisfying the congruences modulo 2, 4, 8: [(1920, 96, 0)]; at {1, 1, 1, 2, 2, 8}: A(15) = 1, A(16) = delta at the place of 8, A(0) = 0 at every pair: True: True
+      rational branch, tail I, A(0) = 0, A(1) = 1: 96
+   orbits under the dihedral group and the scalings (order 96): 2, sizes {48: 2}, closing pairs carried onto closing pairs: True: True
+Part 2: the least number l(p) of distinct classes with prod gamma_t = 1
+p =  3: f =  1, g = 1, l(p) = 1 (expected 1); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 1: True
+p =  5: f =  2, g = 1, l(p) = 2 (expected 2); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 3: True
+p =  7: f =  3, g = 1, l(p) = 3 (expected 3); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 7: True
+p = 11: f =  5, g = 1, l(p) = 5 (expected 5); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 31: True
+p = 13: f =  6, g = 1, l(p) = 6 (expected 6); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 63: True
+p = 17: f =  4, g = 2, l(p) = 4 (expected 4); l(p) <= 6 exactly when some multiset passes: True; Omega [[1, 9], [6, 7]], exhaustive over the 256 choices of subsets of the 2 orbits: True
+p = 19: f =  9, g = 1, l(p) = 9 (expected 9); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 511: True
+p = 23: f = 11, g = 1, l(p) = 11 (expected 11); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 2047: True
+p = 29: f = 14, g = 1, l(p) = 14 (expected 14); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 16383: True
+p = 31: f =  5, g = 3, l(p) = 5 (expected 5); l(p) <= 6 exactly when some multiset passes: True; Omega [[4, 24, 30], [23, 13, 20], [6, 19, 22]], exhaustive over the 32768 choices of subsets of the 3 orbits: True
+p = 37: f = 18, g = 1, l(p) = 9 (expected 9); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 87381; the multiples q, 2q have nine binary digits 1 and q = 1 + 4 + ... + 4^8: True: True
+p = 41: f = 10, g = 2, l(p) = 10 (expected 10); l(p) <= 6 exactly when some multiset passes: True; Omega [[237, 238], [1, 711]], exhaustive over the 1048576 choices of subsets of the 2 orbits: True
+p = 43: f =  7, g = 3, l(p) = 7 (expected 7); l(p) <= 6 exactly when some multiset passes: True; Omega [[1, 39, 72], [1, 15, 54], [1, 20, 57]], exhaustive over the 2097152 choices of subsets of the 3 orbits: True
+p = 47: f = 23, g = 1, l(p) = 23 (expected 23); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 8388607: True
+p = 53: f = 26, g = 1, l(p) = 26 (expected 26); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 67108863: True
+p = 59: f = 29, g = 1, l(p) = 29 (expected 29); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 536870911: True
+p = 61: f = 30, g = 1, l(p) = 30 (expected 30); l(p) <= 6 exactly when some multiset passes: True; order of gamma_1 1073741823: True
+seconds: 32
+ALL HOLD: True
+real 32.84
+user 32.41
+sys 0.29
+exit 0

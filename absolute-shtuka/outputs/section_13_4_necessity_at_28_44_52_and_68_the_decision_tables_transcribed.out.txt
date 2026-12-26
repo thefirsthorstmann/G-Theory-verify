@@ -1,0 +1,289 @@
+### level 68: transcribed from section_13_4_necessity_at_68_the_class_sets_of_the_written_proof.out.txt (sha256 2ebfea108960260b74af6e42d0ff04f9faeee2a2168a43d8a4bff56468b1544f)
+```
+type (1,1,1,4,4,4), tail Gc: (placement, δ, y) passing the classes 13 and 7: 0
+type (1,1,1,2,2,8): sign data passing the classes 15, 13, 11, 5, 3, 1: {'I': 0, 'Gc': 0}
+type (1,1,1,2,2,8): sign data passing the classes 15, 1, 13, 3: {'I': 36, 'Gc': 96} ; |R n ends| as the proof states: {'I': True, 'Gc': True}
+```
+
+### level 44: transcribed from section_13_4_necessity_at_44_the_written_proof.out.txt (sha256 2ab92d54e5f5eea7caeb90176d5ff2d6b6fedc8285ccf6d3b479fd693db6509b)
+```
+1. the five class parities L_1..L_5 agree with the formulas on all 120 placements x 32 sign data: True
+2. the system modulo 4 has the stated unique solution exactly when (*) holds, on all 120 placements: True
+3. the ten orbit representatives (values at places 1..6):
+   (1, 1, 1, 3, 4, 5) (orbit 12): R = [1, 2, 3], P3 = 4, P4 = 5, P5 = 6; E(R) = 0, d3 = 1, d4 = 0, d5 = 1, [35] = 0; (*) holds
+       lambda = 0 (μ = 1 mod 4); δ at P3, P4, P5 = -, +, +; product over R = +1
+       A(1) = v1 v2 -v1 -v2 +2   (χ(1) = +1)
+       A(2) = v1 v2 +v1 +v2   (χ(2) = -1)
+       A(3) = -2v1 +2v2 +1   (χ(3) = +1)
+       A(4) = -v1 v2 +v1 +v2   (χ(4) = +1)
+       A(5) = 2v1 v2 +2v2 +1   (χ(5) = +1)
+         (v1, v2) = (+1, +1): δ = +++-++ (Gb), A(1..5) = [1, 3, 1, 1, 5], A(2)+A(4) = 4
+         (v1, v2) = (+1, -1): δ = +---++ (Ga), A(1..5) = [1, -1, -3, 1, -3], A(2)+A(4) = 0
+         (v1, v2) = (-1, +1): δ = -+--++ (Gb), A(1..5) = [1, -1, 5, 1, 1], A(2)+A(4) = 0
+         (v1, v2) = (-1, -1): δ = --+-++ (Ga), A(1..5) = [5, -1, 1, -3, 1], A(2)+A(4) = -4
+   (1, 1, 1, 3, 5, 4) (orbit 12): R = [1, 2, 3], P3 = 4, P4 = 6, P5 = 5; E(R) = 0, d3 = 1, d4 = 1, d5 = 0, [35] = 1; (*) fails
+   (1, 1, 1, 4, 3, 5) (orbit 12): R = [1, 2, 3], P3 = 5, P4 = 4, P5 = 6; E(R) = 0, d3 = 0, d4 = 1, d5 = 1, [35] = 1; (*) fails
+   (1, 1, 3, 1, 4, 5) (orbit 12): R = [1, 2, 4], P3 = 3, P4 = 5, P5 = 6; E(R) = 1, d3 = 0, d4 = 1, d5 = 1, [35] = 0; (*) fails
+   (1, 1, 3, 1, 5, 4) (orbit 12): R = [1, 2, 4], P3 = 3, P4 = 6, P5 = 5; E(R) = 1, d3 = 0, d4 = 1, d5 = 1, [35] = 0; (*) fails
+   (1, 1, 3, 4, 1, 5) (orbit 12): R = [1, 2, 5], P3 = 3, P4 = 4, P5 = 6; E(R) = 1, d3 = 1, d4 = 1, d5 = 0, [35] = 0; (*) fails
+   (1, 1, 3, 5, 1, 4) (orbit 12): R = [1, 2, 5], P3 = 3, P4 = 6, P5 = 4; E(R) = 1, d3 = 1, d4 = 0, d5 = 1, [35] = 1; (*) holds
+       lambda = 1 (μ = 3 mod 4); δ at P3, P4, P5 = -, +, -; product over R = -1
+       A(1) = v1 v2 -v1 -v2   (χ(1) = +1)
+       A(2) = -v1 v2 +v1 +v2   (χ(2) = -1)
+       A(3) = -2v2 +1   (χ(3) = +1)
+       A(4) = -v1 v2 +v1 -v2   (χ(4) = +1)
+       A(5) = -2v1 +2v2 -1   (χ(5) = +1)
+         (v1, v2) = (+1, +1): δ = ++---+ (Gb), A(1..5) = [-1, 1, -1, -1, -1], A(2)+A(4) = 0, closes, μ = -1
+         (v1, v2) = (+1, -1): δ = +---++ (Ga), A(1..5) = [-1, 1, 3, 3, -5], A(2)+A(4) = 4
+         (v1, v2) = (-1, +1): δ = -+--++ (Gb), A(1..5) = [-1, 1, -1, -1, 3], A(2)+A(4) = 0
+         (v1, v2) = (-1, -1): δ = -----+ (Ga), A(1..5) = [3, -3, 3, -1, -1], A(2)+A(4) = -4
+   (1, 1, 4, 1, 3, 5) (orbit 12): R = [1, 2, 4], P3 = 5, P4 = 3, P5 = 6; E(R) = 1, d3 = 1, d4 = 0, d5 = 1, [35] = 1; (*) holds
+       lambda = 1 (μ = 3 mod 4); δ at P3, P4, P5 = -, +, -; product over R = -1
+       A(1) = -v1 v2 +v1 -v2   (χ(1) = +1)
+       A(2) = -v1 v2 +v1 +v2   (χ(2) = -1)
+       A(3) = 2v1 v2 +1   (χ(3) = +1)
+       A(4) = v1 v2 +v1 +v2   (χ(4) = +1)
+       A(5) = 2v1 v2 -2v2 -1   (χ(5) = +1)
+         (v1, v2) = (+1, +1): δ = +++--- (Ga), A(1..5) = [-1, 1, 3, 3, -1], A(2)+A(4) = 4
+         (v1, v2) = (+1, -1): δ = +-++-- (Ga), A(1..5) = [3, 1, -1, -1, -1], A(2)+A(4) = 0
+         (v1, v2) = (-1, +1): δ = -+++-- (Gb), A(1..5) = [-1, 1, -1, -1, -5], A(2)+A(4) = 0
+         (v1, v2) = (-1, -1): δ = --+--- (Gb), A(1..5) = [-1, -3, 3, -1, 3], A(2)+A(4) = -4
+   (1, 1, 4, 3, 1, 5) (orbit 12): R = [1, 2, 5], P3 = 4, P4 = 3, P5 = 6; E(R) = 1, d3 = 1, d4 = 1, d5 = 0, [35] = 0; (*) fails
+   (1, 3, 1, 4, 1, 5) (orbit 12): R = [1, 3, 5], P3 = 2, P4 = 4, P5 = 6; E(R) = 0, d3 = 0, d4 = 0, d5 = 0, [35] = 0; (*) holds
+       lambda = 0 (μ = 1 mod 4); δ at P3, P4, P5 = -, -, -; product over R = +1
+       A(1) = v1 v2 +v1 -v2   (χ(1) = +1)
+       A(2) = v1 v2 +v1 +v2   (χ(2) = -1)
+       A(3) = 2v1 v2 -1   (χ(3) = +1)
+       A(4) = v1 v2 -v1 -v2 +2   (χ(4) = +1)
+       A(5) = 2v2 -1   (χ(5) = +1)
+         (v1, v2) = (+1, +1): δ = +-+-+- (Gb), A(1..5) = [1, 3, 1, 1, 1], A(2)+A(4) = 4
+         (v1, v2) = (+1, -1): δ = +----- (Gb), A(1..5) = [1, -1, -3, 1, -3], A(2)+A(4) = 0
+         (v1, v2) = (-1, +1): δ = --+--- (Gb), A(1..5) = [-3, -1, -3, 1, 1], A(2)+A(4) = 0
+         (v1, v2) = (-1, -1): δ = ----+- (Gb), A(1..5) = [1, -1, 1, 5, -3], A(2)+A(4) = 4
+4. consistency: the full class-sum search at the 10 representatives finds the same closing data: True
+   closes: (1, 1, 3, 5, 1, 4) (orbit 12, free under D6) Gb ++---+, μ = -1, κ 11
+   words: 5 scaling images of the type x 12 placements x 1 sign datum x 4 sign vectors eps = 240, 120 for each of Ga and Gb (the parity-exchanging half of D6 exchanges the two tails)
+```
+
+### level 52: transcribed from section_13_4_necessity_at_52_the_written_proof.out.txt (sha256 5eef8df56ffe7de2e8b8f3769d791fd30ec0879618eb9b984b029645e485f9ef)
+```
+0. the class lists of Theorem N.10 are the classes 0..6 by values: True
+1. n_c (coefficients of b1..b6) and the pairs whose adjacency enters e_c:
+   c = 0: n_c = [0, 0, 0, 0, 0, 0]  (0);  e_c = 0
+   c = 1: n_c = [1, 0, 1, 1, 0, 0]  (b1 + b3 + b4);  e_c = [13] + [15] + [36] + [45] + [56]
+   c = 2: n_c = [0, 0, 0, 1, 1, 0]  (b4 + b5);  e_c = [12] + [14] + [23]
+   c = 3: n_c = [1, 1, 0, 1, 1, 1]  (b1 + b2 + b4 + b5 + b6);  e_c = [12] + [13] + [26] + [35] + [36] + [45] + [56]
+   c = 4: n_c = [0, 1, 1, 1, 1, 1]  (b2 + b3 + b4 + b5 + b6);  e_c = [12] + [13] + [15] + [23] + [24]
+   c = 5: n_c = [0, 0, 0, 1, 0, 1]  (b4 + b6);  e_c = [12] + [13] + [14] + [15] + [25] + [26] + [34] + [35]
+   c = 6: n_c = [1, 0, 1, 0, 1, 1]  (b1 + b3 + b5 + b6);  e_c = [12] + [14] + [16] + [24] + [25] + [34]
+2. L_c = n_c(b) + e_c on all 720 placements x 32 sign data of product +1: True
+3. rank = 5, kernel = [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0)]
+   row relations (left kernel) = [(0, 0, 0, 0, 0, 0), (0, 1, 1, 1, 1, 1)]
+   the closed-form solution holds for all 64 right-hand sides: True
+4. pairs in an odd number of the thirty small sets of classes 1..6: ['[12]', '[14]', '[15]', '[16]'] ; sum_c e_c = [13] on all 720 placements: True
+5. the n_c send (1,...,1) to [χ(c) = 1] = (1,0,1,1,0,0): True
+   on all 720 placements: Gc candidates = I candidates with every sign reversed: True ; a_4 s_13 = +1 for I and -1 for Gc (both kernel solutions): True ; class 0 for I iff e1+e3+e4 = 0: True ; class 0 automatic for Gc: True
+6. the fourteen orbit representatives (values at places 1..6):
+   (1, 2, 3, 4, 5, 6) (orbit 72): e1..e6 = 001001, eps = 0, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 5]
+       I : lambda = 0, bits b1..b6 = 001111, δ = ++----, A(0..6) = [-4, -3, -3, 1, -3, 1, 1]: fails at class 0 (A(0) = -4, needs 4)
+       Gc: lambda = 1, bits b1..b6 = 110000, δ = --++++, A(0..6) = [0, 3, 1, -1, -1, 1, -3]: μ = A(1) = 3; fails at class 2 (A = 1, needs -3)
+   (1, 2, 3, 4, 6, 5) (orbit 72): e1..e6 = 000110, eps = 0, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 6]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 3, 5, 4, 6) (orbit 36): e1..e6 = 101000, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 4]
+       I : lambda = 1, bits b1..b6 = 100100, δ = -+++-+, A(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (A = 3, needs α = -1)
+       Gc: lambda = 0, bits b1..b6 = 011011, δ = +---+-, A(0..6) = [0, 1, -1, 1, -3, -1, 3]: μ = A(1) = 1; fails at class 4 (A = -3, needs 1)
+   (1, 2, 3, 5, 6, 4) (orbit 36): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 100111, δ = -++---, A(0..6) = [-4, -1, -1, -1, -1, -1, -1]: closes, A = α·(4; 1), α = -1, κ 9
+       Gc: lambda = 0, bits b1..b6 = 011000, δ = +--+++, A(0..6) = [0, -3, -1, 1, 1, 3, -1]: μ = A(1) = -3; fails at class 2 (A = -1, needs 3)
+   (1, 2, 3, 6, 4, 5) (orbit 24): e1..e6 = 101101, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 4]
+       I : lambda = 1, bits b1..b6 = 000011, δ = +++-+-, A(0..6) = [4, 3, -1, 3, 3, -1, -1]: fails at class 0 (A(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 111100, δ = ---+-+, A(0..6) = [0, 1, -1, 1, 1, -1, -1]: closes, A = μ·(r/p), μ = 1, κ 13
+   (1, 2, 3, 6, 5, 4) (orbit 72): e1..e6 = 110000, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 5]
+       I : lambda = 1, bits b1..b6 = 111001, δ = ----++, A(0..6) = [4, -1, -1, -1, -5, -1, -1]: fails at class 0 (A(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 000110, δ = ++++--, A(0..6) = [0, 1, -1, -3, 1, 3, -1]: μ = A(1) = 1; fails at class 3 (A = -3, needs 1)
+   (1, 2, 4, 3, 5, 6) (orbit 72): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 4, 5]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 4, 3, 6, 5) (orbit 72): e1..e6 = 111111, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 4, 6]
+       I : lambda = 1, bits b1..b6 = 000000, δ = ++++++, A(0..6) = [4, -1, 3, -1, -1, 3, 3]: fails at class 0 (A(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 111111, δ = ------, A(0..6) = [0, 1, -1, 1, -3, 3, -1]: μ = A(1) = 1; fails at class 4 (A = -3, needs 1)
+   (1, 2, 4, 5, 3, 6) (orbit 12): e1..e6 = 010001, eps = 0, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 4]
+       I : lambda = 0, bits b1..b6 = 010010, δ = +-+-++, A(0..6) = [4, 1, 1, 1, 1, 1, 1]: closes, A = α·(4; 1), α = 1, κ 9
+       Gc: lambda = 1, bits b1..b6 = 101101, δ = -+-+--, A(0..6) = [0, -1, 1, -1, -1, 1, 1]: closes, A = μ·(r/p), μ = -1, κ 13
+   (1, 2, 5, 6, 3, 4) (orbit 72): e1..e6 = 001100, eps = 0, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 5]
+       I : lambda = 0, bits b1..b6 = 101000, δ = -+++-+, A(0..6) = [4, 1, 1, 5, 1, 1, -3]: fails at class 3 (A = 5, needs α = 1)
+       Gc: lambda = 1, bits b1..b6 = 010111, δ = +---+-, A(0..6) = [0, -1, 1, -1, -1, 1, 1]: closes, A = μ·(r/p), μ = -1, κ 13
+   (1, 2, 5, 6, 4, 3) (orbit 72): e1..e6 = 011001, eps = 1, [13] = 1, e1+e3+e4 = 1, odd-place values [1, 4, 5]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 6, 4, 3, 5) (orbit 36): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 100111, δ = -+--+-, A(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (A = 3, needs α = -1)
+       Gc: lambda = 0, bits b1..b6 = 011000, δ = +-++-+, A(0..6) = [0, -3, 3, -3, -3, 3, 3]: closes, A = μ·(r/p), μ = -3, κ 117
+   (1, 2, 6, 5, 3, 4) (orbit 36): e1..e6 = 100111, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 011101, δ = +--+--, A(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (A = 3, needs α = -1)
+       Gc: lambda = 0, bits b1..b6 = 100010, δ = -++-++, A(0..6) = [0, 1, 3, -3, 5, -1, -5]: μ = A(1) = 1; fails at class 2 (A = 3, needs -1)
+   (1, 3, 2, 5, 6, 4) (orbit 36): e1..e6 = 000010, eps = 1, [13] = 1, e1+e3+e4 = 0, odd-place values [1, 2, 6]
+       I : lambda = 1, bits b1..b6 = 101101, δ = --++--, A(0..6) = [-4, -1, -1, -1, -1, -1, -1]: closes, A = α·(4; 1), α = -1, κ 9
+       Gc: lambda = 0, bits b1..b6 = 010010, δ = ++--++, A(0..6) = [0, 1, -1, 1, -3, -1, 3]: μ = A(1) = 1; fails at class 4 (A = -3, needs 1)
+   tally: {('Gc', 'closes'): 4, ('Gc', 'none'): 3, ('Gc', 'nonzero'): 7, ('I', 'class 0'): 4, ('I', 'closes'): 3, ('I', 'none'): 3, ('I', 'nonzero'): 4}
+7. consistency: candidates = modulo-4 survivors, closing data = full class-sum search, at every representative: True
+   I : closing (placement, sign datum) pairs 84, words 336
+   Gc: closing (placement, sign datum) pairs 144, words 576
+   closes: (1, 2, 3, 5, 6, 4) (orbit 36) I -++---
+   closes: (1, 2, 3, 6, 4, 5) (orbit 24) Gc ---+-+
+   closes: (1, 2, 4, 5, 3, 6) (orbit 12) I +-+-++
+   closes: (1, 2, 4, 5, 3, 6) (orbit 12) Gc -+-+--
+   closes: (1, 2, 5, 6, 3, 4) (orbit 72) Gc +---+-
+   closes: (1, 2, 6, 4, 3, 5) (orbit 36) Gc +-++-+
+   closes: (1, 3, 2, 5, 6, 4) (orbit 36) I --++--
+```
+
+### level 28: transcribed from section_13_4_necessity_at_28_the_written_proof.out.txt (sha256 82ef80948791f7e20546106502189c3a948095ab3be1414bc4733f4b8278362a)
+```
+1. coefficients n_0 = n_1 = sP+sQ+sR, n_3 = sQ+sR, n_5 = sP+sR; e_0 = #PP+#QQ+#RR+#PQ, e_1 = #PP+#PQ+#PR+#QR, e_3 = #PP+#RR+#QR, e_5 = #PR; #PQ = #PR = #QR = #PP+#QQ+#RR (mod 2); hence e_0 = 0, e_1 = #PP+delta, e_3 = #PP+#RR+delta, e_5 = delta; on all 90 placements: True
+2. the conditions modulo 4 force the stated pair products, on all 90 placements, both families: True
+3. the five orbit representatives (values at places 1..6):
+   (1, 1, 2, 2, 3, 3) (orbit 12): P = [1, 2], Q = [3, 4], R = [5, 6]; #PP = 1, #QQ = 1, #RR = 1, delta = 1, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = -1, -1, +1
+           A(0) = 4uP uQ uR -2
+           A(1) = 2uP uQ +2uR +1
+           A(3) = -2uP uR -2uQ +1
+           A(5) = 2uQ uR +2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = +-+-++ (I), A(0), A(1), A(3), A(5) = 2, 5, -3, 5 
+           (uP, uQ, uR) = (+1, +1, -1): δ = +-+--- (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+           (uP, uQ, uR) = (+1, -1, +1): δ = +--+++ (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+           (uP, uQ, uR) = (+1, -1, -1): δ = +--+-- (I), A(0), A(1), A(3), A(5) = 2, -3, 5, 5 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -++-++ (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+           (uP, uQ, uR) = (-1, +1, -1): δ = -++--- (I), A(0), A(1), A(3), A(5) = 2, -3, -3, -3 closes, (b; a) = (2; -3), α = -1, κ 25
+           (uP, uQ, uR) = (-1, -1, +1): δ = -+-+++ (I), A(0), A(1), A(3), A(5) = 2, 5, 5, -3 
+           (uP, uQ, uR) = (-1, -1, -1): δ = -+-+-- (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+       Ga/Gb: pi_P, pi_Q, pi_R = +1, +1, -1
+           A(0) = 0
+           A(1) = -2uP uQ +2uQ -1
+           A(3) = -2uP uR +2uP +1
+           A(5) = 2uQ uR +2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = +++++- (Gb), A(0), A(1), A(3), A(5) = 0, -1, 1, 5 
+           (uP, uQ, uR) = (+1, +1, -1): δ = ++++-+ (Ga), A(0), A(1), A(3), A(5) = 0, -1, 5, -3 
+           (uP, uQ, uR) = (+1, -1, +1): δ = ++--+- (Ga), A(0), A(1), A(3), A(5) = 0, -1, 1, 1 closes, μ = -1, κ 7
+           (uP, uQ, uR) = (+1, -1, -1): δ = ++---+ (Gb), A(0), A(1), A(3), A(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = --+++- (Ga), A(0), A(1), A(3), A(5) = 0, 3, 1, 5 
+           (uP, uQ, uR) = (-1, +1, -1): δ = --++-+ (Gb), A(0), A(1), A(3), A(5) = 0, 3, -3, -3 closes, μ = 3, κ 63
+           (uP, uQ, uR) = (-1, -1, +1): δ = ----+- (Gb), A(0), A(1), A(3), A(5) = 0, -5, 1, 1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = -----+ (Ga), A(0), A(1), A(3), A(5) = 0, -5, -3, 1 
+   (1, 1, 2, 3, 2, 3) (orbit 36): P = [1, 2], Q = [3, 5], R = [4, 6]; #PP = 1, #QQ = 0, #RR = 0, delta = 1, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, -1, -1
+           A(0) = 4uP uQ uR -2
+           A(1) = -2uP uQ -1
+           A(3) = 2uP uR +2uP +2uQ -1
+           A(5) = -2uQ uR -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = ++++-- (Gc), A(0), A(1), A(3), A(5) = 2, -3, 5, -3 
+           (uP, uQ, uR) = (+1, +1, -1): δ = +++--+ (Gc), A(0), A(1), A(3), A(5) = -6, -3, 1, 5 
+           (uP, uQ, uR) = (+1, -1, +1): δ = ++-++- (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+           (uP, uQ, uR) = (+1, -1, -1): δ = ++--++ (Gc), A(0), A(1), A(3), A(5) = 2, 1, -3, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = --++-- (I), A(0), A(1), A(3), A(5) = -6, 1, -3, -3 
+           (uP, uQ, uR) = (-1, +1, -1): δ = --+--+ (I), A(0), A(1), A(3), A(5) = 2, 1, 1, 5 
+           (uP, uQ, uR) = (-1, -1, +1): δ = ---++- (I), A(0), A(1), A(3), A(5) = 2, -3, -7, 1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = ----++ (I), A(0), A(1), A(3), A(5) = -6, -3, -3, 1 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, +1, +1
+           A(0) = 0
+           A(1) = -2uP uQ +2uQ -2uR +1
+           A(3) = 2uP uR -1
+           A(5) = 2uQ uR -2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = +-++++ (Gb), A(0), A(1), A(3), A(5) = 0, -1, 1, 1 closes, μ = -1, κ 7
+           (uP, uQ, uR) = (+1, +1, -1): δ = +-+-+- (Gb), A(0), A(1), A(3), A(5) = 0, 3, -3, -3 closes, μ = 3, κ 63
+           (uP, uQ, uR) = (+1, -1, +1): δ = +--+-+ (Gb), A(0), A(1), A(3), A(5) = 0, -1, 1, -3 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +----- (Gb), A(0), A(1), A(3), A(5) = 0, 3, -3, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -+++++ (Ga), A(0), A(1), A(3), A(5) = 0, 3, -3, 5 
+           (uP, uQ, uR) = (-1, +1, -1): δ = -++-+- (Ga), A(0), A(1), A(3), A(5) = 0, 7, 1, 1 
+           (uP, uQ, uR) = (-1, -1, +1): δ = -+-+-+ (Ga), A(0), A(1), A(3), A(5) = 0, -5, -3, 1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = -+---- (Ga), A(0), A(1), A(3), A(5) = 0, -1, 1, 5 
+   (1, 1, 2, 3, 3, 2) (orbit 18): P = [1, 2], Q = [3, 6], R = [4, 5]; #PP = 1, #QQ = 0, #RR = 1, delta = 0, e1 = 1
+       I/Gc: pi_P, pi_Q, pi_R = -1, -1, +1
+           A(0) = -2
+           A(1) = 4uP uQ +2uR +1
+           A(3) = -1
+           A(5) = 2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = +-+++- (I), A(0), A(1), A(3), A(5) = -2, 7, -1, 3 
+           (uP, uQ, uR) = (+1, +1, -1): δ = +-+--- (Gc), A(0), A(1), A(3), A(5) = -2, 3, -1, -1 
+           (uP, uQ, uR) = (+1, -1, +1): δ = +--+++ (Gc), A(0), A(1), A(3), A(5) = -2, -1, -1, 3 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +----+ (I), A(0), A(1), A(3), A(5) = -2, -5, -1, -1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -++++- (Gc), A(0), A(1), A(3), A(5) = -2, -1, -1, 3 
+           (uP, uQ, uR) = (-1, +1, -1): δ = -++--- (I), A(0), A(1), A(3), A(5) = -2, -5, -1, -1 
+           (uP, uQ, uR) = (-1, -1, +1): δ = -+-+++ (I), A(0), A(1), A(3), A(5) = -2, 7, -1, 3 
+           (uP, uQ, uR) = (-1, -1, -1): δ = -+---+ (Gc), A(0), A(1), A(3), A(5) = -2, 3, -1, -1 
+       Ga/Gb: pi_P, pi_Q, pi_R = +1, +1, -1
+           A(0) = 0
+           A(1) = 2uQ -1
+           A(3) = 2uP -2uQ -1
+           A(5) = 2uP +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = ++++-+ (Ga), A(0), A(1), A(3), A(5) = 0, 1, -1, 3 
+           (uP, uQ, uR) = (+1, +1, -1): δ = +++-++ (Gb), A(0), A(1), A(3), A(5) = 0, 1, -1, 3 
+           (uP, uQ, uR) = (+1, -1, +1): δ = ++-+-- (Gb), A(0), A(1), A(3), A(5) = 0, -3, 3, 3 closes, μ = -3, κ 63
+           (uP, uQ, uR) = (+1, -1, -1): δ = ++--+- (Ga), A(0), A(1), A(3), A(5) = 0, -3, 3, 3 closes, μ = -3, κ 63
+           (uP, uQ, uR) = (-1, +1, +1): δ = --++-+ (Gb), A(0), A(1), A(3), A(5) = 0, 1, -5, -1 
+           (uP, uQ, uR) = (-1, +1, -1): δ = --+-++ (Ga), A(0), A(1), A(3), A(5) = 0, 1, -5, -1 
+           (uP, uQ, uR) = (-1, -1, +1): δ = ---+-- (Ga), A(0), A(1), A(3), A(5) = 0, -3, -1, -1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = ----+- (Gb), A(0), A(1), A(3), A(5) = 0, -3, -1, -1 
+   (1, 2, 1, 3, 2, 3) (orbit 18): P = [1, 3], Q = [2, 5], R = [4, 6]; #PP = 0, #QQ = 0, #RR = 0, delta = 0, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, +1, +1
+           A(0) = 2
+           A(1) = 2uQ +2uR +1
+           A(3) = 2uP +2uQ +1
+           A(5) = -2uP -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = ++++++ (I), A(0), A(1), A(3), A(5) = 2, 5, 5, -3 
+           (uP, uQ, uR) = (+1, +1, -1): δ = +++-+- (I), A(0), A(1), A(3), A(5) = 2, 1, 5, 1 
+           (uP, uQ, uR) = (+1, -1, +1): δ = +-++-+ (Gc), A(0), A(1), A(3), A(5) = 2, 1, 1, -3 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +-+--- (Gc), A(0), A(1), A(3), A(5) = 2, -3, 1, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -+-+++ (I), A(0), A(1), A(3), A(5) = 2, 5, 1, 1 
+           (uP, uQ, uR) = (-1, +1, -1): δ = -+--+- (I), A(0), A(1), A(3), A(5) = 2, 1, 1, 5 
+           (uP, uQ, uR) = (-1, -1, +1): δ = ---+-+ (Gc), A(0), A(1), A(3), A(5) = 2, 1, -3, 1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = ------ (Gc), A(0), A(1), A(3), A(5) = 2, -3, -3, 5 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, -1, -1
+           A(0) = 0
+           A(1) = -1
+           A(3) = -4uP uR +1
+           A(5) = 1
+           (uP, uQ, uR) = (+1, +1, +1): δ = ++-+-- (Gb), A(0), A(1), A(3), A(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (+1, +1, -1): δ = ++---+ (Gb), A(0), A(1), A(3), A(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (+1, -1, +1): δ = +--++- (Ga), A(0), A(1), A(3), A(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +---++ (Ga), A(0), A(1), A(3), A(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -+++-- (Gb), A(0), A(1), A(3), A(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, +1, -1): δ = -++--+ (Gb), A(0), A(1), A(3), A(5) = 0, -1, -3, 1 
+           (uP, uQ, uR) = (-1, -1, +1): δ = --+++- (Ga), A(0), A(1), A(3), A(5) = 0, -1, 5, 1 
+           (uP, uQ, uR) = (-1, -1, -1): δ = --+-++ (Ga), A(0), A(1), A(3), A(5) = 0, -1, -3, 1 
+   (1, 2, 3, 1, 2, 3) (orbit 6): P = [1, 4], Q = [2, 5], R = [3, 6]; #PP = 0, #QQ = 0, #RR = 0, delta = 0, e1 = 0
+       I/Gc: pi_P, pi_Q, pi_R = +1, +1, +1
+           A(0) = 8uP uQ uR +2
+           A(1) = 2uQ +2uR +1
+           A(3) = 2uP -2uQ +1
+           A(5) = -2uP -2uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = ++++++ (I), A(0), A(1), A(3), A(5) = 10, 5, 1, -3 
+           (uP, uQ, uR) = (+1, +1, -1): δ = ++-++- (Gc), A(0), A(1), A(3), A(5) = -6, 1, 1, 1 closes, a = 1, (-6a; a), κ 49
+           (uP, uQ, uR) = (+1, -1, +1): δ = +-++-+ (Gc), A(0), A(1), A(3), A(5) = -6, 1, 5, -3 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +--+-- (I), A(0), A(1), A(3), A(5) = 10, -3, 5, 1 
+           (uP, uQ, uR) = (-1, +1, +1): δ = -++-++ (Gc), A(0), A(1), A(3), A(5) = -6, 5, -3, 1 
+           (uP, uQ, uR) = (-1, +1, -1): δ = -+--+- (I), A(0), A(1), A(3), A(5) = 10, 1, -3, 5 
+           (uP, uQ, uR) = (-1, -1, +1): δ = --+--+ (I), A(0), A(1), A(3), A(5) = 10, 1, 1, 1 closes, (b; a) = (10; 1), α = 1, κ 81
+           (uP, uQ, uR) = (-1, -1, -1): δ = ------ (Gc), A(0), A(1), A(3), A(5) = -6, -3, 1, 5 
+       Ga/Gb: pi_P, pi_Q, pi_R = -1, -1, -1
+           A(0) = 0
+           A(1) = 4uP uQ -1
+           A(3) = -4uP uR +1
+           A(5) = 4uQ uR +1
+           (uP, uQ, uR) = (+1, +1, +1): δ = +++--- (Ga), A(0), A(1), A(3), A(5) = 0, 3, -3, 5 
+           (uP, uQ, uR) = (+1, +1, -1): δ = ++---+ (Gb), A(0), A(1), A(3), A(5) = 0, 3, 5, -3 
+           (uP, uQ, uR) = (+1, -1, +1): δ = +-+-+- (Gb), A(0), A(1), A(3), A(5) = 0, -5, -3, -3 
+           (uP, uQ, uR) = (+1, -1, -1): δ = +---++ (Ga), A(0), A(1), A(3), A(5) = 0, -5, 5, 5 closes, μ = -5, κ 175
+           (uP, uQ, uR) = (-1, +1, +1): δ = -+++-- (Gb), A(0), A(1), A(3), A(5) = 0, -5, 5, 5 closes, μ = -5, κ 175
+           (uP, uQ, uR) = (-1, +1, -1): δ = -+-+-+ (Ga), A(0), A(1), A(3), A(5) = 0, -5, -3, -3 
+           (uP, uQ, uR) = (-1, -1, +1): δ = --+++- (Ga), A(0), A(1), A(3), A(5) = 0, 3, 5, -3 
+           (uP, uQ, uR) = (-1, -1, -1): δ = ---+++ (Gb), A(0), A(1), A(3), A(5) = 0, 3, -3, 5 
+4. consistency: the full class-sum search at the five representatives finds the same closing data: True
+   closing (placement, sign datum) pairs over all 90 placements: {'Gc': 90, 'I': 18, 'Ga/Gb': 144} ; words (x 4 sign vectors eps): {'Gc': 360, 'I': 72, 'Ga/Gb': 576}
+```
+
+real 0.06
+user 0.05
+sys 0.01
+exit 0

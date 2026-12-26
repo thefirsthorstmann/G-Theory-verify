@@ -1,0 +1,17 @@
+Lemma 13.4.26, the sum rule (+-16 for tail I, 0 for Ga, Gb, Gc), the trace of the transfer product and the form +-8 Z^a X^b, and prod delta = +1 exactly for I and Gc, on all 64 sign data: True
+the sign for tail I: + on 10 and - on 6 of its 16 sign data (10 and 6 stated): True
+p =  5: placements 64; complement rule: True; the congruences modulo 16 hold exactly on the pairs with the equalities: True, 298 pairs (stated 298); Step 1 on each: True; Steps 2 and 3 on each: True; pairs modulo 8: 360 (stated 360), of which 62 non-closing fail Step 1 and 0 do not: True
+p =  7: placements 729; complement rule: True; the congruences modulo 16 hold exactly on the pairs with the equalities: True, 288 pairs (stated 288); Step 1 on each: True; Steps 2 and 3 on each: True; pairs modulo 8: 540 (stated 540), of which 252 non-closing fail Step 1 and 0 do not: True
+p = 11: placements 15625; complement rule: True; the congruences modulo 16 hold exactly on the pairs with the equalities: True, 60 pairs (stated 60); Step 1 on each: True; Steps 2 and 3 on each: True; pairs modulo 8: 180 (stated 180), of which 120 non-closing fail Step 1 and 0 do not: True
+p = 13: placements 46656; complement rule: True; the congruences modulo 16 hold exactly on the pairs with the equalities: True, 228 pairs (stated 228); Step 1 on each: True; Steps 2 and 3 on each: True; pairs modulo 8: 228 (stated 228), of which 0 non-closing fail Step 1 and 0 do not: True
+p = 17: placements 262144; complement rule: True; the congruences modulo 16 hold exactly on the pairs with the equalities: True, 96 pairs (stated 96); Step 1 on each: True; Steps 2 and 3 on each: True; pairs modulo 8: 192 (stated 192), of which 96 non-closing fail Step 1 and 0 do not: True
+p = 3: all 64 sign data satisfy the exact conditions on the one placement: True
+level 20: classes (1, 1, 1, 1, 1, 1), sign datum ++++--, tail Gc: class sums as in the table, the congruences modulo 8 hold and the pair does not close: True
+level 28: classes (1, 1, 1, 1, 1, 2), sign datum +---++, tail Ga: class sums as in the table, the congruences modulo 8 hold and the pair does not close: True
+level 44: classes (1, 1, 3, 1, 4, 5), sign datum +-+++-, tail I: class sums as in the table, the congruences modulo 8 hold and the pair does not close: True
+level 68: classes (1, 1, 4, 1, 4, 4), sign datum +-++-+, tail Gc: class sums as in the table, the congruences modulo 8 hold and the pair does not close: True
+ALL HOLD: True
+real 70.47
+user 69.56
+sys 0.43
+exit 0

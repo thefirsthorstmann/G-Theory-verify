@@ -1,0 +1,43 @@
+Proposition 13.1.42: over F_2, the restrictions with A0 = s1^2 C, C of order three.
+python 3.9.6, sympy 1.14.0
+Section 1. Over F_2, the restrictions with A0 = s1^2 C for C of order three.
+  ok    C = [0, 1, 1, 1]: det C = 1 and tr C = 1 over F_2, and C^3 = I
+  ok    C = [1, 1, 1, 0]: det C = 1 and tr C = 1 over F_2, and C^3 = I
+  ok    C = [0, 1, 1, 1]: tr(X C) = a + b + c modulo 2 for X = [[a, b], [c, a]], and with a = b + c, det X = b^2 + b c + c^2 modulo 2
+  ok    C = [1, 1, 1, 0]: tr(X C) = a + b + c modulo 2 for X = [[a, b], [c, a]], and with a = b + c, det X = b^2 + b c + c^2 modulo 2
+  ok    the form b^2 + b c + c^2 has no zero over F_2 other than (0, 0)
+  C = [0, 1, 1, 1]: 3 restrictions with entries of degree at most 3 (9.8 s)
+  ok    C = [0, 1, 1, 1]: with entries of degree at most 3 the restrictions are exactly X0 = s1 M for the three M = [[0, 1], [1, 0]], [[1, 0], [1, 1]], [[1, 1], [0, 1]]
+  C = [1, 1, 1, 0]: 3 restrictions with entries of degree at most 3 (9.3 s)
+  ok    C = [1, 1, 1, 0]: with entries of degree at most 3 the restrictions are exactly X0 = s1 M for the three M = [[0, 1], [1, 0]], [[1, 0], [1, 1]], [[1, 1], [0, 1]]
+  ok    C = [0, 1, 1, 1], M = [0, 1, 1, 0]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [0, 1, 1, 1], M = [0, 1, 1, 0]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [0, 1, 1, 1], M = [0, 1, 1, 0]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [0, 1, 1, 1], M = [0, 1, 1, 0]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  ok    C = [0, 1, 1, 1], M = [1, 0, 1, 1]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [0, 1, 1, 1], M = [1, 0, 1, 1]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [0, 1, 1, 1], M = [1, 0, 1, 1]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [0, 1, 1, 1], M = [1, 0, 1, 1]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  ok    C = [0, 1, 1, 1], M = [1, 1, 0, 1]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [0, 1, 1, 1], M = [1, 1, 0, 1]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [0, 1, 1, 1], M = [1, 1, 0, 1]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [0, 1, 1, 1], M = [1, 1, 0, 1]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  ok    C = [1, 1, 1, 0], M = [0, 1, 1, 0]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [1, 1, 1, 0], M = [0, 1, 1, 0]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [1, 1, 1, 0], M = [0, 1, 1, 0]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [1, 1, 1, 0], M = [0, 1, 1, 0]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  ok    C = [1, 1, 1, 0], M = [1, 0, 1, 1]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [1, 1, 1, 0], M = [1, 0, 1, 1]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [1, 1, 1, 0], M = [1, 0, 1, 1]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [1, 1, 1, 0], M = [1, 0, 1, 1]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  ok    C = [1, 1, 1, 0], M = [1, 1, 0, 1]: A0 = s1^2 I - s1 X0 + X0' = s1^2 C and [C, M] != 0 over F_2
+  ok    C = [1, 1, 1, 0], M = [1, 1, 0, 1]: below the first order that is not separated, the constant coefficients Y_j, Y'_j satisfying the relations of Proposition 13.1.34(c) are multiples of I (4 pairs)
+  ok    C = [1, 1, 1, 0], M = [1, 1, 0, 1]: every first-order solution over F_2 with entries of degree at most 3 has x = x' = 0 and y, y' constant multiples of I (null space of dimension 2)
+  ok    C = [1, 1, 1, 0], M = [1, 1, 0, 1]: for y' = b C, the right side y' B0 - B0 psi1(y') is s1 b [C, M] modulo 2, not zero for b = 1, while s1^2 (C psi1(y) - y C) has no term in s1
+  (37.8 s)
+
+31 checks, 0 failed, 0 sections stopped by an error; 37.8 s
+real 38.32
+user 37.80
+sys 0.28
+exit 0

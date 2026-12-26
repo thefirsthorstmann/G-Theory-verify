@@ -1,0 +1,17 @@
+patterns (eps, sign) for which the matrix identity holds: [((1, -1, 1, 1, -1, 1), 1)]
+identity (2) holds for eps = (+,-,+,+,-,+), sign +, and for no other pattern: True
+F0^3 = -I: True
+the six half turns F0^j D F0^-j multiply to I: True
+(1) zeta_(4n)^m = i^(a m) zeta_n^(b m) with a m odd, n = 3..21 odd, every odd m mod 4n: True
+T_6(m) = +-T_3(y') on all 64 tuples (+: 64, -: 0): True
+T_10(m) = +-T_5(y') on all 4096 tuples (+: 2048, -: 2048): True
+T_14(m) = +-T_7(y') on all 46656 tuples (+: 23360, -: 23296): True
+T_18(m) = +-T_9(y') on all 46656 tuples (+: 23360, -: 23296): True
+closing list at 6 (32) maps onto the closing list at 3 (32); unit map bijective: True
+closing list at 14 (48) maps onto the closing list at 7 (48); unit map bijective: True
+closing list at 18 (48) maps onto the closing list at 9 (48); unit map bijective: True
+ALL HOLD: True
+real 18.81
+user 18.48
+sys 0.27
+exit 0

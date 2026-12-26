@@ -1,0 +1,82 @@
+== 1. The datum at levels 7 and 9 ==
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+PASS  level 7: Hensel lifts multiply to Phi_7 modulo 2^40 (2 places over 2)
+PASS  level 7: v_P(2) = 2, v_P(1+i) = 1, v_P((1+i)/2) = -1 at every place over 2
+PASS  level 9: Hensel lifts multiply to Phi_9 modulo 2^40 (1 places over 2)
+PASS  level 9: v_P(2) = 2, v_P(1+i) = 1, v_P((1+i)/2) = -1 at every place over 2
+   level 7 b = 3 : 8 tr Phi^6 over all units a: [Fraction(-5, 1)]
+PASS  level 7, b = 3: Lemma 6.6's trace
+PASS  level 7, b = 3: sigma_b^2 = sigma_2, so Phi^2 is the Frobenius at 2 of Definition D
+PASS  level 7, b = 3: det Phi_2 = 1 for every a
+   level 7 b = 3 k = 2 : (a, min valuation of entries of Phi at each place, of Phi_2 at each place, 2-power of denominators)
+       (1, [-1, -1], [-2, -2], 1)
+       (2, [-1, -1], [-2, -2], 1)
+       (3, [-1, -1], [-2, -2], 1)
+       (4, [-1, -1], [-2, -2], 1)
+       (5, [-1, -1], [-2, -2], 1)
+       (6, [-1, -1], [-2, -2], 1)
+PASS  level 7, b = 3: one crossing is the coroot (elementary divisors 1/(1+i), (1+i)) at every place over 2
+   level 7 b = 5 : 8 tr Phi^6 over all units a: [Fraction(-5, 1)]
+PASS  level 7, b = 5: Lemma 6.6's trace
+PASS  level 7, b = 5: sigma_b^4 = sigma_2, so Phi^4 is the Frobenius at 2 of Definition D
+PASS  level 7, b = 5: det Phi_2 = 1 for every a
+   level 7 b = 5 k = 4 : (a, min valuation of entries of Phi at each place, of Phi_2 at each place, 2-power of denominators)
+       (1, [-1, -1], [-4, -4], 2)
+       (2, [-1, -1], [-4, -4], 2)
+       (3, [-1, -1], [-4, -4], 2)
+       (4, [-1, -1], [-4, -4], 2)
+       (5, [-1, -1], [-4, -4], 2)
+       (6, [-1, -1], [-4, -4], 2)
+PASS  level 7, b = 5: one crossing is the coroot (elementary divisors 1/(1+i), (1+i)) at every place over 2
+   level 9 b = 2 : 8 tr Phi^6 over all units a: [Fraction(1, 1)]
+PASS  level 9, b = 2: Lemma 6.6's trace
+PASS  level 9, b = 2: sigma_b^1 = sigma_2, so Phi^1 is the Frobenius at 2 of Definition D
+PASS  level 9, b = 2: det Phi_2 = 1 for every a
+   level 9 b = 2 k = 1 : (a, min valuation of entries of Phi at each place, of Phi_2 at each place, 2-power of denominators)
+       (1, [-1], [-1], 1)
+       (2, [-1], [-1], 1)
+       (4, [-1], [-1], 1)
+       (5, [-1], [-1], 1)
+       (7, [-1], [-1], 1)
+       (8, [-1], [-1], 1)
+PASS  level 9, b = 2: one crossing is the coroot (elementary divisors 1/(1+i), (1+i)) at every place over 2
+   level 9 b = 5 : 8 tr Phi^6 over all units a: [Fraction(1, 1)]
+PASS  level 9, b = 5: Lemma 6.6's trace
+PASS  level 9, b = 5: sigma_b^5 = sigma_2, so Phi^5 is the Frobenius at 2 of Definition D
+PASS  level 9, b = 5: det Phi_2 = 1 for every a
+   level 9 b = 5 k = 5 : (a, min valuation of entries of Phi at each place, of Phi_2 at each place, 2-power of denominators)
+       (1, [-1], [-5], 3)
+       (2, [-1], [-5], 3)
+       (4, [-1], [-5], 3)
+       (5, [-1], [-5], 3)
+       (7, [-1], [-5], 3)
+       (8, [-1], [-5], 3)
+PASS  level 9, b = 5: one crossing is the coroot (elementary divisors 1/(1+i), (1+i)) at every place over 2
+== 2. Level 63: the external product of the two Frobenii at 2 ==
+PASS  level 63: six places over 2, Hensel lifts verified
+PASS  sigma_29 fixes the seven-part entries and sigma_37 the nine-part entries
+PASS  the partial twists commute: A sigma_29(B) = B sigma_37(A)
+PASS  their product is (Phi_2 at 9) x (Phi_2 at 7), semilinear over sigma_2 = sigma_29 sigma_37
+   at the six places over 2: (min valuation in the nine-partial twist, in the seven-partial twist): [(-1, -2), (-1, -2), (-1, -2), (-1, -2), (-1, -2), (-1, -2)]
+   (level 7 alone, b = 3, a = 1: Phi_2 at P+ and P-: [-2, -2] )
+PASS  the nine-partial twist is modified at all six places over 2
+PASS  (Z/63)^x has no element of order 36: not cyclic, no single step at 63
+PASS  the partial steps fix i, so the scalars i^k commute with both partial twists (four automorphisms at least)
+
+FAILURES: 0
+real 0.69
+user 0.58
+sys 0.08
+exit 0

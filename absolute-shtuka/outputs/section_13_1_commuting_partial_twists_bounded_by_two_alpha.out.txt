@@ -1,0 +1,152 @@
+Lemma 13.1.22 to Corollary 13.1.25: commuting partial twists on O^2 bounded by 2 alpha at their legs.
+python 3.9.6, sympy 1.14.0, option --search
+Section 1. The commutation of two partial twists bounded by 2 alpha is the system L, E1, E2, E3.
+  ok    A1 psi1(A2) - A2 psi2(A1) = c_u u + c_u2 u^2 + c_v v + c_v2 v^2 with c_u2 = -D1' - R/delta + S/delta^2, c_v2 = D2' + Q/delta + S/delta^2, c_v = (Y~ - Y) + P/delta - (Q - R)/delta^2 - 2S/delta^3 and c_u = (X - X~) - P/delta + (Q - R)/delta^2 + 2S/delta^3 (multiplied by delta^3 (T - s1)^2 (T - s2)^2)
+  ok    c_u + c_v = -L, with L = (X~ - X) - (Y~ - Y)
+  ok    delta^2 c_u2 = E3
+  ok    delta^2 c_v2 = delta E2 + E3
+  ok    delta^3 c_v = delta^2 E1 - delta^3 L - delta E2 - 2 E3; so the four coefficients vanish exactly when L, E1, E2, E3 hold, in every characteristic
+  ok    det(I + X w + X' w^2) = 1 + tr X w + (det X + tr X') w^2 + (tr X tr X' - tr(X X')) w^3 + det X' w^4, so the twist has determinant 1 exactly when tr X = 0, tr X' = -det X, tr(X X') = 0 and det X' = 0
+  (1.0 s)
+Section 2. Lemma 13.1.22: the identities of its proof.
+  ok    for A = I + X/(T - s) + X'/(T - s)^2 and B = I + Y0/(T - w) + C/(T - w)^2, AB - BA has the partial-fraction coefficients c_u2 = Eq3/delta^2, c_v2 = (delta Eq2 + Eq3)/delta^2 and c_v = -c_u = -(delta^2 Eq1 + delta Eq2 + 2 Eq3)/delta^3, delta = w - s, with Eq1 = [Y0, X], Eq2 = [X, C] + [X', Y0], Eq3 = [X', C + (s - w) Y0]; so AB = BA exactly when the three vanish
+  ok    a traceless 2 x 2 matrix Y0 has Y0^2 = kappa I with kappa = -det Y0
+  ok    for C = gamma + eta Y0: tr C = 2 gamma, tr(Y0 C) = 2 eta kappa, det C = gamma^2 - eta^2 kappa
+  ok    the equations 2 gamma = kappa, eta kappa = 0, gamma^2 = eta^2 kappa put kappa^2 and gamma^2 in their ideal, so kappa = gamma = 0 over a field of characteristic 0
+  ok    for X = x Y0 and X' = x C + alpha + beta Y0, the second equation [X, C] + [X', Y0] = 0 holds
+  ok    and [X', C + sigma Y0] = (x sigma - beta)[C, Y0]
+  ok    for X' = x (C + sigma Y0) + alpha: tr X' = x kappa + 2 alpha, -det X = x^2 kappa and tr(X X') = x^2 tr(Y0 C) + 2 x^2 sigma kappa
+  ok    mu p (Jp)^T is square-zero, and tr(mu p (Jp)^T nu q (Jq)^T) = -mu nu det(p, q)^2: square-zero matrices whose product has trace zero are proportional
+  ok    modulo 2, [M, Z] = omega(M, Z) I + tr(M) Z_off + tr(Z) M_off, omega(M, Z) = m12 z21 + m21 z12
+  ok    modulo 2, the off-diagonal part of [X, C] + [X', Y0] is kappa X_off + Delta E, Delta = det X
+  ok    modulo 2, the off-diagonal part of [X', C + sigma Y0] is Delta (C_off + sigma E) + kappa X'_off
+  ok    modulo 2, tr(Y0 C) = a kappa + omega(E, C)
+  ok    modulo 2, det(xi + rho E) = xi^2 + rho^2 b e
+  ok    modulo 2, for X = xi + rho E and X'_off = rho (C_off + sigma E), tr(X X') = xi Delta + rho^2 omega(E, C)
+  ok    modulo 2, (c12 + sigma b)(c21 + sigma e) = c12 c21 + sigma omega(E, C) + sigma^2 b e
+  (1.5 s)
+Section 3. Lemma 13.1.22 on finite boxes, over F_2 and over Q.
+  twists over F_2[s] with entries of degree at most 3: 1902
+  constant B over F_2 of determinant 1: 16
+  commuting pairs by case: [('A = I', 32), ('B = I', 3802), ('common N', 4590)]
+  ok    over F_2, every commuting pair (A, B) is in one of the three cases A = I, B = I, common N
+  ok    over F_2, all three cases occur
+  (3.1 s)
+  twists over Z[s] with entries of X, X'_11, X'_12, X'_21 of the form c0 + c1 s, |c_i| <= 1: 557
+  constant B over Z of determinant 1 with Y0, C11, C12, C21 in [-2, 2]: 197
+  commuting pairs by case: [('A = I', 788), ('B = I', 2224), ('common N', 30720)]
+  ok    over Q, every commuting pair (A, B) in the box is in one of the three cases
+  ok    over Q, all three cases occur
+  (14.9 s)
+Section 4. Theorem 13.1.23 over F_2: separated twists bounded by 2 alpha, entries of degree at most 2.
+  twists per leg: 436
+  ok    436 twists per leg, as in an earlier run
+  commuting pairs: 12778, with one twist I: 871
+  ok    a pair commutes exactly when one twist is I or all four matrices are multiples of one non-zero square-zero matrix (Theorem 13.1.23(b) and (d))
+  ok    12,778 commuting pairs, 871 of them with one twist I, as in an earlier run
+  ok    every commuting pair has relative position at most 2 alpha on the diagonal: the coefficients of u^3 and u^4 of the product vanish there (Theorem 13.1.23(c))
+  (22.5 s)
+Section 5. The line lemma, Proposition 13.1.24(b).
+  ok    in an eigenbasis Y0 = diag(r, -r): kappa = -det Y0 = r^2 and tr(Y0 c) = r (c11 - c22)
+  ok    with c11 = c22 = kappa/2, forced by tr c = kappa and tr(Y0 c) = 0, det c = kappa^2/4 - c12 c21: so c12 c21 is the non-zero constant kappa^2/4, and c is constant
+  ok    for Y0 = N0, the conditions tr c = 0 and tr(N0 c) = c21 = 0 leave det c = -c11^2, so c = gamma N0
+  ok    [N0, X_l] = [[r0, -2x], [0, -r0]], so G = g N0 = [N0, X_l] gives r0 = 0 and g = -2x
+  ok    the third line equation has diagonal entries -r(gamma + sigma) and r(gamma + g + sigma) and (2,1) entry 0
+  ok    r != 0 would give gamma = -sigma = z - s1 and g = 0, but then g = gamma(s1^2) - gamma(s1) = s1 - s1^2 != 0
+  ok    for upper triangular X_l and X'_l the determinant conditions read p + s = x^2, ps = 0, x(p - s) = 0
+  ok    x^5 lies in the ideal of x(p - s), ps and p + s - x^2, so x = 0 and G = 0; x^4 does not
+  (22.5 s)
+  line data over F_2 (Y0 constant, c of degree at most 2, determinant 1): 64, 48 with c not constant
+  solutions of the line system: 2036
+  ok    over F_2 the line system has solutions, and none of them has G != 0, on s2 = 0 and on s2 = 1
+  (23.0 s)
+Section 6. The order-k equations along s2 = 0.
+  ok    case (T1), k = 1: the orders below k vanish; at order k, L gives X^k = y - psi1(y), E3 gives X'^k b0 = 0 and s1 E1 + E2 gives X^k b0 + X'^k (Y0 + 2 s1) = 0, with b0 = s1^2 + s1 Y0 + Y0' of determinant s1^4 det A2(s1, 0) at T = s1
+  ok    case (T1), k = 2: the orders below k vanish; at order k, L gives X^k = y - psi1(y), E3 gives X'^k b0 = 0 and s1 E1 + E2 gives X^k b0 + X'^k (Y0 + 2 s1) = 0, with b0 = s1^2 + s1 Y0 + Y0' of determinant s1^4 det A2(s1, 0) at T = s1
+  ok    case (T1), k = 3: the orders below k vanish; at order k, L gives X^k = y - psi1(y), E3 gives X'^k b0 = 0 and s1 E1 + E2 gives X^k b0 + X'^k (Y0 + 2 s1) = 0, with b0 = s1^2 + s1 Y0 + Y0' of determinant s1^4 det A2(s1, 0) at T = s1
+  ok    b0 = s1^2 A2(s1, 0)(T = s1), so det b0 = s1^4 when A2 has determinant 1
+  ok    case (T2), k = 1: the order-0 parts of L, E1, E2, E3 vanish
+  ok    L at order 1 is X^1 = y - psi1(y)
+  ok    E1 at order 1 gives X'^1 = y (X0 - s1) - (X0 - s1) psi1(y) + y' - psi1(y')
+  ok    after the elimination E2 is (**): U psi1(y') - y' U + U' psi1(y) - y U' = 0, with U = X0 - 2 s1 and U' = s1^2 - s1 X0 + X0'
+  ok    and E3 is U' psi1(y') - y' U' + s1 (**), so E2 and E3 together are (*) U' psi1(y') = y' U' and (**)
+  ok    U' = s1^2 W, with W = A1(s1, 0) at T = 0
+  (23.7 s)
+Section 7. The case X = Y = 0, Proposition 13.1.24(f).
+  ok    with X = Y = 0: L holds, E1 is D2' - D1' and E2 is delta (D1' + D2'); in characteristic 0, D1' = D2' = 0
+  ok    with D1' = D2' = D', E3 is [X', Y'] + (X' - Y' - delta^2) D', the equation of Step 2 of the proof of Theorem 13.1.20 with -delta^2 in place of delta
+  ok    for square-zero X', Y', every D' and every d, tr(X'(d - X' + Y') E) = (d^2 + t) tr(X'(Y' + D')) - d^2 t, with E = (d + X' - Y') D' - [Y', X'] and t = tr(X' Y'); at d = -delta^2 this is the trace identity (delta^4 + t) tau = delta^4 t
+  (23.8 s)
+Section 8. A first-order solution with D != 0 (the second open item after Remark 13.1.26).
+  ok    g = I + s1 N0 has the polynomial inverse I - s1 N0
+  ok    y = g eta g^-1 = eta + s1 [N0, eta] - s1^2 e3 N0
+  ok    X = f N0 + s2 (y - psi1(y)), Y = s2 y, X' = 0, Y' = s2 beta N0, f = s1^3 - s1^2: L, E1, E2, E3 hold modulo s2^2 for every constant traceless eta and every beta
+  ok    the determinant conditions of both twists hold modulo s2^2
+  ok    D = psi2(X) - X is -s2 (y - psi1(y)) modulo s2^2
+  ok    its s2-coefficient has (1, 1) entry -e3 (s1 - s1^2), and (1, 2) entry 2 e1 (s1 - s1^2) when e3 = 0: D != 0 modulo s2^2 whenever (e1, e3) != (0, 0) over Q
+  ok    modulo 2 with e3 = 1 that (1, 1) entry is s1 + s1^2, not zero; the system holds modulo 2 because it holds over Z for every eta and beta
+  ok    on s2 = 0 the pair restricts to A1 = I + f N0 u and A2 = I, case (T2)
+  ok    W = I - X0/s1 + X0'/s1^2 = I + (s1 - s1^2) N0 equals g psi1(g)^-1
+  ok    g^-1 U psi1(g) = -2 s1 - f N0
+  ok    y' = g w g^-1 solves the twisted conjugation (*) U' psi1(y') = y' U' for every constant w
+  ok    U psi1(y') - y' U = -f g [N0, w] psi1(g)^-1 for y' = g w g^-1
+  ok    for a polynomial eta and y = g eta g^-1, U' psi1(y) - y U' = s1^2 g (psi1(eta) - eta) psi1(g)^-1; so (**) reads s1^2 (psi1(eta) - eta) = f [N0, w], i.e. psi1(eta) - eta = (s1 - 1)[N0, w], and at s1 = 0 it gives [N0, w] = 0
+  ok    for constant eta the y-part of (**) vanishes: U' psi1(y) = y U'
+  (24.0 s)
+Section 9. The family with the residue two-step at each leg (Corollary 13.1.25).
+  ok    N^2 = N, det M1(t) = 1, and A^2 and A^-4 are congruent to I modulo 2
+  ok    t^2 M1(t)^2 = t^2 A^2 + t (AN + NA) + N, whose value N at t = 0 is not zero: M1(t)^2 has relative position exactly 2 alpha at t = 0
+  ok    t^4 M1(t)^4 is a polynomial with value N at t = 0: the square of M1(t)^2, which commutes with itself and is bounded by 2 alpha, has relative position exactly 4 alpha
+  ok    A^-4 = [[1, 0], [-4, 1]] and N A^-4 = [[-4, 1], [-4, 1]]
+  ok    Phi_2' = X2 X1 = M1(T - s2)^2 M1(T - s1)^2 A^-4
+  ok    X1 and X2 have determinant 1 and value I at infinity
+  ok    (T - s1)^2 X1 and (T - s2)^2 X2 are polynomial in T, with the non-zero values A^2 N A^-4 at T = s1 and N A^-2 at T = s2: each factor has relative position exactly 2 alpha at its leg
+  ok    at the generic point of the leg T = s1, (T - s1)^2 Phi_2' has the non-zero value M1(s1 - s2)^2 N A^-4
+  ok    on the diagonal, (T - s)^4 Phi_2' is polynomial in T with value N A^-4 = [[-4, 1], [-4, 1]] at T = s; its entry 1 makes the relative position exactly 4 alpha at every point of the diagonal, over Z and modulo 2
+  ok    at (0, 0), Phi_2' = M1(T)^4 A^-4, and T^4 Phi_2' has the value [[-4, 1], [-4, 1]] at T = 0
+  ok    (T - s1)^2 (T - s2)^2 (X1 X2 - X2 X1) is a polynomial, not zero over Z and not zero modulo 2: by Proposition 13.1.18(b), Phi_2' and Phi_2 are not products of commuting partial twists
+  ok    that polynomial has degree 2 in T with leading coefficient [[40, -16], [80, -40]], and it is congruent to (s1 + s2) A modulo 2
+  (33.9 s)
+Section 10. The arithmetic of the top-order lemma, for the route of the second open item after Remark 13.1.26.
+  ok    b(s1) = (T - s2)^2 A2 at T = s1 is delta^2 - delta Y + Y', and det b(s1) = delta^4 det A2(T = s1)
+  solutions (m, epsilon, kappa): [(2, 1, 0)]; modulo 2 (m, kappa): [(2, 0)]
+  ok    epsilon (-1)^m (s^m + s^(4-m)) = 2 s^2 + kappa with kappa constant, 0 <= m <= 4, only at m = 2, epsilon = 1, kappa = 0
+  ok    modulo 2, s^m + s^(4-m) is constant only at m = 2, where kappa = 0
+  (34.1 s)
+Section 11. Searches over F_2 with no parametrization.
+  box (1, 0): 82 twists, 2296 pairs with matching D tested, 232 commuting
+  ok    box (1, 0): 82 twists and 232 commuting pairs, as in an earlier run
+  ok    box (1, 0): every commuting pair is separated
+  ok    box (1, 0): every commuting pair has relative position at most 2 alpha at (0, 0) and at (1, 1) (Proposition 13.1.24(d))
+  (34.2 s)
+  box (1, 1): 1190 twists, 51076 pairs with matching D tested, 838 commuting; diagonal pole orders [(0, 46), (1, 144), (2, 648)]
+  ok    box (1, 1): 1,190 twists and 838 commuting pairs, as in an earlier run
+  ok    box (1, 1): every commuting pair is separated
+  ok    box (1, 1): every commuting pair has relative position at most 2 alpha at (0, 0) and at (1, 1)
+  ok    box (1, 1): diagonal pole orders 0, 1, 2 for 46, 144, 648 pairs, as in an earlier run
+  (36.3 s)
+  skipped: a null space of dimension 21
+  search with D != 0 allowed: {'pairs': 2097152, 'line_ok': 134144, 'lin_ok': 512, 'skipped': 1, 'sols': 25672, 'comm': 12576, 'nonsep': 0, 'sep': 12576}
+  ok    the search with D != 0 allowed reproduces an earlier run: 2,097,152 pairs, 134,144 pass the four lines, 512 consistent linear systems, one skipped, 25,672 solutions, 12,576 commuting
+  ok    every commuting pair of that search is separated
+  (152.4 s)
+Section 12. The first-order solution of Section 8 within pairs of degree at most 2 in s2.
+  ok    for X = X0 + s2 X1 + s2^2 X2 and Y = s2 Y1 + s2^2 Y2 with entries in s1 alone, (X~ - X) - (Y~ - Y) = s2^4 X2 + s2^2 (X1 - X2 - psi1(Y2) + Y2) + s2 (Y1 - psi1(Y1) - X1); so L gives X2 = 0, X1 = Y1 - psi1(Y1) and psi1(Y1 + Y2) = Y1 + Y2, i.e. Y1 + Y2 = c constant
+  ok    so the pairs with X and Y of degree at most 2 in s2 that satisfy L and reduce modulo s2^2 to the solution of Section 8 are X = f N0 + s2 (y - psi1(y)) and Y = (s2 - s2^2) y + s2^2 c, c constant; these satisfy L
+  ok    X has trace 0 and (2, 1) entry 0, and for every X' with tr X' = -det X, tr(X X') = x2 r + x1 (2p - x1^2)
+  ok    modulo 2 with e3 = 1 (for every e1, e2): x1 = s2 (s1 + s1^2) and x2 = s1^2 (1 + s1)(1 + s2 + s1 s2)
+  ok    modulo 2, x2 does not divide x1^3 (the remainder on division by the single polynomial x2 is not zero), so tr(X X') = 0 has no solution X' over F_2, and for e3 odd none over Z: the first twist is not a twist bounded by 2 alpha for any X'
+  (152.5 s)
+  family (i), X0 = (s1^2 + s1^3) N0, y of degree at most 2, c constant, over F_2: {'pairs': 4096, 'skipped': 16, 'lines_fail': 2816, 'inconsistent': 1264}
+  ok    family (i): 4,096 pairs; 2,816 fail the four lines, 1,264 have no X', Y' in the boxes, 16 have a null space above 18, and no commuting pair is found
+  ok    family (i): in each of the 16 skipped pairs, X is a non-zero multiple of N0 and Y a multiple of N0
+  (155.5 s)
+  family (ii), y of Section 8 with e3 = 1, X0 of degree at most 3, c constant, over F_2: {'pairs': 131072, 'solved': 20, 'lines_fail': 122368, 'inconsistent': 8684}
+  ok    family (ii): 131,072 pairs; 122,368 fail the four lines, 8,684 have no X', Y' in the boxes, 20 have a consistent system, and none of these has a commuting solution
+  (184.8 s)
+
+97 checks, 0 failed, 0 sections stopped by an error; 184.8 s
+real 185.30
+user 183.40
+sys 0.79
+exit 0

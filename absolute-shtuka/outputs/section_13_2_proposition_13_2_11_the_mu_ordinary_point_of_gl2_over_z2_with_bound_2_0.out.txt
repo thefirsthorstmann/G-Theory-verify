@@ -1,0 +1,17 @@
+HOLD  A  sigma-conjugation by n-(w): the lower left entry is k21 + k22 s - 4w(k11 + k12 s)  400 random rational points
+HOLD  A  F(w) - F(w') = 4 det(k)(w - w')/((k22 - 4wk12)(k22 - 4w'k12))  400 random rational points
+HOLD  B  n+(-x/4) k' n+(sigma x) has upper right entry k'11 sigma(x) + k'12 - (x/4) k'22  400 random rational points
+HOLD  C  over W(F_4) mod 2^24: both contractions converge and leave b1 diag(t1, t2), t1, t2 units  60 random k; steps to stabilize at most 13 and 12 (expected 12 or 13)
+HOLD  C  each step gains two binary digits: at most ceil(24/2) + 1 = 13 steps
+HOLD  D  b1 k b1 has entries of least valuation 0 and determinant of valuation 4 exactly when k22 is a unit  2000 random k mod 2^12: 1279 with k22 a unit, 721 without
+HOLD  E  q = 2: lattices between 4L0 and L0 of index q^2 number 1 + q + q^2  7
+HOLD  E  q = 2: those of relative position (2, 0) number q + q^2  6
+HOLD  E  q = 2: the Hermite locus a = 2 has q^2 points, b1 L0 among them  4
+HOLD  E  q = 4: lattices between 4L0 and L0 of index q^2 number 1 + q + q^2  21
+HOLD  E  q = 4: those of relative position (2, 0) number q + q^2  20
+HOLD  E  q = 4: the Hermite locus a = 2 has q^2 points, b1 L0 among them  16
+checks: 12, failed: 0, time 0.2 s
+real 0.27
+user 0.25
+sys 0.02
+exit 0

@@ -1,0 +1,14 @@
+the_ledger_check.py sha256 3a369cb099c96503033ac66589931c55fa40693dd95b0f7bad38475f33bc8908 (equal to its recorded hash)
+PASS test_of_the_fifty_nine_lines_that_are_not_their_polygon_six_are_one_stroke_with_every_switch_open: 60 lines, 1 polygon, 6 one-stroke among the other 59; two curve counts agree on 180 drawings
+PASS test_every_chord_of_the_six_joins_two_gaps_and_each_line_crosses_the_triangle_twelve_times: every chord crosses the two sides bounding its gaps; 12 crossings with the triangle per line
+PASS test_class_a_has_fifteen_crossings_three_of_its_own_and_class_b_nineteen_seven_of_its_own: {'1-4-2-8-5-7': (15, 3), '1-4-7-2-8-5': (19, 7), '1-4-7-5-2-8': (15, 3), '1-4-8-5-2-7': (19, 7), '1-5-2-8-4-7': (19, 7), '1-7-4-2-5-8': (15, 3)}
+PASS test_each_crossing_of_two_line_chords_lies_at_one_vertex_or_gap_and_n_holds_exactly_on_class_a: {'1-4-2-8-5-7': (1, [0, 1, 1]), '1-4-7-2-8-5': (1, [1, 1, 4]), '1-4-7-5-2-8': (1, [0, 1, 1]), '1-4-8-5-2-7': (1, [1, 1, 4]), '1-5-2-8-4-7': (1, [1, 1, 4]), '1-7-4-2-5-8': (1, [0, 1, 1])}
+PASS test_no_uncrossing_of_any_of_the_six_keeps_one_closed_line_drawn_in_one_stroke: {'one-line uncrossings by curves': {2: 27, 3: 3}, 'largest number of shared chords': 3, 'agrees with theorem-u entry for entry': True}
+PASS test_the_mirror_keeps_two_of_the_six_and_one_of_class_a: ['1-4-2-8-5-7', '1-5-2-8-4-7']
+PASS test_the_ledger_withdraws_the_wording_of_l28_in_place_and_keeps_its_status_and_the_count: L28: old wording visible, withdrawn in place, status unchanged; count of phase 8 stands
+PASS test_the_summit_text_states_the_crossings_as_our_description_with_no_withdrawn_phrase: N and the no-uncrossing property stated; no withdrawn phrase in the body
+8 of 8 passed in 0.1 s
+real 0.14
+user 0.11
+sys 0.02
+exit 0

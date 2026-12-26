@@ -1,0 +1,107 @@
+== 9 marks: every line (60 lines; 180 crossings checked: each has one uncrossing that keeps one closed line and one that leaves two, and each uncrossing lowers X) [0.0 s]
+  admissible lines (R): 6; X: 15: 3, 19: 3
+  P5, the fewest X among admissible lines: X = 15 on 3 lines: ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']
+  with the no-uncrossing property (R): 6 lines; X: 15: 3, 19: 3
+    P5 lines with the property: 3 of 3 (addendum, prediction 1)
+    lines with the property and more than the fewest X: 3
+  N (fast form = section_2_9_corollary_2_25_the_necessity_form_on_the_family.py rule on every admissible line): 3 lines: ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']; X: 15: 3
+    N lines with the property: 3 of 3
+  fewest X among all closed lines that are not the polygon (no stroke asked): X = 7 on 3 lines, one stroke on 0: ['1-2-4-5-8-7', '1-2-5-4-7-8', '1-2-8-7-5-4']
+  the polygon 1-2-4-5-7-8: X = 6, curves 4
+  R0: lines with the property: 9; equal to the 9 lines one uncrossing from the polygon: True; one stroke among them: 0; X: 7: 3, 9: 3, 11: 3
+    the fewest X among non-polygon lines is reached among them: True
+  the admissible lines, each crossing of two of its chords, and the uncrossing that keeps one closed line:
+    1-4-2-8-5-7 (A), X = 15, N True, property True
+      1-4 x 2-8 -> 1-2-4-8-5-7, X = 12, 2 curves
+      2-8 x 7-1 -> 1-4-2-7-5-8, X = 14, 2 curves
+      8-5 x 7-1 -> 1-4-2-8-7-5, X = 12, 2 curves
+    1-4-7-5-2-8 (A), X = 15, N True, property True
+      1-4 x 5-2 -> 1-5-7-4-2-8, X = 14, 2 curves
+      1-4 x 2-8 -> 1-2-5-7-4-8, X = 12, 2 curves
+      4-7 x 5-2 -> 1-4-5-7-2-8, X = 12, 2 curves
+    1-7-4-2-5-8 (A), X = 15, N True, property True
+      1-7 x 5-8 -> 1-5-2-4-7-8, X = 12, 2 curves
+      7-4 x 2-5 -> 1-7-2-4-5-8, X = 12, 2 curves
+      7-4 x 5-8 -> 1-7-5-2-4-8, X = 14, 2 curves
+    1-4-7-2-8-5 (B), X = 19, N False, property True
+      1-4 x 7-2 -> 1-5-8-2-4-7, X = 17, 2 curves
+      1-4 x 2-8 -> 1-2-7-4-8-5, X = 16, 2 curves
+      4-7 x 8-5 -> 1-4-8-2-7-5, X = 18, 2 curves
+      4-7 x 5-1 -> 1-4-5-8-2-7, X = 15, 2 curves
+      7-2 x 8-5 -> 1-4-7-8-2-5, X = 15, 2 curves
+      7-2 x 5-1 -> 1-2-8-5-7-4, X = 12, 3 curves
+      2-8 x 5-1 -> 1-4-7-2-5-8, X = 17, 2 curves
+    1-4-8-5-2-7 (B), X = 19, N False, property True
+      1-4 x 5-2 -> 1-5-8-4-2-7, X = 18, 2 curves
+      1-4 x 2-7 -> 1-2-5-8-4-7, X = 15, 2 curves
+      4-8 x 5-2 -> 1-4-5-8-2-7, X = 15, 2 curves
+      4-8 x 2-7 -> 1-4-2-5-8-7, X = 12, 3 curves
+      4-8 x 7-1 -> 1-4-7-2-5-8, X = 17, 2 curves
+      8-5 x 2-7 -> 1-4-8-2-5-7, X = 17, 2 curves
+      8-5 x 7-1 -> 1-4-8-7-2-5, X = 16, 2 curves
+    1-5-2-8-4-7 (B), X = 19, N False, property True
+      1-5 x 2-8 -> 1-2-5-8-4-7, X = 15, 2 curves
+      1-5 x 8-4 -> 1-7-4-5-2-8, X = 12, 3 curves
+      1-5 x 4-7 -> 1-4-8-2-5-7, X = 17, 2 curves
+      5-2 x 8-4 -> 1-5-8-2-4-7, X = 17, 2 curves
+      5-2 x 4-7 -> 1-5-4-8-2-7, X = 16, 2 curves
+      2-8 x 7-1 -> 1-5-2-7-4-8, X = 18, 2 curves
+      8-4 x 7-1 -> 1-4-7-8-2-5, X = 15, 2 curves
+  chords shared by two admissible lines (a one-line uncrossing keeps four): largest 3; 1-4-2-8-5-7|1-4-7-2-8-5 3, 1-4-2-8-5-7|1-4-7-5-2-8 3, 1-4-2-8-5-7|1-4-8-5-2-7 3, 1-4-2-8-5-7|1-5-2-8-4-7 2, 1-4-2-8-5-7|1-7-4-2-5-8 3, 1-4-7-2-8-5|1-4-7-5-2-8 3, 1-4-7-2-8-5|1-4-8-5-2-7 3, 1-4-7-2-8-5|1-5-2-8-4-7 3, 1-4-7-2-8-5|1-7-4-2-5-8 2, 1-4-7-5-2-8|1-4-8-5-2-7 2, 1-4-7-5-2-8|1-5-2-8-4-7 3, 1-4-7-5-2-8|1-7-4-2-5-8 3, 1-4-8-5-2-7|1-5-2-8-4-7 3, 1-4-8-5-2-7|1-7-4-2-5-8 3, 1-5-2-8-4-7|1-7-4-2-5-8 3
+  R0, the lines with the property: ['1-2-4-5-8-7', '1-2-4-7-5-8', '1-2-4-8-7-5', '1-2-5-4-7-8', '1-2-7-5-4-8', '1-2-8-7-5-4', '1-4-2-5-7-8', '1-5-4-2-7-8', '1-7-5-4-2-8']
+
+NINE MARKS. The lines with the no-uncrossing property (R): ['1-4-2-8-5-7', '1-4-7-2-8-5', '1-4-7-5-2-8', '1-4-8-5-2-7', '1-5-2-8-4-7', '1-7-4-2-5-8']
+  exactly class A: False; exactly A and B: True; N lines: ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']; N follows from the property: False; lines with the property on which N fails: ['1-4-7-2-8-5', '1-4-8-5-2-7', '1-5-2-8-4-7']
+
+== 12 marks: every line (20160 lines; 181440 crossings checked: each has one uncrossing that keeps one closed line and one that leaves two, and each uncrossing lowers X) [17.3 s]
+  admissible lines (R): 2083; X: 19: 3, 20: 9, 21: 25, 22: 51, 23: 42, 24: 108, 25: 189, 26: 141, 27: 204, 28: 198, 29: 168, 30: 229, 31: 96, 32: 162, 33: 126, 34: 114, 35: 114, 36: 50, 37: 15, 38: 12, 39: 18, 42: 9
+  P5, the fewest X among admissible lines: X = 19 on 3 lines: ['1-3-5-7-9-11-2-6-10', '1-3-5-7-10-2-6-9-11', '1-3-6-10-2-5-7-9-11']
+  with the no-uncrossing property (R): 109 lines; X: 19: 3, 20: 3, 21: 13, 22: 12, 23: 6, 24: 24, 25: 27, 26: 15, 30: 6
+    P5 lines with the property: 3 of 3 (addendum, prediction 1)
+    lines with the property and more than the fewest X: 106
+  N (fast form = section_2_9_corollary_2_25_the_necessity_form_on_the_family.py rule on every admissible line): 0 lines: []; X: 
+    N lines with the property: 0 of 0
+  fewest X among all closed lines that are not the polygon (no stroke asked): X = 7 on 9 lines, one stroke on 0: ['1-2-3-5-6-7-9-11-10', '1-2-3-5-6-7-10-9-11', '1-2-3-5-6-7-11-10-9', '1-2-3-5-7-6-9-10-11', '1-2-3-6-5-7-9-10-11', '1-2-3-7-6-5-9-10-11', '1-2-3-11-10-9-7-6-5', '1-2-11-10-9-7-6-5-3', '1-3-2-5-6-7-9-10-11']
+  the polygon 1-2-3-5-6-7-9-10-11: X = 6, curves 7
+  R0: lines with the property: 27; equal to the 27 lines one uncrossing from the polygon: True; one stroke among them: 0; X: 7: 9, 9: 6, 11: 12
+    the fewest X among non-polygon lines is reached among them: True
+  2000 descents (seed 20261226): every one ends on a line of the enumerated property set; X at the end: 19: 378, 20: 99, 21: 425, 22: 496, 23: 16, 24: 307, 25: 185, 26: 77, 30: 17; steps: 0: 94, 1: 260, 2: 404, 3: 436, 4: 372, 5: 243, 6: 119, 7: 53, 8: 17, 9: 1, 10: 1; draws 20059, of them with no chord between neighbours 3748
+
+== 15 marks: lines with no chord between neighbouring marks, each once up to direction: 3344008; admissible: 1530168 (the search of Lemma 2.23 counted 1530168) [105.9 s]
+  admissible lines, X: 23: 15, 24: 60, 25: 177, 26: 426, 27: 1314, 28: 2334, 29: 4443, 30: 7298, 31: 11166, 32: 17658, 33: 22238, 34: 29772, 35: 38217, 36: 48062, 37: 57198, 38: 66246, 39: 71488, 40: 82548, 41: 86301, 42: 89942, 43: 90900, 44: 93060, 45: 87986, 46: 83976, 47: 79296, 48: 69822, 49: 68082, 50: 55902, 51: 53219, 52: 43818, 53: 37431, 54: 29484, 55: 25926, 56: 19728, 57: 14471, 58: 11328, 59: 9195, 60: 6024, 61: 4167, 62: 3078, 63: 2451, 64: 1626, 65: 735, 66: 558, 67: 429, 68: 318, 69: 111, 70: 78, 71: 66 [188.6 s]
+  with the no-uncrossing property (R): 3921; X: 23: 15, 24: 12, 25: 54, 26: 120, 27: 276, 28: 210, 29: 627, 30: 414, 31: 465, 32: 408, 33: 372, 34: 318, 35: 192, 36: 204, 37: 102, 38: 78, 39: 18, 40: 12, 41: 18, 43: 3, 49: 3
+  P5, the fewest X among admissible lines: X = 23 on 15 lines; with the property: 15; the same 15 lines as the search of Lemma 2.23: True
+    lines with the property and more than the fewest X: 3906
+  N (fast form): 27 lines; X: 35: 12, 36: 12, 37: 3; with the property: 12; X of those: 35: 12
+  fewest X among closed lines that are not the polygon (reached among the 54 lines one uncrossing from the polygon, addendum prediction 3): X = 7 on 18 lines, one stroke on 0
+  checks: fast curves = section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py on 20000 random lines; property by chord sets = direct test, and X = section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py on 2000 random admissible lines; fast N = section_2_9_corollary_2_25_the_necessity_form_on_the_family.py on 500 of them; 500 descents end in the property set, X at the end: 23: 43, 24: 26, 25: 63, 26: 92, 27: 65, 28: 41, 29: 80, 30: 47, 31: 23, 32: 9, 33: 4, 34: 3, 35: 3, 36: 1 [192.7 s]
+
+== 18 marks [192.7 s]
+  fewest: 1-3-5-2-4-7-9-11-8-10-13-15-17-14-16 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-2-4-7-9-11-8-10-14-16-13-15-17 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-2-4-8-10-7-9-11-13-15-17-14-16 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-2-4-8-10-7-9-11-14-16-13-15-17 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-7-9-11-8-10-13-15-17-14-16-2-4 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-7-9-11-8-10-14-16-13-15-17-2-4 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-8-10-7-9-11-13-15-17-14-16-2-4 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  fewest: 1-3-5-8-10-7-9-11-14-16-13-15-17-2-4 X = 21, admissible True, N False, admissible uncrossings 0, property True
+  N line: 1-15-11-14-10-13-9-5-8-4-7-3-17-2-16 X = 48, admissible True, N True, admissible uncrossings 3, property False
+    its admissible uncrossings have X: [43, 43, 43]; N on them: 0 of 3
+  check: fast curves = section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py on 20000 random lines [194.6 s]
+  20000 random admissible lines (seed 20261224; draws 305787, with no chord between neighbours 48476) [204.1 s]
+    X: 32: 1, 33: 2, 34: 4, 35: 2, 36: 6, 37: 13, 38: 14, 39: 25, 40: 35, 41: 65, 42: 67, 43: 95, 44: 115, 45: 166, 46: 216, 47: 286, 48: 288, 49: 333, 50: 417, 51: 442, 52: 516, 53: 590, 54: 612, 55: 650, 56: 736, 57: 774, 58: 834, 59: 817, 60: 820, 61: 852, 62: 851, 63: 842, 64: 805, 65: 789, 66: 736, 67: 637, 68: 696, 69: 622, 70: 516, 71: 505, 72: 514, 73: 443, 74: 357, 75: 332, 76: 294, 77: 214, 78: 219, 79: 162, 80: 119, 81: 118, 82: 98, 83: 69, 84: 46, 85: 47, 86: 44, 87: 35, 88: 23, 89: 23, 90: 15, 91: 12, 92: 6, 93: 7, 94: 5, 95: 1, 96: 2, 97: 1, 101: 1, 103: 1
+    with the property: 0; X: 
+    N: 0; X: ; with the property: 0
+  2000 descents (seed 20261225): X at the end: 21: 6, 22: 7, 24: 62, 25: 149, 26: 11, 27: 82, 28: 106, 29: 251, 30: 184, 31: 117, 32: 198, 33: 240, 34: 183, 35: 93, 36: 106, 37: 84, 38: 56, 39: 26, 40: 20, 41: 12, 42: 4, 43: 2, 47: 1; ending on N lines: 0 (X: ); ending on one of the 8 fewest: 6; distinct end lines: 1550; steps: 1: 2, 2: 5, 3: 8, 4: 25, 5: 34, 6: 70, 7: 86, 8: 148, 9: 184, 10: 230, 11: 217, 12: 236, 13: 213, 14: 169, 15: 113, 16: 107, 17: 57, 18: 45, 19: 22, 20: 13, 21: 10, 22: 1, 23: 2, 24: 2, 26: 1 [225.2 s]
+  fewest X among closed lines that are not the polygon (reached among the 90 lines one uncrossing from the polygon): X = 7 on 30 lines, one stroke on 0
+
+SUMMARY (R): n | lines | admissible | with the property | fewest X (P5), lines, of them with the property | N lines, of them with the property | fewest X with no stroke asked, lines
+   9 | 60 | 6 | 6 | 15, 3, 3 | 3, 3 | 7, 3
+  12 | 20160 | 2083 | 109 | 19, 3, 3 | 0, 0 | 7, 9
+  15 | 3344008 | 1530168 | 3921 | 23, 15, 15 | 27, 12 | 7, 18
+  18 | sample of 20000 admissible | with the property 0 | the 8 fewest and the descents above
+done [225.2 s]
+real 225.43
+user 219.45
+sys 2.02
+exit 0

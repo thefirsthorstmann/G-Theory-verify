@@ -1,0 +1,169 @@
+level 3 (a = 0, n = 3, generators [5, 7], tau = 5):
+  closing count 32 = Table 7.1 32, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 32; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 32}
+level 4 (a = 2, n = 1, generators [3, 5], tau = 1):
+  closing count 64 = Table 7.1 64, irrational 0 = 0: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 32; with C = 0: 32; with S != 0 and C != 0: 32
+  fields by tail class: {('Ga/Gb', 1): 32, ('I/Gc', 1): 32}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 4: True
+  at 4: T = +-16 for the tail I and T = 0 (kappa = 0, whole) for the tails Ga, Gb, Gc: True
+level 6 (a = 1, n = 3, generators [5, 7, 13], tau = 17):
+  closing count 32 = Table 7.1 32, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 32; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 32}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 6: True
+level 7 (a = 0, n = 7, generators [3, 5], tau = 13):
+  closing count 48 = Table 7.1 48, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 48; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 48}
+level 8 (a = 3, n = 1, generators [3, 5], tau = 1):
+  closing count 1280 = Table 7.1 1280, irrational 1280 = 1280: True
+  closing with S = 0: 640; with C = 0: 640; with S != 0 and C != 0: 0
+  fields by tail class: {('-', 2): 1280}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 8: True
+  (G) at 8, sigma_5 (which fixes i) sends T to +-(C - S): closing forces S = 0 or C = 0: True
+level 9 (a = 0, n = 9, generators [5, 7], tau = 17):
+  closing count 48 = Table 7.1 48, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 48; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 48}
+level 12 (a = 2, n = 3, generators [5, 7, 13], tau = 17):
+  closing count 4096 = Table 7.1 4096, irrational 2048 = 2048: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 640; with C = 0: 640; with S != 0 and C != 0: 2816
+  fields by tail class: {('Ga/Gb', 3): 2048, ('I/Gc', 1): 2048}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 12: True
+level 14 (a = 1, n = 7, generators [3, 5, 11], tau = 41):
+  closing count 48 = Table 7.1 48, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 48; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 48}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 14: True
+level 18 (a = 1, n = 9, generators [5, 7, 13], tau = 17):
+  closing count 48 = Table 7.1 48, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = T(-m) = C - S: True
+  closing with S = 0: 48; with C = 0: 0; with S != 0 and C != 0: 0
+  (C) every closing tuple has S = 0 and C != 0: True
+  fields by tail class: {('-', 1): 48}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 18: True
+level 20 (a = 2, n = 5, generators [3, 7, 11], tau = 9):
+  closing count 19072 = Table 7.1 19072, irrational 8192 = 8192: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 19072
+  fields by tail class: {('I/Gc', 1): 10880, ('I/Gc', 5): 8192}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 20: True
+  level 28: every listed tuple of this chunk closes: True
+  level 28: every listed tuple of this chunk closes: True
+  level 28: every listed tuple of this chunk closes: True
+level 28 (a = 2, n = 7, generators [3, 5, 11], tau = 41):
+  closing count 18432 = Table 7.1 18432, irrational 11520 = 11520: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 384; with C = 0: 384; with S != 0 and C != 0: 17664
+  fields by tail class: {('Ga/Gb', 7): 11520, ('I/Gc', 1): 6912}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 28: True
+  level 36: every listed tuple of this chunk closes: True
+  level 36: every listed tuple of this chunk closes: True
+  level 36: every listed tuple of this chunk closes: True
+level 36 (a = 2, n = 9, generators [5, 7, 13], tau = 17):
+  closing count 17280 = Table 7.1 17280, irrational 10368 = 10368: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 384; with C = 0: 384; with S != 0 and C != 0: 16512
+  fields by tail class: {('Ga/Gb', 3): 10368, ('I/Gc', 1): 6912}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 36: True
+  level 44: every listed tuple of this chunk closes: True
+level 44 (a = 2, n = 11, generators [3, 5, 7], tau = 65):
+  closing count 3840 = Table 7.1 3840, irrational 3840 = 3840: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 3840
+  fields by tail class: {('Ga/Gb', 11): 3840}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 44: True
+  level 52: every listed tuple of this chunk closes: True
+  level 52: every listed tuple of this chunk closes: True
+level 52 (a = 2, n = 13, generators [3, 5, 11], tau = 25):
+  closing count 14592 = Table 7.1 14592, irrational 9216 = 9216: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 14592
+  fields by tail class: {('I/Gc', 1): 5376, ('I/Gc', 13): 9216}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 52: True
+  level 60: every listed tuple of this chunk closes: True
+  level 60: every listed tuple of this chunk closes: True
+level 60 (a = 2, n = 15, generators [7, 11, 13, 17], tau = 89):
+  closing count 14592 = Table 7.1 14592, irrational 6912 = 6912: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 14592
+  fields by tail class: {('Ga/Gb', 3): 3072, ('I/Gc', 1): 7680, ('I/Gc', 5): 3840}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 60: True
+  level 68: every listed tuple of this chunk closes: True
+level 68 (a = 2, n = 17, generators [3, 5, 7], tau = 33):
+  closing count 6144 = Table 7.1 6144, irrational 0 = 0: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 6144
+  fields by tail class: {('I/Gc', 1): 6144}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 68: True
+  level 84: every listed tuple of this chunk closes: True
+  level 84: every listed tuple of this chunk closes: True
+level 84 (a = 2, n = 21, generators [5, 11, 13, 17], tau = 41):
+  closing count 10752 = Table 7.1 10752, irrational 4608 = 4608: True
+  (A) inversion identity sigma_tau T(m) = chi_4(m_1...m_6) T(m) = tail sign times T: True
+  (A) units modulo 8 (u = 1 mod n) act by signs: True
+  closing with S = 0: 0; with C = 0: 0; with S != 0 and C != 0: 10752
+  fields by tail class: {('Ga/Gb', 7): 4608, ('I/Gc', 1): 6144}
+  (G) T(m + N/2) = T(eps m) = C - S on the tuples checked at 84: True
+(D) allowed radicands: I/Gc -> D > 0 with Q(sqrt D) in Q(zeta_n); Ga/Gb -> D with Q(sqrt -D) in Q(zeta_n)
+  3: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  4: n = 1; T = +-16 (tail I) or 0 (tails Ga, Gb, Gc), checked above; the statement on the fields needs n >= 3
+  6: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  7: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  8: fields seen [2]
+  9: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  12: quadratic subfields of Q(zeta_3): [-3]; I/Gc allowed [1] seen [1]; Ga/Gb allowed [3] seen [3]
+  14: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  18: fields seen [1] (S = 0: T = C is fixed by tau, so Q(T) is real and in Q(zeta_n)^+)
+  20: quadratic subfields of Q(zeta_5): [5]; I/Gc allowed [1, 5] seen [1, 5]; Ga/Gb allowed [] seen []
+  28: quadratic subfields of Q(zeta_7): [-7]; I/Gc allowed [1] seen [1]; Ga/Gb allowed [7] seen [7]
+  36: quadratic subfields of Q(zeta_9): [-3]; I/Gc allowed [1] seen [1]; Ga/Gb allowed [3] seen [3]
+  44: quadratic subfields of Q(zeta_11): [-11]; I/Gc allowed [1] seen []; Ga/Gb allowed [11] seen [11]
+  52: quadratic subfields of Q(zeta_13): [13]; I/Gc allowed [1, 13] seen [1, 13]; Ga/Gb allowed [] seen []
+  60: quadratic subfields of Q(zeta_15): [-15, -3, 5]; I/Gc allowed [1, 5] seen [1, 5]; Ga/Gb allowed [3, 15] seen [3]
+  68: quadratic subfields of Q(zeta_17): [17]; I/Gc allowed [1, 17] seen [1]; Ga/Gb allowed [] seen []
+  84: quadratic subfields of Q(zeta_21): [-7, -3, 21]; I/Gc allowed [1, 21] seen [1]; Ga/Gb allowed [3, 7] seen [7]
+(D) every closing field lies in the allowed set of its tail class; at a <= 1 all rational; at 8 all Q(sqrt 2): True
+  n = 3: phi = 2, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 5: phi = 4, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 7: phi = 6, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 9: phi = 6, kernel dimension n - phi = 3, coset indicators 3, rank 3, each in the kernel: True
+  n = 11: phi = 10, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 13: phi = 12, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 15: phi = 8, kernel dimension n - phi = 7, coset indicators 8, rank 7, each in the kernel: True
+  n = 17: phi = 16, kernel dimension n - phi = 1, coset indicators 1, rank 1, each in the kernel: True
+  n = 21: phi = 12, kernel dimension n - phi = 9, coset indicators 10, rank 9, each in the kernel: True
+(E) the coset indicators of the subgroups of prime order span the relations among the n-th roots of unity: True
+  N = 2: the group generated by F0 and E_N(1) has order 24 (expected 24)
+  N = 4: the group generated by F0 and E_N(1) has order 48 (expected 48)
+  N = 8: the closure exceeds 2000 elements (2437 reached)
+  F0 sigma_z F0^-1 = [[0, -I], [I, 0]] (a coordinate axis orthogonal to z)
+  trace of E_8(1) F0 E_8(1) F0^-1 = sqrt(2)/2 + 1; minimal polynomial 2*x**2 - 4*x + 1
+(F) orders 24 and 48 at N = 2 and 4; at N = 8 an element of infinite order (trace not an algebraic integer): True
+ALL HOLD: True
+real 92.14
+user 86.85
+sys 4.93
+exit 0

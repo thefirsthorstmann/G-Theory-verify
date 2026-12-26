@@ -1,0 +1,28 @@
+== Part A: the ghost components of W_T(Z) are disjoint once the primes of T are inverted
+PASS  index of W_T(Z) in Z^T on the divisors of 72 is 2^18 3^12: W_T(Z[1/6]) = Z[1/6]^T, a disjoint union of copies of Spec Z[1/6] (Borger I 2.7)
+PASS  sigma_17 fixes i and sends zeta_7 to zeta_7^3
+PASS  sigma_5 fixes i and sends zeta_7 to zeta_7^5
+== Part B: the sixteen third turns factor as A diag(e1/pi, e1^-1 pi) B over Z[i]
+PASS  F0 = (1/2)[[1+i, 1+i],[i-1, 1-i]]
+PASS  all 16 third turns: F = A diag(e1/pi, e1^-1 pi) B with e1 = pi F_11, l, r units of Z[i], det F = 1
+PASS  X(0) = F0 E_z(1): the family passes through the walk's crossing
+== Part C: the letter-compatible points u = beta of the toric line, beta in mu_28
+PASS  for b = 3: beta = c0^-1; for b = 5: beta = c0^5; one nonzero point for each c0 in mu_7 (beta = 1 iff c0 = 1)
+== Part D: the leg section pi - beta at the compatible points
+PASS  beta = 1: pi - 1 = i, a unit: the fibre has no leg
+PASS  beta = zeta_7^j (j = 1..6): N_K/Q(pi - beta) = 113, a prime: one leg at a degree-one place over 113, none over 2
+PASS  Phi_7(1 + i) = -8 - 7i, whose norm 8^2 + 7^2 = 113 is the norm of pi - beta
+PASS  for every beta in mu_28 the norm of pi - beta is odd: pi - beta = -beta mod pi, a unit at 2
+== Part E: the step of each fibre; a preserved hermitian form needs a conjugation-fixed trace
+PASS  control, beta = 0: the step of the walk has trace -5/8 and determinant 1 (4 turns x 3 momenta x 2 letters)
+   REPORT: of 168 compatible fibres beta != 0 (4 turns x 3 momenta x 2 letters x 7 values of c0), 0 have a step whose trace is fixed by complex conjugation
+   largest |trace| over all embeddings at the nonzero fibres: 70.915 (a second reading; the exact test is the line above)
+PASS  a 2x2 matrix of determinant 1 has tr V^-1 = tr V (the identity used for the conjugation test)
+== Part F: [a] in W(Z[a]): F[a] = [a]^2 (ghost coordinates)
+PASS  w_k(F[a]) = a^(2^(k+1)) = w_k([a]^2) for k < 6: u -> [a] respects psi_2(u) = u^2
+
+FAILS: 0
+real 5.82
+user 5.66
+sys 0.11
+exit 0

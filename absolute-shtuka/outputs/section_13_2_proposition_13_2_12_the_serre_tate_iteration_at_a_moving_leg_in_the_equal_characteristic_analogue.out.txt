@@ -1,0 +1,21 @@
+HOLD  L1 sigma(H0^xi) lies in H0^sigma(xi) (the (1,2) entry divisible by t^4 + zeta^8), n = 2..12
+HOLD  L1 sigma(xi^4) has remainder zeta^4 + zeta^8 modulo xi^4, non-zero for n >= 5: H0^sigma(xi) differs from H0^xi
+HOLD  L1 for n <= 4, xi^4 = t^4 and the moving leg is invisible in the congruence
+
+    (n, largest number of steps) : [(2, 1), (3, 2), (4, 2), (5, 3), (6, 3), (7, 3), (8, 3), (9, 4), (10, 4), (11, 4), (12, 4)]
+HOLD  L2 the iteration stops after at most ceil(log2 n) steps, n = 2..12 (the bound is attained)
+HOLD  L2 the i-th factor g_i is 1 modulo eps^(2^i)
+HOLD  L2 Gamma lies in H1^xi and k phi_xi(Gamma) = Gamma n-(Z) exactly (below the truncation)
+HOLD  L2 the normal form is unchanged when the truncation degree is raised by 32
+HOLD  L3 the normal form is invariant under H1^xi (gamma = 1 modulo eps)
+HOLD  L4 the normal form is functorial: reduced modulo eps^m it is the normal form of k modulo eps^m
+
+HOLD  L5 over F_2[eps]/(eps^8) the normal form of n-(eps) is eps itself: the coordinate survives on a non-perfect base  [steps 0]
+
+checks: 10, failing: 0
+runtime 1.8 s
+ALL HOLD
+real 1.79
+user 1.74
+sys 0.03
+exit 0

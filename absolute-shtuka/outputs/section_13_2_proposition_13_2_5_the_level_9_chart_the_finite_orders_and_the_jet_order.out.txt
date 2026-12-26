@@ -1,0 +1,78 @@
+F1. The level-9 chart at the worst point
+HOLDS  pi = 1 + i satisfies pi^2 - 2 pi + 2 = 0
+HOLDS  stability of F under pi is X^2 + 2X + 2 = 0
+HOLDS  pi on Lambda tensor R has characteristic polynomial (T^2 - 2T + 2)^2
+HOLDS  pi acts on F, in the coordinate w, with characteristic polynomial T^2 - tr(X+2) T + det(X+2)
+HOLDS  the Kottwitz condition on F is tr X = -2 and det X = 2
+HOLDS  the quotient then has the same characteristic polynomial (multiplicativity)
+HOLDS  Cayley-Hamilton holds identically for X with d = -2 - a
+HOLDS  with tr X = -2, stability reads (2 - det X) I = 0, that is det X = 2
+HOLDS  eliminating d gives f = a^2 + 2a + 2 + bc (version 7, Prop 9.13)
+HOLDS  content of f is 1 (coefficient of a^2 is 1), so the chart is flat over Z_2
+HOLDS  f modulo 2 is a^2 + bc
+HOLDS  modulo 2 the singular locus is the origin alone (radical of the Jacobian ideal)
+HOLDS  over Q the hypersurface f = 0 is smooth (Jacobian ideal is the unit ideal)
+HOLDS  the special point (a,b,c) = (0,0,0) lies on the special fibre
+
+F2. Regularity at the worst point
+HOLDS  f = 2 + (2a + a^2 + bc), the bracket in m^2 for m = (2,a,b,c)
+HOLDS  2(1 + a) = f - (a^2 + bc), so 2 lies in m'^2 in R' (1 + a a unit)
+
+F3. Finite-order neighbourhoods: worst point against a smooth point
+   n = 0  worst point: Z/2^e for e in [1] ; smooth point: [1]
+HOLDS  n = 0: order of R'/m'^(n+1) is 2^C(n+3,3) = 2^1
+HOLDS  n = 0: order at the smooth point is the same
+   n = 1  worst point: Z/2^e for e in [1, 1, 1, 1] ; smooth point: [2, 1, 1]
+HOLDS  n = 1: order of R'/m'^(n+1) is 2^C(n+3,3) = 2^4
+HOLDS  n = 1: order at the smooth point is the same
+HOLDS  n = 1: the two additive groups differ
+   n = 2  worst point: Z/2^e for e in [2, 1, 1, 1, 1, 1, 1, 1, 1] ; smooth point: [3, 2, 2, 1, 1, 1]
+HOLDS  n = 2: order of R'/m'^(n+1) is 2^C(n+3,3) = 2^10
+HOLDS  n = 2: order at the smooth point is the same
+HOLDS  n = 2: the two additive groups differ
+   n = 3  worst point: Z/2^e for e in [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] ; smooth point: [4, 3, 3, 2, 2, 2, 1, 1, 1, 1]
+HOLDS  n = 3: order of R'/m'^(n+1) is 2^C(n+3,3) = 2^20
+HOLDS  n = 3: order at the smooth point is the same
+HOLDS  n = 3: the two additive groups differ
+   n = 4  worst point: Z/2^e for e in [3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] ; smooth point: [5, 4, 4, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]
+HOLDS  n = 4: order of R'/m'^(n+1) is 2^C(n+3,3) = 2^35
+HOLDS  n = 4: order at the smooth point is the same
+HOLDS  n = 4: the two additive groups differ
+
+F4. Jet order of the loop group acting on Gr_{<=(a,0)}
+HOLDS  Z/2^3 (xi = 2), a = 1: number of lattices is 1 + 2 + ... + 2^a = 3
+HOLDS  Z/2^3 (xi = 2), a = 1: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   Z/2^3 (xi = 2), a = 1: g = 1 + xi^(a-1) E_12 moves 2 of 3 lattices
+HOLDS  Z/2^3 (xi = 2), a = 1: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  Z/2^4 (xi = 2), a = 2: number of lattices is 1 + 2 + ... + 2^a = 7
+HOLDS  Z/2^4 (xi = 2), a = 2: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   Z/2^4 (xi = 2), a = 2: g = 1 + xi^(a-1) E_12 moves 4 of 7 lattices
+HOLDS  Z/2^4 (xi = 2), a = 2: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  Z/2^6 (xi = 2), a = 4: number of lattices is 1 + 2 + ... + 2^a = 31
+HOLDS  Z/2^6 (xi = 2), a = 4: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   Z/2^6 (xi = 2), a = 4: g = 1 + xi^(a-1) E_12 moves 16 of 31 lattices
+HOLDS  Z/2^6 (xi = 2), a = 4: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  F_2[t]/t^3 (xi = t), a = 1: number of lattices is 1 + 2 + ... + 2^a = 3
+HOLDS  F_2[t]/t^3 (xi = t), a = 1: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   F_2[t]/t^3 (xi = t), a = 1: g = 1 + xi^(a-1) E_12 moves 2 of 3 lattices
+HOLDS  F_2[t]/t^3 (xi = t), a = 1: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  F_2[t]/t^4 (xi = t), a = 2: number of lattices is 1 + 2 + ... + 2^a = 7
+HOLDS  F_2[t]/t^4 (xi = t), a = 2: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   F_2[t]/t^4 (xi = t), a = 2: g = 1 + xi^(a-1) E_12 moves 4 of 7 lattices
+HOLDS  F_2[t]/t^4 (xi = t), a = 2: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  F_2[t]/t^6 (xi = t), a = 4: number of lattices is 1 + 2 + ... + 2^a = 31
+HOLDS  F_2[t]/t^6 (xi = t), a = 4: every g = 1 + xi^a Y (Y with entries modulo xi^2) fixes every lattice
+   F_2[t]/t^6 (xi = t), a = 4: g = 1 + xi^(a-1) E_12 moves 16 of 31 lattices
+HOLDS  F_2[t]/t^6 (xi = t), a = 4: g = 1 + xi^(a-1) E_12 moves at least one lattice
+HOLDS  largest weight of mu = (1, 0) on Lie GL_2 is 1, the jet order found
+HOLDS  largest weight of mu = (1, -1) on Lie GL_2 is 2, the jet order found
+HOLDS  largest weight of mu = (2, -2) on Lie GL_2 is 4, the jet order found
+HOLDS  largest weight of mu = (4, 0) on Lie GL_2 is 4, the jet order found
+HOLDS  largest weight of mu = (2, 0) on Lie GL_2 is 2, the jet order found
+
+checks failing: 0
+ALL HOLD
+real 2.81
+user 2.66
+sys 0.10
+exit 0

@@ -1,0 +1,157 @@
+tail I: 17920 parity-allowed words; type failures 0; T = c(A + zeta3 B) fails 0; B = A - Ps A(-.) fails 0; closing <=> A in Q or Q sqrt5 fails 0
+tail Ga: 17920 parity-allowed words; type failures 0; T = c(A + zeta3 B) fails 0; B = A - Ps A(-.) fails 0; closing <=> A in Q or Q sqrt5 fails 0
+tail Gb: 17920 parity-allowed words; type failures 0; T = c(A + zeta3 B) fails 0; B = A - Ps A(-.) fails 0; closing <=> A in Q or Q sqrt5 fails 0
+tail Gc: 17920 parity-allowed words; type failures 0; T = c(A + zeta3 B) fails 0; B = A - Ps A(-.) fails 0; closing <=> A in Q or Q sqrt5 fails 0
+Lemma 60.4, type Y: A(0..4) = (1 + Ps - R11, R12 - Ps R10, R30 - R02, Ps R30 - R20, Ps (R12 - R01)) fails on 0 of 1280
+Lemma 60.4, type X: the five formulas through R_(0,delta,t) fail on 0 of 3840
+Lemma 60.5, type Y: E(P) = E(Q), the values of R20 and R02, and A real <=> (Ps = +1, m_P = m_Q, R20 = R02): failures 0
+Lemma 60.6, type X: the forced s_R, the placement parity, and the normal form of (a): failures 0
+Lemma 60.7: N(s) = sum A(r) independent of the placement, and N = 5 A(0) in the branch Q sqrt5: failures 0
+   tail I: N(s) takes [-11, 1, 5, 13]; N = 0 (mod 5) at ++---- +----+ -++--- --++-- ---++- ----++
+   tail Ga: N(s) takes [-9, -5, -1, 3, 7]; N = 0 (mod 5) at -+---- ---+-- -----+
+   tail Gb: N(s) takes [-9, -5, -1, 3, 7]; N = 0 (mod 5) at +----- --+--- ----+-
+   tail Gc: N(s) takes [-15, -3, 9]; N = 0 (mod 5) at ++-++- +-++-+ -++-++
+== Certificates, type Y (beta' = 1 on P, 4 on Q): the real sign vectors (Ps = +1, m_P = m_Q, R20 = R02)
+   P = {1,2,3} (consecutive)
+      s = ++++++  I   A(0), A(1), A(2) =  -3  -6   2  
+      s = ++-++-  Gc  A(0), A(1), A(2) =  -3  -6   0  CLOSES, A = -3 sqrt5
+      s = ++--++  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = +-++-+  Gc  A(0), A(1), A(2) =   5  -6  -4  
+      s = +--+--  I   A(0), A(1), A(2) =  -3   6   2  
+      s = +----+  I   A(0), A(1), A(2) =   5  -2   2  
+      s = -++++-  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = -++-++  Gc  A(0), A(1), A(2) =  -3  -6   0  CLOSES, A = -3 sqrt5
+      s = -+--+-  I   A(0), A(1), A(2) =   5   6  -2  
+      s = --++--  I   A(0), A(1), A(2) =   5  -2   2  
+      s = --+--+  I   A(0), A(1), A(2) =  -3   6   2  
+      s = ------  Gc  A(0), A(1), A(2) =  -3   6   0  
+   P = {1,3,5} (alternating)
+      s = ++++++  I   A(0), A(1), A(2) =   5  -6  -2  
+      s = ++++--  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = +++--+  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = ++-++-  Gc  A(0), A(1), A(2) =  -3  -6   0  CLOSES, A = -3 sqrt5
+      s = ++--++  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = ++----  I   A(0), A(1), A(2) =   5  -2   2  
+      s = +-++-+  Gc  A(0), A(1), A(2) =  -3  -6   0  CLOSES, A = -3 sqrt5
+      s = +--+++  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = +--+--  I   A(0), A(1), A(2) =  -3   6   2  
+      s = +----+  I   A(0), A(1), A(2) =   5  -2   2  
+      s = -++++-  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = -++-++  Gc  A(0), A(1), A(2) =  -3  -6   0  CLOSES, A = -3 sqrt5
+      s = -++---  I   A(0), A(1), A(2) =   5  -2   2  
+      s = -+--+-  I   A(0), A(1), A(2) =  -3   6   2  
+      s = --++++  Gc  A(0), A(1), A(2) =   5   2   0  
+      s = --++--  I   A(0), A(1), A(2) =   5  -2   2  
+      s = --+--+  I   A(0), A(1), A(2) =  -3   6   2  
+      s = ---++-  I   A(0), A(1), A(2) =   5  -2   2  
+      s = ----++  I   A(0), A(1), A(2) =   5  -2   2  
+      s = ------  Gc  A(0), A(1), A(2) =   5   6  -4  
+   P = {1,2,4} (pair and isolated)
+      s = ++++++  I   A(0), A(1), A(2) =   1  -4  -2  
+      s = ++--++  Gc  A(0), A(1), A(2) =   1   0   4  
+      s = +-+++-  I   A(0), A(1), A(2) =   1   0   0  CLOSES, A = 1
+      s = +-++-+  Gc  A(0), A(1), A(2) =   1  -8   0  
+      s = +---+-  Gc  A(0), A(1), A(2) =   1   0  -2  
+      s = +----+  I   A(0), A(1), A(2) =   9   0  -2  
+      s = -++++-  Gc  A(0), A(1), A(2) =   9   0   0  CLOSES, A = 9
+      s = -+++-+  I   A(0), A(1), A(2) =   1   0   0  CLOSES, A = 1
+      s = -+--+-  I   A(0), A(1), A(2) =   1   8  -2  
+      s = -+---+  Gc  A(0), A(1), A(2) =   1   0  -2  
+      s = --++--  I   A(0), A(1), A(2) =   1   0   2  CLOSES, A = -1 sqrt5
+      s = ------  Gc  A(0), A(1), A(2) =   1   4   0  
+   rows 44
+== Certificates, type X (z = place 1, beta' = 7 at z, 13 on D, 1 on R), after Lemma 60.6
+   D = {2,3}, R = {4,5,6}: [D adj] = 1, E(R) = 2, E(D,R) = 1; only Ps = -; s_R = +
+      s = ++-+++  Ga  A(2) - A(3) =  -8  A(1) - A(4) =   4  
+      s = ++-+--  Gb  A(2) - A(3) =  -4  A(1) - A(4) =  -4  
+      s = ++--+-  Ga  A(2) - A(3) = -12  A(1) - A(4) =  -4  
+      s = ++---+  Gb  A(2) - A(3) =   4  A(1) - A(4) =   0  
+      s = +-++++  Gb  A(2) - A(3) =  -4  A(1) - A(4) =   0  
+      s = +-++--  Ga  A(2) - A(3) =   0  A(1) - A(4) =  -8  
+      s = +-+-+-  Gb  A(2) - A(3) =   8  A(1) - A(4) =   0  
+      s = +-+--+  Ga  A(2) - A(3) =  -8  A(1) - A(4) =   4  
+      s = -+++++  Ga  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = -+++--  Gb  A(2) - A(3) =   4  A(1) - A(4) =   4  
+      s = -++-+-  Ga  A(2) - A(3) =  -4  A(1) - A(4) =  -4  
+      s = -++--+  Gb  A(2) - A(3) =  -4  A(1) - A(4) =   0  
+      s = ---+++  Gb  A(2) - A(3) =  -8  A(1) - A(4) =  -4  
+      s = ---+--  Ga  A(2) - A(3) =  -4  A(1) - A(4) =  12  
+      s = ----+-  Gb  A(2) - A(3) =   4  A(1) - A(4) =  -4  
+      s = -----+  Ga  A(2) - A(3) =   4  A(1) - A(4) =   0  
+   D = {2,4}, R = {3,5,6}: [D adj] = 0, E(R) = 1, E(D,R) = 3; only Ps = -; s_R = -
+      s = +++++-  Gb  A(2) - A(3) =  -8  A(1) - A(4) =  -8  
+      s = ++++-+  Ga  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = ++-+++  Ga  A(2) - A(3) =  -8  A(1) - A(4) =   4  
+      s = ++-+--  Gb  A(2) - A(3) =   4  A(1) - A(4) =  -4  
+      s = +-+-+-  Gb  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = -5 -2 0 0 -2
+      s = +-+--+  Ga  A(2) - A(3) =  -8  A(1) - A(4) =   4  
+      s = +---++  Ga  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = +-----  Gb  A(2) - A(3) =  -4  A(1) - A(4) =  -4  
+      s = -++-+-  Ga  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = -++--+  Gb  A(2) - A(3) =  -8  A(1) - A(4) =  -8  
+      s = -+--++  Gb  A(2) - A(3) =   0  A(1) - A(4) =   8  
+      s = -+----  Ga  A(2) - A(3) =  12  A(1) - A(4) =   0  
+      s = --+++-  Ga  A(2) - A(3) =  -4  A(1) - A(4) =   0  
+      s = --++-+  Gb  A(2) - A(3) =   4  A(1) - A(4) =  -4  
+      s = ---+++  Gb  A(2) - A(3) =  -4  A(1) - A(4) =   4  
+      s = ---+--  Ga  A(2) - A(3) =  -8  A(1) - A(4) =   4  
+   D = {2,5}, R = {3,4,6}: [D adj] = 0, E(R) = 1, E(D,R) = 3; only Ps = -; s_R = -
+      s = +++++-  Gb  A(2) - A(3) =  -8  A(1) - A(4) =   0  
+      s = +++-++  Gb  A(2) - A(3) =   8  A(1) - A(4) =  -4  
+      s = ++-+++  Ga  A(2) - A(3) =  -8  A(1) - A(4) =  -4  
+      s = ++--+-  Ga  A(2) - A(3) =  -4  A(1) - A(4) =   4  
+      s = +-++--  Ga  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = -5 2 0 0 2
+      s = +-+--+  Ga  A(2) - A(3) = -16  A(1) - A(4) =  -4  
+      s = +--+-+  Gb  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = +-----  Gb  A(2) - A(3) =   4  A(1) - A(4) =   4  
+      s = -+++--  Gb  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = -++--+  Gb  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = -1 0 0 0 0; CLOSES, A = -1
+      s = -+-+-+  Ga  A(2) - A(3) =   0  A(1) - A(4) =   8  
+      s = -+----  Ga  A(2) - A(3) =   4  A(1) - A(4) =  -8  
+      s = --+++-  Ga  A(2) - A(3) =  -4  A(1) - A(4) =   8  
+      s = --+-++  Ga  A(2) - A(3) =  -4  A(1) - A(4) =   4  
+      s = ---+++  Gb  A(2) - A(3) =  -4  A(1) - A(4) =  -4  
+      s = ----+-  Gb  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+   D = {2,6}, R = {3,4,5}: [D adj] = 0, E(R) = 2, E(D,R) = 2; only Ps = +; s_R = +
+      s = ++++++  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = +-+---  Gc  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = +--+--  I   A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = +---+-  Gc  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = -++---  I   A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = -+-+--  Gc  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = -+--+-  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = --+--+  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = ---+-+  Gc  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = ----++  I   A(2) - A(3) =   0  A(1) - A(4) =  -4  
+   D = {3,4}, R = {2,5,6}: [D adj] = 1, E(R) = 1, E(D,R) = 2; only Ps = +; s_R = -
+      s = +++-+-  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 1 -4 4 4 -4
+      s = +++--+  Gc  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = ++-++-  Gc  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 1 -4 -4 -4 -4; CLOSES, A = 5
+      s = ++-+-+  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = +-+-++  I   A(2) - A(3) =   0  A(1) - A(4) =   8  
+      s = +--+++  Gc  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 1 4 0 0 4
+      s = -++++-  Gc  A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = -+++-+  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = -3 -2 4 4 -2
+      s = --++++  Gc  A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = ------  Gc  A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 5 -2 4 4 -2
+   D = {3,5}, R = {2,4,6}: [D adj] = 0, E(R) = 0, E(D,R) = 4; only Ps = +; s_R = +
+      s = +++-+-  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = ++-+-+  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 5 -4 2 2 -4
+      s = +-+++-  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = -3 4 -2 -2 4
+      s = +-+-++  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = -++---  I   A(2) - A(3) =   0  A(1) - A(4) =  -4  
+      s = -+--+-  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = --++--  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 5 -2 2 2 -2
+      s = --+--+  I   A(2) - A(3) =   0  A(1) - A(4) =   4  
+      s = ---++-  I   A(2) - A(3) =   0  A(1) - A(4) =   0  real; A(0..4) = 5 -2 2 2 -2
+      s = ----++  I   A(2) - A(3) =   0  A(1) - A(4) =  -4  
+   rows: 30 with Ps = +1 (after the normal form of (a)), 48 with Ps = -1; real 12
+tail I: 288 closing words, from the 11 closing representatives of all tails; equal to the enumerated C_I(15) (288 words): True
+tail Ga: 96 closing words, from the 11 closing representatives of all tails; equal to the enumerated C_Ga(15) (96 words): True
+tail Gb: 96 closing words, from the 11 closing representatives of all tails; equal to the enumerated C_Gb(15) (96 words): True
+tail Gc: 432 closing words, from the 11 closing representatives of all tails; equal to the enumerated C_Gc(15) (432 words): True
+all checks passed
+real 44.87
+user 43.85
+sys 0.38
+exit 0

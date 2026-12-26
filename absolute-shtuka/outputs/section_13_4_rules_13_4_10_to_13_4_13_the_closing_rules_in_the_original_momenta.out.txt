@@ -1,0 +1,128 @@
+The rules at 28, 44, 52 and 68 in the original momenta (exact arithmetic).
+
+=== Level 68 (p = 17), half system (1, 2, 3, 4, 5, 6, 7, 8) ===
+  Lemma 13.4.5(ii) on 2000 random tuples: the normalization of 8 beta 0 failures; T^2 = +-F^2 0 failures; S = alpha phi(t) and the tail read from (c, S) 0 failures; S unchanged by m -> um (u = 1 mod 4) 0 failures
+  pairs (c, S) satisfying Rule 68: 96; preimage 6144 tuples (64 each)
+  recorded list: 6144 tuples; image under m -> (c, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(17)| = 6144; every preimage tuple maps by Proposition 13.4.3 into C_G(p): True; preimage = recorded list: True; with m_1 = 1: 192 (quoted 192)
+    case 68             pairs   96  tails {'I': 96}              kappa {1: 96}        stated as given: True
+  kappa over the preimage: {1: 6144}; quoted from Table A.1: {1: 6144}; equal: True
+  the rule set is invariant under rotation, reflection and m -> um: True (scaling on pairs = scaling on tuples: True; rotation permutes S: True; reflection permutes S: False); 2 orbits:
+    at 68 the reflection permutes S and then reverses it at the four ends of the two edges inside the classes: True
+    case 68             orbit  48  e.g. c = (1, 1, 4, 1, 4, 4) S = ----++
+    case 68             orbit  48  e.g. c = (1, 1, 4, 1, 4, 4) S = ++----
+  the recorded decisions at 68: 9 representative placements; data tested per placement [32] (64 = the 16 sign data of each tail; 32 = those of I and Gc, Ga and Gb having no pattern at 13 and 17 by Lemma N.4)
+  at every representative placement the rule picks out exactly the closing sign data: True
+  the closing representatives, (t, alpha, tail) -> (c, S) -> case, kappa:
+    t = (1, 1, 4, 1, 4, 4) alpha = +-+++- I  -> c = (1, 1, 4, 1, 4, 4) S = ----++ -> 68, kappa 1
+    t = (1, 1, 4, 1, 4, 4) alpha = -+++-+ I  -> c = (1, 1, 4, 1, 4, 4) S = ++---- -> 68, kappa 1
+  placements of the types of Lemma N.2: 560 in 9 orbits under the symmetries; each orbit holds exactly one representative placement: True (orbit sizes [8, 24, 48, 48, 48, 96, 96, 96, 96]); every rule pair has such a type: True
+
+=== Level 44 (p = 11), half system (1, 3, 4, 5, 9) ===
+  Lemma 13.4.5(ii) on 2000 random tuples: the normalization of 8 beta 0 failures; T^2 = +-F^2 0 failures; S = alpha phi(t) and the tail read from (c, S) 0 failures; S unchanged by m -> um (u = 1 mod 4) 0 failures
+  pairs (c, S) satisfying Rule 44: 60; preimage 3840 tuples (64 each)
+  recorded list: 3840 tuples; image under m -> (c, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(11)| = 3840; every preimage tuple maps by Proposition 13.4.3 into C_G(p): True; preimage = recorded list: True; with m_1 = 1: 192 (quoted 192)
+    case 44             pairs   60  tails {'Ga': 30, 'Gb': 30}   kappa {11: 60}       stated as given: True
+  kappa over the preimage: {11: 3840}; quoted from Table A.1: {11: 3840}; equal: True
+  the rule set is invariant under rotation, reflection and m -> um: True (scaling on pairs = scaling on tuples: True; rotation permutes S: True; reflection permutes S: True); 1 orbits:
+    case 44             orbit  60  e.g. c = (1, 1, 3, 5, 1, 4) S = ++---+
+  the recorded decisions at 44: 10 representative placements; data tested per placement [64] (64 = the 16 sign data of each tail; 32 = those of I and Gc, Ga and Gb having no pattern at 13 and 17 by Lemma N.4)
+  at every representative placement the rule picks out exactly the closing sign data: True
+  the closing representatives, (t, alpha, tail) -> (c, S) -> case, kappa:
+    t = (1, 1, 3, 5, 1, 4) alpha = ++---+ Gb -> c = (1, 1, 3, 5, 1, 4) S = ++---+ -> 44, kappa 11
+  placements of the types of Lemma N.2: 600 in 10 orbits under the symmetries; each orbit holds exactly one representative placement: True (orbit sizes [60, 60, 60, 60, 60, 60, 60, 60, 60, 60]); every rule pair has such a type: True
+
+=== Level 28 (p = 7), half system (1, 2, 4) ===
+  Lemma 13.4.5(ii) on 2000 random tuples: the normalization of 8 beta 0 failures; T^2 = +-F^2 0 failures; S = alpha phi(t) and the tail read from (c, S) 0 failures; S unchanged by m -> um (u = 1 mod 4) 0 failures
+  pairs (c, S) satisfying Rule 28: 288; preimage 18432 tuples (64 each)
+  recorded list: 18432 tuples; image under m -> (c, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(7)| = 18432; every preimage tuple maps by Proposition 13.4.3 into C_G(p): True; preimage = recorded list: True; with m_1 = 1: 1536 (quoted 1536)
+    case 28a            pairs   36  tails {'Ga': 18, 'Gb': 18}   kappa {7: 36}        stated as given: True
+    case 28b-I          pairs   12  tails {'I': 12}              kappa {25: 12}       stated as given: True
+    case 28b-alt-63     pairs   12  tails {'Ga': 6, 'Gb': 6}     kappa {63: 12}       stated as given: True
+    case 28b-alt-7      pairs   12  tails {'Ga': 6, 'Gb': 6}     kappa {7: 12}        stated as given: True
+    case 28b-const-Gc   pairs   48  tails {'Gc': 48}             kappa {49: 48}       stated as given: True
+    case 28c-i          pairs   36  tails {'Ga': 18, 'Gb': 18}   kappa {63: 36}       stated as given: True
+    case 28c-ii         pairs   36  tails {'Ga': 18, 'Gb': 18}   kappa {7: 36}        stated as given: True
+    case 28c-iii        pairs   36  tails {'Gc': 36}             kappa {49: 36}       stated as given: True
+    case 28d            pairs   36  tails {'Ga': 18, 'Gb': 18}   kappa {63: 36}       stated as given: True
+    case 28e-Gc         pairs    6  tails {'Gc': 6}              kappa {49: 6}        stated as given: True
+    case 28e-I          pairs    6  tails {'I': 6}               kappa {81: 6}        stated as given: True
+    case 28e-alt        pairs   12  tails {'Ga': 6, 'Gb': 6}     kappa {175: 12}      stated as given: True
+  kappa over the preimage: {7: 5376, 25: 768, 49: 5760, 63: 5376, 81: 384, 175: 768}; quoted from Table A.1: {7: 5376, 25: 768, 49: 5760, 63: 5376, 81: 384, 175: 768}; equal: True
+  the rule set is invariant under rotation, reflection and m -> um: True (scaling on pairs = scaling on tuples: True; rotation permutes S: True; reflection permutes S: True); 13 orbits:
+    case 28a            orbit  36  e.g. c = (1, 1, 1, 1, 1, 2) S = --++-+
+    case 28b-I          orbit  12  e.g. c = (1, 1, 2, 2, 4, 4) S = ++++++
+    case 28b-alt-63     orbit  12  e.g. c = (1, 1, 2, 2, 4, 4) S = +-+-+-
+    case 28b-alt-7      orbit  12  e.g. c = (1, 1, 2, 2, 4, 4) S = -+-+-+
+    case 28b-const-Gc   orbit  36  e.g. c = (1, 1, 2, 2, 4, 4) S = --++++
+    case 28b-const-Gc   orbit  12  e.g. c = (1, 1, 2, 2, 4, 4) S = ------
+    case 28c-i          orbit  36  e.g. c = (1, 1, 2, 4, 2, 4) S = ----+-
+    case 28c-ii         orbit  36  e.g. c = (1, 1, 2, 4, 2, 4) S = ---+++
+    case 28c-iii        orbit  36  e.g. c = (1, 1, 2, 4, 2, 4) S = -++++-
+    case 28d            orbit  36  e.g. c = (1, 1, 2, 4, 4, 2) S = +++-++
+    case 28e-Gc         orbit   6  e.g. c = (1, 2, 4, 1, 2, 4) S = ------
+    case 28e-I          orbit   6  e.g. c = (1, 2, 4, 1, 2, 4) S = ++++++
+    case 28e-alt        orbit  12  e.g. c = (1, 2, 4, 1, 2, 4) S = -+-+-+
+  the recorded decisions at 28: 6 representative placements; data tested per placement [64] (64 = the 16 sign data of each tail; 32 = those of I and Gc, Ga and Gb having no pattern at 13 and 17 by Lemma N.4)
+  at every representative placement the rule picks out exactly the closing sign data: True
+  the closing representatives, (t, alpha, tail) -> (c, S) -> case, kappa:
+    t = (1, 1, 1, 1, 1, 2) alpha = --++-+ Gb -> c = (1, 1, 1, 1, 1, 2) S = --++-+ -> 28a, kappa 7
+    t = (1, 1, 1, 1, 1, 2) alpha = -++--+ Gb -> c = (1, 1, 1, 1, 1, 2) S = -++--+ -> 28a, kappa 7
+    t = (1, 1, 2, 2, 3, 3) alpha = -++--- I  -> c = (1, 1, 2, 2, 4, 4) S = ++++++ -> 28b-I, kappa 25
+    t = (1, 1, 2, 2, 3, 3) alpha = -+-+-- Gc -> c = (1, 1, 2, 2, 4, 4) S = ++--++ -> 28b-const-Gc, kappa 49
+    t = (1, 1, 2, 2, 3, 3) alpha = +--+++ Gc -> c = (1, 1, 2, 2, 4, 4) S = ------ -> 28b-const-Gc, kappa 49
+    t = (1, 1, 2, 2, 3, 3) alpha = -++-++ Gc -> c = (1, 1, 2, 2, 4, 4) S = ++++-- -> 28b-const-Gc, kappa 49
+    t = (1, 1, 2, 2, 3, 3) alpha = +-+--- Gc -> c = (1, 1, 2, 2, 4, 4) S = --++++ -> 28b-const-Gc, kappa 49
+    t = (1, 1, 2, 2, 3, 3) alpha = ++--+- Ga -> c = (1, 1, 2, 2, 4, 4) S = -+-+-+ -> 28b-alt-7, kappa 7
+    t = (1, 1, 2, 2, 3, 3) alpha = --++-+ Gb -> c = (1, 1, 2, 2, 4, 4) S = +-+-+- -> 28b-alt-63, kappa 63
+    t = (1, 1, 2, 3, 2, 3) alpha = ++-++- Gc -> c = (1, 1, 2, 4, 2, 4) S = -++++- -> 28c-iii, kappa 49
+    t = (1, 1, 2, 3, 2, 3) alpha = +-+-+- Gb -> c = (1, 1, 2, 4, 2, 4) S = ----+- -> 28c-i, kappa 63
+    t = (1, 1, 2, 3, 2, 3) alpha = +-++++ Gb -> c = (1, 1, 2, 4, 2, 4) S = ---+++ -> 28c-ii, kappa 7
+    t = (1, 1, 2, 3, 3, 2) alpha = ++--+- Ga -> c = (1, 1, 2, 4, 4, 2) S = ++++-+ -> 28d, kappa 63
+    t = (1, 1, 2, 3, 3, 2) alpha = ++-+-- Gb -> c = (1, 1, 2, 4, 4, 2) S = +++-++ -> 28d, kappa 63
+    t = (1, 2, 3, 1, 2, 3) alpha = --+--+ I  -> c = (1, 2, 4, 1, 2, 4) S = ++++++ -> 28e-I, kappa 81
+    t = (1, 2, 3, 1, 2, 3) alpha = ++-++- Gc -> c = (1, 2, 4, 1, 2, 4) S = ------ -> 28e-Gc, kappa 49
+    t = (1, 2, 3, 1, 2, 3) alpha = +---++ Ga -> c = (1, 2, 4, 1, 2, 4) S = -+-+-+ -> 28e-alt, kappa 175
+    t = (1, 2, 3, 1, 2, 3) alpha = -+++-- Gb -> c = (1, 2, 4, 1, 2, 4) S = +-+-+- -> 28e-alt, kappa 175
+  placements of the types of Lemma N.2: 108 in 6 orbits under the symmetries; each orbit holds exactly one representative placement: True (orbit sizes [6, 12, 18, 18, 18, 36]); every rule pair has such a type: True
+
+=== Level 52 (p = 13), half system (1, 2, 4, 8, 3, 6) ===
+  Lemma 13.4.5(ii) on 2000 random tuples: the normalization of 8 beta 0 failures; T^2 = +-F^2 0 failures; S = alpha phi(t) and the tail read from (c, S) 0 failures; S unchanged by m -> um (u = 1 mod 4) 0 failures
+  pairs (c, S) satisfying Rule 52: 228; preimage 14592 tuples (64 each)
+  recorded list: 14592 tuples; image under m -> (c, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(13)| = 14592; every preimage tuple maps by Proposition 13.4.3 into C_G(p): True; preimage = recorded list: True; with m_1 = 1: 608 (quoted 608)
+    case 52i-Gc         pairs   12  tails {'Gc': 12}             kappa {13: 12}       stated as given: True
+    case 52i-I          pairs   12  tails {'I': 12}              kappa {9: 12}        stated as given: True
+    case 52ii-2         pairs   72  tails {'I': 72}              kappa {9: 72}        stated as given: True
+    case 52ii-45        pairs   36  tails {'Gc': 36}             kappa {117: 36}      stated as given: True
+    case 52iii          pairs   24  tails {'Gc': 24}             kappa {13: 24}       stated as given: True
+    case 52iv           pairs   72  tails {'Gc': 72}             kappa {13: 72}       stated as given: True
+  kappa over the preimage: {9: 5376, 13: 6912, 117: 2304}; quoted from Table A.1: {9: 5376, 13: 6912, 117: 2304}; equal: True
+  the rule set is invariant under rotation, reflection and m -> um: True (scaling on pairs = scaling on tuples: True; rotation permutes S: True; reflection permutes S: True); 7 orbits:
+    case 52i-Gc         orbit  12  e.g. c = (1, 2, 4, 8, 3, 6) S = ++++++
+    case 52i-I          orbit  12  e.g. c = (1, 2, 4, 8, 3, 6) S = ------
+    case 52ii-2         orbit  36  e.g. c = (1, 2, 3, 8, 6, 4) S = ++++--
+    case 52ii-2         orbit  36  e.g. c = (1, 3, 2, 8, 6, 4) S = ++++--
+    case 52ii-45        orbit  36  e.g. c = (1, 2, 6, 4, 3, 8) S = +----+
+    case 52iii          orbit  24  e.g. c = (1, 2, 3, 6, 4, 8) S = ------
+    case 52iv           orbit  72  e.g. c = (1, 2, 6, 8, 4, 3) S = +--+--
+  the recorded decisions at 52: 14 representative placements; data tested per placement [32] (64 = the 16 sign data of each tail; 32 = those of I and Gc, Ga and Gb having no pattern at 13 and 17 by Lemma N.4)
+  at every representative placement the rule picks out exactly the closing sign data: True
+  the closing representatives, (t, alpha, tail) -> (c, S) -> case, kappa:
+    t = (1, 2, 3, 5, 6, 4) alpha = -++--- I  -> c = (1, 2, 3, 8, 6, 4) j = (0, 1, 4, 3, 5, 2) S = ++++-- -> 52ii-2, kappa 9
+    t = (1, 2, 3, 6, 4, 5) alpha = ---+-+ Gc -> c = (1, 2, 3, 6, 4, 8) j = (0, 1, 4, 5, 2, 3) S = ------ -> 52iii, kappa 13
+    t = (1, 2, 4, 5, 3, 6) alpha = +-+-++ I  -> c = (1, 2, 4, 8, 3, 6) j = (0, 1, 2, 3, 4, 5) S = ------ -> 52i-I, kappa 9
+    t = (1, 2, 4, 5, 3, 6) alpha = -+-+-- Gc -> c = (1, 2, 4, 8, 3, 6) j = (0, 1, 2, 3, 4, 5) S = ++++++ -> 52i-Gc, kappa 13
+    t = (1, 2, 5, 6, 3, 4) alpha = +---+- Gc -> c = (1, 2, 8, 6, 3, 4) j = (0, 1, 3, 5, 4, 2) S = -+--+- -> 52iv, kappa 13
+    t = (1, 2, 6, 4, 3, 5) alpha = +-++-+ Gc -> c = (1, 2, 6, 4, 3, 8) j = (0, 1, 5, 2, 4, 3) S = +----+ -> 52ii-45, kappa 117
+    t = (1, 3, 2, 5, 6, 4) alpha = --++-- I  -> c = (1, 3, 2, 8, 6, 4) j = (0, 4, 1, 3, 5, 2) S = ++++-- -> 52ii-2, kappa 9
+  placements of the types of Lemma N.2: 720 in 14 orbits under the symmetries; each orbit holds exactly one representative placement: True (orbit sizes [12, 24, 36, 36, 36, 36, 36, 72, 72, 72, 72, 72, 72, 72]); every rule pair has such a type: True
+
+FAIL lines: 0
+ALL CHECKS PASSED
+real 54.24
+user 52.94
+sys 0.48
+exit 0

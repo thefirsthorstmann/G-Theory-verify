@@ -1,0 +1,30 @@
+== A. the rings S' = S (x) O_E' and the Frobenius phi^5 (x) 1
+  PASS  x^5 + x^2 + 1 irreducible over F_2, no root in F_2, gcd(5,6) = gcd(5,12) = 1: irreducible over F_64, F_64 (x) F_32 = F_(2^30); w^32 = w in F_32; sigma^5 has order 6 on F_64 and 6 on F_(2^30), fixed field F_(2^5)
+
+== B. the count over K'
+  PASS  [K' : Q_2] = 60, [E' : Q_2] = 10, [K' : E'] = 6; jump -2: dim_E' H^1_f(G_K', U) = 6; jump +2: 0; rank G_5 - 6 = 6
+
+== C. the Lubin-Tate series pi_0 X + X^32 and the residual realization of L'
+  PASS  f(zeta X) = zeta f(X) modulo Phi_31; f(X) = X (X^31 + pi_0); (-1)^31 = -1, so -pi_0^(1/31) is a root and the reduction of chi_LT is the Kummer character of order 31; x = u^(-1/31) solves x^32 u = x
+
+== D. X^31 - pi_0, mu_31 in K', and the scalar kappa^2
+  PASS  X^31 - pi_0 Eisenstein over O_K'; 31 | 2^30 - 1 (order of 2 mod 31 is 5); in F_32 the class w of x has order 31, w^2 != 1 and w^2 - 1 is a unit
+
+== E. the pro-2 closure
+  PASS  31 divides no 2^n * 2^(n-1) (n <= 60); [K' : K] = 5 is prime to every 2^n
+
+== F. the length identity and its sharpness for q = 32
+  PASS  S'/(pi_0, u^32) has length 32; u^h * u lies in (u^32) exactly when h >= 31 = q - 1
+
+== G. the criterion of Pham and Yin over K', p = 2
+  PASS  six embeddings above tau_0; sums 1 at six residue embeddings and 0 at 24, all <= p - 1 = 1, strict at 24: the criterion applies
+
+== H. the trace form of W(F_32)/Z_2
+  PASS  discriminant of x^5 + x^2 + 1 = 3233, odd: the trace form is perfect over Z_2
+
+FAILS 0
+time 0.0 s
+real 0.45
+user 0.38
+sys 0.07
+exit 0

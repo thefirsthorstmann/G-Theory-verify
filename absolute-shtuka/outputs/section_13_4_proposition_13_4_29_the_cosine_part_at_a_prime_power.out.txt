@@ -1,0 +1,20 @@
+terms with l = 1: 24, with l = 3: 8; their weights are +-1: True; |sum of the weights| = 16
+N' = 3: relations of dimension 1 = N'/q, spanned by the 1 coset sums of 3 terms each: True
+N' = 5: relations of dimension 1 = N'/q, spanned by the 1 coset sums of 5 terms each: True
+N' = 7: relations of dimension 1 = N'/q, spanned by the 1 coset sums of 7 terms each: True
+N' = 9: relations of dimension 3 = N'/q, spanned by the 3 coset sums of 3 terms each: True
+N =  3 (odd part 3, a prime power): tuples 64, with C = 0: 0
+N =  5 (odd part 5, a prime power): tuples 4096, with C = 0: 0
+N =  6 (odd part 3, a prime power): tuples 64, with C = 0: 0
+N =  7 (odd part 7, a prime power): tuples 46656, with C = 0: 0
+N =  9 (odd part 9, a prime power): tuples 46656, with C = 0: 0
+N = 10 (odd part 5, a prime power): tuples 4096, with C = 0: 0
+N = 14 (odd part 7, a prime power): tuples 46656, with C = 0: 0
+N = 18 (odd part 9, a prime power): tuples 46656, with C = 0: 0
+N = 15 (odd part 15, two primes): tuples 262144, with C = 0: 3072
+N = 21 (odd part 21, two primes): tuples 2985984, with C = 0: 0
+ALL HOLD: False
+real 19.89
+user 19.40
+sys 0.45
+exit 0

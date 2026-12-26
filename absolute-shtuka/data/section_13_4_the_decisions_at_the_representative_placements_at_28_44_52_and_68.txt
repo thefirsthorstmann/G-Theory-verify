@@ -1,0 +1,1986 @@
+
+=== p = 17 (level 68), type (1, 1, 1, 4, 4, 4), tails I, class order [0, 2, 8, 1, 4, 6, 7, 3, 5]
+-- placement (1, 1, 1, 4, 4, 4) (orbit size 6)
+   I  ++++++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +++-+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  ++-+-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  ++----  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  +-+++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  +-+-++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  +--+--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +----+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  -+++-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  -++---  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  -+-+++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  -+--+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  --++--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  --+--+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  ---++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  ----++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   summary: 0 closing; failures by class {1: 8, 8: 8}
+-- placement (1, 1, 4, 1, 4, 4) (orbit size 12)
+   I  ++++++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  +++-+-  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=-3
+   I  ++-+-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  ++----  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=-3
+   I  +-+++-  CLOSES  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1 M(7)=1 M(3)=1 M(5)=1  pattern ('rational', 1, 1, 0)
+   I  +-+-++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  +--+--  fails at class 7:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1 M(7)=-3
+   I  +----+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  -+++-+  CLOSES  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1 M(7)=1 M(3)=1 M(5)=1  pattern ('rational', 1, 1, 0)
+   I  -++---  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  -+-+++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-3
+   I  -+--+-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  --++--  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  --+--+  fails at class 4:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=-3
+   I  ---++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   I  ----++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-3
+   summary: 2 closing; failures by class {1: 2, 4: 1, 6: 2, 7: 1, 8: 8}
+-- placement (1, 4, 1, 4, 1, 4) (orbit size 2)
+   I  ++++++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  +++-+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  ++-+-+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  ++----  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +-+++-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +-+-++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +--+--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  +----+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  -+++-+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  -++---  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  -+-+++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   I  -+--+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  --++--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  --+--+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  ---++-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   I  ----++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   summary: 0 closing; failures by class {1: 16}
+
+=== p = 17 (level 68), type (1, 1, 1, 4, 4, 4), tails Gc, class order [0, 2, 8, 1, 4, 6, 7, 3, 5]
+-- placement (1, 1, 1, 4, 4, 4) (orbit size 6)
+   Gc ++++--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc +++--+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc ++-++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ++--++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +-++-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +-+---  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +--+++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc +---+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   Gc -++++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -++-++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -+-+--  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc -+---+  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc --++++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-1
+   Gc --+-+-  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=3
+   Gc ---+-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ------  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   summary: 0 closing; failures by class {1: 8, 8: 8}
+-- placement (1, 1, 4, 1, 4, 4) (orbit size 12)
+   Gc ++++--  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +++--+  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=-3
+   Gc ++-++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ++--++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-3
+   Gc +-++-+  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1
+   Gc +-+---  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +--+++  fails at class 1:  M(0)=0 M(2)=1 M(8)=1 M(1)=-3
+   Gc +---+-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -++++-  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1
+   Gc -++-++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -+-+--  fails at class 6:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=1 M(6)=1
+   Gc -+---+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc --++++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc --+-+-  fails at class 4:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=-3
+   Gc ---+-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ------  fails at class 4:  M(0)=0 M(2)=1 M(8)=1 M(1)=1 M(4)=-3
+   summary: 0 closing; failures by class {1: 2, 4: 2, 6: 4, 8: 8}
+-- placement (1, 4, 1, 4, 1, 4) (orbit size 2)
+   Gc ++++--  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +++--+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ++-++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ++--++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +-++-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +-+---  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +--+++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc +---+-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -++++-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -++-++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -+-+--  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc -+---+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc --++++  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc --+-+-  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ---+-+  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   Gc ------  fails at class 8:  M(0)=0 M(2)=1 M(8)=-1
+   summary: 0 closing; failures by class {8: 16}
+
+=== p = 17 (level 68), type (1, 1, 1, 2, 2, 8), tails I, class order [0, 1, 2, 3, 4, 5, 6, 7, 8]
+-- placement (1, 1, 1, 2, 2, 8) (orbit size 12)
+   I  ++++++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=3
+   I  +++-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++-+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  -+++-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=-1
+   I  -+--+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=-1
+   I  ---++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 3}
+-- placement (1, 1, 1, 2, 8, 2) (orbit size 6)
+   I  ++++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  +++-+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  ++-+-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=1 M(5)=3
+   I  +-+-++  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=1 M(5)=3
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+++-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  -+--+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ---++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   summary: 0 closing; failures by class {2: 8, 3: 6, 5: 2}
+-- placement (1, 1, 2, 1, 2, 8) (orbit size 12)
+   I  ++++++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=3
+   I  +++-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++-+-+  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=3
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  -+++-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  -+--+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  ---++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   summary: 0 closing; failures by class {2: 8, 3: 6, 4: 2}
+-- placement (1, 1, 2, 1, 8, 2) (orbit size 12)
+   I  ++++++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=3
+   I  +++-+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  ++-+-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  +-+-++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=-1
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+++-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  -+--+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=-1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ---++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 3}
+-- placement (1, 1, 2, 2, 1, 8) (orbit size 12)
+   I  ++++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  +++-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++-+-+  fails at class 6:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=1 M(5)=1 M(6)=-3
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  -+++-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=1 M(5)=-3
+   I  -+--+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=1 M(4)=-3
+   I  ---++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 1, 5: 1, 6: 1}
+-- placement (1, 2, 1, 2, 1, 8) (orbit size 6)
+   I  ++++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  +++-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ++-+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  ++----  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +-+-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  +--+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  +----+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  -+++-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  -++---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   I  -+--+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   I  ---++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   I  ----++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1
+   summary: 0 closing; failures by class {2: 8, 3: 8}
+
+=== p = 17 (level 68), type (1, 1, 1, 2, 2, 8), tails Gc, class order [0, 1, 2, 3, 4, 5, 6, 7, 8]
+-- placement (1, 1, 1, 2, 2, 8) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=1
+   Gc +-++-+  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --+-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ---+-+  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-3
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 1, 5: 2}
+-- placement (1, 1, 1, 2, 8, 2) (orbit size 6)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++-++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ++--++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc +---+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc -++++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc --++++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc --+-+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc ---+-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 4, 4: 4}
+-- placement (1, 1, 2, 1, 2, 8) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=3
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 6:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=-1 M(6)=-3
+   Gc +-++-+  fails at class 6:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=-1 M(6)=1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=-5
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --+-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ---+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 4, 5: 2, 6: 2}
+-- placement (1, 1, 2, 1, 8, 2) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++-++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ++--++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 6:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=-1 M(6)=1
+   Gc +---+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -++++-  fails at class 5:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=1 M(5)=3
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   Gc --+-+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-3
+   Gc ---+-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 1, 5: 1, 6: 1}
+-- placement (1, 1, 2, 2, 1, 8) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=3
+   Gc +-++-+  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=3
+   Gc --++++  fails at class 4:  M(0)=0 M(1)=1 M(2)=1 M(3)=-1 M(4)=-1
+   Gc --+-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ---+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 5, 4: 3}
+-- placement (1, 2, 1, 2, 1, 8) (orbit size 6)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +++--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   Gc +-++-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc +--+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=-3
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc --+-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   Gc ---+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=1 M(3)=1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {2: 8, 3: 8}
+
+=== p = 11 (level 44), type (1, 1, 1, 3, 4, 5), tails I, class order [1, 2, 4, 0, 3, 5]
+-- placement (1, 1, 1, 3, 4, 5) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=-1 M(2)=5
+   I  +++-+-  fails at class 1:  M(1)=3
+   I  ++-+-+  fails at class 1:  M(1)=5
+   I  ++----  fails at class 1:  M(1)=-3
+   I  +-+++-  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+-++  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=3
+   I  +--+--  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=-2
+   I  +----+  fails at class 1:  M(1)=-3
+   I  -+++-+  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-1
+   I  -+-+++  fails at class 2:  M(1)=-1 M(2)=1
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 2:  M(1)=1 M(2)=-1
+   I  ---++-  fails at class 2:  M(1)=-1 M(2)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-5
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 7, 4: 2}
+-- placement (1, 1, 1, 3, 5, 4) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=-1 M(2)=5
+   I  +++-+-  fails at class 2:  M(1)=1 M(2)=3
+   I  ++-+-+  fails at class 1:  M(1)=3
+   I  ++----  fails at class 2:  M(1)=1 M(2)=-1
+   I  +-+++-  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   I  +-+-++  fails at class 1:  M(1)=3
+   I  +--+--  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=-2
+   I  +----+  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   I  -+++-+  fails at class 1:  M(1)=3
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-1
+   I  -+-+++  fails at class 1:  M(1)=3
+   I  -+--+-  fails at class 1:  M(1)=5
+   I  --++--  fails at class 4:  M(1)=1 M(2)=1 M(4)=-3
+   I  --+--+  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=5
+   I  ---++-  fails at class 1:  M(1)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-5
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 5, 4: 4}
+-- placement (1, 1, 1, 4, 3, 5) (orbit size 12)
+   I  ++++++  fails at class 1:  M(1)=-3
+   I  +++-+-  fails at class 1:  M(1)=3
+   I  ++-+-+  fails at class 1:  M(1)=5
+   I  ++----  fails at class 1:  M(1)=-5
+   I  +-+++-  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  +-+-++  fails at class 2:  M(1)=-1 M(2)=1
+   I  +--+--  fails at class 2:  M(1)=1 M(2)=-1
+   I  +----+  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=-1
+   I  -++---  fails at class 0:  M(1)=-1 M(2)=-1 M(4)=-1 M(0)=-2
+   I  -+-+++  fails at class 1:  M(1)=-3
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 1:  M(1)=3
+   I  ---++-  fails at class 2:  M(1)=1 M(2)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {0: 1, 1: 8, 2: 5, 4: 2}
+-- placement (1, 1, 3, 1, 4, 5) (orbit size 12)
+   I  ++++++  fails at class 1:  M(1)=3
+   I  +++-+-  fails at class 2:  M(1)=-1 M(2)=3
+   I  ++-+-+  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=2
+   I  ++----  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   I  +-+++-  fails at class 1:  M(1)=3
+   I  +-+-++  fails at class 1:  M(1)=3
+   I  +--+--  fails at class 1:  M(1)=5
+   I  +----+  fails at class 2:  M(1)=1 M(2)=-3
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=3
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-1
+   I  -+-+++  fails at class 2:  M(1)=-1 M(2)=1
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 2:  M(1)=1 M(2)=-1
+   I  ---++-  fails at class 2:  M(1)=-1 M(2)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 8, 4: 1}
+-- placement (1, 1, 3, 1, 5, 4) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=-1 M(2)=3
+   I  +++-+-  fails at class 2:  M(1)=1 M(2)=3
+   I  ++-+-+  fails at class 1:  M(1)=3
+   I  ++----  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   I  +-+++-  fails at class 2:  M(1)=1 M(2)=3
+   I  +-+-++  fails at class 1:  M(1)=3
+   I  +--+--  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   I  +----+  fails at class 2:  M(1)=-1 M(2)=-3
+   I  -+++-+  fails at class 2:  M(1)=-1 M(2)=3
+   I  -++---  fails at class 1:  M(1)=-3
+   I  -+-+++  fails at class 2:  M(1)=-1 M(2)=1
+   I  -+--+-  fails at class 2:  M(1)=1 M(2)=-3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 1:  M(1)=3
+   I  ---++-  fails at class 2:  M(1)=1 M(2)=-3
+   I  ----++  fails at class 1:  M(1)=-5
+   summary: 0 closing; failures by class {1: 6, 2: 8, 4: 2}
+-- placement (1, 1, 3, 4, 1, 5) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=1 M(2)=3
+   I  +++-+-  fails at class 2:  M(1)=-1 M(2)=3
+   I  ++-+-+  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  ++----  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 1:  M(1)=-3
+   I  +-+-++  fails at class 1:  M(1)=3
+   I  +--+--  fails at class 1:  M(1)=5
+   I  +----+  fails at class 1:  M(1)=-5
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=-1
+   I  -++---  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=-3
+   I  -+-+++  fails at class 1:  M(1)=-3
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 1:  M(1)=3
+   I  ---++-  fails at class 2:  M(1)=1 M(2)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {1: 8, 2: 6, 4: 2}
+-- placement (1, 1, 3, 5, 1, 4) (orbit size 12)
+   I  ++++++  fails at class 1:  M(1)=-3
+   I  +++-+-  fails at class 1:  M(1)=3
+   I  ++-+-+  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  ++----  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(1)=-1 M(2)=3
+   I  +-+-++  fails at class 2:  M(1)=1 M(2)=3
+   I  +--+--  fails at class 1:  M(1)=3
+   I  +----+  fails at class 1:  M(1)=-3
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=-1
+   I  -++---  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=-3
+   I  -+-+++  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  -+--+-  fails at class 2:  M(1)=-1 M(2)=1
+   I  --++--  fails at class 1:  M(1)=-5
+   I  --+--+  fails at class 1:  M(1)=5
+   I  ---++-  fails at class 1:  M(1)=3
+   I  ----++  fails at class 1:  M(1)=-3
+   summary: 0 closing; failures by class {1: 8, 2: 5, 4: 3}
+-- placement (1, 1, 4, 1, 3, 5) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=1 M(2)=3
+   I  +++-+-  fails at class 2:  M(1)=1 M(2)=3
+   I  ++-+-+  fails at class 1:  M(1)=3
+   I  ++----  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 1:  M(1)=5
+   I  +-+-++  fails at class 2:  M(1)=1 M(2)=-1
+   I  +--+--  fails at class 1:  M(1)=3
+   I  +----+  fails at class 1:  M(1)=3
+   I  -+++-+  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-3
+   I  -+-+++  fails at class 2:  M(1)=-1 M(2)=3
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 2:  M(1)=1 M(2)=-3
+   I  ---++-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=-3
+   I  ----++  fails at class 0:  M(1)=-1 M(2)=-1 M(4)=-1 M(0)=2
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 7, 4: 2}
+-- placement (1, 1, 4, 3, 1, 5) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=1 M(2)=3
+   I  +++-+-  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=2
+   I  ++-+-+  fails at class 1:  M(1)=3
+   I  ++----  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 1:  M(1)=-3
+   I  +-+-++  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   I  +--+--  fails at class 1:  M(1)=3
+   I  +----+  fails at class 1:  M(1)=-5
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=-1
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-3
+   I  -+-+++  fails at class 2:  M(1)=-1 M(2)=3
+   I  -+--+-  fails at class 1:  M(1)=3
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 2:  M(1)=1 M(2)=-3
+   I  ---++-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=-3
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 7, 4: 2}
+-- placement (1, 3, 1, 4, 1, 5) (orbit size 12)
+   I  ++++++  fails at class 2:  M(1)=1 M(2)=5
+   I  +++-+-  fails at class 2:  M(1)=-1 M(2)=5
+   I  ++-+-+  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=-2
+   I  ++----  fails at class 2:  M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 2:  M(1)=1 M(2)=3
+   I  +-+-++  fails at class 2:  M(1)=-1 M(2)=3
+   I  +--+--  fails at class 2:  M(1)=1 M(2)=-1
+   I  +----+  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   I  -+++-+  fails at class 1:  M(1)=5
+   I  -++---  fails at class 1:  M(1)=-5
+   I  -+-+++  fails at class 4:  M(1)=1 M(2)=1 M(4)=5
+   I  -+--+-  fails at class 2:  M(1)=-1 M(2)=1
+   I  --++--  fails at class 1:  M(1)=-3
+   I  --+--+  fails at class 1:  M(1)=3
+   I  ---++-  fails at class 2:  M(1)=1 M(2)=-1
+   I  ----++  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=-3
+   summary: 0 closing; failures by class {0: 1, 1: 4, 2: 8, 4: 3}
+
+=== p = 11 (level 44), type (1, 1, 1, 3, 4, 5), tails Gc, class order [1, 2, 4, 0, 3, 5]
+-- placement (1, 1, 1, 3, 4, 5) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=5
+   Gc +++--+  fails at class 1:  M(1)=-3
+   Gc ++-++-  fails at class 1:  M(1)=-5
+   Gc ++--++  fails at class 1:  M(1)=3
+   Gc +-++-+  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc +-+---  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +--+++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +---+-  fails at class 1:  M(1)=3
+   Gc -++++-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -++-++  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=3
+   Gc -+-+--  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=6
+   Gc -+---+  fails at class 1:  M(1)=-3
+   Gc --++++  fails at class 1:  M(1)=3
+   Gc --+-+-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=5
+   Gc ---+-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gc ------  fails at class 2:  M(1)=1 M(2)=-5
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 6, 4: 3}
+-- placement (1, 1, 1, 3, 5, 4) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=5
+   Gc +++--+  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ++-++-  fails at class 1:  M(1)=-3
+   Gc ++--++  fails at class 0:  M(1)=-1 M(2)=-1 M(4)=-1 M(0)=-2
+   Gc +-++-+  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +---+-  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -++++-  fails at class 1:  M(1)=-3
+   Gc -++-++  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=3
+   Gc -+-+--  fails at class 1:  M(1)=-3
+   Gc -+---+  fails at class 1:  M(1)=-5
+   Gc --++++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc --+-+-  fails at class 2:  M(1)=1 M(2)=-1
+   Gc ---+-+  fails at class 1:  M(1)=3
+   Gc ------  fails at class 2:  M(1)=1 M(2)=-5
+   summary: 0 closing; failures by class {0: 1, 1: 6, 2: 8, 4: 1}
+-- placement (1, 1, 1, 4, 3, 5) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=3
+   Gc +++--+  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ++-++-  fails at class 1:  M(1)=-3
+   Gc ++--++  fails at class 1:  M(1)=3
+   Gc +-++-+  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +-+---  fails at class 0:  M(1)=-1 M(2)=-1 M(4)=-1 M(0)=6
+   Gc +--+++  fails at class 1:  M(1)=-3
+   Gc +---+-  fails at class 1:  M(1)=3
+   Gc -++++-  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   Gc -++-++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -+-+--  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -+---+  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc --++++  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=-2
+   Gc --+-+-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc ---+-+  fails at class 2:  M(1)=1 M(2)=-5
+   Gc ------  fails at class 2:  M(1)=-1 M(2)=-5
+   summary: 0 closing; failures by class {0: 2, 1: 4, 2: 8, 4: 2}
+-- placement (1, 1, 3, 1, 4, 5) (orbit size 12)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 2:  M(1)=1 M(2)=3
+   Gc ++-++-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +-++-+  fails at class 1:  M(1)=-3
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 1:  M(1)=-5
+   Gc +---+-  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc -++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc -++-++  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc -+-+--  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   Gc -+---+  fails at class 1:  M(1)=-3
+   Gc --++++  fails at class 1:  M(1)=3
+   Gc --+-+-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=3
+   Gc ---+-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gc ------  fails at class 2:  M(1)=1 M(2)=-3
+   summary: 0 closing; failures by class {1: 6, 2: 7, 4: 3}
+-- placement (1, 1, 3, 1, 5, 4) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=3
+   Gc +++--+  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ++-++-  fails at class 1:  M(1)=-3
+   Gc ++--++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +-++-+  fails at class 2:  M(1)=-1 M(2)=3
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +---+-  fails at class 2:  M(1)=1 M(2)=-3
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gc -++-++  fails at class 1:  M(1)=3
+   Gc -+-+--  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   Gc -+---+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc --++++  fails at class 1:  M(1)=3
+   Gc --+-+-  fails at class 1:  M(1)=-3
+   Gc ---+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc ------  fails at class 1:  M(1)=5
+   summary: 0 closing; failures by class {1: 6, 2: 9, 4: 1}
+-- placement (1, 1, 3, 4, 1, 5) (orbit size 12)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 1:  M(1)=3
+   Gc ++-++-  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=2
+   Gc ++--++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +-++-+  fails at class 1:  M(1)=-3
+   Gc +-+---  fails at class 1:  M(1)=3
+   Gc +--+++  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc +---+-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gc -++-++  fails at class 2:  M(1)=-1 M(2)=3
+   Gc -+-+--  fails at class 2:  M(1)=1 M(2)=-3
+   Gc -+---+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc ---+-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gc ------  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {0: 1, 1: 4, 2: 9, 4: 2}
+-- placement (1, 1, 3, 5, 1, 4) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=-1 M(2)=3
+   Gc +++--+  fails at class 2:  M(1)=1 M(2)=3
+   Gc ++-++-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc ++--++  fails at class 0:  M(1)=1 M(2)=1 M(4)=1 M(0)=2
+   Gc +-++-+  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +-+---  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc +--+++  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc +---+-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc -++-++  fails at class 2:  M(1)=1 M(2)=3
+   Gc -+-+--  fails at class 1:  M(1)=3
+   Gc -+---+  fails at class 1:  M(1)=-3
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc ---+-+  fails at class 1:  M(1)=-3
+   Gc ------  fails at class 1:  M(1)=3
+   summary: 0 closing; failures by class {0: 1, 1: 4, 2: 8, 4: 3}
+-- placement (1, 1, 4, 1, 3, 5) (orbit size 12)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc ++-++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ++--++  fails at class 2:  M(1)=-1 M(2)=3
+   Gc +-++-+  fails at class 1:  M(1)=-3
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 1:  M(1)=-5
+   Gc +---+-  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gc -++-++  fails at class 1:  M(1)=-3
+   Gc -+-+--  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 2:  M(1)=1 M(2)=-1
+   Gc ---+-+  fails at class 1:  M(1)=3
+   Gc ------  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {1: 6, 2: 8, 4: 2}
+-- placement (1, 1, 4, 3, 1, 5) (orbit size 12)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc ++-++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ++--++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc +-++-+  fails at class 1:  M(1)=-3
+   Gc +-+---  fails at class 1:  M(1)=5
+   Gc +--+++  fails at class 1:  M(1)=3
+   Gc +---+-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gc -++-++  fails at class 1:  M(1)=-3
+   Gc -+-+--  fails at class 4:  M(1)=-1 M(2)=-1 M(4)=1
+   Gc -+---+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 2:  M(1)=1 M(2)=-3
+   Gc ---+-+  fails at class 1:  M(1)=3
+   Gc ------  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {1: 6, 2: 8, 4: 2}
+-- placement (1, 3, 1, 4, 1, 5) (orbit size 12)
+   Gc ++++--  fails at class 4:  M(1)=1 M(2)=1 M(4)=-1
+   Gc +++--+  fails at class 2:  M(1)=-1 M(2)=1
+   Gc ++-++-  fails at class 1:  M(1)=-3
+   Gc ++--++  fails at class 1:  M(1)=3
+   Gc +-++-+  fails at class 1:  M(1)=-3
+   Gc +-+---  fails at class 1:  M(1)=3
+   Gc +--+++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +---+-  fails at class 0:  M(1)=-1 M(2)=-1 M(4)=-1 M(0)=-2
+   Gc -++++-  fails at class 4:  M(1)=1 M(2)=1 M(4)=3
+   Gc -++-++  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -+-+--  fails at class 2:  M(1)=1 M(2)=-3
+   Gc -+---+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc --++++  fails at class 1:  M(1)=-3
+   Gc --+-+-  fails at class 1:  M(1)=3
+   Gc ---+-+  fails at class 1:  M(1)=-3
+   Gc ------  fails at class 1:  M(1)=3
+   summary: 0 closing; failures by class {0: 1, 1: 8, 2: 5, 4: 2}
+
+=== p = 11 (level 44), type (1, 1, 1, 3, 4, 5), tails Ga/Gb, class order [1, 2, 4, 0, 3, 5]
+-- placement (1, 1, 1, 3, 4, 5) (orbit size 12)
+   Ga ++++-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga +++---  fails at class 2:  M(1)=-1 M(2)=3
+   Ga ++-+++  fails at class 2:  M(1)=1 M(2)=1
+   Ga ++--+-  fails at class 4:  M(1)=-3 M(2)=3 M(4)=3
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=1
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +--++-  fails at class 2:  M(1)=1 M(2)=-3
+   Ga +---++  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-3
+   Ga -+++++  fails at class 2:  M(1)=-3 M(2)=1
+   Ga -++-+-  fails at class 2:  M(1)=1 M(2)=3
+   Ga -+-+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -+----  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+++-  fails at class 2:  M(1)=-3 M(2)=-3
+   Ga --+-++  fails at class 2:  M(1)=5 M(2)=-1
+   Ga ---+--  fails at class 5:  M(1)=3 M(2)=-3 M(4)=3 M(0)=0 M(3)=3 M(5)=1
+   Ga -----+  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +++++-  fails at class 2:  M(1)=1 M(2)=1
+   Gb +++-++  fails at class 2:  M(1)=1 M(2)=3
+   Gb ++-+--  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=3
+   Gb ++---+  fails at class 2:  M(1)=3 M(2)=3
+   Gb +-++++  fails at class 2:  M(1)=-3 M(2)=1
+   Gb +-+-+-  fails at class 2:  M(1)=1 M(2)=3
+   Gb +--+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb +-----  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -+++--  fails at class 2:  M(1)=3 M(2)=1
+   Gb -++--+  fails at class 2:  M(1)=-1 M(2)=3
+   Gb -+-++-  fails at class 2:  M(1)=1 M(2)=-3
+   Gb -+--++  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=5
+   Gb --++-+  fails at class 4:  M(1)=3 M(2)=-3 M(4)=5
+   Gb --+---  fails at class 2:  M(1)=-5 M(2)=-1
+   Gb ---+++  fails at class 2:  M(1)=-3 M(2)=-3
+   Gb ----+-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   summary: 0 closing; failures by class {2: 24, 3: 3, 4: 4, 5: 1}
+-- placement (1, 1, 1, 3, 5, 4) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=1 M(2)=1
+   Ga +++---  fails at class 2:  M(1)=3 M(2)=3
+   Ga ++-+++  fails at class 2:  M(1)=1 M(2)=1
+   Ga ++--+-  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +-++--  fails at class 2:  M(1)=-5 M(2)=1
+   Ga +-+--+  fails at class 4:  M(1)=-3 M(2)=3 M(4)=-1
+   Ga +--++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +---++  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga -+++++  fails at class 2:  M(1)=1 M(2)=1
+   Ga -++-+-  fails at class 2:  M(1)=-1 M(2)=3
+   Ga -+-+-+  fails at class 2:  M(1)=-3 M(2)=-3
+   Ga -+----  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga --+-++  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga ---+--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -----+  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb +++++-  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Gb +++-++  fails at class 4:  M(1)=-3 M(2)=3 M(4)=1
+   Gb ++-+--  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=-3
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=3
+   Gb +-++++  fails at class 2:  M(1)=5 M(2)=1
+   Gb +-+-+-  fails at class 2:  M(1)=3 M(2)=3
+   Gb +--+-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb +-----  fails at class 2:  M(1)=3 M(2)=-1
+   Gb -+++--  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Gb -++--+  fails at class 2:  M(1)=1 M(2)=3
+   Gb -+-++-  fails at class 4:  M(1)=3 M(2)=-3 M(4)=1
+   Gb -+--++  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-1
+   Gb --++-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb --+---  fails at class 2:  M(1)=3 M(2)=-1
+   Gb ---+++  fails at class 2:  M(1)=1 M(2)=-3
+   Gb ----+-  fails at class 2:  M(1)=-1 M(2)=-1
+   summary: 0 closing; failures by class {2: 24, 3: 2, 4: 6}
+-- placement (1, 1, 1, 4, 3, 5) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +++---  fails at class 2:  M(1)=1 M(2)=3
+   Ga ++-+++  fails at class 2:  M(1)=3 M(2)=1
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=1
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=3
+   Ga +-+--+  fails at class 4:  M(1)=-3 M(2)=3 M(4)=3
+   Ga +--++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +---++  fails at class 2:  M(1)=1 M(2)=-3
+   Ga -+++++  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=5
+   Ga -++-+-  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+-+-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga -+----  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-1
+   Ga --+++-  fails at class 2:  M(1)=-5 M(2)=-3
+   Ga --+-++  fails at class 2:  M(1)=5 M(2)=-3
+   Ga ---+--  fails at class 2:  M(1)=3 M(2)=-1
+   Ga -----+  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb +++++-  fails at class 4:  M(1)=-1 M(2)=1 M(4)=-3
+   Gb +++-++  fails at class 2:  M(1)=1 M(2)=1
+   Gb ++-+--  fails at class 2:  M(1)=-1 M(2)=3
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=3
+   Gb +-++++  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=-3
+   Gb +-+-+-  fails at class 2:  M(1)=1 M(2)=1
+   Gb +--+-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +-----  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-1
+   Gb -+++--  fails at class 2:  M(1)=3 M(2)=3
+   Gb -++--+  fails at class 4:  M(1)=-3 M(2)=3 M(4)=3
+   Gb -+-++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb -+--++  fails at class 2:  M(1)=1 M(2)=-3
+   Gb --++-+  fails at class 2:  M(1)=3 M(2)=-1
+   Gb --+---  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb ---+++  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ----+-  fails at class 2:  M(1)=1 M(2)=-3
+   summary: 0 closing; failures by class {2: 25, 3: 4, 4: 3}
+-- placement (1, 1, 3, 1, 4, 5) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +++---  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga ++-+++  fails at class 2:  M(1)=1 M(2)=5
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=1
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=-1
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga +--++-  fails at class 2:  M(1)=1 M(2)=1
+   Ga +---++  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+++++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Ga -++-+-  fails at class 2:  M(1)=5 M(2)=-1
+   Ga -+-+-+  fails at class 2:  M(1)=3 M(2)=1
+   Ga -+----  fails at class 2:  M(1)=3 M(2)=1
+   Ga --+++-  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-1
+   Ga --+-++  fails at class 2:  M(1)=1 M(2)=-5
+   Ga ---+--  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga -----+  fails at class 3:  M(1)=3 M(2)=-3 M(4)=3 M(0)=0 M(3)=1
+   Gb +++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gb +++-++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb ++-+--  fails at class 2:  M(1)=-1 M(2)=5
+   Gb ++---+  fails at class 2:  M(1)=3 M(2)=1
+   Gb +-++++  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb +-+-+-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-3
+   Gb +--+-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Gb +-----  fails at class 4:  M(1)=-1 M(2)=1 M(4)=5
+   Gb -+++--  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -++--+  fails at class 2:  M(1)=-5 M(2)=-1
+   Gb -+-++-  fails at class 2:  M(1)=-3 M(2)=1
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=1
+   Gb --++-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb ---+++  fails at class 2:  M(1)=1 M(2)=1
+   Gb ----+-  fails at class 2:  M(1)=-3 M(2)=-3
+   summary: 0 closing; failures by class {2: 24, 3: 2, 4: 6}
+-- placement (1, 1, 3, 1, 5, 4) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=5 M(2)=3
+   Ga +++---  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga ++-+++  fails at class 2:  M(1)=-3 M(2)=5
+   Ga ++--+-  fails at class 2:  M(1)=3 M(2)=1
+   Ga +-++--  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga +-+--+  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-3
+   Ga +--++-  fails at class 2:  M(1)=3 M(2)=1
+   Ga +---++  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+++++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Ga -++-+-  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga -+-+-+  fails at class 2:  M(1)=-3 M(2)=1
+   Ga -+----  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+-++  fails at class 2:  M(1)=-3 M(2)=-5
+   Ga ---+--  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga -----+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb +++++-  fails at class 2:  M(1)=-5 M(2)=3
+   Gb +++-++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb ++-+--  fails at class 2:  M(1)=3 M(2)=5
+   Gb ++---+  fails at class 2:  M(1)=-3 M(2)=1
+   Gb +-++++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb +-+-+-  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +--+-+  fails at class 2:  M(1)=-3 M(2)=1
+   Gb +-----  fails at class 4:  M(1)=-1 M(2)=1 M(4)=5
+   Gb -+++--  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -++--+  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-5
+   Gb -+-++-  fails at class 2:  M(1)=3 M(2)=1
+   Gb -+--++  fails at class 2:  M(1)=1 M(2)=1
+   Gb --++-+  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=3
+   Gb --+---  fails at class 2:  M(1)=3 M(2)=-5
+   Gb ---+++  fails at class 2:  M(1)=1 M(2)=1
+   Gb ----+-  fails at class 2:  M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {2: 23, 3: 2, 4: 7}
+-- placement (1, 1, 3, 4, 1, 5) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga +++---  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Ga ++-+++  fails at class 2:  M(1)=3 M(2)=5
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=5
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=-1
+   Ga +-+--+  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga +--++-  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Ga +---++  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+++++  fails at class 2:  M(1)=-5 M(2)=-1
+   Ga -++-+-  fails at class 2:  M(1)=5 M(2)=-1
+   Ga -+-+-+  fails at class 2:  M(1)=3 M(2)=1
+   Ga -+----  fails at class 2:  M(1)=-3 M(2)=1
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+-++  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-1
+   Ga ---+--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -----+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb +++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gb +++-++  fails at class 2:  M(1)=1 M(2)=3
+   Gb ++-+--  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=1
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=1
+   Gb +-++++  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +-+-+-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb +--+-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Gb +-----  fails at class 2:  M(1)=1 M(2)=1
+   Gb -+++--  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -++--+  fails at class 4:  M(1)=1 M(2)=-1 M(4)=5
+   Gb -+-++-  fails at class 2:  M(1)=3 M(2)=1
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=1
+   Gb --++-+  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb --+---  fails at class 2:  M(1)=1 M(2)=-5
+   Gb ---+++  fails at class 2:  M(1)=3 M(2)=1
+   Gb ----+-  fails at class 2:  M(1)=-3 M(2)=1
+   summary: 0 closing; failures by class {2: 25, 3: 2, 4: 5}
+-- placement (1, 1, 3, 5, 1, 4) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=3 M(2)=-1
+   Ga +++---  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga ++-+++  fails at class 4:  M(1)=-5 M(2)=5 M(4)=1
+   Ga ++--+-  fails at class 2:  M(1)=5 M(2)=5
+   Ga +-++--  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=5
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga +--++-  fails at class 2:  M(1)=1 M(2)=1
+   Ga +---++  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Ga -+++++  fails at class 2:  M(1)=3 M(2)=-1
+   Ga -++-+-  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga -+-+-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=-3
+   Ga -+----  fails at class 2:  M(1)=1 M(2)=1
+   Ga --+++-  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-3
+   Ga --+-++  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga ---+--  fails at class 2:  M(1)=-3 M(2)=-3
+   Ga -----+  fails at class 4:  M(1)=3 M(2)=-3 M(4)=-1
+   Gb +++++-  fails at class 4:  M(1)=-3 M(2)=3 M(4)=1
+   Gb +++-++  fails at class 2:  M(1)=3 M(2)=3
+   Gb ++-+--  fails at class 2:  M(1)=1 M(2)=1
+   Gb ++---+  CLOSES  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=-1 M(5)=-1  pattern ('legendre', -1)
+   Gb +-++++  fails at class 2:  M(1)=3 M(2)=-1
+   Gb +-+-+-  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb +--+-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Gb +-----  fails at class 2:  M(1)=1 M(2)=1
+   Gb -+++--  fails at class 4:  M(1)=1 M(2)=-1 M(4)=5
+   Gb -++--+  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -+-++-  fails at class 2:  M(1)=1 M(2)=1
+   Gb -+--++  fails at class 5:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=-1 M(5)=3
+   Gb --++-+  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb --+---  fails at class 2:  M(1)=1 M(2)=-5
+   Gb ---+++  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Gb ----+-  fails at class 2:  M(1)=1 M(2)=1
+   summary: 1 closing; failures by class {2: 20, 3: 2, 4: 8, 5: 1}
+-- placement (1, 1, 4, 1, 3, 5) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=5
+   Ga +++---  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Ga ++-+++  fails at class 2:  M(1)=1 M(2)=3
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=1
+   Ga +-+--+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga +--++-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Ga +---++  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-3
+   Ga -+++++  fails at class 2:  M(1)=3 M(2)=-1
+   Ga -++-+-  fails at class 2:  M(1)=3 M(2)=-1
+   Ga -+-+-+  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+----  fails at class 2:  M(1)=5 M(2)=1
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+-++  fails at class 2:  M(1)=3 M(2)=-5
+   Ga ---+--  fails at class 2:  M(1)=1 M(2)=1
+   Ga -----+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb +++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gb +++-++  fails at class 2:  M(1)=3 M(2)=-1
+   Gb ++-+--  fails at class 2:  M(1)=1 M(2)=5
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=1
+   Gb +-++++  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +-+-+-  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +--+-+  fails at class 2:  M(1)=-3 M(2)=1
+   Gb +-----  fails at class 2:  M(1)=1 M(2)=1
+   Gb -+++--  fails at class 5:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=-1 M(5)=-5
+   Gb -++--+  fails at class 2:  M(1)=-5 M(2)=1
+   Gb -+-++-  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb --++-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=-3
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ---+++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=5
+   Gb ----+-  fails at class 2:  M(1)=-3 M(2)=-5
+   summary: 0 closing; failures by class {2: 25, 3: 1, 4: 5, 5: 1}
+-- placement (1, 1, 4, 3, 1, 5) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga +++---  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Ga ++-+++  fails at class 2:  M(1)=1 M(2)=3
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=5
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=-1
+   Ga +-+--+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=1
+   Ga +--++-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Ga +---++  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+++++  fails at class 2:  M(1)=-5 M(2)=-1
+   Ga -++-+-  fails at class 2:  M(1)=3 M(2)=1
+   Ga -+-+-+  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=3
+   Ga -+----  fails at class 2:  M(1)=-3 M(2)=1
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga --+-++  fails at class 2:  M(1)=3 M(2)=1
+   Ga ---+--  fails at class 2:  M(1)=1 M(2)=-5
+   Ga -----+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb +++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gb +++-++  fails at class 2:  M(1)=3 M(2)=5
+   Gb ++-+--  fails at class 4:  M(1)=1 M(2)=-1 M(4)=-1
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=1
+   Gb +-++++  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +-+-+-  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=5
+   Gb +--+-+  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb +-----  fails at class 2:  M(1)=1 M(2)=1
+   Gb -+++--  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb -++--+  fails at class 2:  M(1)=3 M(2)=1
+   Gb -+-++-  fails at class 2:  M(1)=5 M(2)=-1
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=1
+   Gb --++-+  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ---+++  fails at class 4:  M(1)=1 M(2)=-1 M(4)=5
+   Gb ----+-  fails at class 2:  M(1)=-3 M(2)=1
+   summary: 0 closing; failures by class {2: 25, 3: 2, 4: 5}
+-- placement (1, 3, 1, 4, 1, 5) (orbit size 12)
+   Ga ++++-+  fails at class 4:  M(1)=-1 M(2)=1 M(4)=3
+   Ga +++---  fails at class 2:  M(1)=1 M(2)=1
+   Ga ++-+++  fails at class 2:  M(1)=3 M(2)=1
+   Ga ++--+-  fails at class 2:  M(1)=-3 M(2)=1
+   Ga +-++--  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +-+--+  fails at class 2:  M(1)=1 M(2)=3
+   Ga +--++-  fails at class 2:  M(1)=-5 M(2)=3
+   Ga +---++  fails at class 2:  M(1)=5 M(2)=3
+   Ga -+++++  fails at class 3:  M(1)=-1 M(2)=1 M(4)=-1 M(0)=0 M(3)=3
+   Ga -++-+-  fails at class 2:  M(1)=1 M(2)=1
+   Ga -+-+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -+----  fails at class 2:  M(1)=1 M(2)=-3
+   Ga --+++-  fails at class 2:  M(1)=-1 M(2)=3
+   Ga --+-++  fails at class 2:  M(1)=1 M(2)=3
+   Ga ---+--  fails at class 2:  M(1)=-1 M(2)=-1
+   Ga -----+  fails at class 4:  M(1)=1 M(2)=-1 M(4)=3
+   Gb +++++-  fails at class 2:  M(1)=3 M(2)=1
+   Gb +++-++  fails at class 2:  M(1)=-3 M(2)=1
+   Gb ++-+--  fails at class 4:  M(1)=3 M(2)=-3 M(4)=1
+   Gb ++---+  fails at class 2:  M(1)=-3 M(2)=-3
+   Gb +-++++  fails at class 2:  M(1)=-1 M(2)=3
+   Gb +-+-+-  fails at class 2:  M(1)=1 M(2)=3
+   Gb +--+-+  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb +-----  fails at class 3:  M(1)=1 M(2)=-1 M(4)=1 M(0)=0 M(3)=-3
+   Gb -+++--  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb -++--+  fails at class 2:  M(1)=1 M(2)=-3
+   Gb -+-++-  fails at class 4:  M(1)=3 M(2)=-3 M(4)=-3
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=-3
+   Gb --++-+  fails at class 2:  M(1)=3 M(2)=-1
+   Gb --+---  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb ---+++  fails at class 2:  M(1)=-1 M(2)=-1
+   Gb ----+-  fails at class 4:  M(1)=1 M(2)=-1 M(4)=5
+   summary: 0 closing; failures by class {2: 25, 3: 2, 4: 5}
+
+=== p = 7 (level 28), type (1, 1, 1, 1, 1, 2), tails I, class order [0, 2, 3, 1]
+-- placement (1, 1, 1, 1, 1, 2) (orbit size 6)
+   I  ++++++  fails at class 2:  M(0)=2 M(2)=5
+   I  +++-+-  fails at class 2:  M(0)=2 M(2)=3
+   I  ++-+-+  fails at class 2:  M(0)=2 M(2)=1
+   I  ++----  fails at class 2:  M(0)=2 M(2)=-1
+   I  +-+++-  fails at class 2:  M(0)=2 M(2)=3
+   I  +-+-++  fails at class 2:  M(0)=2 M(2)=1
+   I  +--+--  fails at class 2:  M(0)=2 M(2)=-1
+   I  +----+  fails at class 3:  M(0)=2 M(2)=-3 M(3)=-1
+   I  -+++-+  fails at class 2:  M(0)=2 M(2)=1
+   I  -++---  fails at class 2:  M(0)=2 M(2)=-1
+   I  -+-+++  fails at class 2:  M(0)=2 M(2)=1
+   I  -+--+-  fails at class 2:  M(0)=2 M(2)=-1
+   I  --++--  fails at class 2:  M(0)=2 M(2)=-1
+   I  --+--+  fails at class 3:  M(0)=2 M(2)=-3 M(3)=3
+   I  ---++-  fails at class 2:  M(0)=2 M(2)=-1
+   I  ----++  fails at class 3:  M(0)=2 M(2)=-3 M(3)=-1
+   summary: 0 closing; failures by class {2: 13, 3: 3}
+
+=== p = 7 (level 28), type (1, 1, 1, 1, 1, 2), tails Gc, class order [0, 2, 3, 1]
+-- placement (1, 1, 1, 1, 1, 2) (orbit size 6)
+   Gc ++++--  fails at class 0:  M(0)=2
+   Gc +++--+  fails at class 0:  M(0)=2
+   Gc ++-++-  fails at class 0:  M(0)=2
+   Gc ++--++  fails at class 0:  M(0)=2
+   Gc +-++-+  fails at class 0:  M(0)=2
+   Gc +-+---  fails at class 0:  M(0)=2
+   Gc +--+++  fails at class 0:  M(0)=2
+   Gc +---+-  fails at class 0:  M(0)=2
+   Gc -++++-  fails at class 0:  M(0)=2
+   Gc -++-++  fails at class 0:  M(0)=2
+   Gc -+-+--  fails at class 0:  M(0)=2
+   Gc -+---+  fails at class 0:  M(0)=2
+   Gc --++++  fails at class 0:  M(0)=2
+   Gc --+-+-  fails at class 0:  M(0)=2
+   Gc ---+-+  fails at class 0:  M(0)=2
+   Gc ------  fails at class 0:  M(0)=2
+   summary: 0 closing; failures by class {0: 16}
+
+=== p = 7 (level 28), type (1, 1, 1, 1, 1, 2), tails Ga/Gb, class order [0, 2, 3, 1]
+-- placement (1, 1, 1, 1, 1, 2) (orbit size 6)
+   Ga ++++-+  fails at class 3:  M(0)=0 M(2)=-3 M(3)=-1
+   Ga +++---  fails at class 3:  M(0)=0 M(2)=-1 M(3)=-7
+   Ga ++-+++  fails at class 1:  M(0)=0 M(2)=-3 M(3)=3 M(1)=-7
+   Ga ++--+-  fails at class 3:  M(0)=0 M(2)=-1 M(3)=-3
+   Ga +-++--  fails at class 1:  M(0)=0 M(2)=-1 M(3)=1 M(1)=-7
+   Ga +-+--+  fails at class 3:  M(0)=0 M(2)=1 M(3)=3
+   Ga +--++-  fails at class 3:  M(0)=0 M(2)=-1 M(3)=-3
+   Ga +---++  fails at class 1:  M(0)=0 M(2)=1 M(3)=-1 M(1)=-7
+   Ga -+++++  fails at class 3:  M(0)=0 M(2)=-3 M(3)=-1
+   Ga -++-+-  fails at class 1:  M(0)=0 M(2)=-1 M(3)=1 M(1)=-7
+   Ga -+-+-+  fails at class 3:  M(0)=0 M(2)=1 M(3)=7
+   Ga -+----  fails at class 3:  M(0)=0 M(2)=3 M(3)=1
+   Ga --+++-  fails at class 3:  M(0)=0 M(2)=-1 M(3)=-7
+   Ga --+-++  fails at class 3:  M(0)=0 M(2)=1 M(3)=3
+   Ga ---+--  fails at class 3:  M(0)=0 M(2)=3 M(3)=1
+   Ga -----+  fails at class 3:  M(0)=0 M(2)=5 M(3)=3
+   Gb +++++-  fails at class 3:  M(0)=0 M(2)=-5 M(3)=1
+   Gb +++-++  fails at class 1:  M(0)=0 M(2)=-3 M(3)=3 M(1)=1
+   Gb ++-+--  fails at class 1:  M(0)=0 M(2)=-1 M(3)=1 M(1)=1
+   Gb ++---+  fails at class 3:  M(0)=0 M(2)=1 M(3)=-5
+   Gb +-++++  fails at class 1:  M(0)=0 M(2)=-3 M(3)=3 M(1)=1
+   Gb +-+-+-  fails at class 3:  M(0)=0 M(2)=-1 M(3)=5
+   Gb +--+-+  fails at class 3:  M(0)=0 M(2)=1 M(3)=3
+   Gb +-----  fails at class 1:  M(0)=0 M(2)=3 M(3)=-3 M(1)=1
+   Gb -+++--  fails at class 3:  M(0)=0 M(2)=-1 M(3)=-3
+   Gb -++--+  CLOSES  M(0)=0 M(2)=1 M(3)=-1 M(1)=1  pattern ('legendre', 1)
+   Gb -+-++-  fails at class 1:  M(0)=0 M(2)=-1 M(3)=1 M(1)=1
+   Gb -+--++  fails at class 3:  M(0)=0 M(2)=1 M(3)=3
+   Gb --++-+  CLOSES  M(0)=0 M(2)=1 M(3)=-1 M(1)=1  pattern ('legendre', 1)
+   Gb --+---  fails at class 3:  M(0)=0 M(2)=3 M(3)=1
+   Gb ---+++  fails at class 3:  M(0)=0 M(2)=1 M(3)=-5
+   Gb ----+-  fails at class 1:  M(0)=0 M(2)=3 M(3)=-3 M(1)=1
+   summary: 2 closing; failures by class {1: 10, 3: 20}
+
+=== p = 7 (level 28), type (1, 1, 2, 2, 3, 3), tails I, class order [1, 2, 3, 0]
+-- placement (1, 1, 2, 2, 3, 3) (orbit size 12)
+   I  ++++++  fails at class 1:  M(1)=5
+   I  +++-+-  fails at class 2:  M(1)=-3 M(2)=1
+   I  ++-+-+  fails at class 2:  M(1)=1 M(2)=5
+   I  ++----  fails at class 1:  M(1)=-7
+   I  +-+++-  fails at class 1:  M(1)=5
+   I  +-+-++  fails at class 1:  M(1)=5
+   I  +--+--  fails at class 2:  M(1)=-3 M(2)=5
+   I  +----+  fails at class 2:  M(1)=-3 M(2)=-5
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=3
+   I  -++---  CLOSES  M(1)=-3 M(2)=-3 M(3)=-3 M(0)=2  pattern ('rational', -1, -3, 2)
+   I  -+-+++  fails at class 1:  M(1)=5
+   I  -+--+-  fails at class 2:  M(1)=1 M(2)=7
+   I  --++--  fails at class 2:  M(1)=-3 M(2)=-1
+   I  --+--+  fails at class 3:  M(1)=1 M(2)=1 M(3)=3
+   I  ---++-  fails at class 3:  M(1)=-3 M(2)=-3 M(3)=-5
+   I  ----++  fails at class 2:  M(1)=1 M(2)=-1
+   summary: 1 closing; failures by class {1: 5, 2: 8, 3: 2}
+-- placement (1, 1, 2, 3, 2, 3) (orbit size 36)
+   I  ++++++  fails at class 1:  M(1)=5
+   I  +++-+-  fails at class 2:  M(1)=1 M(2)=3
+   I  ++-+-+  fails at class 2:  M(1)=-3 M(2)=3
+   I  ++----  fails at class 1:  M(1)=-7
+   I  +-+++-  fails at class 1:  M(1)=5
+   I  +-+-++  fails at class 1:  M(1)=5
+   I  +--+--  fails at class 2:  M(1)=-3 M(2)=7
+   I  +----+  fails at class 2:  M(1)=-3 M(2)=-1
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=5
+   I  -++---  fails at class 2:  M(1)=-3 M(2)=1
+   I  -+-+++  fails at class 1:  M(1)=5
+   I  -+--+-  fails at class 2:  M(1)=1 M(2)=5
+   I  --++--  fails at class 2:  M(1)=1 M(2)=-3
+   I  --+--+  fails at class 2:  M(1)=1 M(2)=5
+   I  ---++-  fails at class 2:  M(1)=-3 M(2)=1
+   I  ----++  fails at class 2:  M(1)=-3 M(2)=1
+   summary: 0 closing; failures by class {1: 5, 2: 11}
+-- placement (1, 1, 2, 3, 3, 2) (orbit size 18)
+   I  ++++++  fails at class 2:  M(1)=3 M(2)=-3
+   I  +++-+-  fails at class 2:  M(1)=-1 M(2)=7
+   I  ++-+-+  fails at class 2:  M(1)=-1 M(2)=7
+   I  ++----  fails at class 1:  M(1)=-5
+   I  +-+++-  fails at class 1:  M(1)=7
+   I  +-+-++  fails at class 2:  M(1)=3 M(2)=1
+   I  +--+--  fails at class 2:  M(1)=-1 M(2)=1
+   I  +----+  fails at class 1:  M(1)=-5
+   I  -+++-+  fails at class 2:  M(1)=3 M(2)=1
+   I  -++---  fails at class 1:  M(1)=-5
+   I  -+-+++  fails at class 1:  M(1)=7
+   I  -+--+-  fails at class 2:  M(1)=-1 M(2)=1
+   I  --++--  fails at class 2:  M(1)=-1 M(2)=-5
+   I  --+--+  fails at class 2:  M(1)=-1 M(2)=5
+   I  ---++-  fails at class 2:  M(1)=-1 M(2)=1
+   I  ----++  fails at class 2:  M(1)=-1 M(2)=-5
+   summary: 0 closing; failures by class {1: 5, 2: 11}
+-- placement (1, 2, 1, 3, 2, 3) (orbit size 18)
+   I  ++++++  fails at class 1:  M(1)=5
+   I  +++-+-  fails at class 3:  M(1)=1 M(2)=1 M(3)=5
+   I  ++-+-+  fails at class 2:  M(1)=1 M(2)=7
+   I  ++----  fails at class 2:  M(1)=-3 M(2)=-5
+   I  +-+++-  fails at class 1:  M(1)=5
+   I  +-+-++  fails at class 1:  M(1)=5
+   I  +--+--  fails at class 2:  M(1)=-3 M(2)=1
+   I  +----+  fails at class 2:  M(1)=-3 M(2)=1
+   I  -+++-+  fails at class 2:  M(1)=1 M(2)=7
+   I  -++---  fails at class 2:  M(1)=-3 M(2)=-5
+   I  -+-+++  fails at class 1:  M(1)=5
+   I  -+--+-  fails at class 2:  M(1)=1 M(2)=5
+   I  --++--  fails at class 2:  M(1)=-3 M(2)=1
+   I  --+--+  fails at class 2:  M(1)=-3 M(2)=1
+   I  ---++-  fails at class 2:  M(1)=-3 M(2)=-1
+   I  ----++  fails at class 2:  M(1)=-3 M(2)=-1
+   summary: 0 closing; failures by class {1: 4, 2: 11, 3: 1}
+-- placement (1, 2, 3, 1, 2, 3) (orbit size 6)
+   I  ++++++  fails at class 1:  M(1)=5
+   I  +++-+-  fails at class 3:  M(1)=1 M(2)=1 M(3)=7
+   I  ++-+-+  fails at class 2:  M(1)=1 M(2)=7
+   I  ++----  fails at class 1:  M(1)=-7
+   I  +-+++-  fails at class 2:  M(1)=1 M(2)=7
+   I  +-+-++  fails at class 1:  M(1)=5
+   I  +--+--  fails at class 2:  M(1)=-3 M(2)=1
+   I  +----+  fails at class 2:  M(1)=-3 M(2)=1
+   I  -+++-+  fails at class 1:  M(1)=5
+   I  -++---  fails at class 2:  M(1)=1 M(2)=-5
+   I  -+-+++  fails at class 3:  M(1)=1 M(2)=1 M(3)=7
+   I  -+--+-  fails at class 2:  M(1)=1 M(2)=5
+   I  --++--  fails at class 2:  M(1)=-3 M(2)=1
+   I  --+--+  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=10  pattern ('rational', 1, 1, 10)
+   I  ---++-  fails at class 1:  M(1)=-7
+   I  ----++  fails at class 2:  M(1)=1 M(2)=-5
+   summary: 1 closing; failures by class {1: 5, 2: 8, 3: 2}
+
+=== p = 7 (level 28), type (1, 1, 2, 2, 3, 3), tails Gc, class order [1, 2, 3, 0]
+-- placement (1, 1, 2, 2, 3, 3) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +++--+  fails at class 1:  M(1)=-3
+   Gc ++-++-  fails at class 2:  M(1)=1 M(2)=-3
+   Gc ++--++  fails at class 1:  M(1)=-3
+   Gc +-++-+  fails at class 1:  M(1)=5
+   Gc +-+---  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc +--+++  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc +---+-  fails at class 1:  M(1)=-3
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=3
+   Gc -++-++  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc -+-+--  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc -+---+  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=3
+   Gc --+-+-  fails at class 3:  M(1)=1 M(2)=1 M(3)=-1
+   Gc ---+-+  fails at class 1:  M(1)=-3
+   Gc ------  fails at class 1:  M(1)=-3
+   summary: 4 closing; failures by class {1: 6, 2: 5, 3: 1}
+-- placement (1, 1, 2, 3, 2, 3) (orbit size 36)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 1:  M(1)=-3
+   Gc ++-++-  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc ++--++  fails at class 3:  M(1)=1 M(2)=1 M(3)=-3
+   Gc +-++-+  fails at class 1:  M(1)=5
+   Gc +-+---  fails at class 2:  M(1)=1 M(2)=-3
+   Gc +--+++  fails at class 2:  M(1)=1 M(2)=-3
+   Gc +---+-  fails at class 1:  M(1)=-3
+   Gc -++++-  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -++-++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -+-+--  fails at class 2:  M(1)=1 M(2)=3
+   Gc -+---+  fails at class 2:  M(1)=1 M(2)=-5
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 1:  M(1)=-3
+   Gc ---+-+  fails at class 2:  M(1)=1 M(2)=3
+   Gc ------  fails at class 1:  M(1)=-3
+   summary: 1 closing; failures by class {1: 6, 2: 8, 3: 1}
+-- placement (1, 1, 2, 3, 3, 2) (orbit size 18)
+   Gc ++++--  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=1
+   Gc +++--+  fails at class 2:  M(1)=-1 M(2)=1
+   Gc ++-++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Gc ++--++  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=1
+   Gc +-++-+  fails at class 1:  M(1)=3
+   Gc +-+---  fails at class 1:  M(1)=3
+   Gc +--+++  fails at class 2:  M(1)=-1 M(2)=3
+   Gc +---+-  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -++++-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc -++-++  fails at class 1:  M(1)=3
+   Gc -+-+--  fails at class 2:  M(1)=-1 M(2)=1
+   Gc -+---+  fails at class 1:  M(1)=3
+   Gc --++++  fails at class 1:  M(1)=3
+   Gc --+-+-  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ---+-+  fails at class 2:  M(1)=-1 M(2)=3
+   Gc ------  fails at class 1:  M(1)=-5
+   summary: 0 closing; failures by class {1: 6, 2: 8, 3: 2}
+-- placement (1, 2, 1, 3, 2, 3) (orbit size 18)
+   Gc ++++--  fails at class 1:  M(1)=-3
+   Gc +++--+  fails at class 1:  M(1)=-3
+   Gc ++-++-  fails at class 3:  M(1)=1 M(2)=1 M(3)=3
+   Gc ++--++  fails at class 3:  M(1)=1 M(2)=1 M(3)=-5
+   Gc +-++-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +---+-  fails at class 1:  M(1)=-3
+   Gc -++++-  fails at class 3:  M(1)=1 M(2)=1 M(3)=-5
+   Gc -++-++  fails at class 3:  M(1)=1 M(2)=1 M(3)=3
+   Gc -+-+--  fails at class 1:  M(1)=5
+   Gc -+---+  fails at class 1:  M(1)=5
+   Gc --++++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc --+-+-  fails at class 1:  M(1)=-3
+   Gc ---+-+  fails at class 3:  M(1)=1 M(2)=1 M(3)=-3
+   Gc ------  fails at class 1:  M(1)=-3
+   summary: 0 closing; failures by class {1: 8, 2: 3, 3: 5}
+-- placement (1, 2, 3, 1, 2, 3) (orbit size 6)
+   Gc ++++--  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +++--+  fails at class 1:  M(1)=-3
+   Gc ++-++-  CLOSES  M(1)=1 M(2)=1 M(3)=1 M(0)=-6  pattern ('rational', 1, 1, -6)
+   Gc ++--++  fails at class 3:  M(1)=1 M(2)=1 M(3)=-1
+   Gc +-++-+  fails at class 2:  M(1)=1 M(2)=-3
+   Gc +-+---  fails at class 1:  M(1)=-3
+   Gc +--+++  fails at class 2:  M(1)=1 M(2)=-1
+   Gc +---+-  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -++++-  fails at class 3:  M(1)=1 M(2)=1 M(3)=-1
+   Gc -++-++  fails at class 1:  M(1)=5
+   Gc -+-+--  fails at class 2:  M(1)=1 M(2)=-1
+   Gc -+---+  fails at class 2:  M(1)=1 M(2)=3
+   Gc --++++  fails at class 1:  M(1)=-3
+   Gc --+-+-  fails at class 2:  M(1)=1 M(2)=3
+   Gc ---+-+  fails at class 1:  M(1)=-3
+   Gc ------  fails at class 1:  M(1)=-3
+   summary: 1 closing; failures by class {1: 6, 2: 7, 3: 2}
+
+=== p = 7 (level 28), type (1, 1, 2, 2, 3, 3), tails Ga/Gb, class order [1, 2, 3, 0]
+-- placement (1, 1, 2, 2, 3, 3) (orbit size 12)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=3
+   Ga +++---  fails at class 2:  M(1)=3 M(2)=-3
+   Ga ++-+++  fails at class 2:  M(1)=-5 M(2)=-3
+   Ga ++--+-  CLOSES  M(1)=-1 M(2)=-1 M(3)=1 M(0)=0  pattern ('legendre', -1)
+   Ga +-++--  fails at class 2:  M(1)=3 M(2)=-5
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +--++-  fails at class 2:  M(1)=3 M(2)=1
+   Ga +---++  fails at class 2:  M(1)=-1 M(2)=-5
+   Ga -+++++  fails at class 3:  M(1)=3 M(2)=3 M(3)=-1
+   Ga -++-+-  fails at class 2:  M(1)=3 M(2)=1
+   Ga -+-+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -+----  fails at class 2:  M(1)=-1 M(2)=3
+   Ga --+++-  fails at class 2:  M(1)=3 M(2)=-5
+   Ga --+-++  fails at class 2:  M(1)=-5 M(2)=1
+   Ga ---+--  fails at class 2:  M(1)=3 M(2)=1
+   Ga -----+  fails at class 2:  M(1)=-5 M(2)=-1
+   Gb +++++-  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb +++-++  fails at class 2:  M(1)=-1 M(2)=1
+   Gb ++-+--  fails at class 2:  M(1)=-1 M(2)=1
+   Gb ++---+  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=5
+   Gb +-++++  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=3
+   Gb +-+-+-  fails at class 2:  M(1)=-1 M(2)=5
+   Gb +--+-+  fails at class 2:  M(1)=3 M(2)=1
+   Gb +-----  fails at class 2:  M(1)=3 M(2)=-1
+   Gb -+++--  fails at class 1:  M(1)=7
+   Gb -++--+  fails at class 2:  M(1)=3 M(2)=-7
+   Gb -+-++-  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb -+--++  fails at class 2:  M(1)=-5 M(2)=-1
+   Gb --++-+  CLOSES  M(1)=3 M(2)=3 M(3)=-3 M(0)=0  pattern ('legendre', 3)
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ---+++  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ----+-  fails at class 2:  M(1)=-5 M(2)=-1
+   summary: 2 closing; failures by class {1: 1, 2: 26, 3: 3}
+-- placement (1, 1, 2, 3, 2, 3) (orbit size 36)
+   Ga ++++-+  fails at class 2:  M(1)=-1 M(2)=1
+   Ga +++---  fails at class 2:  M(1)=3 M(2)=-3
+   Ga ++-+++  fails at class 2:  M(1)=-5 M(2)=-3
+   Ga ++--+-  fails at class 2:  M(1)=-1 M(2)=1
+   Ga +-++--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +--++-  fails at class 2:  M(1)=3 M(2)=1
+   Ga +---++  fails at class 2:  M(1)=3 M(2)=-7
+   Ga -+++++  fails at class 2:  M(1)=3 M(2)=-5
+   Ga -++-+-  fails at class 1:  M(1)=7
+   Ga -+-+-+  fails at class 2:  M(1)=-5 M(2)=-1
+   Ga -+----  fails at class 2:  M(1)=-1 M(2)=-5
+   Ga --+++-  fails at class 2:  M(1)=3 M(2)=-5
+   Ga --+-++  fails at class 3:  M(1)=3 M(2)=3 M(3)=-5
+   Ga ---+--  fails at class 2:  M(1)=-5 M(2)=-1
+   Ga -----+  fails at class 2:  M(1)=-5 M(2)=-1
+   Gb +++++-  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb +++-++  fails at class 2:  M(1)=-1 M(2)=3
+   Gb ++-+--  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=-1
+   Gb ++---+  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=3
+   Gb +-++++  CLOSES  M(1)=-1 M(2)=-1 M(3)=1 M(0)=0  pattern ('legendre', -1)
+   Gb +-+-+-  CLOSES  M(1)=3 M(2)=3 M(3)=-3 M(0)=0  pattern ('legendre', 3)
+   Gb +--+-+  fails at class 2:  M(1)=-1 M(2)=3
+   Gb +-----  fails at class 2:  M(1)=3 M(2)=-1
+   Gb -+++--  fails at class 2:  M(1)=3 M(2)=1
+   Gb -++--+  fails at class 2:  M(1)=3 M(2)=1
+   Gb -+-++-  fails at class 2:  M(1)=-1 M(2)=5
+   Gb -+--++  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb --++-+  fails at class 2:  M(1)=-5 M(2)=1
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ---+++  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ----+-  fails at class 2:  M(1)=3 M(2)=1
+   summary: 2 closing; failures by class {1: 1, 2: 26, 3: 3}
+-- placement (1, 1, 2, 3, 3, 2) (orbit size 18)
+   Ga ++++-+  fails at class 2:  M(1)=1 M(2)=-3
+   Ga +++---  fails at class 2:  M(1)=1 M(2)=3
+   Ga ++-+++  fails at class 2:  M(1)=-3 M(2)=-1
+   Ga ++--+-  CLOSES  M(1)=-3 M(2)=-3 M(3)=3 M(0)=0  pattern ('legendre', -3)
+   Ga +-++--  fails at class 2:  M(1)=-3 M(2)=-5
+   Ga +-+--+  fails at class 2:  M(1)=5 M(2)=-3
+   Ga +--++-  fails at class 2:  M(1)=-3 M(2)=1
+   Ga +---++  fails at class 2:  M(1)=5 M(2)=-5
+   Ga -+++++  fails at class 3:  M(1)=1 M(2)=1 M(3)=1
+   Ga -++-+-  fails at class 2:  M(1)=5 M(2)=3
+   Ga -+-+-+  fails at class 2:  M(1)=-3 M(2)=3
+   Ga -+----  fails at class 2:  M(1)=1 M(2)=-3
+   Ga --+++-  fails at class 2:  M(1)=-3 M(2)=-5
+   Ga --+-++  fails at class 3:  M(1)=1 M(2)=1 M(3)=-5
+   Ga ---+--  fails at class 2:  M(1)=-3 M(2)=1
+   Ga -----+  fails at class 2:  M(1)=1 M(2)=-1
+   Gb +++++-  fails at class 2:  M(1)=-3 M(2)=-1
+   Gb +++-++  fails at class 2:  M(1)=1 M(2)=-3
+   Gb ++-+--  CLOSES  M(1)=-3 M(2)=-3 M(3)=3 M(0)=0  pattern ('legendre', -3)
+   Gb ++---+  fails at class 2:  M(1)=1 M(2)=3
+   Gb +-++++  fails at class 3:  M(1)=1 M(2)=1 M(3)=1
+   Gb +-+-+-  fails at class 2:  M(1)=-3 M(2)=3
+   Gb +--+-+  fails at class 2:  M(1)=5 M(2)=3
+   Gb +-----  fails at class 2:  M(1)=1 M(2)=-3
+   Gb -+++--  fails at class 2:  M(1)=5 M(2)=-5
+   Gb -++--+  fails at class 2:  M(1)=5 M(2)=-3
+   Gb -+-++-  fails at class 2:  M(1)=-3 M(2)=1
+   Gb -+--++  fails at class 2:  M(1)=-3 M(2)=-5
+   Gb --++-+  fails at class 3:  M(1)=1 M(2)=1 M(3)=-5
+   Gb --+---  fails at class 2:  M(1)=1 M(2)=-1
+   Gb ---+++  fails at class 2:  M(1)=-3 M(2)=-5
+   Gb ----+-  fails at class 2:  M(1)=-3 M(2)=1
+   summary: 2 closing; failures by class {2: 26, 3: 4}
+-- placement (1, 2, 1, 3, 2, 3) (orbit size 18)
+   Ga ++++-+  fails at class 3:  M(1)=3 M(2)=3 M(3)=3
+   Ga +++---  fails at class 1:  M(1)=7
+   Ga ++-+++  fails at class 2:  M(1)=-1 M(2)=1
+   Ga ++--+-  fails at class 2:  M(1)=3 M(2)=-3
+   Ga +-++--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +-+--+  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +--++-  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=-3
+   Ga +---++  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=5
+   Ga -+++++  fails at class 2:  M(1)=-1 M(2)=1
+   Ga -++-+-  fails at class 2:  M(1)=3 M(2)=-3
+   Ga -+-+-+  fails at class 2:  M(1)=-5 M(2)=-1
+   Ga -+----  fails at class 2:  M(1)=-1 M(2)=-5
+   Ga --+++-  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=5
+   Ga --+-++  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=-3
+   Ga ---+--  fails at class 2:  M(1)=-1 M(2)=1
+   Ga -----+  fails at class 2:  M(1)=-1 M(2)=1
+   Gb +++++-  fails at class 2:  M(1)=3 M(2)=-3
+   Gb +++-++  fails at class 2:  M(1)=3 M(2)=-3
+   Gb ++-+--  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=-3
+   Gb ++---+  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=5
+   Gb +-++++  fails at class 3:  M(1)=-5 M(2)=-5 M(3)=3
+   Gb +-+-+-  fails at class 2:  M(1)=-1 M(2)=7
+   Gb +--+-+  fails at class 2:  M(1)=-5 M(2)=1
+   Gb +-----  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb -+++--  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=5
+   Gb -++--+  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=-3
+   Gb -+-++-  fails at class 2:  M(1)=3 M(2)=1
+   Gb -+--++  fails at class 2:  M(1)=3 M(2)=1
+   Gb --++-+  fails at class 2:  M(1)=-5 M(2)=1
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb ---+++  fails at class 2:  M(1)=3 M(2)=-9
+   Gb ----+-  fails at class 1:  M(1)=7
+   summary: 0 closing; failures by class {1: 2, 2: 20, 3: 10}
+-- placement (1, 2, 3, 1, 2, 3) (orbit size 6)
+   Ga ++++-+  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=3
+   Ga +++---  fails at class 2:  M(1)=3 M(2)=-5
+   Ga ++-+++  fails at class 2:  M(1)=3 M(2)=-3
+   Ga ++--+-  fails at class 2:  M(1)=3 M(2)=-3
+   Ga +-++--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga +-+--+  fails at class 2:  M(1)=-5 M(2)=1
+   Ga +--++-  fails at class 3:  M(1)=3 M(2)=3 M(3)=3
+   Ga +---++  CLOSES  M(1)=-5 M(2)=-5 M(3)=5 M(0)=0  pattern ('legendre', -5)
+   Ga -+++++  fails at class 2:  M(1)=-1 M(2)=1
+   Ga -++-+-  fails at class 2:  M(1)=3 M(2)=1
+   Ga -+-+-+  fails at class 2:  M(1)=-5 M(2)=3
+   Ga -+----  fails at class 2:  M(1)=3 M(2)=-1
+   Ga --+++-  fails at class 3:  M(1)=3 M(2)=3 M(3)=5
+   Ga --+-++  fails at class 2:  M(1)=-1 M(2)=-5
+   Ga ---+--  fails at class 2:  M(1)=-1 M(2)=-3
+   Ga -----+  fails at class 2:  M(1)=-1 M(2)=1
+   Gb +++++-  fails at class 2:  M(1)=3 M(2)=-3
+   Gb +++-++  fails at class 2:  M(1)=-1 M(2)=1
+   Gb ++-+--  fails at class 3:  M(1)=3 M(2)=3 M(3)=3
+   Gb ++---+  fails at class 3:  M(1)=3 M(2)=3 M(3)=5
+   Gb +-++++  fails at class 3:  M(1)=-1 M(2)=-1 M(3)=3
+   Gb +-+-+-  fails at class 2:  M(1)=-5 M(2)=3
+   Gb +--+-+  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb +-----  fails at class 2:  M(1)=-1 M(2)=-3
+   Gb -+++--  CLOSES  M(1)=-5 M(2)=-5 M(3)=5 M(0)=0  pattern ('legendre', -5)
+   Gb -++--+  fails at class 2:  M(1)=-1 M(2)=-5
+   Gb -+-++-  fails at class 2:  M(1)=3 M(2)=-3
+   Gb -+--++  fails at class 2:  M(1)=3 M(2)=1
+   Gb --++-+  fails at class 2:  M(1)=-5 M(2)=1
+   Gb --+---  fails at class 2:  M(1)=-1 M(2)=1
+   Gb ---+++  fails at class 2:  M(1)=3 M(2)=-5
+   Gb ----+-  fails at class 2:  M(1)=3 M(2)=-1
+   summary: 2 closing; failures by class {2: 24, 3: 6}
+
+=== p = 13 (level 52), type (1, 2, 3, 4, 5, 6), tails I, class order [0, 1, 2, 3, 4, 5, 6]
+-- placement (1, 2, 3, 4, 5, 6) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-3
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 1:  M(0)=-4 M(1)=-3
+   I  +-+++-  fails at class 2:  M(0)=4 M(1)=1 M(2)=5
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=1
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 1:  M(0)=-4 M(1)=1
+   I  -+-+++  fails at class 3:  M(0)=4 M(1)=1 M(2)=1 M(3)=-3
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 1:  M(0)=-4 M(1)=1
+   I  ---++-  fails at class 2:  M(0)=4 M(1)=1 M(2)=-3
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 5, 2: 2, 3: 1}
+-- placement (1, 2, 3, 4, 6, 5) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-3
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 1:  M(0)=-4 M(1)=-3
+   I  +-+++-  fails at class 2:  M(0)=4 M(1)=1 M(2)=3
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=1
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 1:  M(0)=-4 M(1)=1
+   I  -+-+++  fails at class 3:  M(0)=4 M(1)=1 M(2)=1 M(3)=-1
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 1:  M(0)=-4 M(1)=1
+   I  ---++-  fails at class 2:  M(0)=4 M(1)=1 M(2)=-5
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 5, 2: 2, 3: 1}
+-- placement (1, 2, 3, 5, 4, 6) (orbit size 36)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 1:  M(0)=4 M(1)=3
+   I  ++-+-+  fails at class 1:  M(0)=-4 M(1)=3
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-3
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=-1
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +--+--  fails at class 3:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=5
+   I  +----+  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-3
+   I  -+++-+  fails at class 1:  M(0)=-4 M(1)=3
+   I  -++---  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+--+-  fails at class 1:  M(0)=4 M(1)=3
+   I  --++--  fails at class 1:  M(0)=-4 M(1)=-5
+   I  --+--+  fails at class 1:  M(0)=-4 M(1)=3
+   I  ---++-  fails at class 1:  M(0)=4 M(1)=3
+   I  ----++  fails at class 1:  M(0)=4 M(1)=-5
+   summary: 0 closing; failures by class {1: 12, 2: 3, 3: 1}
+-- placement (1, 2, 3, 5, 6, 4) (orbit size 36)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 3:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=1
+   I  +-+++-  fails at class 0:  M(0)=0
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=3
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=3
+   I  +----+  fails at class 0:  M(0)=0
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  CLOSES  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-1 M(4)=-1 M(5)=-1 M(6)=-1  pattern ('rational', -1, -1, -4)
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 0:  M(0)=0
+   I  ---++-  fails at class 0:  M(0)=0
+   I  ----++  fails at class 1:  M(0)=4 M(1)=-1
+   summary: 1 closing; failures by class {0: 8, 1: 5, 2: 1, 3: 1}
+-- placement (1, 2, 3, 6, 4, 5) (orbit size 24)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 1:  M(0)=4 M(1)=3
+   I  ++-+-+  fails at class 1:  M(0)=-4 M(1)=3
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-3
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=-5
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=3
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=3
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=-5
+   I  -+++-+  fails at class 1:  M(0)=-4 M(1)=3
+   I  -++---  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+--+-  fails at class 1:  M(0)=4 M(1)=3
+   I  --++--  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=3
+   I  ---++-  fails at class 1:  M(0)=4 M(1)=-1
+   I  ----++  fails at class 1:  M(0)=4 M(1)=-1
+   summary: 0 closing; failures by class {1: 12, 2: 4}
+-- placement (1, 2, 3, 6, 5, 4) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 4:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-1 M(4)=-3
+   I  +-+++-  fails at class 0:  M(0)=0
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=3
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=3
+   I  +----+  fails at class 0:  M(0)=0
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 3:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=1
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 3:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-3
+   I  --+--+  fails at class 0:  M(0)=0
+   I  ---++-  fails at class 0:  M(0)=0
+   I  ----++  fails at class 1:  M(0)=4 M(1)=-1
+   summary: 0 closing; failures by class {0: 8, 1: 5, 3: 2, 4: 1}
+-- placement (1, 2, 4, 3, 5, 6) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-5
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=3
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=3
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+-+++  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=5
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 1:  M(0)=4 M(1)=3
+   I  ---++-  fails at class 1:  M(0)=-4 M(1)=3
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 6, 2: 2}
+-- placement (1, 2, 4, 3, 6, 5) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-5
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=3
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=3
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+-+++  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=5
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 1:  M(0)=4 M(1)=3
+   I  ---++-  fails at class 1:  M(0)=-4 M(1)=3
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 6, 2: 2}
+-- placement (1, 2, 4, 5, 3, 6) (orbit size 12)
+   I  ++++++  fails at class 2:  M(0)=4 M(1)=1 M(2)=3
+   I  +++-+-  fails at class 4:  M(0)=4 M(1)=1 M(2)=1 M(3)=1 M(4)=-3
+   I  ++-+-+  fails at class 1:  M(0)=-4 M(1)=1
+   I  ++----  fails at class 1:  M(0)=-4 M(1)=1
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=-3
+   I  +-+-++  CLOSES  M(0)=4 M(1)=1 M(2)=1 M(3)=1 M(4)=1 M(5)=1 M(6)=1  pattern ('rational', 1, 1, 4)
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=1
+   I  +----+  fails at class 1:  M(0)=-4 M(1)=-3
+   I  -+++-+  fails at class 1:  M(0)=4 M(1)=5
+   I  -++---  fails at class 1:  M(0)=4 M(1)=-3
+   I  -+-+++  fails at class 1:  M(0)=-4 M(1)=-3
+   I  -+--+-  fails at class 1:  M(0)=-4 M(1)=5
+   I  --++--  fails at class 1:  M(0)=4 M(1)=-3
+   I  --+--+  fails at class 2:  M(0)=4 M(1)=1 M(2)=-3
+   I  ---++-  fails at class 1:  M(0)=-4 M(1)=1
+   I  ----++  fails at class 1:  M(0)=-4 M(1)=-3
+   summary: 1 closing; failures by class {1: 12, 2: 2, 4: 1}
+-- placement (1, 2, 5, 6, 3, 4) (orbit size 72)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-3
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 1:  M(0)=-4 M(1)=-3
+   I  +-+++-  fails at class 0:  M(0)=0
+   I  +-+-++  fails at class 3:  M(0)=4 M(1)=1 M(2)=1 M(3)=3
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=1
+   I  +----+  fails at class 0:  M(0)=0
+   I  -+++-+  fails at class 3:  M(0)=4 M(1)=1 M(2)=1 M(3)=5
+   I  -++---  fails at class 0:  M(0)=0
+   I  -+-+++  fails at class 0:  M(0)=0
+   I  -+--+-  fails at class 1:  M(0)=-4 M(1)=1
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 4:  M(0)=4 M(1)=1 M(2)=1 M(3)=1 M(4)=-3
+   I  ---++-  fails at class 1:  M(0)=-4 M(1)=1
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 5, 3: 2, 4: 1}
+-- placement (1, 2, 5, 6, 4, 3) (orbit size 72)
+   I  ++++++  fails at class 0:  M(0)=0
+   I  +++-+-  fails at class 1:  M(0)=4 M(1)=3
+   I  ++-+-+  fails at class 1:  M(0)=-4 M(1)=3
+   I  ++----  fails at class 0:  M(0)=0
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=-1
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 4:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-1 M(4)=-3
+   I  -+++-+  fails at class 0:  M(0)=0
+   I  -++---  fails at class 1:  M(0)=-4 M(1)=3
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=3
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  --+--+  fails at class 0:  M(0)=0
+   I  ---++-  fails at class 0:  M(0)=0
+   I  ----++  fails at class 1:  M(0)=4 M(1)=-1
+   summary: 0 closing; failures by class {0: 8, 1: 6, 2: 1, 4: 1}
+-- placement (1, 2, 6, 4, 3, 5) (orbit size 36)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-5
+   I  +-+++-  fails at class 1:  M(0)=4 M(1)=-1
+   I  +-+-++  fails at class 0:  M(0)=0
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  -+++-+  fails at class 1:  M(0)=4 M(1)=3
+   I  -++---  fails at class 0:  M(0)=0
+   I  -+-+++  fails at class 0:  M(0)=0
+   I  -+--+-  fails at class 1:  M(0)=-4 M(1)=3
+   I  --++--  fails at class 1:  M(0)=4 M(1)=-1
+   I  --+--+  fails at class 0:  M(0)=0
+   I  ---++-  fails at class 0:  M(0)=0
+   I  ----++  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   summary: 0 closing; failures by class {0: 8, 1: 5, 2: 3}
+-- placement (1, 2, 6, 5, 3, 4) (orbit size 36)
+   I  ++++++  fails at class 1:  M(0)=4 M(1)=-1
+   I  +++-+-  fails at class 0:  M(0)=0
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=-3
+   I  +-+++-  fails at class 0:  M(0)=0
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=3
+   I  +--+--  fails at class 1:  M(0)=-4 M(1)=3
+   I  +----+  fails at class 0:  M(0)=0
+   I  -+++-+  fails at class 1:  M(0)=4 M(1)=3
+   I  -++---  fails at class 0:  M(0)=0
+   I  -+-+++  fails at class 0:  M(0)=0
+   I  -+--+-  fails at class 1:  M(0)=-4 M(1)=3
+   I  --++--  fails at class 0:  M(0)=0
+   I  --+--+  fails at class 1:  M(0)=4 M(1)=3
+   I  ---++-  fails at class 1:  M(0)=-4 M(1)=3
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 0 closing; failures by class {0: 8, 1: 7, 2: 1}
+-- placement (1, 3, 2, 5, 6, 4) (orbit size 36)
+   I  ++++++  fails at class 0:  M(0)=0
+   I  +++-+-  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  ++-+-+  fails at class 0:  M(0)=0
+   I  ++----  fails at class 2:  M(0)=-4 M(1)=-1 M(2)=1
+   I  +-+++-  fails at class 0:  M(0)=0
+   I  +-+-++  fails at class 1:  M(0)=4 M(1)=3
+   I  +--+--  fails at class 0:  M(0)=0
+   I  +----+  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+++-+  fails at class 1:  M(0)=4 M(1)=3
+   I  -++---  fails at class 0:  M(0)=0
+   I  -+-+++  fails at class 1:  M(0)=4 M(1)=-1
+   I  -+--+-  fails at class 0:  M(0)=0
+   I  --++--  CLOSES  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-1 M(4)=-1 M(5)=-1 M(6)=-1  pattern ('rational', -1, -1, -4)
+   I  --+--+  fails at class 0:  M(0)=0
+   I  ---++-  fails at class 5:  M(0)=-4 M(1)=-1 M(2)=-1 M(3)=-1 M(4)=-1 M(5)=-3
+   I  ----++  fails at class 0:  M(0)=0
+   summary: 1 closing; failures by class {0: 8, 1: 4, 2: 2, 5: 1}
+
+=== p = 13 (level 52), type (1, 2, 3, 4, 5, 6), tails Gc, class order [0, 1, 2, 3, 4, 5, 6]
+-- placement (1, 2, 3, 4, 5, 6) (orbit size 72)
+   Gc ++++--  fails at class 0:  M(0)=4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   Gc ++-++-  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-3
+   Gc ++--++  fails at class 0:  M(0)=-4
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 4:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-1 M(4)=-3
+   Gc +--+++  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-3
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 5:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-1 M(4)=-1 M(5)=3
+   Gc -++-++  fails at class 0:  M(0)=-4
+   Gc -+-+--  fails at class 0:  M(0)=4
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-3
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=3 M(2)=1
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 3:  M(0)=0 M(1)=3 M(2)=-3 M(3)=-3
+   summary: 0 closing; failures by class {0: 8, 2: 2, 3: 4, 4: 1, 5: 1}
+-- placement (1, 2, 3, 4, 6, 5) (orbit size 72)
+   Gc ++++--  fails at class 0:  M(0)=4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc ++--++  fails at class 0:  M(0)=-4
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-5 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=-5 M(2)=1
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc -++-++  fails at class 0:  M(0)=-4
+   Gc -+-+--  fails at class 0:  M(0)=4
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=3
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=1
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   summary: 0 closing; failures by class {0: 8, 2: 7, 3: 1}
+-- placement (1, 2, 3, 5, 4, 6) (orbit size 36)
+   Gc ++++--  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-3
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc ++--++  fails at class 5:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=1 M(5)=1
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +---+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-3
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc -++-++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc -+-+--  fails at class 3:  M(0)=0 M(1)=-3 M(2)=3 M(3)=1
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc --+-+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc ---+-+  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-1
+   Gc ------  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   summary: 0 closing; failures by class {2: 10, 3: 3, 4: 2, 5: 1}
+-- placement (1, 2, 3, 5, 6, 4) (orbit size 36)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +++--+  fails at class 0:  M(0)=4
+   Gc ++-++-  fails at class 0:  M(0)=-4
+   Gc ++--++  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 3:  M(0)=0 M(1)=-3 M(2)=3 M(3)=-1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 0:  M(0)=-4
+   Gc -++-++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -+---+  fails at class 0:  M(0)=4
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=-3 M(2)=3 M(3)=3
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-5
+   summary: 0 closing; failures by class {0: 8, 2: 6, 3: 2}
+-- placement (1, 2, 3, 6, 4, 5) (orbit size 24)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc ++--++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +---+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-3
+   Gc -++++-  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc -++-++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc --+-+-  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=3
+   Gc ---+-+  CLOSES  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=1 M(5)=-1 M(6)=-1  pattern ('legendre', 1)
+   Gc ------  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   summary: 1 closing; failures by class {2: 12, 3: 3}
+-- placement (1, 2, 3, 6, 5, 4) (orbit size 72)
+   Gc ++++--  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-3
+   Gc +++--+  fails at class 0:  M(0)=4
+   Gc ++-++-  fails at class 0:  M(0)=-4
+   Gc ++--++  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc +--+++  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 0:  M(0)=-4
+   Gc -++-++  fails at class 4:  M(0)=0 M(1)=-3 M(2)=3 M(3)=-3 M(4)=-1
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc -+---+  fails at class 0:  M(0)=4
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 2:  M(0)=0 M(1)=1 M(2)=-5
+   summary: 0 closing; failures by class {0: 8, 2: 4, 3: 3, 4: 1}
+-- placement (1, 2, 4, 3, 5, 6) (orbit size 72)
+   Gc ++++--  fails at class 0:  M(0)=4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc ++--++  fails at class 0:  M(0)=-4
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 3:  M(0)=0 M(1)=-3 M(2)=3 M(3)=3
+   Gc -++-++  fails at class 0:  M(0)=4
+   Gc -+-+--  fails at class 0:  M(0)=-4
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=3
+   Gc --+-+-  fails at class 0:  M(0)=4
+   Gc ---+-+  fails at class 0:  M(0)=-4
+   Gc ------  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-1
+   summary: 0 closing; failures by class {0: 8, 2: 5, 3: 2, 4: 1}
+-- placement (1, 2, 4, 3, 6, 5) (orbit size 72)
+   Gc ++++--  fails at class 0:  M(0)=4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc ++--++  fails at class 0:  M(0)=-4
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +---+-  fails at class 0:  M(0)=-4
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc -++-++  fails at class 0:  M(0)=4
+   Gc -+-+--  fails at class 0:  M(0)=-4
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc --+-+-  fails at class 0:  M(0)=4
+   Gc ---+-+  fails at class 0:  M(0)=-4
+   Gc ------  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-3
+   summary: 0 closing; failures by class {0: 8, 2: 6, 3: 1, 4: 1}
+-- placement (1, 2, 4, 5, 3, 6) (orbit size 12)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   Gc ++-++-  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=1
+   Gc ++--++  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=3
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=3 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=3 M(2)=1
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=3
+   Gc -++-++  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-3
+   Gc -+-+--  CLOSES  M(0)=0 M(1)=-1 M(2)=1 M(3)=-1 M(4)=-1 M(5)=1 M(6)=1  pattern ('legendre', -1)
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-1
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=3 M(2)=-1
+   Gc --+-+-  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   Gc ---+-+  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=3
+   Gc ------  fails at class 2:  M(0)=0 M(1)=3 M(2)=-1
+   summary: 1 closing; failures by class {2: 12, 3: 3}
+-- placement (1, 2, 5, 6, 3, 4) (orbit size 72)
+   Gc ++++--  fails at class 0:  M(0)=-4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   Gc ++-++-  fails at class 5:  M(0)=0 M(1)=-1 M(2)=1 M(3)=-1 M(4)=-1 M(5)=-1
+   Gc ++--++  fails at class 0:  M(0)=4
+   Gc +-++-+  fails at class 3:  M(0)=0 M(1)=-1 M(2)=1 M(3)=1
+   Gc +-+---  fails at class 0:  M(0)=-4
+   Gc +--+++  fails at class 0:  M(0)=4
+   Gc +---+-  CLOSES  M(0)=0 M(1)=-1 M(2)=1 M(3)=-1 M(4)=-1 M(5)=1 M(6)=1  pattern ('legendre', -1)
+   Gc -++++-  fails at class 0:  M(0)=-4
+   Gc -++-++  fails at class 2:  M(0)=0 M(1)=-1 M(2)=5
+   Gc -+-+--  fails at class 2:  M(0)=0 M(1)=-1 M(2)=-3
+   Gc -+---+  fails at class 0:  M(0)=4
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=3 M(2)=1
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 3:  M(0)=0 M(1)=3 M(2)=-3 M(3)=1
+   summary: 1 closing; failures by class {0: 8, 2: 4, 3: 2, 5: 1}
+-- placement (1, 2, 5, 6, 4, 3) (orbit size 72)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   Gc +++--+  fails at class 0:  M(0)=-4
+   Gc ++-++-  fails at class 0:  M(0)=4
+   Gc ++--++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc +-++-+  fails at class 0:  M(0)=-4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +--+++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +---+-  fails at class 0:  M(0)=4
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc -++-++  fails at class 0:  M(0)=4
+   Gc -+-+--  fails at class 0:  M(0)=-4
+   Gc -+---+  fails at class 3:  M(0)=0 M(1)=-3 M(2)=3 M(3)=-1
+   Gc --++++  fails at class 0:  M(0)=4
+   Gc --+-+-  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-5
+   Gc ---+-+  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc ------  fails at class 0:  M(0)=-4
+   summary: 0 closing; failures by class {0: 8, 2: 5, 3: 2, 4: 1}
+-- placement (1, 2, 6, 4, 3, 5) (orbit size 36)
+   Gc ++++--  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-3
+   Gc +++--+  fails at class 0:  M(0)=-4
+   Gc ++-++-  fails at class 0:  M(0)=4
+   Gc ++--++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +-++-+  CLOSES  M(0)=0 M(1)=-3 M(2)=3 M(3)=-3 M(4)=-3 M(5)=3 M(6)=3  pattern ('legendre', -3)
+   Gc +-+---  fails at class 0:  M(0)=-4
+   Gc +--+++  fails at class 0:  M(0)=4
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=-1
+   Gc -++++-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -++-++  fails at class 0:  M(0)=-4
+   Gc -+-+--  fails at class 0:  M(0)=4
+   Gc -+---+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc --++++  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=3
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-1
+   summary: 1 closing; failures by class {0: 8, 2: 5, 3: 1, 4: 1}
+-- placement (1, 2, 6, 5, 3, 4) (orbit size 36)
+   Gc ++++--  fails at class 0:  M(0)=-4
+   Gc +++--+  fails at class 2:  M(0)=0 M(1)=1 M(2)=-5
+   Gc ++-++-  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc ++--++  fails at class 0:  M(0)=4
+   Gc +-++-+  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +-+---  fails at class 0:  M(0)=-4
+   Gc +--+++  fails at class 0:  M(0)=4
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc -++++-  fails at class 0:  M(0)=-4
+   Gc -++-++  fails at class 2:  M(0)=0 M(1)=1 M(2)=3
+   Gc -+-+--  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-1
+   Gc -+---+  fails at class 0:  M(0)=4
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=1 M(2)=1
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 0:  M(0)=4
+   Gc ------  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   summary: 0 closing; failures by class {0: 8, 2: 7, 3: 1}
+-- placement (1, 3, 2, 5, 6, 4) (orbit size 36)
+   Gc ++++--  fails at class 0:  M(0)=-4
+   Gc +++--+  fails at class 3:  M(0)=0 M(1)=1 M(2)=-1 M(3)=-3
+   Gc ++-++-  fails at class 0:  M(0)=-4
+   Gc ++--++  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-3
+   Gc +-++-+  fails at class 0:  M(0)=4
+   Gc +-+---  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc +--+++  fails at class 0:  M(0)=4
+   Gc +---+-  fails at class 2:  M(0)=0 M(1)=1 M(2)=-3
+   Gc -++++-  fails at class 4:  M(0)=0 M(1)=1 M(2)=-1 M(3)=1 M(4)=-1
+   Gc -++-++  fails at class 0:  M(0)=4
+   Gc -+-+--  fails at class 4:  M(0)=0 M(1)=-3 M(2)=3 M(3)=-3 M(4)=-1
+   Gc -+---+  fails at class 0:  M(0)=4
+   Gc --++++  fails at class 2:  M(0)=0 M(1)=-3 M(2)=1
+   Gc --+-+-  fails at class 0:  M(0)=-4
+   Gc ---+-+  fails at class 2:  M(0)=0 M(1)=5 M(2)=1
+   Gc ------  fails at class 0:  M(0)=-4
+   summary: 0 closing; failures by class {0: 8, 2: 4, 3: 1, 4: 3}
+
+(level, type): sign data checked, closing, failing:
+   p = 7, type (1, 1, 1, 1, 1, 2): closing 2, failing 62
+   p = 7, type (1, 1, 2, 2, 3, 3): closing 16, failing 304
+   p = 11, type (1, 1, 1, 3, 4, 5): closing 1, failing 639
+   p = 13, type (1, 2, 3, 4, 5, 6): closing 7, failing 441
+   p = 17, type (1, 1, 1, 2, 2, 8): closing 0, failing 192
+   p = 17, type (1, 1, 1, 4, 4, 4): closing 2, failing 94

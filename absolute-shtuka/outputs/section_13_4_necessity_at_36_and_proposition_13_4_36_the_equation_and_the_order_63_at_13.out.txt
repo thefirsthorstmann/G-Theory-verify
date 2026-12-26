@@ -1,0 +1,11 @@
+zeta_9^(2h-6) = omega^q zeta_9^r with (r, q) for h = 0..6: [(0, 1), (2, 1), (1, 2), (0, 0), (2, 0), (1, 1), (0, 2)] : True
+X_(6-h) = Pi s conj(X_h) on all 46,656 pairs: True
+omega conj(P_1) = Pi s omega^2 P_2 (so P_1 = 0 exactly when P_2 = 0): True
+conj(P_2) = omega^(sum t + 2) (Z + omega E4): True ; conj(P_0) = Pi s P_0: True
+modulo 1 - omega the residue vanishes on 16 sign vectors, exactly the stated patterns: True
+at 13: gamma_1^9 = gamma_1 gamma_5 and gamma_1^21 = gamma_1 gamma_3 gamma_4 differ from 1 by the stated polynomials, and the order is 63: True
+ALL HOLD: True
+real 17.34
+user 17.14
+sys 0.10
+exit 0

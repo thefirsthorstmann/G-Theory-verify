@@ -1,0 +1,81 @@
+== 1. The places of K = Q(zeta_7, i) over 2, and how they decompose in K' = K(sqrt 33) ==
+PASS  the Teichmuller lift T of the root x of x^3 + x + 1 over F_2 has T^7 = 1 modulo 2^160
+PASS  theta = zeta + zeta^2 + zeta^4 maps into Z_2 at both places (it lies in Q(sqrt -7), where 2 splits)
+PASS  theta has 2-adic valuation 1 at P+ (zeta -> T) and 0 at P- (zeta -> T^-1); theta + theta-bar = -1 and theta^2 + theta + 2 = 0
+PASS  sqrt(-7) = 1 + 2 theta in Z[zeta_7]; the letters 3 and 5 (non-residues mod 7) send it to -sqrt(-7), the residues fix it
+PASS  sqrt(-7) maps to s+ = 5 mod 8 at P+ and to -s+ = 3 mod 8 at P-: P+ and P- lie over the two different primes of Q(sqrt -7) over 2
+PASS  -231 = 1 mod 8 has a 2-adic square root rho with rho = 5 mod 2^7
+   v_2(-5 + rho) - 4 = 3   v_2(-5 - rho) - 4 = -3
+PASS  the eigenvalues of the return, nu = (-5 + rho)/16 and nu-bar = (-5 - rho)/16, have 2-adic valuations +3 and -3 at both places of K over 2 (they lie in Q_2); the slope -3 eigenvalue is (-5 - rho)/16 at both
+PASS  sqrt 33 = sqrt(-231)/sqrt(-7) maps to rho/s+ = 1 mod 8 at (P+, omega -> rho) and to -rho/s+ = 7 mod 8 at (P-, omega -> rho): the two places of K over 2 ask for the same root rho of -231 and for opposite roots of 33
+PASS  33 = 1 mod 8, so sqrt 33 lies in Q_2 and each place of K over 2 splits into two places of K': four places (P+-, p) and (P+-, p-bar), p and p-bar the primes of Q(sqrt -231) over 2 (omega -> rho, omega -> -rho), each with completion K_P, e = 2 (from i) and f = 3 (x^3 + x + 1 is irreducible over F_2); 4 x 6 = 24 = [K':Q]
+   valuation of nu_A = (-5 + omega)/16 at the four places (v(pi) = 1): {'(P+, p)': 6, '(P-, p)': 6, '(P+, pbar)': -6, '(P-, pbar)': -6}
+PASS  nu_A = (-5 + omega)/16 is the slope +3 eigenvalue (v = +6 in pi) at the two places over p and the slope -3 one at the two over p-bar
+
+== 2. The eigenline of the return, its stability, and the involution S, in all 192 cases ==
+PASS  V_A = A^-1 V A, Y0 = A^-1 F E_z(m) A, and tr V_A = -5/8, det V_A = 1, in all 192 cases
+PASS  det C = 1, C has entries in Z[zeta_7, i], and pi^2 (pi Y0)^-1 = pi Y0^-1 has entries in Z[zeta_7, i], in all 96 configurations: the only denominators of the special fibre's inverse are at 2
+PASS  (s0, 1) is an eigenvector of V_A with eigenvalue nu_A = (-5 + omega)/16, s0 in K', for both letters, sixteen third turns and twelve momenta modulo 14 (384 cases)
+PASS  C11 sigma_b(s0) + C12 = e pi^2 s0 kappa0 exactly, kappa0 = C21 sigma_b(s0) + C22, with the letter fixing omega, in all 384 cases: the eigenline (s0, 1) is stable under Y0 sigma_b, with factor eps2 pi kappa0
+PASS  S = (16 V + 5)/omega satisfies S^2 = 1 in both bases, in all 192 cases (Cayley-Hamilton: (16V + 5)^2 = -231)
+PASS  Y0 sigma_b(S) = S Y0 and F E_z(m) sigma_b(S) = S F E_z(m) when the letter fixes omega, in all 192 cases: the two eigenlines of the return are stable under the walk's Frobenius
+PASS  Y0 sigma_b(S) = -S Y0 when the letter is extended by negating omega (that is, fixing sqrt 33), in all 192 cases: that extension exchanges the eigenlines, so the letter must fix sqrt(-231) and send sqrt 33 to -sqrt 33
+PASS  e_p = (1 + S)/2 fixes (s0, 1): the eigenline of nu_A is the image of e_p
+
+== 3. The canonical lift, explicitly: one entry of C changed, or the basis-free form ==
+PASS  with C'(L) = C + e s0 kappa0 (L - pi^2) E12, diag(eps1, eps2 L) C'(L) (sigma_b(s0), 1) = eps2 kappa0 L (s0, 1) at L = 0, 1, 2, 3, pi^2 (a polynomial identity of degree 2 in L = lambda^2), in all 192 cases: the constant line (s0, 1) is stable under lambda^-1 diag(eps1, eps2 lambda^2) C' sigma~ with factor eps2 kappa0 lambda, for every leg lambda
+PASS  C'(L) A^-1 E_z(-m) = [[1 - delta l eta^m, r + delta eta^-m], [0, 1]], delta = e s0 kappa0 (L - pi^2): the canonical lift is A diag(eps1/lambda, eps2 lambda) B_can E_z(m), Proposition 9.18 with its factor B replaced by B_can, which equals B on the special fibre
+PASS  det C'(L) = 1 - e s0 kappa0 C21 (L - pi^2), equal to 1 on the special fibre
+PASS  the basis-free lift X_S(t) = 1/2 [(t + 1/t) + (t - 1/t) S] F E_z(m), t = lambda/pi, has determinant 1 at t = 2, 3, 1/2, -5/7 and equals F E_z(m) at t = 1, in all 192 cases
+
+== 4. Valuations at the four places over 2 ==
+   (P+, p)     min v(s0)   0, max v(s0)   0, min v(kappa0)   0, min v(e s0 kappa0 C21)   0, min v(e_p)   0, min v(e_p X0)   1, max v(e_p X0)   1, min v((1 - e_p) X0)  -1
+   (P-, p)     min v(s0)   0, max v(s0)   0, min v(kappa0)   0, min v(e s0 kappa0 C21)   0, min v(e_p)   0, min v(e_p X0)   1, max v(e_p X0)   1, min v((1 - e_p) X0)  -1
+   (P+, pbar)  min v(s0)  -2, max v(s0)  -2, min v(kappa0)  -2, min v(e s0 kappa0 C21)  -4, min v(e_p)   0, min v(e_p X0)  -1, max v(e_p X0)  -1, min v((1 - e_p) X0)   1
+   (P-, pbar)  min v(s0)  -2, max v(s0)  -2, min v(kappa0)  -2, min v(e s0 kappa0 C21)  -4, min v(e_p)   0, min v(e_p X0)  -1, max v(e_p X0)  -1, min v((1 - e_p) X0)   1
+PASS  at the two places over p, s0 is a unit in all 192 cases and kappa0 and e s0 kappa0 C21 are integral: C' is integral there and det C' is a unit of the power-series ring (constant term 1)
+PASS  at the two places over p-bar, s0 has valuation at most -2 in all 192 cases: there the eigenline of nu_A is the slope -3 line, and the explicit lift C' is not integral
+PASS  e_p = (1 + S)/2 is integral at all four places (16 V = 0 mod pi^2 and rho + 5 = 2 mod 4)
+PASS  at the places over p, e_p F E_z(m) has valuation at least 1 and (1 - e_p) F E_z(m) at least -1: lambda X_S = [(lambda^2/pi) e_p + pi (1 - e_p)] F E_z(m) is integral, and so is lambda X_S^-1, since det X_S = 1
+PASS  at the places over p-bar, e_p F E_z(m) has valuation at most -1 in every case, so the u^2 coefficient (1/pi) e_p F E_z(m) of lambda X_S has a pole: X_S is canonical exactly at the two places over p
+PASS  16 V + 5 is divisible neither by 3 nor by 11 in Z[zeta_7, i][1/2], in all 192 cases: since 3 and 11 ramify in K' = K(sqrt 33), S = (16V + 5)/omega has a pole at a prime over 3 and at one over 11: the basis-free form is a lift over K' only after 3 and 11 are inverted
+
+== 5. Lemma H in class form for the explicit canonical lift, and the legs of the base-change clause ==
+PASS  sigma_a(s0(m)) = s0(a'm) and sigma_a(kappa0(m)) = kappa0(a'm) for the six letters a (a = 6 is the mirror), both letters b, sixteen third turns and six momenta, a'm taken modulo 14
+PASS  sigma_a(S(m)) = S(a'm) in the same cases: the basis-free lift is carried to the lift of the image walk
+PASS  sigma_a(C'(m, L)) = C'(a'm, L) at L = 0 and 1 (linear in L): sigma_a(X_can(m, lambda)) = X_can(a'm, lambda) for every leg lambda fixed by sigma_a
+PASS  the legs u - pi and u - pi-bar of the base-change clause are fixed by the six letters and the mirror: under it the canonical lifts satisfy Lemma H in class form and, by Proposition 9.29, give one point of Div^1 at both places
+
+== 6. The formal isomorphism to the basis-free lift, for lambda = pi - u, to order u^12 ==
+   letter 3, turn  0, m = 1: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 3, turn  5, m = 2: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 3, turn 10, m = 4: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 3, turn 15, m = 6: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 5, turn  0, m = 1: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 5, turn  6, m = 3: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 5, turn  9, m = 5: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 5, turn 15, m = 6: min valuation over p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+PASS  in the eight configurations the formal isomorphism Q (Q(0) = 1) from the explicit lift C' to the basis-free lift X_S has integral coefficients at both places over p up to u^12, as uniqueness of the canonical lift requires (they are two forms of one lift)
+PASS  in the same configurations the formal isomorphism from Proposition 9.18's lift to X_S has a coefficient of negative valuation at a place over p: Proposition 9.18's lift is not canonical (Proposition 9.18'), seen from the other side
+
+== 7. Serre-Tate on the field's terms: the endomorphism 8V and the negative line, to order u^12 ==
+PASS  8V has trace -5 and determinant 64 in all 192 cases; its discriminant 25 - 256 = -231 is squarefree and 1 mod 4, so Z[8V] is the maximal order of Q(sqrt -231); 8V is integral at the four places over 2
+   letter 3, turn  0, m = 1: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 5, 6, 3, 'zero', 2, 3, 0, 'zero', 7] (zero: the coefficient vanishes)
+   letter 3, turn  5, m = 2: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 5, 6, 3, 'zero', 2, 3, 0, 'zero', 7] (zero: the coefficient vanishes)
+   letter 3, turn 10, m = 4: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 5, 6, 3, 'zero', 2, 3, 0, 'zero', 7] (zero: the coefficient vanishes)
+   letter 3, turn 15, m = 6: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 5, 6, 3, 'zero', 2, 3, 0, 'zero', 7] (zero: the coefficient vanishes)
+   letter 5, turn  0, m = 1: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2] (zero: the coefficient vanishes)
+   letter 5, turn  6, m = 3: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2] (zero: the coefficient vanishes)
+   letter 5, turn  9, m = 5: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2] (zero: the coefficient vanishes)
+   letter 5, turn 15, m = 6: formal lift of 8V, min valuation over p of the u^j coefficients: explicit lift [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; negative line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2] (zero: the coefficient vanishes)
+PASS  for the basis-free lift the formal lift of 8V is the constant 8V: the maximal order of Q(sqrt -231) acts on the canonical lift
+PASS  for the explicit lift C' the formal lift of 8V is integral at the places over p up to u^12
+PASS  for Proposition 9.18's lift the formal lift of 8V has a coefficient of negative valuation at a place over p: the endomorphism does not lift, as the characterization of the canonical lift by endomorphisms requires
+PASS  for Proposition 9.18's lift, which is not canonical, the line (1, t) with t(0) = 1/s0-bar (valuation at least 2) is stable to order u^12 and t is integral at the places over p: the slope -3 line lifts for every lift, the analogue of the unique lifting of the multiplicative part
+
+FAILURES: 0
+runtime 148.8 s
+real 149.16
+user 144.47
+sys 1.42
+exit 0

@@ -1,0 +1,16 @@
+weights: +-1 for l odd, +-i for l even: True ; sum of the l-odd weights: 16
+sigma_u X(m) = X(u m mod 50) for u = 13, 17, 29, 77 and X = T, C, S on 2,000 seeded six-tuples: True
+reducing u m modulo 25 changes T, C and S by the common sign (-1)^(number of momenta reduced): True
+fast coordinates equal those of coords in section_13_4_library_the_trace_and_its_cosine_and_sine_parts_in_exact_coordinates.py on the first 20,000 six-tuples (C, S, T, sigma_77 T): True
+six-tuples with m_1 = 1: 3200000
+sum_c K_C(c) = +-16 on every six-tuple: True
+C = 0 by coordinates: 0 ; K_C constant on the cosets: 0
+S = 0 by coordinates: 5920 ; K_S constant on the cosets: 5920
+six-tuples where a class condition and the coordinates disagree: 0
+closing (T(77 m) = +-T(m)): 0 ; the archive records 3,200,000 words with m_1 = 1 and 0 closing
+seconds: 67
+ALL HOLD: True
+real 67.77
+user 63.32
+sys 3.44
+exit 0

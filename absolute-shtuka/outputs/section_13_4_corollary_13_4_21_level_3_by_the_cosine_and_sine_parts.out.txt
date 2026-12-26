@@ -1,0 +1,7 @@
+tuples by k: {0: 8, 1: 24, 2: 24, 3: 8}
+closing: 32  kappa by k: {1: [25], 3: [121]}
+ALL HOLD: True
+real 0.53
+user 0.44
+sys 0.08
+exit 0

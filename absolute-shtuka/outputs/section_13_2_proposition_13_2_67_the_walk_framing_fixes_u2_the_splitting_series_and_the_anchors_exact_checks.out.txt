@@ -1,0 +1,26 @@
+FS: sha256 8d3cccb6b3b214a28270797bac9f4369023c4c2284fe0bfd6b6cdad7b82acf12  (944591 bytes)  sources/arxiv-2102.13459/2102.13459.txt
+Berkeley: sha256 26d846b4402a37aecc937af104e5c740c40f869dbd49b28c875958f76137585d  (545279 bytes)  sources/scholze-weinstein-berkeley-lectures/Berkeley.txt
+G70: sha256 c0aebb8c8f6a4de07c8e14efacec3b72b3535a72e702f6a5f1a9151e96ebca58  (191274 bytes)  sources/arxiv-2107.03579v4/2107.03579v4.txt
+G125: sha256 5b610757fae6951a8c0a058bbe9a8f02954d89be476aaa8a175305516e0d053c  (187338 bytes)  sources/gleason-specialization-arxiv-2012.05483v4/2012.05483v4.txt
+HOLD  A FS: Proposition II.1.1. The above defines an analytic adic space  line 2378, page marker 48, printed page 48, occurrences 1
+HOLD  A FS: Proposition II.2.2. Let S = Spa(R, R+) be an affinoid perfec  line 2993, page marker 60, printed page 60, occurrences 1
+HOLD  A FS: YS,[0,1] = {|π| ≤|[ϖ]| ̸= 0} ⊂Spa WOE(R+)  line 3140, page marker 62, printed page 62, occurrences 1
+HOLD  A FS: g = φ−1(f) + πnφ−2(f) + π2nφ−3(f) + . . .  line 3145, page marker 62, printed page 62, occurrences 1
+HOLD  A FS: converges in BR,[0,q] (with its evident definition) and thus  line 3150, page marker 63, printed page 63, occurrences 1
+HOLD  A Berkeley: Theorem 5.2.8 ([KL15, Theorem 2.7.7], [Ked19a]). Let (A, A+)  line 2232, page marker 48, printed page 38, occurrences 1
+HOLD  A G70: Theorem 2.7. ([Ked20, Lemma 2.3, Theorem 2.7, Remark 3.11])  line 707, page marker 10, printed page 10, occurrences 1
+HOLD  A G70: W+G-torsor. Since products of points are a basis for the v-t  line 1662, page marker 21, printed page 21, occurrences 1
+HOLD  A G125: Proposition 4.22. Let F be a prekimberlite, S ⊆|Fred| a loca  line 2579, page marker 32, printed page 32, occurrences 1
+
+HOLD  B1 pi^2 = 2i and pi^4 = -4, so v_2(pi^4) = 2 = v_2(4)
+HOLD  B2 n^-(c) commutes with b sigma, for b0 and for pi^2 b0 = diag(-4, 1), exactly when sigma(c) = pi^4 c
+HOLD  B3 n^-(c) fixes u2 and n^-(c)^-1 u1 = e1 - c e2 (40 random Gaussian integers c)
+HOLD  B4 over Z_2 the framing fixes u2 and i u2, and the integral Frobenius is diag(-4, -4, 1, 1)
+HOLD  B5 sigma(x_N) - pi^4 x_N = -a + pi^(4N+4) sigma^-(N+1)(a), tail of valuation >= 2N + 2 (N = 0 to 11)
+HOLD  B6 on Y_[0, r/2], sup |pi^4| = |varpi|^(4/r), attained at kappa = r/2
+
+checks: 15, failed: 0, time 0.11 s
+real 0.17
+user 0.15
+sys 0.03
+exit 0

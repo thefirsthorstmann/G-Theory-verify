@@ -1,0 +1,96 @@
+== 1. The place of K9 = Q(zeta_9, i) over 2, and its two places in K9' = K9(sqrt 85) ==
+PASS  x^6 + x^3 + 1 has no factor of degree 1, 2 or 3 over F_2 and 2 has order 6 modulo 9: K9 has one place over 2, with residue field F_64, e = 2 (from i) and f = 6
+PASS  sqrt(-3) = 1 + 2 zeta_9^3 in Z[zeta_9]; the letters 2, 5 and 8 (non-residues mod 3) negate it, 4 and 7 fix it
+PASS  -255 = 1 mod 8 has a 2-adic square root rho with rho = -1 mod 2^7
+   v_2(1 + rho) - 4 = 3   v_2(1 - rho) - 4 = -3
+PASS  the eigenvalues (1 + rho)/16 and (1 - rho)/16 of the return have 2-adic valuations +3 and -3
+PASS  sqrt 85 = omega/sqrt(-3) maps to rho (1 + 2x^3)/(-3), in W(F_4) = Z_2[x^3] and not in Z_2 (85 = 5 mod 8); the Frobenius of W(F_64), which is the letter 2, sends it to -sqrt 85
+PASS  K9' = K9(sqrt 85) = K9(sqrt -255): sqrt(-255) lies in Q_2, so the place of K9 over 2 splits into two places of K9', p (omega -> rho) and p-bar (omega -> -rho), each with completion K9_P, e = 2, f = 6; 2 x 12 = 24 = [K9':Q]; a letter extended to K9' by fixing omega fixes each of them
+   valuation of nu_A = (1 + omega)/16 at the two places (v(pi) = 1): {'p': 6, 'p-bar': -6}
+PASS  nu_A = (1 + omega)/16 is the slope +3 eigenvalue (v = +6 in pi) at p and the slope -3 one at p-bar
+
+== 2. The return at level 9, its eigenline and the involution S ==
+PASS  V_A = A^-1 V A, Y0 = A^-1 F E_z(m) A, tr V_A = 1/8 and det V_A = 1 for both letters, the sixteen third turns and the six unit momenta below 9 (192 cases): the return is ordinary, its eigenvalues (1 +- sqrt -255)/16 of 2-adic valuations +3 and -3
+PASS  det C = 1, C has entries in Z[zeta_9, i], and pi Y0^-1 has entries in Z[zeta_9, i], in the same cases: the only denominators of the special fibre's inverse are at 2
+PASS  (s0, 1) is an eigenvector of V_A with eigenvalue nu_A = (1 + omega)/16, s0 in K9', for both letters, sixteen third turns and twelve unit momenta modulo 18 (384 cases)
+PASS  C11 sigma_b(s0) + C12 = e pi^2 s0 kappa0 exactly, with the letter fixing omega, in all 384 cases: the eigenline (s0, 1) is stable under Y0 sigma_b with factor eps2 pi kappa0
+PASS  S = (16 V - 1)/omega satisfies S^2 = 1 in both bases (Cayley-Hamilton: (16V - 1)^2 = -255)
+PASS  Y0 sigma_b(S) = S Y0 and F E_z(m) sigma_b(S) = S F E_z(m) when the letter fixes omega: the two eigenlines of the return are stable under the walk's Frobenius
+PASS  Y0 sigma_b(S) = -S Y0 when the letter negates omega: that extension exchanges the eigenlines, so the letter is extended by fixing sqrt(-255), and it then sends sqrt 85 to -sqrt 85
+PASS  e_p = (1 + S)/2 fixes (s0, 1)
+
+== 3. The canonical lift at level 9, in the two closed forms ==
+PASS  with C'(L) = C + e s0 kappa0 (L - pi^2) E12, diag(eps1, eps2 L) C'(L) (sigma_b(s0), 1) = eps2 kappa0 L (s0, 1) at L = 0, 1, 2, 3, pi^2 (degree 2 in L = lambda^2), in all 192 cases: the constant line (s0, 1) is stable with factor eps2 kappa0 lambda, for every leg lambda
+PASS  C'(L) A^-1 E_z(-m) = [[1 - delta l eta^m, r + delta eta^-m], [0, 1]], delta = e s0 kappa0 (L - pi^2): the canonical lift at level 9 is Proposition 9.18's lift with B replaced by B_can, equal to B on the special fibre
+PASS  det C'(L) = 1 - e s0 kappa0 C21 (L - pi^2), equal to 1 on the special fibre
+PASS  X_S(t) = 1/2 [(t + 1/t) + (t - 1/t) S] F E_z(m) has determinant 1 at t = 2, 3, 1/2, -5/7 and equals F E_z(m) at t = 1, in all 192 cases
+
+== 4. Valuations at the two places of K9' over 2 ==
+   p      min v(s0)   0, max v(s0)   0, min v(kappa0)   0, min v(e s0 kappa0 C21)   0, min v(e_p)   0, min v(e_p X0)   1, max v(e_p X0)   1, min v((1 - e_p) X0)  -1
+   p-bar  min v(s0)  -2, max v(s0)  -2, min v(kappa0)  -2, min v(e s0 kappa0 C21)  -4, min v(e_p)   0, min v(e_p X0)  -1, max v(e_p X0)  -1, min v((1 - e_p) X0)   1
+PASS  at p, s0 is a unit in all 192 cases and kappa0 and e s0 kappa0 C21 are integral: C' is integral there and det C' is a unit of the power-series ring
+PASS  at p-bar, s0 has valuation -2 in all 192 cases: the explicit lift C' is not integral there
+PASS  e_p = (1 + S)/2 = [(omega - 1)/2 + 8V]/omega is integral at both places
+PASS  at p, e_p F E_z(m) has valuation 1 and (1 - e_p) F E_z(m) at least -1: lambda X_S = [(lambda^2/pi) e_p + pi (1 - e_p)] F E_z(m) and lambda X_S^-1 are integral there, and X_S is split
+PASS  at p-bar, e_p F E_z(m) has valuation -1 in every case, so X_S has a pole there: X_S is canonical exactly at p
+PASS  16 V - 1 is divisible neither by 5 nor by 17 in Z[zeta_9, i][1/2], in all 192 cases: 5 and 17 ramify in K9' = K9(sqrt 85), so S has a pole at a prime over 5 and at one over 17, and the basis-free form is a lift over K9' once 5 and 17 are inverted
+
+== 5. Lemma H in class form at level 9 ==
+PASS  sigma_a(s0(m)) = s0(a'm) and sigma_a(kappa0(m)) = kappa0(a'm) for the six letters a of level 9 (a = 8 is the mirror), both letters b, sixteen third turns and six momenta, a'm modulo 18
+PASS  sigma_a(S(m)) = S(a'm) in the same cases
+PASS  sigma_a(C'(m, L)) = C'(a'm, L) at L = 0 and 1: sigma_a(X_can(m, lambda)) = X_can(a'm, lambda) for every leg lambda fixed by sigma_a
+PASS  the six letters act on the twelve unit momenta modulo 18 without fixed points, and fix the legs u - pi and u - pi-bar of the base-change clause
+
+== 6. Formal isomorphisms at level 9, for lambda = pi - u, to order u^12 ==
+   letter 2, turn  0, m = 1: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 2, turn  5, m = 2: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 2, turn 10, m = 4: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 2, turn 15, m = 5: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]
+   letter 5, turn  0, m = 1: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 5, turn  6, m = 7: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 5, turn  9, m = 8: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+   letter 5, turn 15, m = 4: min valuation at p of Q_j, j = 1..12: canonical -> basis-free [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 -> basis-free [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]
+PASS  in the eight configurations the formal isomorphism Q (Q(0) = 1) from C' to X_S has integral coefficients at p up to u^12: two forms of one lift
+PASS  in the same configurations the formal isomorphism from Proposition 9.18's lift to X_S has a coefficient of negative valuation at p: Proposition 9.18's lift at level 9 is not canonical
+
+== 7. Serre-Tate on the field's terms at level 9 ==
+PASS  8V has trace 1 and determinant 64 in all 192 cases; its discriminant 1 - 256 = -255 = -3.5.17 is squarefree and 1 mod 4, so Z[8V] is the maximal order of Q(sqrt -255); 8V is integral at p and p-bar
+   letter 2, turn  0, m = 1: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2]
+   letter 2, turn  5, m = 2: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2]
+   letter 2, turn 10, m = 4: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2]
+   letter 2, turn 15, m = 5: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 5, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 0, -4, -3, -6, -4, -8, -7, -10, -8, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 6, 2, 3, 0, 8, 2, 3, 0, 6, 2]
+   letter 5, turn  0, m = 1: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero']
+   letter 5, turn  6, m = 7: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero']
+   letter 5, turn  9, m = 8: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero']
+   letter 5, turn 15, m = 4: formal lift of 8V, min valuation at p of the u^j coefficients: C' [3, 0, 5, 0, 3, 0, 7, 0, 3, 0, 5, 0]; Proposition 9.18 [1, -2, 1, -4, -3, -6, -1, -8, -7, -10, -7, -12]; slope -3 line of Proposition 9.18's lift: v(t0) = 2, v(t_j) [3, 0, 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero', 'zero']
+PASS  for X_S the formal lift of 8V is the constant 8V: the maximal order of Q(sqrt -255) acts on the canonical lift at level 9
+PASS  for C' the formal lift of 8V is integral at p up to u^12
+PASS  for Proposition 9.18's lift the formal lift of 8V has a coefficient of negative valuation at p
+PASS  for Proposition 9.18's lift the line (1, t) with t(0) = 1/s0-bar of valuation 2 is stable to order u^12 and t is integral at p: the slope -3 line lifts, as at level 7
+
+== 8. Level 63: the six places of Q(zeta_63, i) over 2, the roots sqrt 33 and sqrt 85, the orbits, ordinarity ==
+PASS  the Teichmuller lift T of a generator (0, 0, 0, 1, 0, 1) of F_64^x has order 63 modulo 2^160
+PASS  (Z/63)^x has 36 elements and <2> has order 6: Q(zeta_63) has 36 embeddings iota_c: zeta_63 -> T^c into W(F_64)[1/2] and six places over 2, the cosets of <2>, with representatives [1, 5, 11, 13, 23, 31]
+PASS  under all 36 embeddings theta maps into Z_2, sqrt(-7) and sqrt(-3) map to square roots of -7 and -3, and zeta_9 maps to a power of x
+PASS  within a place, iota_2c = phi o iota_c (phi the Frobenius of W(F_64)); sqrt(-7) keeps its image, which lies in Z_2, and sqrt(-3) changes sign: so sqrt 33 = omega_7/sqrt(-7) has one value at each place, and sqrt 85 = omega_9/sqrt(-3) has a value only up to sign, fixed by the embedding
+   place of c =  1: restriction to K7 P+, zeta_9 -> x^1 at iota_c, sqrt(-7) -> 5 mod 8, sqrt 33 -> 1 mod 8
+   place of c =  5: restriction to K7 P-, zeta_9 -> x^5 at iota_c, sqrt(-7) -> 3 mod 8, sqrt 33 -> 7 mod 8
+   place of c = 11: restriction to K7 P+, zeta_9 -> x^2 at iota_c, sqrt(-7) -> 5 mod 8, sqrt 33 -> 1 mod 8
+   place of c = 13: restriction to K7 P-, zeta_9 -> x^4 at iota_c, sqrt(-7) -> 3 mod 8, sqrt 33 -> 7 mod 8
+   place of c = 23: restriction to K7 P+, zeta_9 -> x^5 at iota_c, sqrt(-7) -> 5 mod 8, sqrt 33 -> 1 mod 8
+   place of c = 31: restriction to K7 P-, zeta_9 -> x^4 at iota_c, sqrt(-7) -> 3 mod 8, sqrt 33 -> 7 mod 8
+PASS  three of the six places lie over P+ of K7 and three over P-; all six lie over the one place of K9
+PASS  with omega_7 -> rho_7 (rho_7 = 5 mod 2^7), sqrt 33 is 1 mod 8 at the three places over P+ and 7 mod 8 at the three over P-, as at level 7
+PASS  29, 37 and 10 reduce to (2, 1), (1, 2) and (1, 3) modulo (9, 7); 29.37 = 2 mod 63; 29 has order 6 and 37 order 3: sigma_29 is level 9's letter 2 and the nine-partial Frobenius, sigma_37 the seven-partial Frobenius, sigma_10 level 7's letter 3, each acting trivially on the other factor
+   orbits of the partial Frobenii sigma_29, sigma_37: [[1, 11, 23], [5, 13, 31]] ; of the letters sigma_29, sigma_10: [[1, 5, 11, 13, 23, 31]]
+PASS  the partial Frobenii have two orbits of three on the six places, and the letters of levels 9 and 7 one orbit of six; extended by fixing omega_7 and omega_9, they permute the six places over (p_7, p_9) in the same way
+PASS  over all 36 embeddings, with iota_ct = iota_c o sigma_t: sigma_10 negates sqrt(-7) and fixes sqrt(-3), sigma_29 negates sqrt(-3) and fixes sqrt(-7), sigma_37 fixes both; so the letters, fixing omega_7 and omega_9, send sqrt 33 to -sqrt 33 (sigma_10) and sqrt 85 to -sqrt 85 (sigma_29)
+   2-adic valuations: eigenvalues of V_9 [3, -3] , of V_7 [3, -3] ; of the total return V_9 x V_7^2 [-9, -3, 3, 9] ; six times the Hodge slopes per step ['-9', '-3', '3', '9']
+PASS  the total return V_9 x V_7^2 of the Frobenius at 2 at level 63 has eigenvalues of 2-adic valuations -9, -3, 3, 9, equal to six times the Hodge slopes (e9 + 2 e7)/2 per step, e9, e7 = +-1 (elementary divisors pi^+-1 at 9 and pi^+-2 at 7, section_13_1_proposition_13_1_2_the_twist_at_seven_nine_and_sixty_three.py): ordinary at each of the six places; the partial returns V_9 x 1 and 1 x V_7 have valuations +-3
+
+FAILURES: 0
+runtime 139.4 s
+real 139.66
+user 138.50
+sys 0.45
+exit 0

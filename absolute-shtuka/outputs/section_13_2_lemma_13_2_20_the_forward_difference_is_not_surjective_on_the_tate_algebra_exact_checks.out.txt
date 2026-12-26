@@ -1,0 +1,53 @@
+HOLD  Delta (z)_n = n (z)_{n-1} for n = 1..40 (exact Taylor shift)
+HOLD  (z)_n monic with integer coefficients (Gauss norm 1) for every n used  n in [3, 4, 8, 9, 15, 16, 24, 25, 63, 64, 80, 81, 255, 256, 624, 625, 728, 729]
+HOLD  Delta (z)_n = n (z)_{n-1} at n = p^(2k) for the plan
+
+  p  K   deg g_K   min v_p(f_K)   min v_p(g_K)   Gauss norm of g_K
+HOLD  p = 2, K = 1: Delta g_K = f_K exactly
+HOLD  p = 2, K = 1: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 2, K = 1: Gauss norm of g_K = p^1 (min v_p = -1, top coefficient p^-1)  min v_p = -1
+  2  1         4              1             -1   2^1
+HOLD  p = 2, K = 2: Delta g_K = f_K exactly
+HOLD  p = 2, K = 2: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 2, K = 2: Gauss norm of g_K = p^2 (min v_p = -2, top coefficient p^-2)  min v_p = -2
+  2  2        16              1             -2   2^2
+HOLD  p = 2, K = 3: Delta g_K = f_K exactly
+HOLD  p = 2, K = 3: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 2, K = 3: Gauss norm of g_K = p^3 (min v_p = -3, top coefficient p^-3)  min v_p = -3
+  2  3        64              1             -3   2^3
+HOLD  p = 2, K = 4: Delta g_K = f_K exactly
+HOLD  p = 2, K = 4: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 2, K = 4: Gauss norm of g_K = p^4 (min v_p = -4, top coefficient p^-4)  min v_p = -4
+  2  4       256              1             -4   2^4
+HOLD  p = 3, K = 1: Delta g_K = f_K exactly
+HOLD  p = 3, K = 1: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 3, K = 1: Gauss norm of g_K = p^1 (min v_p = -1, top coefficient p^-1)  min v_p = -1
+  3  1         9              1             -1   3^1
+HOLD  p = 3, K = 2: Delta g_K = f_K exactly
+HOLD  p = 3, K = 2: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 3, K = 2: Gauss norm of g_K = p^2 (min v_p = -2, top coefficient p^-2)  min v_p = -2
+  3  2        81              1             -2   3^2
+HOLD  p = 3, K = 3: Delta g_K = f_K exactly
+HOLD  p = 3, K = 3: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 3, K = 3: Gauss norm of g_K = p^3 (min v_p = -3, top coefficient p^-3)  min v_p = -3
+  3  3       729              1             -3   3^3
+HOLD  p = 5, K = 1: Delta g_K = f_K exactly
+HOLD  p = 5, K = 1: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 5, K = 1: Gauss norm of g_K = p^1 (min v_p = -1, top coefficient p^-1)  min v_p = -1
+  5  1        25              1             -1   5^1
+HOLD  p = 5, K = 2: Delta g_K = f_K exactly
+HOLD  p = 5, K = 2: Gauss norm of f_K <= 1/p (min v_p >= 1)  min v_p = 1
+HOLD  p = 5, K = 2: Gauss norm of g_K = p^2 (min v_p = -2, top coefficient p^-2)  min v_p = -2
+  5  2       625              1             -2   5^2
+HOLD  Delta lowers degree by exactly one with top coefficient n c_n (kernel = constants)
+
+HOLD  p = 2, K = 4: Mahler coefficients of g_K are p^-k (p^2k)! at n = p^2k, 0 elsewhere  v_p(a_n / n!) at n = p^2k: [-1, -2, -3, -4]
+HOLD  p = 3, K = 2: Mahler coefficients of g_K are p^-k (p^2k)! at n = p^2k, 0 elsewhere  v_p(a_n / n!) at n = p^2k: [-1, -2]
+HOLD  p = 5, K = 1: Mahler coefficients of g_K are p^-k (p^2k)! at n = p^2k, 0 elsewhere  v_p(a_n / n!) at n = p^2k: [-1]
+HOLD  Stirling identity a_n/n! = sum_{m>=n} c_m S(m,n) on 40 random polynomials of degree <= 24
+
+checks: 35, failed: 0, time 28.3 s
+real 28.35
+user 28.20
+sys 0.09
+exit 0

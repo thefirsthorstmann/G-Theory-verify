@@ -1,0 +1,75 @@
+0. the class lists of Theorem N.10 are the classes 0..6 by values: True
+1. n_c (coefficients of b1..b6) and the pairs whose adjacency enters e_c:
+   c = 0: n_c = [0, 0, 0, 0, 0, 0]  (0);  e_c = 0
+   c = 1: n_c = [1, 0, 1, 1, 0, 0]  (b1 + b3 + b4);  e_c = [13] + [15] + [36] + [45] + [56]
+   c = 2: n_c = [0, 0, 0, 1, 1, 0]  (b4 + b5);  e_c = [12] + [14] + [23]
+   c = 3: n_c = [1, 1, 0, 1, 1, 1]  (b1 + b2 + b4 + b5 + b6);  e_c = [12] + [13] + [26] + [35] + [36] + [45] + [56]
+   c = 4: n_c = [0, 1, 1, 1, 1, 1]  (b2 + b3 + b4 + b5 + b6);  e_c = [12] + [13] + [15] + [23] + [24]
+   c = 5: n_c = [0, 0, 0, 1, 0, 1]  (b4 + b6);  e_c = [12] + [13] + [14] + [15] + [25] + [26] + [34] + [35]
+   c = 6: n_c = [1, 0, 1, 0, 1, 1]  (b1 + b3 + b5 + b6);  e_c = [12] + [14] + [16] + [24] + [25] + [34]
+2. L_c = n_c(b) + e_c on all 720 placements x 32 sign data of product +1: True
+3. rank = 5, kernel = [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0)]
+   row relations (left kernel) = [(0, 0, 0, 0, 0, 0), (0, 1, 1, 1, 1, 1)]
+   the closed-form solution holds for all 64 right-hand sides: True
+4. pairs in an odd number of the thirty small sets of classes 1..6: ['[12]', '[14]', '[15]', '[16]'] ; sum_c e_c = [13] on all 720 placements: True
+5. the n_c send (1,...,1) to [chi(c) = 1] = (1,0,1,1,0,0): True
+   on all 720 placements: Gc candidates = I candidates with every sign reversed: True ; a_4 s_13 = +1 for I and -1 for Gc (both kernel solutions): True ; class 0 for I iff e1+e3+e4 = 0: True ; class 0 automatic for Gc: True
+6. the fourteen orbit representatives (values at places 1..6):
+   (1, 2, 3, 4, 5, 6) (orbit 72): e1..e6 = 001001, eps = 0, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 5]
+       I : lambda = 0, bits b1..b6 = 001111, alpha = ++----, M(0..6) = [-4, -3, -3, 1, -3, 1, 1]: fails at class 0 (M(0) = -4, needs 4)
+       Gc: lambda = 1, bits b1..b6 = 110000, alpha = --++++, M(0..6) = [0, 3, 1, -1, -1, 1, -3]: y = M(1) = 3; fails at class 2 (M = 1, needs -3)
+   (1, 2, 3, 4, 6, 5) (orbit 72): e1..e6 = 000110, eps = 0, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 6]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 3, 5, 4, 6) (orbit 36): e1..e6 = 101000, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 4]
+       I : lambda = 1, bits b1..b6 = 100100, alpha = -+++-+, M(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (M = 3, needs nu = -1)
+       Gc: lambda = 0, bits b1..b6 = 011011, alpha = +---+-, M(0..6) = [0, 1, -1, 1, -3, -1, 3]: y = M(1) = 1; fails at class 4 (M = -3, needs 1)
+   (1, 2, 3, 5, 6, 4) (orbit 36): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 100111, alpha = -++---, M(0..6) = [-4, -1, -1, -1, -1, -1, -1]: CLOSES, M = nu(4;1), nu = -1, kappa 9
+       Gc: lambda = 0, bits b1..b6 = 011000, alpha = +--+++, M(0..6) = [0, -3, -1, 1, 1, 3, -1]: y = M(1) = -3; fails at class 2 (M = -1, needs 3)
+   (1, 2, 3, 6, 4, 5) (orbit 24): e1..e6 = 101101, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 4]
+       I : lambda = 1, bits b1..b6 = 000011, alpha = +++-+-, M(0..6) = [4, 3, -1, 3, 3, -1, -1]: fails at class 0 (M(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 111100, alpha = ---+-+, M(0..6) = [0, 1, -1, 1, 1, -1, -1]: CLOSES, M = y chi, y = 1, kappa 13
+   (1, 2, 3, 6, 5, 4) (orbit 72): e1..e6 = 110000, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 3, 5]
+       I : lambda = 1, bits b1..b6 = 111001, alpha = ----++, M(0..6) = [4, -1, -1, -1, -5, -1, -1]: fails at class 0 (M(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 000110, alpha = ++++--, M(0..6) = [0, 1, -1, -3, 1, 3, -1]: y = M(1) = 1; fails at class 3 (M = -3, needs 1)
+   (1, 2, 4, 3, 5, 6) (orbit 72): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 4, 5]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 4, 3, 6, 5) (orbit 72): e1..e6 = 111111, eps = 1, [13] = 0, e1+e3+e4 = 1, odd-place values [1, 4, 6]
+       I : lambda = 1, bits b1..b6 = 000000, alpha = ++++++, M(0..6) = [4, -1, 3, -1, -1, 3, 3]: fails at class 0 (M(0) = 4, needs -4)
+       Gc: lambda = 0, bits b1..b6 = 111111, alpha = ------, M(0..6) = [0, 1, -1, 1, -3, 3, -1]: y = M(1) = 1; fails at class 4 (M = -3, needs 1)
+   (1, 2, 4, 5, 3, 6) (orbit 12): e1..e6 = 010001, eps = 0, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 4]
+       I : lambda = 0, bits b1..b6 = 010010, alpha = +-+-++, M(0..6) = [4, 1, 1, 1, 1, 1, 1]: CLOSES, M = nu(4;1), nu = 1, kappa 9
+       Gc: lambda = 1, bits b1..b6 = 101101, alpha = -+-+--, M(0..6) = [0, -1, 1, -1, -1, 1, 1]: CLOSES, M = y chi, y = -1, kappa 13
+   (1, 2, 5, 6, 3, 4) (orbit 72): e1..e6 = 001100, eps = 0, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 5]
+       I : lambda = 0, bits b1..b6 = 101000, alpha = -+++-+, M(0..6) = [4, 1, 1, 5, 1, 1, -3]: fails at class 3 (M = 5, needs nu = 1)
+       Gc: lambda = 1, bits b1..b6 = 010111, alpha = +---+-, M(0..6) = [0, -1, 1, -1, -1, 1, 1]: CLOSES, M = y chi, y = -1, kappa 13
+   (1, 2, 5, 6, 4, 3) (orbit 72): e1..e6 = 011001, eps = 1, [13] = 1, e1+e3+e4 = 1, odd-place values [1, 4, 5]
+       I : no candidate (the odd-place parity fails)
+       Gc: no candidate (the odd-place parity fails)
+   (1, 2, 6, 4, 3, 5) (orbit 36): e1..e6 = 111010, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 100111, alpha = -+--+-, M(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (M = 3, needs nu = -1)
+       Gc: lambda = 0, bits b1..b6 = 011000, alpha = +-++-+, M(0..6) = [0, -3, 3, -3, -3, 3, 3]: CLOSES, M = y chi, y = -3, kappa 117
+   (1, 2, 6, 5, 3, 4) (orbit 36): e1..e6 = 100111, eps = 1, [13] = 0, e1+e3+e4 = 0, odd-place values [1, 3, 6]
+       I : lambda = 1, bits b1..b6 = 011101, alpha = +--+--, M(0..6) = [-4, 3, 3, 3, -1, 3, -1]: fails at class 1 (M = 3, needs nu = -1)
+       Gc: lambda = 0, bits b1..b6 = 100010, alpha = -++-++, M(0..6) = [0, 1, 3, -3, 5, -1, -5]: y = M(1) = 1; fails at class 2 (M = 3, needs -1)
+   (1, 3, 2, 5, 6, 4) (orbit 36): e1..e6 = 000010, eps = 1, [13] = 1, e1+e3+e4 = 0, odd-place values [1, 2, 6]
+       I : lambda = 1, bits b1..b6 = 101101, alpha = --++--, M(0..6) = [-4, -1, -1, -1, -1, -1, -1]: CLOSES, M = nu(4;1), nu = -1, kappa 9
+       Gc: lambda = 0, bits b1..b6 = 010010, alpha = ++--++, M(0..6) = [0, 1, -1, 1, -3, -1, 3]: y = M(1) = 1; fails at class 4 (M = -3, needs 1)
+   tally: {('Gc', 'closes'): 4, ('Gc', 'none'): 3, ('Gc', 'nonzero'): 7, ('I', 'class 0'): 4, ('I', 'closes'): 3, ('I', 'none'): 3, ('I', 'nonzero'): 4}
+7. consistency: candidates = modulo-4 survivors, closing data = full class-sum search, at every representative: True
+   I : closing (placement, sign datum) pairs 84, words 336
+   Gc: closing (placement, sign datum) pairs 144, words 576
+   closes: (1, 2, 3, 5, 6, 4) (orbit 36) I -++---
+   closes: (1, 2, 3, 6, 4, 5) (orbit 24) Gc ---+-+
+   closes: (1, 2, 4, 5, 3, 6) (orbit 12) I +-+-++
+   closes: (1, 2, 4, 5, 3, 6) (orbit 12) Gc -+-+--
+   closes: (1, 2, 5, 6, 3, 4) (orbit 72) Gc +---+-
+   closes: (1, 2, 6, 4, 3, 5) (orbit 36) Gc +-++-+
+   closes: (1, 3, 2, 5, 6, 4) (orbit 36) I --++--
+ALL HOLD: True
+real 4.14
+user 3.97
+sys 0.05
+exit 0

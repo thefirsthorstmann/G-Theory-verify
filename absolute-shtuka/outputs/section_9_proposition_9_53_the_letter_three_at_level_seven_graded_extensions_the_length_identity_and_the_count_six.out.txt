@@ -1,0 +1,51 @@
+Lemmas 9.51 and 9.52 and Proposition 9.53: the letter 3 at level seven: graded extensions over S_E, the length identity, and the count six
+
+== A. the rings, phi_q = Frob_K^2 and the fixed ring O_E
+PASS  X is a root of x^3 + x + 1; the Frobenius F3 of W(F_8) has order 3 and that of W(F_4) has order 2
+PASS  phi_q = Frob_K^2 equals F3^2 (x) 1 (x) 1, has order 3 on O_K, and is multiplicative on five random pairs
+PASS  phi_q fixes O_E = W(F_4)[i] inside O_K, and the projector (1 + phi_q + phi_q^2)/3 has rank 4: the fixed module is O_E, of rank 4
+PASS  Frob_K^3 = tau_K (the generator of Gal(K/K_+)); tau_K commutes with phi_q and acts on O_E as Frob (x) 1
+PASS  [K : E] = rank O_K / rank O_E = 12/4 = 3
+   time 0.0 s
+
+== B. the level-7 ring O = Z_2[z]/Phi_28 and the letter 3 (z -> z^17)
+PASS  s_17 has order 6 on O, fixes i = z^7, and exchanges the idempotents e_+ and e_- of the two places over 2
+PASS  in (Z/28)^x: 9^2 = 25, 13 * 25 = 17 and 17 * 13 = 25
+PASS  iota: x -> r, i -> e_+ z^7 is an isomorphism W(F_8)[i] -> e_+O carrying F3 (x) 1 to s_9 (Remark 9.40 (i))
+PASS  Psi carries s~_3 = (phi^2 on both factors, then the exchange) to s_17, on five random pairs
+   time 0.1 s
+
+== C. the norm for the letter 3 and the walk's value c
+PASS  the norm h s~_3(h) ... s~_3^5(h) equals the norm for s~_5 on four random units of O_+ x O_+
+PASS  the walk: k = nu/8 is odd, c = -k^-2 lies in Z_2 with v_2(c - 1) = 1, v_2(c + 1) = 3, v_2(c^2 - 1) = 4; so v_pi(c - 1) = 2 and v_pi(c^2 - 1) = 8
+PASS  h = (c^(1/3), 1) s~_3(b)/b has norm c for the letter 3; g_N = h g_P for a random unit g_P
+   time 0.1 s
+
+== D. the group of lifts G_3 on the truncations M = 10 and 12 (D = 4)
+PASS  letter 3: the cyclotomic model and O_+ x O_+ give equal lists; divisors of valuation 1 at M = 10, 12: 0, 0; growing: 24, 24 (sums 120 -> 144): G_3 = O_F^12
+   time 1.1 s
+
+== E. the extensions of N(lambda P) by N(lambda N) over S_E = O_K[[u]]: graded, reversed, and all
+PASS  Phi_N phi_q and right multiplication by B exchange diagonal and antidiagonal matrices; on constants X -> Phi_N phi_q(X) - pi^2 X B has rank 48 modulo 2, so the truncated groups are the whole extension groups
+PASS  graded extensions (X diagonal, Z antidiagonal): the lists of G_3 each taken twice; valuation 1 at M = 10, 12: 0, 0; growing: 48, 48 (sums 240 -> 288): G_3 (x) O_E = O_E^12
+   time 3.8 s
+PASS  extensions with the grading of N(lambda N) reversed (X antidiagonal, Z diagonal): valuation 1 at M = 10, 12: 0, 0; growing: 48, 48 (sums 240 -> 288): O_E^12
+   time 6.4 s
+PASS  all extensions (X in M_2(O_K)): the list is the union of the two lists; growing: 96, 96: O_E^24, the graded part a direct summand
+PASS  det Phi_P = lambda^4 det B with det B = -b+ b- a unit: Phi_P = E(u)^2 B, so N(lambda P) has height exactly 2
+   time 15.8 s
+
+== F. the length identity: length(N_0 / S_E phi_0(X)) = 4 length(N_0 / X)
+PASS  on nine random X (rank 2 modulo (2, u^2) and (2, u^3), rank 1 modulo (4, u^3)): length(N_0/S_E phi_0(X)) = 4 length(N_0/X); the pairs: 4->16, 4->16, 4->16, 4->16, 4->16, 4->16, 1->4, 2->8, 1->4
+PASS  X = m N_0: lengths 2 and 8; E(u)^h u n_+ lies in S_E phi_0(X) = (pi, u^4) N_0 for h = 0, 1, 2, 3: [False, False, False, True]; so m N_0 (x) L^m has height exactly m + 3
+   time 16.7 s
+
+== G. the count six
+PASS  dim_E U = 4; trace of s on each piece 0, so dim U+ = dim U- = 2; dim_E H^1_f(K, U+) = [K : E] dim U+ = 6; dim_E H^1_f(K, U) = 12 = 6 + 6; [K'' : E] = 6 and [K'' : Q_2]/[E : Q_2] = 6; rank_O_F G_3 = 12, and rank G_3 - 6 = 6
+
+FAILS 0
+time 16.7 s
+real 17.75
+user 12.83
+sys 0.23
+exit 0

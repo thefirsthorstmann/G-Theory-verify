@@ -1,0 +1,9 @@
+1-4-2-8-5-7: kept by mirror x -> 0 - x; axis through mark 9; images under the six maps: 1-4-2-8-5-7, 1-4-2-8-5-7, 1-4-7-5-2-8, 1-4-7-5-2-8, 1-7-4-2-5-8, 1-7-4-2-5-8
+1-4-7-5-2-8: kept by mirror x -> 6 - x; axis through mark 3; images under the six maps: 1-4-2-8-5-7, 1-4-2-8-5-7, 1-4-7-5-2-8, 1-4-7-5-2-8, 1-7-4-2-5-8, 1-7-4-2-5-8
+1-7-4-2-5-8: kept by mirror x -> 3 - x; axis through mark 6; images under the six maps: 1-4-2-8-5-7, 1-4-2-8-5-7, 1-4-7-5-2-8, 1-4-7-5-2-8, 1-7-4-2-5-8, 1-7-4-2-5-8
+maps keeping the triangle and the start: 2; their orbits: [[0], [1, 8], [2, 7], [3, 6], [4, 5]]
+all checks passed
+real 0.04
+user 0.02
+sys 0.01
+exit 0

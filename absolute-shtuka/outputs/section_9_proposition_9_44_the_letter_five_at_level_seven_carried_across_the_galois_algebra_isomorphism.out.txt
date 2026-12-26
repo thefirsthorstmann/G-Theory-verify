@@ -1,0 +1,45 @@
+Lemma 9.41 and Proposition 9.44: the letter 5 at level seven carried across the Galois-algebra isomorphism
+
+== A. the rings and the isomorphism Phi
+PASS  X is a root of x^3 + x + 1 congruent to x^2 modulo 2, and the Frobenius F3: x -> X of W(F_8) has order 3
+PASS  Phi^-1 = id (x) eps is a ring isomorphism O_K (x) O_F' -> (O_+ (x) W(F_4))^2 (multiplicative on six random pairs; its matrix has rank 24 modulo 2; it sends 1 to (1, 1))
+PASS  Phi^-1 o (phi_K (x) 1) = (s~ (x) 1) o Phi^-1, with s~ (x) 1 = phi on both factors followed by the exchange
+PASS  Phi^-1 o (tau_K (x) tau) = (1 (x) tau) o Phi^-1: the coefficient Galois action is tau_K (x) tau after Phi
+   time 0.0 s
+
+== B. the level-7 ring O = Z_2[z]/Phi_28 of the program of Proposition 9.36, its two places, and Remark 9.40 (i)
+PASS  the idempotents e_+, e_- of the two places over 2: s_5 and s_13 exchange them, s_9 fixes them
+PASS  in (Z/28)^x: 5^2 = 9^2, 5^-1 = 17, 9^-1 = 25, iota^-1 = s_5 s_9^-1 = s_13, and s_13 s_9 = s_5
+PASS  the map (a, b) -> a + s_13(b) from e_+O x e_+O to O carries (s_9 on both factors, then the exchange) to s_5
+PASS  r (lifting e_+ z) is a root of x^3 + x + 1 in e_+O with s_9(r) = X(r); x -> r, i -> e_+ z^7 is an isomorphism W(F_8)[i] -> e_+O carrying F3 (x) 1 to s_9
+   time 0.1 s
+
+== C. the walk's norm carried across Phi, and Hilbert's Theorem 90
+PASS  level 7: k = nu/8 is odd and c = -k^-2 has v_2(c - 1) = 1, so v_pi(c - 1) = 2 (Proposition 9.36)
+PASS  h = (c^(1/3), 1) s~(b)/b in O_+ x O_+ has norm N(h) = c; g_N = h g_P for a random unit g_P
+PASS  the norm of h' = Phi(g_N (x) 1)/Phi(g_P (x) 1) over (O_K (x) O_F', phi_K (x) 1) is c (x) 1
+PASS  g''_N = i k^(-1/3) in O_F has N_K/F(g''_N) = (g''_N)^6 = c
+PASS  Hilbert's Theorem 90: a = h'/(g''_N (x) 1) has norm 1, and b' = sum_j a phi(a)...phi^(j-1)(a) phi^j(t) is a unit with a phi(b') = b', so h' = (g''_N (x) 1) b'/phi(b')
+PASS  T'_h(b' y) = b' (T_K (x) 1)(y) modulo u^8 for random y in u (O_K (x) O_F')[u]: the group of lifts carried across Phi is G_K(g'') (x) O_F'
+   time 0.1 s
+
+== D. the isomorphism psi and the two structures it carries
+PASS  psi commutes with the Frobenius: psi o (phi_R(M) (x) phi_K) = (phi_M (x) 1) o psi
+PASS  psi is S_K-linear, S_K acting on Phi_*(M (x) W(F_4)) through Phi^-1(s (x) 1)
+PASS  psi carries id (x) tau_K to Theta = 1 (x) tau
+PASS  psi carries J_y = e_+ y + e_- Frob(y) to the coefficient action of y in W(F_4)
+   time 0.1 s
+
+== E. elementary divisors of the group of lifts on the truncations M = 10 and 12
+PASS  level 7, letter 5: the cyclotomic model and O_+ x O_+ give equal lists; divisors of valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142): O_F^12 + O_F/pi^2
+   time 0.8 s
+PASS  the group of lifts of the type of level 9 over K with g''_N = i k^(-1/3), g''_P = 1: valuation 1 at M = 10, 12: 2, 2; growing: 24, 24 (sums 118 -> 142)
+   time 0.9 s
+PASS  the level-7 group carried across Phi: its lists equal those of G_K(g'') doubled; valuation 1 at M = 10, 12: 4, 4; growing: 48, 48 (sums 236 -> 284): (O_F^12 + O_F/pi^2) (x) O_F'
+
+FAILS 0
+time 3.6 s
+real 4.01
+user 3.93
+sys 0.08
+exit 0

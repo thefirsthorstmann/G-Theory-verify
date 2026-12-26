@@ -1,0 +1,32 @@
+Proposition 13.2.10: the two stable lines of Proposition 9.18' split the walk's lattice at level 7
+section_13_2_proposition_13_2_3_the_walk_at_level_7_as_a_point_of_the_two_legged_special_fibre.py prefix executed; lines containing FAIL in its output: 0
+section_13_2_proposition_13_2_10_the_walks_lattice_against_the_split_mu_ordinary_lattice_over_the_smallest_ring.py block executed: 220 lines
+
+HOLD  K1 (16V + 5)^2 = -231 in all 96 cases
+HOLD  K1 tr(16V + 5) = 0, so S = (16V + 5)/root(-231) has trace 0 and square 1
+HOLD  K1 Y1 sigma_c(V) = V Y1: the step commutes with the walk's Frobenius
+HOLD  K1 E_z(m + 7) = -E_z(m) for m = 1..6
+
+HOLD  K2 r^2 = -231 modulo 2^72 with r = 5 modulo 128
+HOLD  K2 33 has the 2-adic roots s and -s, s = 1 modulo 4
+HOLD  K2 root(-7) = 1 + 2 eta squares to -7 in Q(zeta_28)
+HOLD  K2 at P+: root(-7) maps to 1 modulo 4, and exactly one root of 33 makes root(-7) root(33) = r  [sign of s: [1]]
+HOLD  K2 at P-: root(-7) maps to 3 modulo 4, and exactly one root of 33 makes root(-7) root(33) = r  [sign of s: [-1]]
+HOLD  K2 the root of 33 over p at P- is the negative of the one at P+ (a letter sends root 33 to -root 33)
+
+HOLD  K3 S^2 = 1 at all four places, all cases  [384/384]
+HOLD  K3 (1 + S)/2 is integral at all four places (8V integral, root(-231) odd)  [384/384]
+HOLD  K3 (1 + S)/2 is an idempotent of trace 1  [384/384]
+HOLD  K3 (1 + S)/2 . W' = W' . sigma((1 + S)/2): the two lines are stable under W sigma  [384/384]
+HOLD  K3 the images of (1 + S)/2 and (1 - S)/2 are complementary rank-one summands, and W' is diagonal in that basis modulo 2^30  [384/384]
+HOLD  K4 over p the image of (1 + S)/2 is the line of valuation +2 for W (W' valuations 4, 0)  [192/192]
+HOLD  K4 over the other prime it is the line of valuation -2 (W' valuations 0, 4)  [192/192]
+HOLD  K4 over p, (1 + S)/2 equals section_13_2_proposition_13_2_10_the_walks_lattice_against_the_split_mu_ordinary_lattice_over_the_smallest_ring.py's Pi_+ = (8V - 8 beta)/r exactly  [192/192]
+
+checks: 18, failing: 0
+runtime 11.7 s
+ALL HOLD
+real 11.80
+user 11.56
+sys 0.10
+exit 0

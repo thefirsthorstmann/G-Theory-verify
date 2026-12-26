@@ -1,0 +1,18 @@
+type X: 60 placements x 64 sign vectors = 3840 pairs
+  the sets of class 1 are D + {y} (+) and the pairs inside R (-) at 60 of 60 placements
+  Lemma 13.4.16, A(1) = sum c_y s_y: mismatches 0; the coefficients c_y take the values {-2: 2880, 0: 5760, 2: 2880}
+  the affine forms of A(0), A(2), A(3), A(4): mismatches [0, 0, 0, 0]
+  Lemma 60.13 as the case z = 1, D = {3,4}, Ps = +1, s_R = -1: (c_2, c_5, c_6) = (s_D - 1, s_D + 1, 1 - s_D) and the two closed forms hold on the 16 sign vectors
+  the table, z at place 1 (places 1..6): D, R, then for y in R: e(D + {y}), e(R - {y})
+    D = {2,6}  R = {3,4,5}  e(D) = +1   y=3: -1 -1  y=4: +1 +1  y=5: -1 -1
+    D = {3,5}  R = {2,4,6}  e(D) = +1   y=2: -1 +1  y=4: +1 +1  y=6: -1 +1
+    D = {2,3}  R = {4,5,6}  e(D) = -1   y=4: +1 -1  y=5: -1 +1  y=6: -1 -1
+    D = {2,4}  R = {3,5,6}  e(D) = +1   y=3: +1 -1  y=5: -1 +1  y=6: +1 +1
+    D = {2,5}  R = {3,4,6}  e(D) = +1   y=3: -1 +1  y=4: -1 +1  y=6: -1 -1
+    D = {3,4}  R = {2,5,6}  e(D) = -1   y=2: +1 -1  y=5: +1 +1  y=6: -1 +1
+
+ALL CHECKS PASSED
+real 1.28
+user 1.26
+sys 0.01
+exit 0

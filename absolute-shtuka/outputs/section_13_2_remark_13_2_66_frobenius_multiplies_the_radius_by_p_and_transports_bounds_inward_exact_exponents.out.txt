@@ -1,0 +1,10 @@
+HOLD  Frobenius multiplies the radius by p at every grid radius (towards kappa = infinity)
+HOLD  sigma(c) = p^2 c gives |c(y)| = |p(y)|^(-2) |c(phi(y))|^p (a p-th power, not linear)
+HOLD  on Y_[r/p, r] the factor |p|^(-2) is at most |pi|^(-2p/r), the same for every factor
+HOLD  the outward step |c(phi(y))| = (|p(y)|^2 |c(y)|)^(1/p) does not increase the bound beyond its p-th root
+HOLD  six inward steps from one annulus give explicit exponents, all finite: -4, -12, -32, -80, -192, -448, -1024
+checks: 5, failed: 0, time 0.03 s
+real 0.08
+user 0.06
+sys 0.02
+exit 0

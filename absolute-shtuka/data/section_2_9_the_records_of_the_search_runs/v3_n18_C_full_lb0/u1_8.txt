@@ -1,0 +1,6 @@
+RUN n=18 type=C B=399 u1=8 lb=0
+NODES 0
+STROKES 0
+NOTE the switches at the triangle's vertices close a curve of three segments
+SECONDS 0
+END

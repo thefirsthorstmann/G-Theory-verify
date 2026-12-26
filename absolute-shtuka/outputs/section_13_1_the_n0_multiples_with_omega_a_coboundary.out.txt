@@ -1,0 +1,38 @@
+Proposition 13.1.39: the restrictions with all four matrices multiples of N0, omega = s1^2 (gamma - psi1(gamma)).
+python 3.9.6, sympy 1.14.0
+Section 1. The frame of the restrictions whose four matrices are multiples of N0, with omega = s1^2 (gamma - psi1(gamma)); phi and gamma of degree 2 with symbolic coefficients.
+  ok    the restriction satisfies the determinant conditions; A0 = s1^2 g psi1(g)^-1; g^-1 B0 psi1(g) = -2 s1 I + theta N0
+  ok    k = 2: the jet with lower orders c_j N0, c'_j N0 and order k (y - psi1(y), g lam [eta, N0] psi1(g)^-1, y = g eta g^-1, be N0) satisfies the commutation and the determinant conditions through the order k
+  ok    k = 2: at the order k + 1 the coefficient of T^0 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 - c'_1 e3 theta N0
+  ok    k = 2: with Z' = Q constant, the coefficient of T at the order k + 1 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 - theta g ([eta + Q, N0] + c1 e3 N0) psi1(g)^-1 - c'_1 e3 s1 rho N0
+  ok    k = 2: with the order k + 1 solved (x = y - psi1(y), x' = g (lam [h, N0] + s1 rho K1) psi1(g)^-1, y = g h g^-1, y' = g Q g^-1), the coefficient of T^0 at the order k + 2 is s1^2 g (psi1(Z'') - Z'') psi1(g)^-1 + theta g K2 psi1(g)^-1 + c'_1 s1 rho g K1 N0 psi1(g)^-1, K2 = [eta, N0] - (c'_2 - c1) e3 N0 - c'_1 h21 N0
+  ok    k = 2: the determinant conditions give tr Q = c1 e3, c'_1 e3 = 0 and tr(Y Y') = c1 Q21 + c'_2 e3 + c'_1 h21
+  ok    k = 3: the jet with lower orders c_j N0, c'_j N0 and order k (y - psi1(y), g lam [eta, N0] psi1(g)^-1, y = g eta g^-1, be N0) satisfies the commutation and the determinant conditions through the order k
+  ok    k = 3: at the order k + 1 the coefficient of T^0 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 - c'_1 e3 theta N0
+  ok    k = 3: with Z' = Q constant, the coefficient of T at the order k + 1 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 - theta g ([eta + Q, N0] + c1 e3 N0) psi1(g)^-1 - c'_1 e3 s1 rho N0
+  ok    k = 3: with the order k + 1 solved (x = y - psi1(y), x' = g (lam [h, N0] + s1 rho K1) psi1(g)^-1, y = g h g^-1, y' = g Q g^-1), the coefficient of T^0 at the order k + 2 is s1^2 g (psi1(Z'') - Z'') psi1(g)^-1 + theta g K2 psi1(g)^-1 + c'_1 s1 rho g K1 N0 psi1(g)^-1, K2 = [eta, N0] - (c'_2 - c1) e3 N0 - c'_1 h21 N0
+  ok    k = 3: the determinant conditions give tr Q = c1 e3, c'_1 e3 = 0 and tr(Y Y') = c1 Q21 + c'_2 e3 + c'_1 h21
+  ok    k = 1: the order-one family holds through order 1, with the determinant conditions
+  ok    k = 1: the coefficient of T^0 at the order 2 is s1^2 g (psi1(Z') - Z') psi1(g)^-1 - be e3 theta N0
+  ok    k = 1: with Z' = Q constant, the coefficient of T at the order 2 is s1^2 g (psi1(Z) - Z) psi1(g)^-1 - theta g ([eta + Q, N0] - [eta, N0] eta) psi1(g)^-1 - be e3 s1 rho N0
+  ok    k = 1: with the order 2 solved, the coefficient of T^0 at the order 3 is s1^2 g (psi1(Z'') - Z'') psi1(g)^-1 + theta g K2 psi1(g)^-1 + be s1 rho g K1 N0 psi1(g)^-1, with K2 as in Proposition 13.1.39
+  ok    k = 1: tr Y' + det Y at the order 2 is tr Q + det eta, and tr(Y Y') at the order 3 is tr(eta Q) + be h21
+  (264.1 s)
+Section 2. Special cases: phi' = 0 gives theta = -s1^2 rho (Theorem 13.1.33), gamma = 0 gives theta = phi (Proposition 13.1.39); examples of theta / s1^2 outside the image of psi1 - 1.
+  ok    phi = s1^2 rho (so that phi' = 0): phi' = 0 and theta = -s1^2 rho
+  ok    gamma = 0: phi' = s1 phi and theta = phi
+  phi = s1**2, gamma = s1: phi' = -s1**4 + 2*s1**3, theta = -2*s1**3 + 3*s1**2; theta / s1^2 in the image of psi1 - 1: False
+  ok    phi = s1**2, gamma = s1: theta / s1^2 is not in the image of psi1 - 1
+  phi = s1**3, gamma = s1: phi' = s1**3, theta = -s1**3 + 2*s1**2; theta / s1^2 in the image of psi1 - 1: False
+  ok    phi = s1**3, gamma = s1: theta / s1^2 is not in the image of psi1 - 1
+  phi = s1**4 + s1**2, gamma = s1**2: phi' = -s1**6 + s1**5 + s1**4 + s1**3, theta = -2*s1**5 + s1**4 + 2*s1**3 + s1**2; theta / s1^2 in the image of psi1 - 1: False
+  ok    phi = s1**4 + s1**2, gamma = s1**2: theta / s1^2 is not in the image of psi1 - 1
+  phi = s1, gamma = s1: phi' = -s1**4 + s1**3 + s1**2, theta = -2*s1**3 + 2*s1**2 + s1; theta / s1^2 in the image of psi1 - 1: False
+  ok    phi = s1, gamma = s1: theta / s1^2 is not in the image of psi1 - 1
+  (264.1 s)
+
+22 checks, 0 failed, 0 sections stopped by an error; 264.1 s
+real 264.90
+user 261.01
+sys 1.39
+exit 0

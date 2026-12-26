@@ -1,0 +1,132 @@
+Setting (n, k) = (6, 3), step 2: 1 lines, 1 admissible (one stroke, every switch open), 0.0 s
+  crossings of the admissible drawings: {6: 1}
+  P5, the fewest crossings: 6, on 1 lines: 1-3-5; with P6: ['1-3-5']
+    K1 SPAN                          SAME AS P5           selects 1: crossings {6: 1}
+    K2 NO-LONGEST                    SAME AS P5           selects 1: crossings {6: 1}
+    K3 LOAD                          SAME AS P5           selects 1: crossings {6: 1}
+    K4 ONE-REVERSAL                  SAME AS P5           selects 1: crossings {6: 1}
+    K5 GAP-LOCAL                     SAME AS P5           selects 1: crossings {6: 1}
+    K6 UNIFORM                       SAME AS P5           selects 1: crossings {6: 1}
+    K7 NO-SELF-CROSSING              SAME AS P5           selects 1: crossings {6: 1}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 0: crossings {}
+    K9 COHERENT                      SAME AS P5           selects 1: crossings {6: 1}
+    comparison C2 least total span: same as P5 (selects 1, total 6); C3 fewest reversed arcs: same as P5 (selects 1, 0)
+Setting (n, k) = (8, 4), step 2: 3 lines, 3 admissible (one stroke, every switch open), 0.0 s
+  crossings of the admissible drawings: {8: 1, 9: 2}
+  P5, the fewest crossings: 8, on 1 lines: 1-3-5-7; with P6: ['1-3-5-7']
+    K1 SPAN                          SAME AS P5           selects 1: crossings {8: 1}
+    K2 NO-LONGEST                    SAME AS P5           selects 1: crossings {8: 1}
+    K3 LOAD                          SAME AS P5           selects 1: crossings {8: 1}
+    K4 ONE-REVERSAL                  SAME AS P5           selects 1: crossings {8: 1}
+    K5 GAP-LOCAL                     contains P5, larger  selects 3: crossings {8: 1, 9: 2}
+    K6 UNIFORM                       SAME AS P5           selects 1: crossings {8: 1}
+    K7 NO-SELF-CROSSING              SAME AS P5           selects 1: crossings {8: 1}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 0: crossings {}
+    K9 COHERENT                      SAME AS P5           selects 1: crossings {8: 1}
+    comparison C2 least total span: same as P5 (selects 1, total 8); C3 fewest reversed arcs: same as P5 (selects 1, 0)
+Setting (n, k) = (9, 3), step 3: 60 lines, 6 admissible (one stroke, every switch open), 0.0 s
+  crossings of the admissible drawings: {15: 3, 19: 3}
+  P5, the fewest crossings: 15, on 3 lines: 1-4-2-8-5-7, 1-4-7-5-2-8, 1-7-4-2-5-8; with P6: ['1-4-2-8-5-7']
+    K1 SPAN                          SAME AS P5           selects 3: crossings {15: 3}
+    K2 NO-LONGEST                    SAME AS P5           selects 3: crossings {15: 3}
+    K3 LOAD                          SAME AS P5           selects 3: crossings {15: 3}
+    K4 ONE-REVERSAL                  SAME AS P5           selects 3: crossings {15: 3}
+    K5 GAP-LOCAL                     SAME AS P5           selects 3: crossings {15: 3}
+    K6 UNIFORM                       differs              selects 0: crossings {}
+    K7 NO-SELF-CROSSING              differs              selects 0: crossings {}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 3: crossings {19: 3}
+    K9 COHERENT                      differs              selects 0: crossings {}
+    comparison C2 least total span: same as P5 (selects 3, total 16); C3 fewest reversed arcs: same as P5 (selects 3, 1)
+Setting (n, k) = (10, 5), step 2: 12 lines, 12 admissible (one stroke, every switch open), 0.0 s
+  crossings of the admissible drawings: {10: 1, 11: 5, 12: 5, 15: 1}
+  P5, the fewest crossings: 10, on 1 lines: 1-3-5-7-9; with P6: ['1-3-5-7-9']
+    K1 SPAN                          SAME AS P5           selects 1: crossings {10: 1}
+    K2 NO-LONGEST                    contains P5, larger  selects 12: crossings {10: 1, 11: 5, 12: 5, 15: 1}
+    K3 LOAD                          SAME AS P5           selects 1: crossings {10: 1}
+    K4 ONE-REVERSAL                  contains P5, larger  selects 2: crossings {10: 1, 15: 1}
+    K5 GAP-LOCAL                     contains P5, larger  selects 12: crossings {10: 1, 11: 5, 12: 5, 15: 1}
+    K6 UNIFORM                       contains P5, larger  selects 2: crossings {10: 1, 15: 1}
+    K7 NO-SELF-CROSSING              SAME AS P5           selects 1: crossings {10: 1}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 1: crossings {15: 1}
+    K9 COHERENT                      contains P5, larger  selects 2: crossings {10: 1, 15: 1}
+    comparison C2 least total span: same as P5 (selects 1, total 10); C3 fewest reversed arcs: differs (selects 2, 0)
+Setting (n, k) = (12, 3), step 4: 20160 lines, 2083 admissible (one stroke, every switch open), 3.0 s
+  crossings of the admissible drawings: {19: 3, 20: 9, 21: 25, 22: 51, 23: 42, 24: 108, 25: 189, 26: 141, 27: 204, 28: 198, 29: 168, 30: 229, 31: 96, 32: 162, 33: 126, 34: 114, 35: 114, 36: 50, 37: 15, 38: 12, 39: 18, 42: 9}
+  P5, the fewest crossings: 19, on 3 lines: 1-3-5-7-10-2-6-9-11, 1-3-5-7-9-11-2-6-10, 1-3-6-10-2-5-7-9-11; with P6: ['1-3-5-7-9-11-2-6-10']
+    K1 SPAN                          contains P5, larger  selects 103: crossings {19: 3, 21: 7, 22: 12, 24: 18, 25: 18, 26: 21, 27: 12, 29: 3, 30: 6, 31: 3}
+    K2 NO-LONGEST                    contains P5, larger  selects 839: crossings {19: 3, 20: 9, 21: 25, 22: 33, 23: 24, 24: 66, 25: 132, 26: 81, 27: 84, 28: 87, 29: 66, 30: 85, 31: 21, 32: 45, 33: 27, 34: 21, 35: 12, 36: 12, 37: 3, 39: 3}
+    K3 LOAD                          contains P5, larger  selects 271: crossings {19: 3, 21: 1, 25: 12, 26: 45, 27: 60, 28: 39, 29: 33, 30: 24, 31: 21, 32: 21, 33: 3, 34: 9}
+    K4 ONE-REVERSAL                  contains P5, larger  selects 307: crossings {19: 3, 21: 1, 23: 12, 24: 12, 25: 24, 26: 6, 27: 54, 28: 21, 29: 72, 30: 30, 31: 18, 32: 33, 34: 9, 36: 6, 42: 6}
+    K5 GAP-LOCAL                     contains P5, larger  selects 238: crossings {19: 3, 20: 3, 21: 1, 22: 24, 23: 6, 24: 33, 25: 27, 26: 27, 27: 54, 28: 36, 30: 15, 32: 3, 33: 6}
+    K6 UNIFORM                       differs              selects 0: crossings {}
+    K7 NO-SELF-CROSSING              differs              selects 0: crossings {}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 943: crossings {21: 1, 22: 9, 23: 6, 24: 33, 25: 33, 26: 36, 27: 54, 28: 72, 29: 63, 30: 124, 31: 42, 32: 114, 33: 102, 34: 81, 35: 75, 36: 44, 37: 15, 38: 12, 39: 18, 42: 9}
+    K9 COHERENT                      contains P5, larger  selects 109: crossings {19: 3, 21: 1, 24: 12, 26: 6, 28: 15, 30: 30, 32: 33, 34: 9}
+    comparison C2 least total span: differs (selects 4, total 24); C3 fewest reversed arcs: differs (selects 109, 0)
+Setting (n, k) = (12, 4), step 3: 2520 lines, 446 admissible (one stroke, every switch open), 0.4 s
+  crossings of the admissible drawings: {20: 32, 21: 28, 22: 12, 23: 54, 24: 120, 25: 46, 26: 14, 27: 68, 28: 40, 29: 8, 30: 16, 31: 8}
+  P5, the fewest crossings: 20, on 32 lines; with P6: ['1-4-2-10-8-11-7-5', '1-5-2-4-8-10-7-11']
+    K1 SPAN                          differs              selects 0: crossings {}
+    K2 NO-LONGEST                    differs              selects 118: crossings {20: 16, 21: 16, 23: 16, 24: 48, 25: 8, 26: 2, 27: 8, 29: 4}
+    K3 LOAD                          differs              selects 28: crossings {20: 20, 21: 4, 23: 4}
+    K4 ONE-REVERSAL                  differs              selects 74: crossings {20: 8, 21: 4, 23: 12, 26: 2, 27: 32, 30: 16}
+    K5 GAP-LOCAL                     differs              selects 316: crossings {20: 24, 21: 28, 22: 12, 23: 46, 24: 80, 25: 22, 26: 12, 27: 44, 28: 24, 30: 16, 31: 8}
+    K6 UNIFORM                       differs              selects 0: crossings {}
+    K7 NO-SELF-CROSSING              differs              selects 0: crossings {}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 94: crossings {25: 4, 26: 10, 27: 32, 28: 24, 29: 8, 30: 12, 31: 4}
+    K9 COHERENT                      differs              selects 26: crossings {21: 4, 23: 4, 26: 2, 30: 16}
+    comparison C2 least total span: differs (selects 8, total 22); C3 fewest reversed arcs: differs (selects 26, 0)
+Setting (n, k) = (12, 6), step 2: 60 lines, 60 admissible (one stroke, every switch open), 0.0 s
+  crossings of the admissible drawings: {12: 1, 13: 9, 14: 21, 15: 14, 17: 6, 18: 6, 19: 3}
+  P5, the fewest crossings: 12, on 1 lines: 1-3-5-7-9-11; with P6: ['1-3-5-7-9-11']
+    K1 SPAN                          SAME AS P5           selects 1: crossings {12: 1}
+    K2 NO-LONGEST                    contains P5, larger  selects 16: crossings {12: 1, 13: 6, 14: 3, 15: 6}
+    K3 LOAD                          SAME AS P5           selects 1: crossings {12: 1}
+    K4 ONE-REVERSAL                  contains P5, larger  selects 9: crossings {12: 1, 15: 2, 17: 6}
+    K5 GAP-LOCAL                     contains P5, larger  selects 60: crossings {12: 1, 13: 9, 14: 21, 15: 14, 17: 6, 18: 6, 19: 3}
+    K6 UNIFORM                       SAME AS P5           selects 1: crossings {12: 1}
+    K7 NO-SELF-CROSSING              SAME AS P5           selects 1: crossings {12: 1}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 3: crossings {19: 3}
+    K9 COHERENT                      contains P5, larger  selects 9: crossings {12: 1, 15: 2, 17: 6}
+    comparison C2 least total span: same as P5 (selects 1, total 12); C3 fewest reversed arcs: differs (selects 9, 0)
+Setting (n, k) = (14, 7), step 2: 360 lines, 360 admissible (one stroke, every switch open), 0.1 s
+  crossings of the admissible drawings: {14: 1, 15: 14, 16: 56, 17: 84, 18: 42, 19: 21, 20: 49, 21: 50, 22: 28, 24: 7, 25: 7, 28: 1}
+  P5, the fewest crossings: 14, on 1 lines: 1-3-5-7-9-11-13; with P6: ['1-3-5-7-9-11-13']
+    K1 SPAN                          SAME AS P5           selects 1: crossings {14: 1}
+    K2 NO-LONGEST                    contains P5, larger  selects 360: crossings {14: 1, 15: 14, 16: 56, 17: 84, 18: 42, 19: 21, 20: 49, 21: 50, 22: 28, 24: 7, 25: 7, 28: 1}
+    K3 LOAD                          SAME AS P5           selects 1: crossings {14: 1}
+    K4 ONE-REVERSAL                  contains P5, larger  selects 31: crossings {14: 1, 17: 7, 19: 21, 21: 1, 28: 1}
+    K5 GAP-LOCAL                     contains P5, larger  selects 360: crossings {14: 1, 15: 14, 16: 56, 17: 84, 18: 42, 19: 21, 20: 49, 21: 50, 22: 28, 24: 7, 25: 7, 28: 1}
+    K6 UNIFORM                       contains P5, larger  selects 3: crossings {14: 1, 21: 1, 28: 1}
+    K7 NO-SELF-CROSSING              SAME AS P5           selects 1: crossings {14: 1}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 23: crossings {21: 1, 22: 7, 24: 7, 25: 7, 28: 1}
+    K9 COHERENT                      contains P5, larger  selects 31: crossings {14: 1, 17: 7, 19: 21, 21: 1, 28: 1}
+    comparison C2 least total span: same as P5 (selects 1, total 14); C3 fewest reversed arcs: differs (selects 31, 0)
+Setting (n, k) = (15, 5), step 3: 181440 lines, 29050 admissible (one stroke, every switch open), 38.3 s
+  crossings of the admissible drawings: {25: 285, 26: 450, 27: 315, 28: 890, 29: 2100, 30: 1910, 31: 1400, 32: 2760, 33: 3395, 34: 2370, 35: 1925, 36: 2520, 37: 2370, 38: 1600, 39: 1340, 40: 1070, 41: 1010, 42: 510, 43: 315, 44: 230, 45: 145, 46: 80, 47: 5, 49: 50, 51: 5}
+  P5, the fewest crossings: 25, on 285 lines; with P6: ['1-4-2-7-5-14-11-13-8-10', '1-4-2-8-10-14-11-13-7-5', '1-5-2-4-7-14-10-13-11-8', '1-5-7-4-2-14-10-8-11-13', '1-7-5-2-4-14-8-10-13-11']
+    K1 SPAN                          differs              selects 5: crossings {27: 5}
+    K2 NO-LONGEST                    differs              selects 8140: crossings {25: 160, 26: 190, 27: 155, 28: 450, 29: 925, 30: 720, 31: 565, 32: 1000, 33: 1015, 34: 770, 35: 495, 36: 470, 37: 445, 38: 330, 39: 200, 40: 70, 41: 115, 42: 40, 43: 10, 44: 10, 47: 5}
+    K3 LOAD                          differs              selects 140: crossings {25: 115, 26: 10, 27: 5, 28: 10}
+    K4 ONE-REVERSAL                  differs              selects 2270: crossings {25: 15, 26: 60, 27: 15, 28: 160, 29: 40, 30: 180, 31: 45, 32: 450, 33: 140, 34: 200, 35: 205, 36: 20, 37: 145, 39: 255, 41: 150, 43: 135, 45: 50, 47: 5}
+    K5 GAP-LOCAL                     differs              selects 4275: crossings {25: 120, 26: 170, 27: 150, 28: 250, 29: 630, 30: 430, 31: 320, 32: 440, 33: 480, 34: 360, 35: 295, 36: 160, 37: 180, 38: 140, 39: 60, 40: 40, 41: 30, 45: 15, 47: 5}
+    K6 UNIFORM                       differs              selects 0: crossings {}
+    K7 NO-SELF-CROSSING              differs              selects 0: crossings {}
+    K8 EVERY-CHORD-MEETS-THE-LINE    differs              selects 7460: crossings {31: 35, 32: 170, 33: 330, 34: 420, 35: 465, 36: 870, 37: 905, 38: 730, 39: 925, 40: 700, 41: 730, 42: 430, 43: 285, 44: 200, 45: 125, 46: 80, 47: 5, 49: 50, 51: 5}
+    K9 COHERENT                      differs              selects 0: crossings {}
+    comparison C2 least total span: differs (selects 20, total 28); C3 fewest reversed arcs: differs (selects 2270, 1)
+
+Summary: settings where the candidate selects exactly the drawings with the fewest crossings
+  K1 SPAN                          on the branches (9,3) and (8,4): True, True; in all: 6 of 9: [(6, 3), (8, 4), (9, 3), (10, 5), (12, 6), (14, 7)]
+  K2 NO-LONGEST                    on the branches (9,3) and (8,4): True, True; in all: 3 of 9: [(6, 3), (8, 4), (9, 3)]
+  K3 LOAD                          on the branches (9,3) and (8,4): True, True; in all: 6 of 9: [(6, 3), (8, 4), (9, 3), (10, 5), (12, 6), (14, 7)]
+  K4 ONE-REVERSAL                  on the branches (9,3) and (8,4): True, True; in all: 3 of 9: [(6, 3), (8, 4), (9, 3)]
+  K5 GAP-LOCAL                     on the branches (9,3) and (8,4): True, False; in all: 2 of 9: [(6, 3), (9, 3)]
+  K6 UNIFORM                       on the branches (9,3) and (8,4): False, True; in all: 3 of 9: [(6, 3), (8, 4), (12, 6)]
+  K7 NO-SELF-CROSSING              on the branches (9,3) and (8,4): False, True; in all: 5 of 9: [(6, 3), (8, 4), (10, 5), (12, 6), (14, 7)]
+  K8 EVERY-CHORD-MEETS-THE-LINE    on the branches (9,3) and (8,4): False, False; in all: 0 of 9: []
+  K9 COHERENT                      on the branches (9,3) and (8,4): False, True; in all: 2 of 9: [(6, 3), (8, 4)]
+real 41.95
+user 41.02
+sys 0.34
+exit 0

@@ -1,0 +1,118 @@
+section_13_1_the_third_case_over_f2_with_omega_outside_the_form.py: the exact check of Proposition 13.1.49.
+python 3.9.6, sympy 1.14.0
+Section 1. The normal form, the restrictions, the system of the order k and the twelve entries over F2.
+  ok    the non-zero square-zero 2 x 2 matrices over F2 are exactly N0, N0^T and [[1, 1], [1, 1]]
+  ok    GL2(F2) has 6 elements, and the conjugates of N0 under it are exactly these three matrices
+  ok    in characteristic 2, (T - s1)^2 I + (T - s1) X0 + X0' = T^2 I + T B0 + A0, with B0 = phi N0 and A0 = s1^2 I + omega N0, omega = phi' + s1 phi
+  ok    the restriction of (T - s2)^2 I + (T - s2) Y + Y' to s2 = 0 is b0 = T^2 I + y0 T N0 + y0' N0
+  ok    these are A0 = s1^2 I - s1 X0 + X0' and B0 = X0 - 2 s1 I of Proposition 13.1.34(b), read in characteristic 2
+  ok    a0 psi1(T y + y') + a_k b0 - (T y + y') a0, a_k = (T - s1) x + x': the coefficient of T^4 is zero
+  ok    its coefficients of T^3 and T^2 are the first two equations of Remark 13.1.41, read in characteristic 2
+  ok    its coefficients of T and 1 are the third and fourth equations of Remark 13.1.41, read in characteristic 2
+  ok    the coefficient of T^3 vanishes exactly when x = y + psi1(y), and that of T^2 is x' plus terms free of x'
+  ok    with x and x' so determined, the coefficients of T^3 and T^2 vanish
+  The twelve entries, for y = [[a, b], [c, d]] of any trace (psi = psi1; omega = phi' + s1 phi):
+  ok    x' + s1 x, upper left: psi(p) + p + phi psi(c)
+  ok    x' + s1 x, upper right: psi(q) + q + phi (psi(d) + a) + y0 (a + psi(a))
+  ok    x' + s1 x, lower left: psi(r) + r
+  ok    x' + s1 x, lower right: psi(t) + t + phi c + y0 (c + psi(c))
+  ok    fourth equation, upper left: s1^2 (psi(p) + p) + omega psi(r)
+  ok    fourth equation, upper right: s1^2 (psi(q) + q) + omega (psi(t) + p) + y0' (psi(p) + p + phi psi(c))
+  ok    fourth equation, lower left: s1^2 (psi(r) + r)
+  ok    fourth equation, lower right: s1^2 (psi(t) + t) + omega r + y0' (psi(r) + r)
+  ok    third equation, upper left: phi psi(r) + s1^2 (psi(a) + a) + omega psi(c)
+  ok    third equation, upper right: phi (psi(t) + p) + s1^2 (psi(b) + b) + omega (psi(d) + a) + y0 (psi(p) + p + phi psi(c)) + y0' (a + psi(a))
+  ok    third equation, lower left: s1^2 (psi(c) + c)
+  ok    third equation, lower right: phi r + s1^2 (psi(d) + d) + omega c + y0 (psi(r) + r) + y0' (c + psi(c))
+  The entries the proof uses, in its order, y = [[a, b], [c, a]] of trace zero:
+  ok    the lower left entries of the fourth and third equations are s1^2 (psi(r) + r) and s1^2 (psi(c) + c)
+  ok    with r and c constant, the fourth equation has upper left entry s1^2 (psi(p) + p) + omega r and lower right entry s1^2 (psi(t) + t) + omega r
+  ok    with r = 0 and c, p, t constant, the upper left entry of the third equation is s1^2 (psi(a) + a) + omega c
+  ok    with r = 0 and c, p, t constant, the upper right entry of the fourth equation is s1^2 (psi(q) + q) + omega (t + p) + y0' phi c
+  ok    with r = 0 and c, p, t constant, the upper right entry of the third equation is s1^2 (psi(b) + b) + omega (psi(a) + a) + phi (t + p) + y0 phi c + y0' (a + psi(a))
+  ok    with also c = 0, a constant and t = p, that entry is s1^2 (psi(b) + b)
+  ok    the entries of the fourth equation, and the lower left and upper left entries of the third, do not involve d or psi(d), so the steps above hold for y of any trace
+  The two further entries of the steps for y of any trace:
+  ok    with r = c = 0 and p, t constant, the lower right entry of the third equation is s1^2 (psi(d) + d)
+  ok    with r = c = 0, a, d, p constant and t = p, the upper right entry of the third equation is s1^2 (psi(b) + b) + omega (d + a)
+  The conclusion:
+  ok    for constant y and y' (every image equal to its entry), x = y + psi(y) = 0 and x' = [B0, y]
+  ok    for y = a I + b N0 and y' = p I + q N0 constant: x = 0, x' = 0, and the four equations hold with x = x' = 0
+  ok    the seven integer entries stated in section_13_1_the_third_case_of_the_line.py, Section 1, read modulo 2, are the entries above (y of trace zero, under the same hypotheses)
+  (0.0 s)
+Section 2. The coefficient of s2^k of a psi1(b) - b psi2(a) from the full product, k = 1, 2, 3, 4, with the coefficients of Y and Y' below the order k equal to alpha_j I + gamma_j N0 and alpha'_j I + gamma'_j N0.
+  ok    k = 1: a and b restrict to a0 and b0 on s2 = 0, and the coefficients of s2^0, ..., s2^(k-1) of a psi1(b) - b psi2(a) vanish
+  ok    k = 1: the coefficient of s2^k equals a0 psi1(T y + y') + a_k b0 - (T y + y') a0, and involves no coefficient below the order k
+  ok    k = 2: a and b restrict to a0 and b0 on s2 = 0, and the coefficients of s2^0, ..., s2^(k-1) of a psi1(b) - b psi2(a) vanish
+  ok    k = 2: the coefficient of s2^k equals a0 psi1(T y + y') + a_k b0 - (T y + y') a0, and involves no coefficient below the order k
+  ok    k = 3: a and b restrict to a0 and b0 on s2 = 0, and the coefficients of s2^0, ..., s2^(k-1) of a psi1(b) - b psi2(a) vanish
+  ok    k = 3: the coefficient of s2^k equals a0 psi1(T y + y') + a_k b0 - (T y + y') a0, and involves no coefficient below the order k
+  ok    k = 4: a and b restrict to a0 and b0 on s2 = 0, and the coefficients of s2^0, ..., s2^(k-1) of a psi1(b) - b psi2(a) vanish
+  ok    k = 4: the coefficient of s2^k equals a0 psi1(T y + y') + a_k b0 - (T y + y') a0, and involves no coefficient below the order k
+  (0.0 s)
+Section 3. The lower equations [a0, b_j].
+  ok    with X = X0, X' = X0' and constant coefficients of Y and Y' of any form below the order 4, the coefficient of s2^j of a psi1(b) - b psi2(a) is [a0, T Y_j + Y'_j + Y_(j-1)] for j = 1, 2, 3, with Y_0 = Y0
+  ok    for constant Y and Z, [a0, T Y + Z] has no term in T^3 or T^4, and its coefficients of T^2, T and 1 are phi [N0, Y], phi [N0, Z] + omega [N0, Y] and omega [N0, Z]
+  ok    the centralizer of N0 in M2(F2) is {0, I, N0, I + N0}, the span of I and N0
+  ok    alpha I + gamma N0, alpha and gamma constant symbols (which psi1 fixes), commutes with a0 and with b0
+  ok    at each of the 1008 pairs (phi, phi') of degree at most four with omega != 0, exactly 16 of the 256 pairs (Y, Z) of constant matrices give [a0, T Y + Z] = 0, those with Y and Z in the span of I and N0
+  data: at the 16 pairs with omega = 0, the number of such (Y, Z): 16 at 15 pairs, 256 at 1 pairs
+  (6.6 s)
+Section 4. The box: phi and phi' of degree at most four and (y0, y0') in F2^2, 4,096 restrictions.
+  ok    on F2[s1], psi1(kappa) = kappa^2 for every kappa of degree at most 10
+  ok    a polynomial f over F2 with psi1(f) = f is constant: among all f of degree at most 12 only 0 and 1 qualify (psi1 doubles the degree)
+  ok    for every omega of degree at most 12, the criterion recalled in the proposition holds exactly when omega is s1^2 (kappa^2 + kappa) for some kappa (enumerated to degree 5, which reaches every such value of degree at most 12)
+  ok    every value s1^2 (kappa^2 + kappa) is divisible by s1^3, every omega of degree at most 12 not divisible by s1^3 lies outside the form, and so does s1^3
+  ok    of the 4,096 restrictions, omega has the form at 128 and not at 3968; the values of the form that occur are omega = 0 and omega = s1^4 + s1^3; each of the 64 values of omega (degree at most 5) arises from exactly 16 pairs (phi, phi')
+  ok    symbolically, the coefficient of s2^0 of a psi1(b) - b psi2(a) and the determinant conditions at the order 0 vanish for every phi, phi', y0, y0'
+  ok    symbolically, the coefficients of s2^1 of a psi1(b) - b psi2(a) (powers of T from 0 to 4) and of the eight determinant conditions are linear and homogeneous in x, x', y, y' and the images of y and y', with coefficients in s1, phi, phi', y0, y0'; the images of the entries of y and y' enter the equations and not the determinant conditions
+  ok    on 300 random restrictions and random coefficients of order 1 (both degree bounds), the linear systems agree with the direct evaluation of a psi1(b) - b psi2(a) and of the determinant conditions, coefficient by coefficient
+  control, entries of degree at most 6, with the determinant conditions: omega = s1 (phi = 1, phi' = 0), (y0, y0') = (1, 0): dimension 4, not separated 0
+  control, entries of degree at most 6, with the determinant conditions: omega = s1^3 (phi = s1, phi' = s1^2 + s1^3), (0, 1): dimension 4, not separated 0
+  control, entries of degree at most 6, with the determinant conditions: omega = s1 + s1^2 (phi = 1, phi' = s1^2), (1, 1): dimension 4, not separated 0
+  control, entries of degree at most 6, with the determinant conditions: omega = 0 (phi = 1, phi' = s1), (1, 1): dimension 4, not separated 0
+  control, entries of degree at most 6, with the determinant conditions: omega = s1^4 + s1^3 (phi = 1, phi' = s1 + s1^3 + s1^4), (1, 0): dimension 5, not separated 1
+  control, entries of degree at most 6, with the determinant conditions: omega = s1^4 + s1^3 (phi = 1, phi' = s1 + s1^3 + s1^4), (0, 1): dimension 4, not separated 0
+  control, entries of degree at most 6, with the determinant conditions: omega = s1^4 + s1^3 (phi = 1, phi' = s1 + s1^3 + s1^4), (1, 1): dimension 4, not separated 0
+  ok    the seven controls give the dimensions (4, 0) four times, then (5, 1), (4, 0), (4, 0), as the outputs of the two programs cited for them
+  (10.4 s for the box)
+  ok    at every one of the 4,096 restrictions, the coefficients of s2^0 of a psi1(b) - b psi2(a) and of the determinant conditions vanish, and so do those of s2^1 when the coefficients of order 1 are zero (direct evaluation)
+  ok    at each of the 3,968 restrictions with omega outside the form, x, x', y, y' of degree at most 8, with the eight determinant conditions at the order 1: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    at each of the 3,968 restrictions with omega outside the form, x, x', y, y' of degree at most 8, with tr y = 0 alone: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    at each of the 3,968 restrictions with omega outside the form, x, x', y, y' of degree at most 8, with no determinant condition: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    at each of the 3,968 restrictions with omega outside the form, y, y' of degree at most 8 and x, x' of degree at most 24, with the eight determinant conditions at the order 1: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    at each of the 3,968 restrictions with omega outside the form, y, y' of degree at most 8 and x, x' of degree at most 24, with tr y = 0 alone: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    at each of the 3,968 restrictions with omega outside the form, y, y' of degree at most 8 and x, x' of degree at most 24, with no determinant condition: every solution of the equations of the order 1 is separated
+    data: (dimension, not separated) and the number of restrictions: (4, 0): 3968
+  ok    each of the 31744 basis vectors found at the 3,968 restrictions with the determinant conditions (both bounds) solves the equations of the order 1 and the determinant conditions by direct evaluation
+  data, the 128 restrictions with omega of the form, grouped by (omega, y0, y0'): the counts of ((dim, not separated) with the determinant conditions, with tr y = 0, with none) over the 16 pairs (phi, phi'):
+    x, x', y, y' of degree at most 8:
+      omega = 0, (y0, y0') = (0, 0): (5, 1) (5, 1) (6, 2) x 15; (6, 0) (7, 0) (8, 0) x 1
+      omega = 0, (y0, y0') = (0, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (7, 0) (8, 0) x 1
+      omega = 0, (y0, y0') = (1, 0): (5, 0) (7, 0) (8, 0) x 1; (5, 1) (5, 1) (6, 2) x 15
+      omega = 0, (y0, y0') = (1, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (7, 0) (8, 0) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (0, 0): (5, 1) (5, 1) (6, 2) x 15; (6, 2) (7, 3) (8, 4) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (0, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (5, 1) (6, 2) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (1, 0): (5, 1) (5, 1) (6, 2) x 15; (5, 1) (6, 2) (7, 3) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (1, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (5, 1) (6, 2) x 1
+    y, y' of degree at most 8 and x, x' of degree at most 24:
+      omega = 0, (y0, y0') = (0, 0): (5, 1) (5, 1) (6, 2) x 15; (6, 0) (7, 0) (8, 0) x 1
+      omega = 0, (y0, y0') = (0, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (7, 0) (8, 0) x 1
+      omega = 0, (y0, y0') = (1, 0): (5, 0) (7, 0) (8, 0) x 1; (5, 1) (5, 1) (6, 2) x 15
+      omega = 0, (y0, y0') = (1, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (7, 0) (8, 0) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (0, 0): (5, 1) (5, 1) (6, 2) x 15; (6, 2) (7, 3) (8, 4) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (0, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (5, 1) (6, 2) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (1, 0): (5, 1) (5, 1) (6, 2) x 15; (5, 1) (6, 2) (7, 3) x 1
+      omega = s1^4 + s1^3, (y0, y0') = (1, 1): (4, 0) (4, 0) (5, 1) x 15; (4, 0) (5, 1) (6, 2) x 1
+  (16.9 s)
+
+64 checks, 0 failed, 0 sections stopped by an error; 16.9 s
+real 17.36
+user 17.17
+sys 0.13
+exit 0

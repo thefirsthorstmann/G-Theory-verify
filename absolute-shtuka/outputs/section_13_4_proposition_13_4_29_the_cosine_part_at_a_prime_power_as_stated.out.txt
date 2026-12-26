@@ -1,0 +1,20 @@
+weight 1 on the 24 terms with l = 1 and -1 on the 8 with l = 3, sum 16: True
+n = 3: relations of dimension 1 = n/q, spanned by the 1 coset sums of 3 terms each: True
+n = 5: relations of dimension 1 = n/q, spanned by the 1 coset sums of 5 terms each: True
+n = 7: relations of dimension 1 = n/q, spanned by the 1 coset sums of 7 terms each: True
+n = 9: relations of dimension 3 = n/q, spanned by the 3 coset sums of 3 terms each: True
+N =  3 (odd part 3): six-tuples 64, with C = 0: 0 (stated 0 of 64): True
+N =  5 (odd part 5): six-tuples 4096, with C = 0: 0 (stated 0 of 4096): True
+N =  6 (odd part 3): six-tuples 64, with C = 0: 0 (stated 0 of 64): True
+N =  7 (odd part 7): six-tuples 46656, with C = 0: 0 (stated 0 of 46656): True
+N =  9 (odd part 9): six-tuples 46656, with C = 0: 0 (stated 0 of 46656): True
+N = 10 (odd part 5): six-tuples 4096, with C = 0: 0 (stated 0 of 4096): True
+N = 14 (odd part 7): six-tuples 46656, with C = 0: 0 (stated 0 of 46656): True
+N = 18 (odd part 9): six-tuples 46656, with C = 0: 0 (stated 0 of 46656): True
+N = 15 (odd part 15): six-tuples 262144, with C = 0: 3072 (stated 3072 of 262144): True
+N = 21 (odd part 21): six-tuples 2985984, with C = 0: 0 (stated 0 of 2985984): True
+ALL HOLD: True
+real 27.60
+user 26.58
+sys 0.62
+exit 0

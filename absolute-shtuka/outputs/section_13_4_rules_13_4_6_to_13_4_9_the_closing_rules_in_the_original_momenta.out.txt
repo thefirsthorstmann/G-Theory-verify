@@ -1,0 +1,54 @@
+Lemma 13.4.5(i), sign identity: 0 of 4096 patterns fail; tails {'Ga': 1024, 'Gb': 1024, 'Gc': 1024, 'I': 1024}
+
+Level 20 (n = 5)
+  pairs (j, S) satisfying the rule: 298; preimage 19072 tuples (64 each)
+  recorded list: 19072 tuples; image under m -> (j, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(5)| = 19072; every preimage tuple maps by Proposition 13.4.3 into C_G(n): True; preimage = recorded list: True
+    20: alternating                                  pairs   40  tails {'Gc': 20, 'I': 20}          kappa {1: 12, 45: 12, 81: 6, 121: 2, 125: 6, 245: 2}
+    20: consecutive, middles equal                   pairs   72  tails {'Gc': 36, 'I': 36}          kappa {1: 12, 5: 6, 45: 18, 81: 18, 121: 6, 125: 12}
+    20: consecutive, middles unequal                 pairs   24  tails {'Gc': 24}                   kappa {25: 24}
+    20: one class                                    pairs   18  tails {'Gc': 6, 'I': 12}           kappa {1: 12, 225: 6}
+    20: pair and isolated, equal                     pairs   96  tails {'Gc': 48, 'I': 48}          kappa {1: 24, 5: 36, 81: 12, 121: 12, 125: 12}
+    20: pair and isolated, unequal                   pairs   48  tails {'Gc': 48}                   kappa {25: 24, 45: 24}
+  T_G(8 beta)^2 = +-F(h, S)^2 on 2000 random tuples: 0 failures
+  exhaustive at 20: 262144 tuples, rule = recorded list on 262144, disagreements 0
+
+Level 36 (n = 9)
+  pairs (j, S) satisfying the rule: 270; preimage 17280 tuples (64 each)
+  recorded list: 17280 tuples; image under m -> (j, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(9)| = 17280; every preimage tuple maps by Proposition 13.4.3 into C_G(n): True; preimage = recorded list: True
+    36: alternate places minus                       pairs   36  tails {'Ga': 18, 'Gb': 18}         kappa {3: 12, 75: 12, 147: 12}
+    36: constant signs                               pairs   72  tails {'Gc': 36, 'I': 36}          kappa {1: 18, 9: 30, 25: 12, 169: 6, 225: 6}
+    36: one minus, type 222                          pairs   72  tails {'Ga': 36, 'Gb': 36}         kappa {27: 36, 75: 36}
+    36: one minus, type 51                           pairs   54  tails {'Ga': 27, 'Gb': 27}         kappa {3: 36, 147: 18}
+    36: two adjacent minus                           pairs   36  tails {'Gc': 36}                   kappa {9: 36}
+  T_G(8 beta)^2 = +-F(h, S)^2 on 2000 random tuples: 0 failures
+  exhaustive at 36: 2985984 tuples, rule = recorded list on 2985984, disagreements 0
+
+Level 60 (n = 15)
+  pairs (j, S) satisfying the rule: 228; preimage 14592 tuples (64 each)
+  recorded list: 14592 tuples; image under m -> (j, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(15)| = 14592; every preimage tuple maps by Proposition 13.4.3 into C_G(n): True; preimage = recorded list: True
+    60: X, D an axis                                 pairs   48  tails {'Ga': 24, 'Gb': 24}         kappa {3: 48}
+    60: X, D an edge through the place opposite z    pairs   48  tails {'Gc': 48}                   kappa {25: 48}
+    60: Y alternating                                pairs   12  tails {'Gc': 12}                   kappa {45: 12}
+    60: Y consecutive                                pairs   24  tails {'Gc': 24}                   kappa {45: 24}
+    60: Y pair and isolated                          pairs   96  tails {'Gc': 24, 'I': 72}          kappa {1: 48, 5: 24, 81: 24}
+  T_G(8 beta)^2 = +-F(h, S)^2 on 2000 random tuples: 0 failures
+
+Level 84 (n = 21)
+  pairs (j, S) satisfying the rule: 168; preimage 10752 tuples (64 each)
+  recorded list: 10752 tuples; image under m -> (j, S) equals the rule's set: True; fibres all 64: True
+  the enumerated sets: 16 * sum |C_G(21)| = 10752; every preimage tuple maps by Proposition 13.4.3 into C_G(n): True; preimage = recorded list: True
+    84: (i) progression, S all +                     pairs   12  tails {'I': 12}                    kappa {9: 12}
+    84: (i) progression, S all -                     pairs   12  tails {'Gc': 12}                   kappa {25: 12}
+    84: (ii) steps 2 and 4                           pairs   36  tails {'I': 36}                    kappa {25: 36}
+    84: (ii) steps 4 and odd                         pairs   36  tails {'I': 36}                    kappa {1: 36}
+    84: (iii) edge and steps 4 and odd               pairs   72  tails {'Ga': 36, 'Gb': 36}         kappa {63: 72}
+  T_G(8 beta)^2 = +-F(h, S)^2 on 2000 random tuples: 0 failures
+
+all checks passed
+real 56.56
+user 55.27
+sys 0.49
+exit 0

@@ -1,0 +1,18 @@
+section_14_4_library_the_crossings_of_the_line_stated_as_a_description.py sha256 b02bd8a5665dbe2abae36a85901b1929ebb3119028dd0730a2dda0f8849552eb (equal to its recorded hash)
+PASS test_the_stopped_chains_prove_the_step_one_to_one_on_every_small_map (0.1 s): {'beta': 1439, 'closure': 273}
+PASS test_the_stopped_chains_grow_by_one_place_and_the_pigeonhole_step_keeps_finiteness (0.0 s): stopped chains grown one place at a time 719 times; 719 pigeonhole exchanges
+PASS test_every_record_that_tells_the_second_return_from_the_first_is_a_covering_or_has_a_segment_that_does_not_return (0.1 s): {'returns, does not tell': 10, 'returns, tells': 399, 'does not return, does not tell': 303, 'does not return, tells by covering': 710, 'does not return, tells by segment': 296}
+PASS test_the_odometer_on_tuples_of_places_is_a_closure_covering_the_closure (0.0 s): N = 1 to 5, k = 1 to 3
+PASS test_on_nine_marks_the_least_lowering_exchange_takes_three_chords_exactly_off_class_a (0.0 s): {'A': ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8'], 'B': ['1-4-7-2-8-5', '1-4-8-5-2-7', '1-5-2-8-4-7'], 'E_2': 6, 'E_3': ['1-4-2-8-5-7', '1-4-7-5-2-8', '1-7-4-2-5-8']}
+PASS test_on_twelve_marks_exchanges_of_four_chords_decide_the_fewest_crossings (2.8 s): {'admissible': 2083, 'fewest': 19, 'E_2': 58, 'E_3': 7, 'E_4': 3}
+PASS test_the_crossing_points_of_the_nine_gon_are_distinct_and_the_hexagon_control_is_not (0.5 s): nine-gon 126 of 126 distinct; hexagon 13 of 15
+PASS test_the_harmonic_order_is_the_one_uncrossed_line_and_the_passages_order_on_the_seven_marks (0.0 s): {0: 1, 1: 9, 2: 21, 3: 14, 5: 6, 6: 6, 7: 3}
+PASS test_given_the_line_two_additions_make_a_field_and_the_fewest_crossings_selects_the_harmonic_one (2.4 s): {'harmonic cycles': [(1, 0), (2, 7), (4, 14)], 'other cycles': [(1, 3), (2, 2), (4, 10)]}
+PASS test_without_p3_the_scalar_comes_from_the_definition_and_then_p5_excludes_the_crossed_switch (0.1 s): {'fewest without the scalar': (3, 'crossed'), 'with the scalar, open': 15, 'with the scalar, crossed': 18}
+PASS test_under_u_prime_the_rows_that_rest_on_l20_keep_their_standing_and_the_start_fixed_orbits_reach_five (0.7 s): {'one stroke under U′': 42, 'fewest': 15, 'fewest with a crossed switch': 18, 'start fixed, class form': 9, 'start fixed, five orbits': 5}
+PASS test_the_note_the_ledger_and_the_summit_text_state_phase_ten_in_place (0.0 s): {'results': 14, 'W rows': 10, 'L20 at phase 10b': 'no choice, applied', 'L count with forks 13 and 14 taken': {'primitive': 1, 'derived': 15, 'placed under R2': 1, 'decided by a principle': 13, 'definition of the object': 1}}
+12 of 12 passed in 6.7 s; FAILURES: 0
+real 6.81
+user 6.69
+sys 0.07
+exit 0

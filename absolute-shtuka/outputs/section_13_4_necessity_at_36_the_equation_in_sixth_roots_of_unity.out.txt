@@ -1,0 +1,61 @@
+Lemma 9.1, tail I : (E9) agrees with the enumerated closing set on 46656 of 46656 words
+Lemma 9.1, tail Ga: (E9) agrees with the enumerated closing set on 46656 of 46656 words
+Lemma 9.1, tail Gb: (E9) agrees with the enumerated closing set on 46656 of 46656 words
+Lemma 9.1, tail Gc: (E9) agrees with the enumerated closing set on 46656 of 46656 words
+
+Lemma 9.2: sign vectors with Z + omega E4 = 0 mod (1 - omega): 16; (minus signs, sign changes): {(0, 0): 1, (1, 2): 6, (2, 2): 6, (3, 6): 2, (6, 0): 1}
+    by tail: {'I': 1, 'Gb': 4, 'Ga': 4, 'Gc': 7}
+
+Lemma 3 at n = 9: parity-allowed t: 108 (90 with two of each value, 18 of the form five a's and one a - 1)
+
+Proposition 9.3, s = ++++++: solutions 36; predicted by hand (two of each value, adjacent sums equidistributed) 36; equal: True
+    on the 18 t of type (5,1): values of Z + omega E4 = {(6, 0): 6, (0, 6): 6, (-6, -6): 6} (never 0)
+Proposition 9.3, s = ------: solutions 36; predicted by hand (two of each value, adjacent sums equidistributed) 36; equal: True
+    on the 18 t of type (5,1): values of Z + omega E4 = {(-2, 2): 6, (-2, -4): 6, (4, 2): 6} (never 0)
+
+reductions of Section 4 checked on all 108 x 64 pairs (t, s): all hold
+
+Lemma 9.4: tail Ga, signs (minus, changes) = (1, 2): solutions {'five and one': 27, 'two of each': 36}
+Lemma 9.4: tail Ga, signs (minus, changes) = (3, 6): solutions {'two of each': 18}
+Lemma 9.4: tail Gb, signs (minus, changes) = (1, 2): solutions {'five and one': 27, 'two of each': 36}
+Lemma 9.4: tail Gb, signs (minus, changes) = (3, 6): solutions {'two of each': 18}
+Lemma 9.4: tail Gc, signs (minus, changes) = (2, 2): solutions {'two of each': 36}
+Lemma 9.4: tail Gc, signs (minus, changes) = (6, 0): solutions {'two of each': 36}
+Lemma 9.4: tail I , signs (minus, changes) = (0, 0): solutions {'two of each': 36}
+totals of solutions z: {'I': 36, 'Gb': 81, 'Ga': 81, 'Gc': 72}
+
+classes, tail I :
+    t = (0, 0, 1, 1, 2, 2)   s = ++++++   solutions in tail I: 12
+    t = (0, 1, 0, 2, 1, 2)   s = ++++++   solutions in tail I: 18
+    t = (0, 1, 2, 0, 1, 2)   s = ++++++   solutions in tail I: 6
+classes, tail Ga:
+    t = (0, 0, 0, 0, 0, 2)   s = +-++++   solutions in tail Ga: 18
+    t = (0, 0, 0, 0, 0, 2)   s = ++-+++   solutions in tail Ga: 9
+    t = (0, 0, 1, 1, 2, 2)   s = -+-+-+   solutions in tail Ga: 6
+    t = (0, 0, 1, 1, 2, 2)   s = +-+-+-   solutions in tail Ga: 6
+    t = (0, 0, 1, 2, 1, 2)   s = +++-++   solutions in tail Ga: 18
+    t = (0, 0, 1, 2, 2, 1)   s = -+++++   solutions in tail Ga: 18
+    t = (0, 1, 2, 0, 1, 2)   s = -+-+-+   solutions in tail Ga: 6
+classes, tail Gb:
+    t = (0, 0, 0, 0, 0, 2)   s = +-++++   solutions in tail Gb: 18
+    t = (0, 0, 0, 0, 0, 2)   s = ++-+++   solutions in tail Gb: 9
+    t = (0, 0, 1, 1, 2, 2)   s = -+-+-+   solutions in tail Gb: 6
+    t = (0, 0, 1, 1, 2, 2)   s = +-+-+-   solutions in tail Gb: 6
+    t = (0, 0, 1, 2, 1, 2)   s = +++-++   solutions in tail Gb: 18
+    t = (0, 0, 1, 2, 2, 1)   s = -+++++   solutions in tail Gb: 18
+    t = (0, 1, 2, 0, 1, 2)   s = -+-+-+   solutions in tail Gb: 6
+classes, tail Gc:
+    t = (0, 0, 1, 1, 2, 2)   s = ------   solutions in tail Gc: 12
+    t = (0, 0, 1, 2, 1, 2)   s = +--+++   solutions in tail Gc: 36
+    t = (0, 1, 0, 2, 1, 2)   s = ------   solutions in tail Gc: 18
+    t = (0, 1, 2, 0, 1, 2)   s = ------   solutions in tail Gc: 6
+
+tail I : words from the solutions: 144; the enumerated C_I(9): 144; equal: True
+tail Ga: words from the solutions: 324; the enumerated C_Ga(9): 324; equal: True
+tail Gb: words from the solutions: 324; the enumerated C_Gb(9): 324; equal: True
+tail Gc: words from the solutions: 288; the enumerated C_Gc(9): 288; equal: True
+all checks passed
+real 11.58
+user 11.38
+sys 0.10
+exit 0

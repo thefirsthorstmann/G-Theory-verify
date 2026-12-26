@@ -1,0 +1,11 @@
+1. the four lines section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py printed, on Drawing
+   vector 5-10-15-20-25, scalar 1-7-18-2-17-14-11-13-16-12-9-22-24-21-19-4-6-8-3-23, vector O, scalar O: curves 1, crossings 60 (section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py: one stroke, 60); mirror keeps the scalar: False; agrees: True
+   vector 5-10-15-20-25, scalar 1-3-8-6-11-9-7-4-12-2-24-22-17-19-14-16-18-21-13-23, vector O, scalar O: curves 1, crossings 45 (section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py: one stroke, 45); mirror keeps the scalar: True; agrees: True
+   vector 5-15-25-10-20, scalar 1-3-19-17-13-11-7-12-6-9-14-24-8-4-2-22-18-16-21-23, vector O, scalar O: curves 1, crossings 72 (section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py: one stroke, 72); mirror keeps the scalar: False; agrees: True
+   vector 5-15-25-10-20, scalar 1-4-3-8-7-6-9-12-14-2-24-21-22-17-18-19-16-13-11-23, vector O, scalar X: curves 1, crossings 60 (section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py: one stroke, 60); mirror keeps the scalar: True; agrees: True
+2. a fresh sample, both engines, all nine settings
+   5400 drawings checked; the two engines agree on every count of curves and of crossings; 354 in one stroke
+real 0.91
+user 0.88
+sys 0.02
+exit 0

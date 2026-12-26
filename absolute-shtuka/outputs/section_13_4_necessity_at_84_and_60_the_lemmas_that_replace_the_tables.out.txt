@@ -1,0 +1,111 @@
+The sum function: N84 = N60 for Ps = +1, -N60 for Ps = -1; e2 = (e1^2 - 6)/2 - 2E_s; e3 = 0 for Ps = -1: failures 0
+  the thirteen dihedral orbits (representative, size, Ps, N at 60, N at 84, tail):
+    ++++++  1 +1  -11  -11 I
+    +++++-  6 -1    3   -3 Ga
+    ++++--  6 +1    9    9 Gc
+    +++-+-  6 +1    1    1 I
+    +++---  6 -1    7   -7 Gb
+    ++-++-  3 +1  -15  -15 Gc
+    ++-+-- 12 -1   -1    1 Ga
+    ++----  6 +1    5    5 I
+    +-+-+-  2 -1   -9    9 Ga
+    +-+---  6 +1   -3   -3 Gc
+    +--+--  3 +1   13   13 I
+    +-----  6 -1   -5    5 Ga
+    ------  1 +1    9    9 Gc
+  N = sum of A on every placement at 60 (types X and Y) and on 720 x 10 pairs at 84: failures 0
+Lemma 21.9: kQ kN = (-1)^(value pairs on edges) on all 720 placements; types {('AEE', 'rational'): 144, ('DDE', 'character'): 288, ('ADD', 'rational'): 144, ('AAA', 'rational'): 48, ('EEE', 'character'): 96}
+Lemma 21.10: iota dihedral and the candidate signs as stated on AAA and AEE, 768 candidate pairs: failures 0
+Lemma 21.11: the 168 closing candidate pairs all satisfy the sum rule with its residue mod 4: failures 0
+Lemma 21.12: candidates with Ps = -1 on AAA and AEE that close: 0
+Lemma 21.13: closed forms hold; the stated conditions equal the sum rule: failures 0; (type, passes, closes) {('AAA', True, False): 72, ('AAA', True, True): 24, ('AEE', False, False): 216, ('AEE', True, True): 72}
+orbit representatives: 123456 AEE kQ+1 kN+1 e(Q)-1; 123564 ADD kQ-1 kN-1 e(Q)+1; 123645 ADD kQ+1 kN+1 e(Q)-1; 123654 AAA kQ+1 kN+1 e(Q)+1; 124356 AEE kQ-1 kN-1 e(Q)+1; 125643 AEE kQ+1 kN+1 e(Q)-1; 132546 AEE kQ-1 kN-1 e(Q)+1; 132645 AAA kQ+1 kN+1 e(Q)+1; 123465 DDE kQ+1 kN-1 e(Q)-1; 123546 DDE kQ-1 kN+1 e(Q)-1; 124365 DDE kQ+1 kN-1 e(Q)+1; 125346 EEE kQ+1 kN-1 e(Q)-1; 125463 DDE kQ+1 kN-1 e(Q)-1; 134526 EEE kQ-1 kN+1 e(Q)+1
+  125643 +-+--+: the pairs of sum 6, {1,5} and {2,4}, carry [1, 1], so P(1) = 2 (must be 0)
+  125643 -+-++-: the pairs of sum 6, {1,5} and {2,4}, carry [1, 1], so P(1) = 2 (must be 0)
+The table that remains at 84 (ADD, the orbit of 123654, and the character rows kept by Lemma 21.3):
+  123564 ADD +++-+- Ps+1  A(1) = + + + - + + = +4,  A(2) = - + + - - + = +0
+  123564 ADD ++-+-- Ps-1  A(1) = - - + - + - = -2,  A(2) = + + - - + + = +2
+  123564 ADD --+-++ Ps-1  A(1) = + + - + + - = +2,  A(4) = - + + - - - = -2
+  123564 ADD ---+-+ Ps+1  A(3) = - + + + - - = +0,  A(5) = - - + - - - = -4
+  123645 ADD +++--+ Ps+1  A(3) = + - - - - + = -2,  A(6) = + - + + + - = +2
+  123645 ADD ++-+-- Ps-1  A(1) = - + + - + - = +0,  A(2) = - - - - - + = -4   [passes the sum rule, its residues mod 4 and B: N = 1, A(0) = 1]
+  123645 ADD --+-++ Ps-1  A(1) = + - - + + - = +0,  A(2) = + + + + - + = +4
+  123645 ADD ---++- Ps+1  A(3) = - + + + - + = +2,  A(5) = - + - + - - = -2
+  123654 AAA +-++-+ Ps+1  A(1) = - - - - + + = -2,  A(2) = + - + + + - = +2   [passes the sum rule, its residues mod 4 and B: N = -15, A(0) = -3]
+  123654 AAA -+--+- Ps+1  A(1) = + + + + + + = +6,  A(2) = - + - - + - = -2   [passes the sum rule, its residues mod 4 and B: N = 13, A(0) = 1]
+  123546 DDE +---++ Ps-1  A(1) = - - - - - - = -6,  A(2) = - - - + + - = -2
+  123546 DDE -+++-- Ps-1  closes: A(0..6) = [-1, 2, 2, -4, 2, -4, -4]
+  125346 EEE +---++ Ps-1  A(3) = + - - + - - = -2,  A(5) = + + + + - - = +2
+  125346 EEE -+++-- Ps-1  A(1) = - - - + - - = -4,  A(2) = + + + - + + = +4   [passes the sum rule, its residues mod 4 and B: N = -7, A(0) = -1]
+  rows 14; rows that pass every lemma and are decided by a value only: 4
+Level 60, type X, Ps = +1: Lemma 60.9
+  D = {2,6}: 10 rows; A(1) - A(4) = 0 on 0: 
+  D = {3,4}: 10 rows; A(1) - A(4) = 0 on 5: +++-+- ++-++- +--+++ -+++-+ ------
+  D = {3,5}: 10 rows; A(1) - A(4) = 0 on 4: ++-+-+ +-+++- --++-- ---++-
+  the nine real rows: branch by L1 + L2 (Lemma N.12), N from the orbit table, A(0) and A(1)
+    D = {3,4} +++-+- I  rational A(0) = + - - + + - + = 1; A(1) = - - - + - - = -4; N - A(0) = 0, 4 A(1) = -16: does not close
+    D = {3,4} ++-++- Gc rational A(0) = + - - + + + - = 1; A(1) = - - - + - - = -4; N - A(0) = -16, 4 A(1) = -16: closes, A = 5
+    D = {3,4} +--+++ Gc rational A(0) = + + - + - + - = 1; A(1) = + + - + + + = 4; N - A(0) = 8, 4 A(1) = 16: does not close
+    D = {3,4} -+++-+ I  sqrt5    A(0) = + - - + - - - = -3; A(1) = - - - - + + = -2; N = 1 is not 0 mod 5: excluded by Lemma 60.7
+    D = {3,4} ------ Gc sqrt5    A(0) = + + - + + + + = 5; A(1) = + + - - - - = -2; N = 9 is not 0 mod 5: excluded by Lemma 60.7
+    D = {3,5} ++-+-+ I  sqrt5    A(0) = + + - + + + + = 5; A(1) = - - + - - - = -4; N = 1 is not 0 mod 5: excluded by Lemma 60.7
+    D = {3,5} +-+++- I  sqrt5    A(0) = + - - + - - - = -3; A(1) = + + + - + + = 4; N = 1 is not 0 mod 5: excluded by Lemma 60.7
+    D = {3,5} --++-- I  rational A(0) = + + + + + - + = 5; A(1) = + - - - + - = -2; N - A(0) = 0, 4 A(1) = -8: does not close
+    D = {3,5} ---++- I  rational A(0) = + + + + + + - = 5; A(1) = + - - - + - = -2; N - A(0) = 0, 4 A(1) = -8: does not close
+Level 60, type Y: Lemma 60.10 (closed forms on the real rows)
+  cons: P = [1, 2, 3], e(P) = +1, P-Q edges [(1, 6), (3, 4)], edges in Q [(4, 5), (5, 6)]
+    s       tail   N  sigma  X  Y  s_P  A(0) A(2)  N=5A(0)  N=A(0)+4A(2)
+    ++++++  I    -11  +3  +2  +2  +1    -3    2    False    False
+    ++-++-  Gc   -15  +1  -2  +0  -1    -3    0    True     False   closes
+    ++--++  Gc     9  +1  +2  +0  -1     5    0    False    False
+    +-++-+  Gc   -15  +1  +2  -2  -1     5   -4    False    False
+    +--+--  I     13  -1  -2  +0  +1    -3    2    False    False
+    +----+  I      5  -1  +2  +0  +1     5    2    False    False
+    -++++-  Gc     9  +1  +2  +0  -1     5    0    False    False
+    -++-++  Gc   -15  +1  -2  +0  -1    -3    0    True     False   closes
+    -+--+-  I     13  -1  +2  -2  +1     5   -2    False    False
+    --++--  I      5  -1  +2  +0  +1     5    2    False    False
+    --+--+  I     13  -1  -2  +0  +1    -3    2    False    False
+    ------  Gc     9  -3  +2  +2  -1    -3    0    False    False
+  alt: P = [1, 3, 5], e(P) = +1, P-Q edges [(1, 2), (1, 6), (3, 2), (3, 4), (5, 4), (5, 6)], edges in Q []
+    s       tail   N  sigma  X  Y  s_P  A(0) A(2)  N=5A(0)  N=A(0)+4A(2)
+    ++++++  I    -11  +3  +6  +0  +1     5   -2    False    False
+    ++++--  Gc     9  +1  +2  +0  -1     5    0    False    False
+    +++--+  Gc     9  +1  +2  +0  -1     5    0    False    False
+    ++-++-  Gc   -15  +1  -2  +0  -1    -3    0    True     False   closes
+    ++--++  Gc     9  +1  +2  +0  -1     5    0    False    False
+    ++----  I      5  -1  +2  +0  +1     5    2    False    False
+    +-++-+  Gc   -15  +1  -2  +0  -1    -3    0    True     False   closes
+    +--+++  Gc     9  +1  +2  +0  -1     5    0    False    False
+    +--+--  I     13  -1  -2  +0  +1    -3    2    False    False
+    +----+  I      5  -1  +2  +0  +1     5    2    False    False
+    -++++-  Gc     9  +1  +2  +0  -1     5    0    False    False
+    -++-++  Gc   -15  +1  -2  +0  -1    -3    0    True     False   closes
+    -++---  I      5  -1  +2  +0  +1     5    2    False    False
+    -+--+-  I     13  -1  -2  +0  +1    -3    2    False    False
+    --++++  Gc     9  +1  +2  +0  -1     5    0    False    False
+    --++--  I      5  -1  +2  +0  +1     5    2    False    False
+    --+--+  I     13  -1  -2  +0  +1    -3    2    False    False
+    ---++-  I      5  -1  +2  +0  +1     5    2    False    False
+    ----++  I      5  -1  +2  +0  +1     5    2    False    False
+    ------  Gc     9  -3  +6  +0  -1     5   -4    False    False
+  pair: P = [1, 2, 4], e(P) = -1, P-Q edges [(1, 6), (2, 3), (4, 3), (4, 5)], edges in Q [(5, 6)]
+    s       tail   N  sigma  X  Y  s_P  A(0) A(2)  N=5A(0)  N=A(0)+4A(2)
+    ++++++  I    -11  +3  +4  +1  +1     1   -2    False    False
+    ++--++  Gc     9  +1  +0  +1  -1     1    4    False    False
+    +-+++-  I      1  +1  +0  -1  -1     1    0    False    True    closes
+    +-++-+  Gc   -15  +1  +0  -1  -1     1    0    False    False
+    +---+-  Gc    -3  -1  +0  -1  +1     1   -2    False    False
+    +----+  I      5  -1  +4  -1  +1     9   -2    False    False
+    -++++-  Gc     9  +1  +4  -1  -1     9    0    False    True    closes
+    -+++-+  I      1  +1  +0  -1  -1     1    0    False    True    closes
+    -+--+-  I     13  -1  +0  -1  +1     1   -2    False    False
+    -+---+  Gc    -3  -1  +0  -1  +1     1   -2    False    False
+    --++--  I      5  -1  +0  +1  +1     1    2    True     False   closes
+    ------  Gc     9  -3  +4  +1  -1     1    0    False    False
+  rows by shape and closing: {('cons', False): 10, ('cons', True): 2, ('alt', False): 17, ('alt', True): 3, ('pair', False): 8, ('pair', True): 4}
+all checks passed
+real 5.99
+user 5.77
+sys 0.06
+exit 0

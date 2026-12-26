@@ -1,0 +1,160 @@
+Theorem 13.1.28 to Remark 13.1.31: the determinant of the linear system is delta^8, and the bases f N0.
+python 3.9.6, sympy 1.14.0
+Section 1. The linear system and the map Phi.
+  ok    the rows of M (D; D1'; D2') - C are E1, E2 and -E3, after L
+  ok    a b~ - b a~ = [a, b] - Phi(D, D1', D2') identically
+  ok    the T^3 coefficient of Phi(D, D1', D2') is zero
+  det M and det Phi expanded (453.7 s); 2401 and 2401 terms
+  ok    det M = det Phi for generic X, X', Y, Y' (tr X = tr Y = 0, tr X' = -det X, tr Y' = -det Y)
+  (454.7 s)
+Section 2. det M as a polynomial in an independent d.
+  ok    degree 8 in d, leading coefficient 1
+  ok    no d^7 term
+  ok    the d^6 coefficient is tr(X Y)
+  (465.9 s)
+Section 3. det M = d^8 on the three line types, modulo the determinant conditions.
+  ok    (T2) Y = Y' = 0: det M - d^8 lies in the ideal of tr(X X') and det X'
+  ok    (T2) transposed: the same for X^T, X'^T
+  ok    (T1) X = X' = 0: det M - d^8 lies in the ideal of tr(Y Y') and det Y'
+  ok    (T1) transposed
+  ok    (T2) modulo 2: det M - d^8 lies in the ideal of tr(X X') and det X' over F_2
+  ok    (T2) transposed modulo 2: det M - d^8 lies in the ideal of tr(X X') and det X' over F_2
+  ok    (T1), second twist written X, X' modulo 2: det M - d^8 lies in the ideal of tr(X X') and det X' over F_2
+  ok    (T1) transposed, second twist written X, X' modulo 2: det M - d^8 lies in the ideal of tr(X X') and det X' over F_2
+  ok    control: x1 d does not lie in that ideal over F_2
+  ok    N = mu n (J n)^T is square-zero
+  ok    (U) all four matrices multiples of N: det M = d^8 identically
+  ok    (U) transposed
+  (472.5 s)
+Section 4. A non-commuting configuration: the identity is a condition.
+  X = s1 N0, Y = s2 N0^T, X' = Y' = 0: det M - delta^8 = s1*s2*(s1 - s2)**6
+  ok    it is non-zero
+  ok    and the pair does not commute: [X, Y] != 0
+  (472.5 s)
+Section 5. The two identities to first order along the family of the closing list.
+  ok    the family holds modulo s2^2 for every e1, e2, e3, be
+  det M - delta^8 modulo s2^2: 0 + s2 (e3*s1**8*(s1 - 1))
+  ok    det M - delta^8: order 0 vanishes, order 1 is e3 s1^8 (s1 - 1)
+  the row form modulo s2^2: 0 + s2 (e3*s1**8*(s1 - 1))
+  ok    the row form: order 0 vanishes, order 1 is e3 s1^8 (s1 - 1)
+  ok    modulo 2 with e3 = 1 the order-1 coefficient is s1^8 (s1 + 1), non-zero
+  the untwisted commutator C modulo s2^2: s2 times [-e3*s1**2*(s1 - 1), 2*s1**2*(e1 + e3*s1)*(s1 - 1), 0, e3*s1**2*(s1 - 1), 0, 0, 0, 0, 0, 0, 0, 0]
+  ok    C vanishes at order 0, and at order 1 exactly when e1 = e3 = 0
+  ok    for e3 = 0 and e1 = 1 both identities hold modulo s2^2 while C does not vanish modulo s2^2
+  (472.7 s)
+Section 6. The first-order solutions at the base f N0, f = s1^3 - s1^2.
+  ok    f = s1^3 - s1^2
+  ok    the order-1 conditions are consistent, with one solution family
+  constants left free: [W1_12, H1_12, H1_21, H1_22]
+  ok    four constants are left free
+  H = [-H1_22, H1_12, H1_21, H1_22], W = [0, W1_12, 0, 0]
+  ok    W = be N0 for one free constant be, and H is traceless
+  ok    Y_1 = g H g^-1 and X_1 = Y_1 - psi1(Y_1), X'_1 = 0, Y'_1 = W
+  D modulo s2^2 is s2 times [e3*s1*(s1 - 1), -s1*(s1 - 1)*(2*e1 + e3*s1**2 + e3*s1), 0, -e3*s1*(s1 - 1)]
+  ok    D_1 = 0 exactly when e1 = e3 = 0
+  ok    for e3 = 2, e1 = 0: D_1 != 0 and X is not a multiple of N0 (its (1, 1) entry is non-zero)
+  (1, 1) entry of X modulo s2^2: -e3*s1*s2*(s1 - 1)
+  (472.8 s)
+Section 7. Bases X0 = f N0 with X0' = 0: the twisted conjugation and the coboundary bases.
+  ok    entry (2, 1): s1 (psi1(c) - c)
+  ok    entry (1, 1): s1 (psi1(a) - a) - f psi1(c), and entry (2, 2) = -s1 (psi1(a) - a) + f c
+  ok    entry (1, 2): s1 (psi1(b) - b) + f (psi1(a) + a)
+  ok    gamma = s1: V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    gamma = s1: s1^2 - s1 f N0 = h^-1 s1^2 psi1(h), h = I - gamma N0
+  ok    gamma = s1**2: V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    gamma = s1**2: s1^2 - s1 f N0 = h^-1 s1^2 psi1(h), h = I - gamma N0
+  ok    gamma = s1**2 + s1: V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    gamma = s1**2 + s1: s1^2 - s1 f N0 = h^-1 s1^2 psi1(h), h = I - gamma N0
+  ok    gamma = -s1**2 + 3*s1: V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    gamma = -s1**2 + 3*s1: s1^2 - s1 f N0 = h^-1 s1^2 psi1(h), h = I - gamma N0
+  ok    gamma = s1**3: V = f N0 - s1 = -s1 g psi1(g)^-1
+  ok    gamma = s1**3: s1^2 - s1 f N0 = h^-1 s1^2 psi1(h), h = I - gamma N0
+  ok    f = s1**2*(s1 - 1): of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: True
+  ok    f = s1**2*(s1 - 1)*(s1**2 + s1 + 1): of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: True
+  ok    f = s1: of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: False
+  ok    f = s1**2: of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: False
+  ok    f = s1 + 1: of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: False
+  ok    f = s1*(s1 - 1)*(s1 + 1): of the form s1 (psi1(gamma) - gamma) with gamma in Q[s1]: False
+  f = s1: order-1 solutions with entries of degree at most 6: 2 constants (2.3 s)
+  ok    f = s1: the base holds at order 0; 2 free constants; the solutions are all separated, (0, 0, e2 N0, be N0)
+  f = s1**2: order-1 solutions with entries of degree at most 6: 2 constants (1.4 s)
+  ok    f = s1**2: the base holds at order 0; 2 free constants; the solutions are all separated, (0, 0, e2 N0, be N0)
+  f = s1 + 1: order-1 solutions with entries of degree at most 6: 2 constants (1.4 s)
+  ok    f = s1 + 1: the base holds at order 0; 2 free constants; the solutions are all separated, (0, 0, e2 N0, be N0)
+  f = s1**3 - s1**2: order-1 solutions with entries of degree at most 6: 4 constants (1.5 s)
+  ok    f = s1**3 - s1**2: the base holds at order 0; 4 free constants; the solutions are not all separated
+  (479.5 s)
+Section 8. Deviations at the base f = s1^3 - s1^2.
+  ok    the separated jet of order 1 holds through order 1
+  ok    k = 2 computed anew: the order-2 solutions form a family with four free constants
+  ok    k = 2 computed anew: Y_2 = g H g^-1 with H traceless, X_2 = Y_2 - psi1(Y_2), X'_2 = 0, Y'_2 a multiple of N0
+  ok    e1^2 + 2 e1 + 2 has discriminant -4, so no rational root
+  gamma = s1, k = 1: 47 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (4.2 s)
+  ok    gamma = s1, k = 1: the jet with the order-one family at order 1 holds through order 1
+  ok    gamma = s1, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2)); e1 alone is not in it
+  gamma = s1, k = 2: 34 conditions at orders 3 and 4; elimination ideal [e1, e3] (1.4 s)
+  ok    gamma = s1, k = 2: the jet with the order-one family at order 2 holds through order 2
+  ok    gamma = s1, k = 2: the ideal is (e1, e3)
+  gamma = s1, k = 3: 28 conditions at orders 4 and 5; elimination ideal [e1, e3] (1.1 s)
+  ok    gamma = s1, k = 3: the jet with the order-one family at order 3 holds through order 3
+  ok    gamma = s1, k = 3: the ideal is (e1, e3)
+  gamma = s1, k = 4: 28 conditions at orders 5 and 6; elimination ideal [e1, e3] (1.1 s)
+  ok    gamma = s1, k = 4: the jet with the order-one family at order 4 holds through order 4
+  ok    gamma = s1, k = 4: the ideal is (e1, e3)
+  gamma = s1, k = 5: 28 conditions at orders 6 and 7; elimination ideal [e1, e3] (1.1 s)
+  ok    gamma = s1, k = 5: the jet with the order-one family at order 5 holds through order 5
+  ok    gamma = s1, k = 5: the ideal is (e1, e3)
+  ok    k = 3, 4, 5: the conditions at orders k + 1 and k + 2 are the same after renaming the constants
+  (488.7 s)
+Section 9. det M - delta^8 at the first deviation order.
+  ok    k = 1, det M - delta^8: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  ok    k = 1, the row form: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  ok    k = 2, det M - delta^8: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  ok    k = 2, the row form: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  ok    k = 3, det M - delta^8: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  ok    k = 3, the row form: orders below k vanish and order k is e3 s1^8 (s1 - 1)
+  (489.0 s)
+Section 10. Other coboundary bases f = s1 (psi1(gamma) - gamma).
+  ok    gamma = bb*s1**2 + s1: the order-1 solutions are the four-parameter family (Y_1 = g H g^-1 with H traceless, X_1 = Y_1 - psi1(Y_1), X'_1 = 0, Y'_1 a constant multiple of N0)
+  gamma = bb*s1**2 + s1, k = 1: 92 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (73.1 s)
+  ok    gamma = bb*s1**2 + s1, k = 1: the jet with the order-one family at order 1 holds through order 1
+  ok    gamma = bb*s1**2 + s1, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2)); e1 alone is not in it
+  gamma = bb*s1**2 + s1, k = 2: 55 conditions at orders 3 and 4; elimination ideal [e1, e3] (8.9 s)
+  ok    gamma = bb*s1**2 + s1, k = 2: the jet with the order-one family at order 2 holds through order 2
+  ok    gamma = bb*s1**2 + s1, k = 2: the ideal is (e1, e3)
+  gamma = bb*s1**2 + s1, k = 3: 44 conditions at orders 4 and 5; elimination ideal [e1, e3] (5.8 s)
+  ok    gamma = bb*s1**2 + s1, k = 3: the jet with the order-one family at order 3 holds through order 3
+  ok    gamma = bb*s1**2 + s1, k = 3: the ideal is (e1, e3)
+  ok    gamma = s1**2: the order-1 solutions are the four-parameter family (Y_1 = g H g^-1 with H traceless, X_1 = Y_1 - psi1(Y_1), X'_1 = 0, Y'_1 a constant multiple of N0)
+  gamma = s1**2, k = 1: 75 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (20.0 s)
+  ok    gamma = s1**2, k = 1: the jet with the order-one family at order 1 holds through order 1
+  ok    gamma = s1**2, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2)); e1 alone is not in it
+  gamma = s1**2, k = 2: 44 conditions at orders 3 and 4; elimination ideal [e1, e3] (3.6 s)
+  ok    gamma = s1**2, k = 2: the jet with the order-one family at order 2 holds through order 2
+  ok    gamma = s1**2, k = 2: the ideal is (e1, e3)
+  gamma = s1**2, k = 3: 39 conditions at orders 4 and 5; elimination ideal [e1, e3] (2.6 s)
+  ok    gamma = s1**2, k = 3: the jet with the order-one family at order 3 holds through order 3
+  ok    gamma = s1**2, k = 3: the ideal is (e1, e3)
+  ok    gamma = s1**3: the order-1 solutions are the four-parameter family (Y_1 = g H g^-1 with H traceless, X_1 = Y_1 - psi1(Y_1), X'_1 = 0, Y'_1 a constant multiple of N0)
+  gamma = s1**3, k = 1: 92 conditions at orders 2 and 3; elimination ideal [e1*(e1**2 + 2*e1 + 2), e3] (26.8 s)
+  ok    gamma = s1**3, k = 1: the jet with the order-one family at order 1 holds through order 1
+  ok    gamma = s1**3, k = 1: the ideal is (e3, e1 (e1^2 + 2 e1 + 2)); e1 alone is not in it
+  gamma = s1**3, k = 2: 48 conditions at orders 3 and 4; elimination ideal [e1, e3] (4.1 s)
+  ok    gamma = s1**3, k = 2: the jet with the order-one family at order 2 holds through order 2
+  ok    gamma = s1**3, k = 2: the ideal is (e1, e3)
+  gamma = s1**3, k = 3: 42 conditions at orders 4 and 5; elimination ideal [e1, e3] (2.8 s)
+  ok    gamma = s1**3, k = 3: the jet with the order-one family at order 3 holds through order 3
+  ok    gamma = s1**3, k = 3: the ideal is (e1, e3)
+  (637.5 s)
+Section 11. Cross-check: orders 2 and 3 as one linear system, entries of degree at most 8 in s1.
+  (e1, e2, e3, be) = (1, 0, 0, 0): rank 244, augmented 245
+  ok    (1, 0, 0, 0): inconsistent
+  (e1, e2, e3, be) = (0, 1, 0, 1): rank 245, augmented 245
+  ok    (0, 1, 0, 1): consistent
+  (656.4 s)
+
+101 checks, 0 failed, 0 sections stopped by an error; 656.4 s
+real 657.63
+user 537.86
+sys 4.26
+exit 0

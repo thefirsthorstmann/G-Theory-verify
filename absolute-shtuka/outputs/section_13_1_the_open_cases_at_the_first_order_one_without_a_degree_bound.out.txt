@@ -1,0 +1,51 @@
+Remark 13.1.43: the open cases at k = 1, low coefficients of the order 2.
+python 3.9.6, sympy 1.14.0
+Section 1. At one restriction of each open case: the first-order solutions, and whether those that are not separated extend to the orders 2 and 3 at the first order k = 1, with entries of degree at most four.
+  the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): 4 free constants in the first-order solutions of degree at most 3
+    basis vector o1q3_0: holds through order 1: True; rank 154, augmented 155
+    basis vector o1y3_0: holds through order 1: True; rank 153, augmented 154
+    seeded combination 1: holds through order 1: True; rank 154, augmented 155
+    seeded combination 2: holds through order 1: True; rank 154, augmented 155
+    seeded combination 3: holds through order 1: True; rank 154, augmented 155
+  ok    the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): the restriction holds, some first-order solution is not separated, and none of the 5 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (21.7 s)
+  the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1y3_0: holds through order 1: True; rank 154, augmented 155
+    seeded combination 1: holds through order 1: True; rank 154, augmented 155
+    seeded combination 2: holds through order 1: True; rank 154, augmented 155
+    seeded combination 3: holds through order 1: True; rank 154, augmented 155
+  ok    the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): the restriction holds, some first-order solution is not separated, and none of the 4 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (18.4 s)
+  the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1q3_0: holds through order 1: True; rank 153, augmented 154
+    seeded combination 1: holds through order 1: True; rank 153, augmented 154
+    seeded combination 2: holds through order 1: True; rank 153, augmented 154
+    seeded combination 3: holds through order 1: True; rank 153, augmented 154
+  ok    the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): the restriction holds, some first-order solution is not separated, and none of the 4 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (16.8 s)
+  A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: 3 free constants in the first-order solutions of degree at most 3
+    basis vector o1y1_0: holds through order 1: True; rank 157, augmented 158
+    basis vector o1y2_0: holds through order 1: True; rank 157, augmented 158
+    basis vector o1y3_0: holds through order 1: True; rank 157, augmented 158
+    seeded combination 1: holds through order 1: True; rank 157, augmented 158
+    seeded combination 2: holds through order 1: True; rank 157, augmented 158
+    seeded combination 3: holds through order 1: True; rank 157, augmented 158
+  ok    A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: the restriction holds, some first-order solution is not separated, and none of the 6 non-separated trials extends to the orders 2 and 3 with entries of degree at most four (35.9 s)
+  (92.9 s)
+Section 2. Without a bound on the degree: the coefficients of s1^m, m <= J, of the order-2 equations at k = 1.
+  the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): 6 free constants in the first-order solutions with entries of degree at most 7
+  the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1), J = 4: non-separated parameters ['m2', 'm3', 'm5', 'm6']; conditions [m1*m2, m1*m5 + m2*m4 + 4*m3, m2**2, m2*m3, m2*m5, m2*m6 - 2*m2 + m3*m5, m3**2, m3*m5**2, m3*m6 - 2*m3]; forced to vanish: ['m2', 'm3'] (6.8 s)
+  ok    the N0-multiples with gamma = 0 and theta = phi = s1^4 - s1^3 = s1^2 (psi1(s1) - s1): they force some but not all non-separated constants to vanish (the order 3 is needed for the rest)
+  A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: 3 free constants in the first-order solutions with entries of degree at most 4
+  A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0, J = 4: non-separated parameters ['m1', 'm2', 'm3']; conditions [m1**2, m1*m2, m1*m3, m2**2, m2*m3, m3**2]; forced to vanish: ['m1', 'm2', 'm3'] (4.0 s)
+  ok    A0 = s1^2 I with X0 = [[-s1, s1^2], [-1, s1]], X0' = s1 X0: the coefficients of s1^m, m <= 4, of the order-2 equations, whose matrix does not depend on the first-order constants, force every non-separated first-order constant to vanish, at k = 1 and with no bound on the degree
+  the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): 4 free constants in the first-order solutions with entries of degree at most 4
+  the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1), J = 4: non-separated parameters ['m2', 'm4']; conditions [m1*m2 + 2*m2*m4 - m2, m2**2]; forced to vanish: ['m2'] (3.5 s)
+  ok    the third case with omega = 0, y0 = 1, y0' = 0 (phi = 1, phi' = s1): they force some but not all non-separated constants to vanish (the order 3 is needed for the rest)
+  the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): 3 free constants in the first-order solutions with entries of degree at most 4
+  the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1), J = 4: non-separated parameters ['m3']; conditions []; forced to vanish: [] (2.3 s)
+  ok    the third case with omega = 0, y0 = 0, y0' = 1 (phi = 1, phi' = s1): they force none of them (the order 3 is needed)
+  (109.5 s)
+
+8 checks, 0 failed, 0 sections stopped by an error; 109.5 s
+real 110.37
+user 105.15
+sys 1.49
+exit 0

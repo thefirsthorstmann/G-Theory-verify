@@ -1,0 +1,12 @@
+pentagon, scalar on the marks 1 or 4 modulo 5: 181439 lines; in one stroke 144720 without a closed switch, 0 with one
+   fewest crossings 25 on 285 drawings, settings [('open', 'open')]; the next counts [(26, 450), (27, 315)]
+   classes under the ten maps: 31 (orbit sizes [5, 10]); kept by the mirror through the start: 5
+pentagram, scalar on the marks 1 or 4 modulo 5: 181439 lines; in one stroke 166250 without a closed switch, 0 with one
+   fewest crossings 30 on 25 drawings, settings [('open', 'crossed'), ('open', 'open')]; the next counts [(31, 60), (32, 195)]
+   classes under the ten maps: 3 (orbit sizes [5, 10]); kept by the mirror through the start: 1
+pentagon, scalar on the marks 2 or 3 modulo 5 (drawings with at most 27 crossings): fewest 25 on 285 drawings; next [(26, 450), (27, 315)]
+runtime 309 s
+real 309.33
+user 301.37
+sys 2.54
+exit 0

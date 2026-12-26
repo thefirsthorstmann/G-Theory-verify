@@ -1,0 +1,12 @@
+the sum rule (16 for tail I, 0 for Ga, Gb, Gc) and the transfer product +-8 Z^a X^b, on all 64 sign data: False
+p =  5: pairs satisfying the conditions modulo 16: 298; step A holds on each: True; step B (Gc, character) on each: True; non-closing pairs satisfying them modulo 8: 62 fail step A, 0 fail only the last step
+p =  7: pairs satisfying the conditions modulo 16: 288; step A holds on each: True; step B (Gc, character) on each: True; non-closing pairs satisfying them modulo 8: 252 fail step A, 0 fail only the last step
+p = 11: pairs satisfying the conditions modulo 16: 60; step A holds on each: True; step B (Gc, character) on each: True; non-closing pairs satisfying them modulo 8: 120 fail step A, 0 fail only the last step
+p = 13: pairs satisfying the conditions modulo 16: 228; step A holds on each: True; step B (Gc, character) on each: True; non-closing pairs satisfying them modulo 8: 0 fail step A, 0 fail only the last step
+p = 17: pairs satisfying the conditions modulo 16: 96; step A holds on each: True; step B (Gc, character) on each: True; non-closing pairs satisfying them modulo 8: 96 fail step A, 0 fail only the last step
+p = 3: all 64 sign data satisfy the exact conditions on the one placement: True
+ALL HOLD: False
+real 53.18
+user 52.69
+sys 0.24
+exit 0

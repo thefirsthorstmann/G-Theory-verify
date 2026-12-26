@@ -1,0 +1,7 @@
+the transfer product in closed form, its trace equal to the total, and the totals by tail, on all 64 sign data: True
+tail I: total +16 on 10 sign data, -16 on 6; tails Ga, Gb, Gc: total 0 on all 48
+ALL HOLD: True
+real 0.12
+user 0.09
+sys 0.03
+exit 0

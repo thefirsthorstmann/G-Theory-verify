@@ -1,0 +1,19 @@
+== the walk, S and the intertwining identity of subsection 13.3
+PASS  192 walks: the step V0 = (F E_z(m) sigma_b)^6 has trace -5/8 and determinant 1
+PASS  S = (16 V0 + 5)/omega satisfies S^2 = 1 in all 192 cases
+PASS  F E_z(m) sigma_b(S) = S F E_z(m) in all 192 cases (subsection 13.3)
+PASS  2 V0 = nu (1 + S) + nu-bar (1 - S): S = +1 on the nu-line, -1 on the nu-bar line, nu = (-5 + omega)/16
+== the closed-form canonical lift at the letter-compatible points of the toric line
+PASS  1344 fibres: V = M(t) M(sigma t) ... M(sigma^5 t) V0 and tr V = T nu + T^-1 nu-bar exactly
+PASS  T conj(T) = N_K/Q(pi - beta)/64 at every fibre
+   values of T conj(T) met: ['1/64', '113/64']
+PASS  T conj(T) is 113/64 (beta in mu_7, beta != 1) or 1/64 (beta = 1), never 1
+PASS  at none of the 1344 fibres is the trace of the step fixed by complex conjugation: no nondegenerate hermitian form is preserved
+== the criterion in both directions: conjugation-fixed trace exactly when N(lambda) = 2^6
+PASS  224 cases (4 configurations x 56 values of lambda): the trace is conjugation-fixed iff N(lambda) = 64; never for lambda = pi - zeta, always for lambda = pi zeta
+
+FAILS: 0
+real 570.23
+user 555.71
+sys 4.71
+exit 0

@@ -1,0 +1,41 @@
+control (a): "SHIFT_BASE = 3" -> "SHIFT_BASE = 5" (old text occurs once: True; exit 0)
+   84, placements: the 168 closing pairs above (all 6^6 = 46,656 placements of classes with all 64 sign vectors) have six distinct classes: True; their placements are among the 720 permutations of the six classes
+   84, six terms: at each of the 720 placements each r = 1, ..., 6 receives exactly six of the 43 sets J with a nonzero coefficient: True
+   84, candidates: at each of the 720 placements the sign vectors whose six-term products (-1)^((6 - A(r))/2) are constant on {1, 2, 4} and on {3, 5, 6} number exactly four: True; candidates in all: 2880 (2880)
+   84, candidates: each of the 168 closing pairs is one of the four candidates at its placement: True
+         A at (g j, g s) equals A at (j, s) read at 5^h r, for all 64 sign vectors s: False
+         g carries the four candidates at j onto the four candidates at g j: True
+         g carries the closing pairs at j onto the closing pairs at g j: True
+   84, totals: closing candidates summed over all 720 placements: 168 (168); equal, as a set of pairs, to the 168 closing pairs above: True
+   84, totals: the number of closing candidates is constant on each orbit: True; orbit size times the closing candidates at the first placement of the orbit, summed over the 14 orbits: 168 (168)
+   ALL HOLD: False
+   the tests it bears on print False: True; ALL HOLD: False printed: True
+control (b): "for idx in dihedral()]" -> "for idx in list(dihedral()) + [[1, 0, 2, 3, 4, 5]]]" (old text occurs once: True; exit 0)
+   84, placements: the 168 closing pairs above (all 6^6 = 46,656 placements of classes with all 64 sign vectors) have six distinct classes: True; their placements are among the 720 permutations of the six classes
+   84, six terms: at each of the 720 placements each r = 1, ..., 6 receives exactly six of the 43 sets J with a nonzero coefficient: True
+   84, candidates: at each of the 720 placements the sign vectors whose six-term products (-1)^((6 - A(r))/2) are constant on {1, 2, 4} and on {3, 5, 6} number exactly four: True; candidates in all: 2880 (2880)
+   84, candidates: each of the 168 closing pairs is one of the four candidates at its placement: True
+         A at (g j, g s) equals A at (j, s) read at 3^h r, for all 64 sign vectors s: False
+         g carries the four candidates at j onto the four candidates at g j: False
+         g carries the closing pairs at j onto the closing pairs at g j: False
+   84, totals: closing candidates summed over all 720 placements: 168 (168); equal, as a set of pairs, to the 168 closing pairs above: True
+   84, totals: the number of closing candidates is constant on each orbit: False; orbit size times the closing candidates at the first placement of the orbit, summed over the 14 orbits: 198 (168)
+   ALL HOLD: False
+   the tests it bears on print False: True; ALL HOLD: False printed: True
+control (c): "SQ, NSQ = (1, 2, 4), (3, 5, 6)" -> "SQ, NSQ = (1, 2, 3), (4, 5, 6)" (old text occurs once: True; exit 0)
+   84, placements: the 168 closing pairs above (all 6^6 = 46,656 placements of classes with all 64 sign vectors) have six distinct classes: True; their placements are among the 720 permutations of the six classes
+   84, six terms: at each of the 720 placements each r = 1, ..., 6 receives exactly six of the 43 sets J with a nonzero coefficient: True
+   84, candidates: at each of the 720 placements the sign vectors whose six-term products (-1)^((6 - A(r))/2) are constant on {1, 2, 3} and on {4, 5, 6} number exactly four: True; candidates in all: 2880 (2880)
+   84, candidates: each of the 168 closing pairs is one of the four candidates at its placement: False
+         A at (g j, g s) equals A at (j, s) read at 3^h r, for all 64 sign vectors s: True
+         g carries the four candidates at j onto the four candidates at g j: False
+         g carries the closing pairs at j onto the closing pairs at g j: True
+   84, totals: closing candidates summed over all 720 placements: 96 (168); equal, as a set of pairs, to the 168 closing pairs above: False
+   84, totals: the number of closing candidates is constant on each orbit: True; orbit size times the closing candidates at the first placement of the orbit, summed over the 14 orbits: 96 (168)
+   ALL HOLD: False
+   the tests it bears on print False: True; ALL HOLD: False printed: True
+ALL CONTROLS FAIL AS THEY MUST: True
+real 25.27
+user 24.78
+sys 0.40
+exit 0

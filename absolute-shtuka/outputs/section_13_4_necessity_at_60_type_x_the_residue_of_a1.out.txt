@@ -1,0 +1,15 @@
+the product of the six terms of A(1) and the residue of A(1) mod 4 on all 48 sign vectors with Ps = +1 and s_R forced (three placements): as stated
+  D = {3,4} +++-+-: N = 1, A(0) = 1; decided by the value A(1) = -4 (needs 0)
+  D = {3,4} ++-++-: N = -15, A(0) = 1; closes
+  D = {3,4} +--+++: N = 9, A(0) = 1; removed by Lemmas 60.7 and 60.12 (5A(0) = 5; (N - A(0))/4 = 2, A(1) = 0 mod 4)
+  D = {3,4} -+++-+: N = 1, A(0) = -3; removed by Lemmas 60.7 and 60.12 (5A(0) = -15; (N - A(0))/4 = 1, A(1) = 2 mod 4)
+  D = {3,4} ------: N = 9, A(0) = 5; removed by Lemmas 60.7 and 60.12 (5A(0) = 25; (N - A(0))/4 = 1, A(1) = 2 mod 4)
+  D = {3,5} ++-+-+: N = 1, A(0) = 5; removed by Lemmas 60.7 and 60.12 (5A(0) = 25; (N - A(0))/4 = -1, A(1) = 0 mod 4)
+  D = {3,5} +-+++-: N = 1, A(0) = -3; removed by Lemmas 60.7 and 60.12 (5A(0) = -15; (N - A(0))/4 = 1, A(1) = 0 mod 4)
+  D = {3,5} --++--: N = 5, A(0) = 5; removed by Lemmas 60.7 and 60.12 (5A(0) = 25; (N - A(0))/4 = 0, A(1) = 2 mod 4)
+  D = {3,5} ---++-: N = 5, A(0) = 5; removed by Lemmas 60.7 and 60.12 (5A(0) = 25; (N - A(0))/4 = 0, A(1) = 2 mod 4)
+all checks passed
+real 0.07
+user 0.05
+sys 0.01
+exit 0

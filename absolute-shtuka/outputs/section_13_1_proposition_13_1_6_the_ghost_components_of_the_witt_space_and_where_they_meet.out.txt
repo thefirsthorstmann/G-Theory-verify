@@ -1,0 +1,80 @@
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+== Part A: 2-typical Witt vectors of Z (Borger I 1.10, 8.1(f); Borger II (16.22.1))
+PASS  n=1: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^2 for n<=3)
+PASS  n=1: index of W_n(Z) in Z^2 is 2^1 (found 2)
+PASS  n=1: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=1: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=1: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+PASS  n=2: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^3 for n<=3)
+PASS  n=2: index of W_n(Z) in Z^3 is 2^3 (found 8)
+PASS  n=2: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=2: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=2: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+PASS  n=3: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^4 for n<=3)
+PASS  n=3: index of W_n(Z) in Z^4 is 2^6 (found 64)
+PASS  n=3: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=3: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=3: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+PASS  n=4: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^5 for n<=3)
+PASS  n=4: index of W_n(Z) in Z^5 is 2^10 (found 1024)
+PASS  n=4: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=4: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=4: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+PASS  n=5: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^6 for n<=3)
+PASS  n=5: index of W_n(Z) in Z^6 is 2^15 (found 32768)
+PASS  n=5: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=5: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=5: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+PASS  n=6: integer Witt vectors <-> Dwork lattice (sampled; boxed mod 2^7 for n<=3)
+PASS  n=6: index of W_n(Z) in Z^7 is 2^21 (found 2097152)
+PASS  n=6: 1, V(1), ..., V^n(1) is a Z-basis and V^i V^j = 2^i V^j (i<=j)
+PASS  n=6: W_n(Z) = W_(n-1)(Z) x_(Z/2^n) Z  (Borger I 8.1(f))
+PASS  n=6: Gamma_j and Gamma_k meet in Spec Z/2^(min(j,k)+1) for all j != k
+== Part B: 2-typical Witt vectors of Z[zeta_N], N = 7 and 9, with psi_2 = sigma_2
+PASS  N=7: sigma_2 is an automorphism of Z[zeta_7] (|det| = 1)
+PASS  N=7: sigma_2(x) = x^2 mod 2 (Frobenius lift at 2)
+PASS  N=7: the triangular vectors lie in the Dwork lattice of W_4(R)
+PASS  N=7: their index is 2^(phi(N) n(n+1)/2) = [R^(n+1) : W_n(R)], so they are a Z-basis
+PASS  N=7: the span of the triangular vectors equals the lattice cut out by x_(k+1) = sigma_2(x_k) mod 2^(k+1)
+PASS  N=7: every ghost map w_k: W_4(R) -> R is surjective (sigma_2 is an automorphism)
+PASS  N=7: w_j(ker w_k) = 2^(min(j,k)+1) R for all j != k <= 4: Gamma_j, Gamma_k meet in Spec R/2^(min+1)
+PASS  N=7: gluing x_k = sigma_2^(k-j)(x_j) mod 2^(j+1) on 200 random Witt vectors
+   N=7: Phi_N mod 2 = T**3 + T + 1 * T**3 + T**2 + 1
+PASS  N=7: f(T^2) = 0 mod (2, f(T)) for each factor f: sigma_2 fixes every place over 2 (2 places, residue degrees [3, 3])
+PASS  N=7: on each residue field sigma_2 is the squaring Frobenius (the gluing twists residue fields by Frob^(k-j))
+PASS  N=9: sigma_2 is an automorphism of Z[zeta_9] (|det| = 1)
+PASS  N=9: sigma_2(x) = x^2 mod 2 (Frobenius lift at 2)
+PASS  N=9: the triangular vectors lie in the Dwork lattice of W_4(R)
+PASS  N=9: their index is 2^(phi(N) n(n+1)/2) = [R^(n+1) : W_n(R)], so they are a Z-basis
+PASS  N=9: the span of the triangular vectors equals the lattice cut out by x_(k+1) = sigma_2(x_k) mod 2^(k+1)
+PASS  N=9: every ghost map w_k: W_4(R) -> R is surjective (sigma_2 is an automorphism)
+PASS  N=9: w_j(ker w_k) = 2^(min(j,k)+1) R for all j != k <= 4: Gamma_j, Gamma_k meet in Spec R/2^(min+1)
+PASS  N=9: gluing x_k = sigma_2^(k-j)(x_j) mod 2^(j+1) on 200 random Witt vectors
+   N=9: Phi_N mod 2 = T**6 + T**3 + 1
+PASS  N=9: f(T^2) = 0 mod (2, f(T)) for each factor f: sigma_2 fixes every place over 2 (1 places, residue degrees [6])
+PASS  N=9: on each residue field sigma_2 is the squaring Frobenius (the gluing twists residue fields by Frob^(k-j))
+== Part C: big Witt vectors of Z (Borger I 1.10) on the divisors of 72
+PASS  divisors of 72: Gamma_m, Gamma_n meet iff m/n is a power of one prime p, in Spec Z/p^(1+ord_p(min))
+   sample meeting ideals: {(1, 2): 2, (2, 4): 4, (1, 4): 2, (3, 6): 2, (6, 18): 9, (2, 3): 1, (4, 6): 1, (1, 6): 1, (8, 72): 3, (9, 72): 2}
+PASS  with 3 inverted (the case of Z_(2) on these indices): only 2-power ratios meet; the space splits by odd part
+== Part D: (Spec Z)^(x_F1 3) = W*(Spec Z) x_Z W*(Spec Z) on the divisors of 12
+PASS  36 components, each a copy of Spec Z: two meet only over a prime for which both ratios are powers of it
+   meeting pairs: 198 of 630; example: Gamma_(1,1) and Gamma_(2,4) meet in Spec Z/2; Gamma_(1,1) and Gamma_(2,3): Z/1 (empty)
+
+FAILS: 0
+real 1.03
+user 0.94
+sys 0.08
+exit 0
