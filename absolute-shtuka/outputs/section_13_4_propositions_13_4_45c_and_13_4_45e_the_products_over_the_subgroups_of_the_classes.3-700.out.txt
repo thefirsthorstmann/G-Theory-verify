@@ -1,0 +1,18 @@
+p=37 f=18 g=1 e_max=2 shortest_single_norm=9 nontrivial_subgroups(index:size:single_norm_e)=2:9:2
+p=73 f=9 g=4 e_max=1 shortest_single_norm=9 nontrivial_subgroups(index:size:single_norm_e)=3:12:-
+p=101 f=50 g=1 e_max=2 shortest_single_norm=25 nontrivial_subgroups(index:size:single_norm_e)=2:25:2
+p=197 f=98 g=1 e_max=2 shortest_single_norm=49 nontrivial_subgroups(index:size:single_norm_e)=2:49:2
+p=199 f=99 g=1 e_max=3 shortest_single_norm=33 nontrivial_subgroups(index:size:single_norm_e)=3:33:3
+p=229 f=38 g=3 e_max=1 shortest_single_norm=38 nontrivial_subgroups(index:size:single_norm_e)=2:57:-
+p=269 f=134 g=1 e_max=2 shortest_single_norm=67 nontrivial_subgroups(index:size:single_norm_e)=2:67:2
+p=349 f=174 g=1 e_max=2 shortest_single_norm=87 nontrivial_subgroups(index:size:single_norm_e)=2:87:2
+p=373 f=186 g=1 e_max=2 shortest_single_norm=93 nontrivial_subgroups(index:size:single_norm_e)=2:93:2
+p=389 f=194 g=1 e_max=2 shortest_single_norm=97 nontrivial_subgroups(index:size:single_norm_e)=2:97:2
+p=541 f=270 g=1 e_max=3 shortest_single_norm=90 nontrivial_subgroups(index:size:single_norm_e)=3:90:3
+p=557 f=278 g=1 e_max=2 shortest_single_norm=139 nontrivial_subgroups(index:size:single_norm_e)=2:139:2
+p=677 f=338 g=1 e_max=2 shortest_single_norm=169 nontrivial_subgroups(index:size:single_norm_e)=2:169:2
+range 3..700 done; certificates: 0
+real 0.12
+user 0.09
+sys 0.01
+exit 0

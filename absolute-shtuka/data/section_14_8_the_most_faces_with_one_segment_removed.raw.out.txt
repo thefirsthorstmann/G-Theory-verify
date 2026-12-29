@@ -1,0 +1,1200 @@
+DRAWING 1-2-4-5-7-8
+WHOLE most 11 systems 16
+WITHOUT 0 1 end 0 most 10 systems 16
+WITHOUT 0 3 end 1 most 10 systems 16
+WITHOUT 0 6 end 2 most 10 systems 16
+WITHOUT 0 8 end 3 most 10 systems 16
+WITHOUT 1 2 end 4 most 10 systems 8
+WITHOUT 1 2 end 5 most 10 systems 8
+WITHOUT 1 8 end 6 most 10 systems 16
+WITHOUT 2 3 end 8 most 10 systems 16
+WITHOUT 2 4 end 9 most 10 systems 16
+WITHOUT 3 4 end 12 most 10 systems 16
+WITHOUT 3 6 end 13 most 10 systems 16
+WITHOUT 4 5 end 16 most 10 systems 8
+WITHOUT 4 5 end 17 most 10 systems 8
+WITHOUT 5 6 end 20 most 10 systems 16
+WITHOUT 5 7 end 21 most 10 systems 16
+WITHOUT 6 7 end 24 most 10 systems 16
+WITHOUT 7 8 end 28 most 10 systems 8
+WITHOUT 7 8 end 29 most 10 systems 8
+DRAWING 1-2-4-8-5-7
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 8 systems 764
+WITHOUT 0 3 end 1 most 8 systems 500
+WITHOUT 0 6 end 2 most 8 systems 516
+WITHOUT 0 8 end 3 most 10 systems 4
+WITHOUT 1 2 end 4 most 8 systems 250
+WITHOUT 1 2 end 5 most 8 systems 250
+WITHOUT 1 7 end 6 most 10 systems 4
+WITHOUT 2 3 end 8 most 8 systems 572
+WITHOUT 2 4 end 9 most 8 systems 700
+WITHOUT 3 4 end 12 most 8 systems 476
+WITHOUT 3 6 end 13 most 8 systems 728
+WITHOUT 4 5 end 16 most 8 systems 692
+WITHOUT 4 8 end 17 most 8 systems 576
+WITHOUT 5 6 end 20 most 8 systems 660
+WITHOUT 5 7 end 21 most 8 systems 456
+WITHOUT 5 8 end 22 most 8 systems 452
+WITHOUT 6 7 end 24 most 8 systems 544
+WITHOUT 7 8 end 28 most 8 systems 600
+DRAWING 1-2-5-7-4-8
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 8 systems 572
+WITHOUT 0 3 end 1 most 8 systems 500
+WITHOUT 0 6 end 2 most 8 systems 728
+WITHOUT 0 8 end 3 most 8 systems 476
+WITHOUT 1 2 end 4 most 8 systems 250
+WITHOUT 1 2 end 5 most 8 systems 250
+WITHOUT 1 8 end 6 most 8 systems 700
+WITHOUT 2 3 end 8 most 8 systems 764
+WITHOUT 2 5 end 9 most 10 systems 4
+WITHOUT 3 4 end 12 most 10 systems 4
+WITHOUT 3 6 end 13 most 8 systems 516
+WITHOUT 4 5 end 16 most 8 systems 600
+WITHOUT 4 7 end 17 most 8 systems 452
+WITHOUT 4 8 end 18 most 8 systems 576
+WITHOUT 5 6 end 20 most 8 systems 544
+WITHOUT 5 7 end 21 most 8 systems 456
+WITHOUT 6 7 end 24 most 8 systems 660
+WITHOUT 7 8 end 28 most 8 systems 692
+DRAWING 1-2-7-4-5-8
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 8 systems 936
+WITHOUT 0 3 end 1 most 8 systems 808
+WITHOUT 0 6 end 2 most 8 systems 864
+WITHOUT 0 8 end 3 most 8 systems 736
+WITHOUT 1 2 end 4 most 8 systems 408
+WITHOUT 1 2 end 5 most 8 systems 408
+WITHOUT 1 8 end 6 most 8 systems 888
+WITHOUT 2 3 end 8 most 8 systems 1232
+WITHOUT 2 7 end 9 most 8 systems 1088
+WITHOUT 3 4 end 12 most 10 systems 8
+WITHOUT 3 6 end 13 most 8 systems 632
+WITHOUT 4 5 end 16 most 8 systems 352
+WITHOUT 4 5 end 17 most 8 systems 352
+WITHOUT 4 7 end 18 most 8 systems 1080
+WITHOUT 5 6 end 20 most 8 systems 1224
+WITHOUT 5 8 end 21 most 10 systems 8
+WITHOUT 6 7 end 24 most 10 systems 8
+WITHOUT 7 8 end 28 most 8 systems 816
+DRAWING 1-2-7-8-4-5
+WHOLE most 9 systems 912
+WITHOUT 0 1 end 0 most 8 systems 1472
+WITHOUT 0 3 end 1 most 8 systems 832
+WITHOUT 0 6 end 2 most 8 systems 832
+WITHOUT 0 8 end 3 most 8 systems 1472
+WITHOUT 1 2 end 4 most 8 systems 432
+WITHOUT 1 2 end 5 most 8 systems 432
+WITHOUT 1 5 end 6 most 8 systems 2304
+WITHOUT 2 3 end 8 most 8 systems 1472
+WITHOUT 2 7 end 9 most 8 systems 2304
+WITHOUT 3 4 end 12 most 8 systems 1472
+WITHOUT 3 6 end 13 most 8 systems 832
+WITHOUT 4 5 end 16 most 8 systems 432
+WITHOUT 4 5 end 17 most 8 systems 432
+WITHOUT 4 8 end 18 most 8 systems 2304
+WITHOUT 5 6 end 20 most 8 systems 1472
+WITHOUT 6 7 end 24 most 8 systems 1472
+WITHOUT 7 8 end 28 most 8 systems 432
+WITHOUT 7 8 end 29 most 8 systems 432
+DRAWING 1-2-8-5-4-7
+WHOLE most 9 systems 416
+WITHOUT 0 1 end 0 most 8 systems 936
+WITHOUT 0 3 end 1 most 8 systems 424
+WITHOUT 0 6 end 2 most 8 systems 368
+WITHOUT 0 8 end 3 most 8 systems 760
+WITHOUT 1 2 end 4 most 8 systems 208
+WITHOUT 1 2 end 5 most 8 systems 208
+WITHOUT 1 7 end 6 most 8 systems 1088
+WITHOUT 2 3 end 8 most 8 systems 1232
+WITHOUT 2 8 end 9 most 8 systems 888
+WITHOUT 3 4 end 12 most 8 systems 1232
+WITHOUT 3 6 end 13 most 8 systems 424
+WITHOUT 4 5 end 16 most 8 systems 208
+WITHOUT 4 5 end 17 most 8 systems 208
+WITHOUT 4 7 end 18 most 8 systems 888
+WITHOUT 5 6 end 20 most 8 systems 936
+WITHOUT 5 8 end 21 most 8 systems 1088
+WITHOUT 6 7 end 24 most 8 systems 760
+WITHOUT 7 8 end 28 most 8 systems 496
+DRAWING 1-4-2-5-7-8
+WHOLE most 9 systems 768
+WITHOUT 0 1 end 0 most 8 systems 656
+WITHOUT 0 3 end 1 most 8 systems 800
+WITHOUT 0 6 end 2 most 8 systems 800
+WITHOUT 0 8 end 3 most 8 systems 776
+WITHOUT 1 2 end 4 most 10 systems 4
+WITHOUT 1 4 end 5 most 10 systems 4
+WITHOUT 1 8 end 6 most 8 systems 872
+WITHOUT 2 3 end 8 most 10 systems 4
+WITHOUT 2 4 end 9 most 8 systems 416
+WITHOUT 2 5 end 10 most 10 systems 4
+WITHOUT 3 4 end 12 most 10 systems 4
+WITHOUT 3 6 end 13 most 8 systems 800
+WITHOUT 4 5 end 16 most 10 systems 4
+WITHOUT 5 6 end 20 most 8 systems 656
+WITHOUT 5 7 end 21 most 8 systems 872
+WITHOUT 6 7 end 24 most 8 systems 776
+WITHOUT 7 8 end 28 most 8 systems 384
+WITHOUT 7 8 end 29 most 8 systems 384
+DRAWING 1-4-2-8-5-7
+WHOLE most 9 systems 136
+WITHOUT 0 1 end 0 most 8 systems 304
+WITHOUT 0 3 end 1 most 8 systems 158
+WITHOUT 0 6 end 2 most 8 systems 158
+WITHOUT 0 8 end 3 most 8 systems 304
+WITHOUT 1 2 end 4 most 8 systems 184
+WITHOUT 1 4 end 5 most 8 systems 206
+WITHOUT 1 7 end 6 most 8 systems 336
+WITHOUT 2 3 end 8 most 8 systems 230
+WITHOUT 2 4 end 9 most 8 systems 120
+WITHOUT 2 8 end 10 most 8 systems 336
+WITHOUT 3 4 end 12 most 8 systems 212
+WITHOUT 3 6 end 13 most 8 systems 172
+WITHOUT 4 5 end 16 most 8 systems 442
+WITHOUT 5 6 end 20 most 8 systems 212
+WITHOUT 5 7 end 21 most 8 systems 120
+WITHOUT 5 8 end 22 most 8 systems 206
+WITHOUT 6 7 end 24 most 8 systems 230
+WITHOUT 7 8 end 28 most 8 systems 184
+DRAWING 1-4-5-7-2-8
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 8 systems 544
+WITHOUT 0 3 end 1 most 8 systems 516
+WITHOUT 0 6 end 2 most 8 systems 728
+WITHOUT 0 8 end 3 most 8 systems 660
+WITHOUT 1 2 end 4 most 8 systems 600
+WITHOUT 1 4 end 5 most 10 systems 4
+WITHOUT 1 8 end 6 most 8 systems 456
+WITHOUT 2 3 end 8 most 10 systems 4
+WITHOUT 2 7 end 9 most 8 systems 576
+WITHOUT 2 8 end 10 most 8 systems 452
+WITHOUT 3 4 end 12 most 8 systems 764
+WITHOUT 3 6 end 13 most 8 systems 500
+WITHOUT 4 5 end 16 most 8 systems 250
+WITHOUT 4 5 end 17 most 8 systems 250
+WITHOUT 5 6 end 20 most 8 systems 572
+WITHOUT 5 7 end 21 most 8 systems 700
+WITHOUT 6 7 end 24 most 8 systems 476
+WITHOUT 7 8 end 28 most 8 systems 692
+DRAWING 1-4-7-5-2-8
+WHOLE most 9 systems 136
+WITHOUT 0 1 end 0 most 8 systems 230
+WITHOUT 0 3 end 1 most 8 systems 158
+WITHOUT 0 6 end 2 most 8 systems 172
+WITHOUT 0 8 end 3 most 8 systems 212
+WITHOUT 1 2 end 4 most 8 systems 184
+WITHOUT 1 4 end 5 most 8 systems 336
+WITHOUT 1 8 end 6 most 8 systems 120
+WITHOUT 2 3 end 8 most 8 systems 304
+WITHOUT 2 5 end 9 most 8 systems 336
+WITHOUT 2 8 end 10 most 8 systems 206
+WITHOUT 3 4 end 12 most 8 systems 304
+WITHOUT 3 6 end 13 most 8 systems 158
+WITHOUT 4 5 end 16 most 8 systems 184
+WITHOUT 4 7 end 17 most 8 systems 206
+WITHOUT 5 6 end 20 most 8 systems 230
+WITHOUT 5 7 end 21 most 8 systems 120
+WITHOUT 6 7 end 24 most 8 systems 212
+WITHOUT 7 8 end 28 most 8 systems 442
+DRAWING 1-4-8-5-2-7
+WHOLE most 9 systems 80
+WITHOUT 0 1 end 0 most 8 systems 182
+WITHOUT 0 3 end 1 most 8 systems 94
+WITHOUT 0 6 end 2 most 8 systems 94
+WITHOUT 0 8 end 3 most 8 systems 182
+WITHOUT 1 2 end 4 most 8 systems 94
+WITHOUT 1 4 end 5 most 8 systems 182
+WITHOUT 1 7 end 6 most 8 systems 94
+WITHOUT 2 3 end 8 most 8 systems 182
+WITHOUT 2 5 end 9 most 8 systems 182
+WITHOUT 2 7 end 10 most 8 systems 94
+WITHOUT 3 4 end 12 most 8 systems 182
+WITHOUT 3 6 end 13 most 8 systems 94
+WITHOUT 4 5 end 16 most 8 systems 94
+WITHOUT 4 8 end 17 most 8 systems 94
+WITHOUT 5 6 end 20 most 8 systems 182
+WITHOUT 5 8 end 21 most 8 systems 94
+WITHOUT 6 7 end 24 most 8 systems 182
+WITHOUT 7 8 end 28 most 8 systems 182
+DRAWING 1-5-2-7-4-8
+WHOLE most 9 systems 112
+WITHOUT 0 1 end 0 most 8 systems 166
+WITHOUT 0 3 end 1 most 8 systems 154
+WITHOUT 0 6 end 2 most 8 systems 154
+WITHOUT 0 8 end 3 most 8 systems 166
+WITHOUT 1 2 end 4 most 8 systems 154
+WITHOUT 1 5 end 5 most 8 systems 154
+WITHOUT 1 8 end 6 most 8 systems 166
+WITHOUT 2 3 end 8 most 8 systems 264
+WITHOUT 2 5 end 9 most 8 systems 116
+WITHOUT 2 7 end 10 most 8 systems 264
+WITHOUT 3 4 end 12 most 8 systems 264
+WITHOUT 3 6 end 13 most 8 systems 116
+WITHOUT 4 5 end 16 most 8 systems 264
+WITHOUT 4 7 end 17 most 8 systems 116
+WITHOUT 4 8 end 18 most 8 systems 154
+WITHOUT 5 6 end 20 most 8 systems 264
+WITHOUT 6 7 end 24 most 8 systems 264
+WITHOUT 7 8 end 28 most 8 systems 154
+DRAWING 1-5-4-7-2-8
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 364
+WITHOUT 0 3 end 1 most 8 systems 416
+WITHOUT 0 6 end 2 most 8 systems 328
+WITHOUT 0 8 end 3 most 8 systems 492
+WITHOUT 1 2 end 4 most 8 systems 476
+WITHOUT 1 5 end 5 most 10 systems 4
+WITHOUT 1 8 end 6 most 8 systems 304
+WITHOUT 2 3 end 8 most 8 systems 628
+WITHOUT 2 7 end 9 most 8 systems 316
+WITHOUT 2 8 end 10 most 8 systems 308
+WITHOUT 3 4 end 12 most 8 systems 740
+WITHOUT 3 6 end 13 most 8 systems 316
+WITHOUT 4 5 end 16 most 8 systems 148
+WITHOUT 4 5 end 17 most 8 systems 148
+WITHOUT 4 7 end 18 most 8 systems 688
+WITHOUT 5 6 end 20 most 8 systems 572
+WITHOUT 6 7 end 24 most 8 systems 584
+WITHOUT 7 8 end 28 most 8 systems 472
+DRAWING 1-5-8-2-4-7
+WHOLE most 9 systems 56
+WITHOUT 0 1 end 0 most 8 systems 132
+WITHOUT 0 3 end 1 most 8 systems 88
+WITHOUT 0 6 end 2 most 8 systems 80
+WITHOUT 0 8 end 3 most 8 systems 132
+WITHOUT 1 2 end 4 most 8 systems 132
+WITHOUT 1 5 end 5 most 8 systems 100
+WITHOUT 1 7 end 6 most 8 systems 100
+WITHOUT 2 3 end 8 most 8 systems 88
+WITHOUT 2 4 end 9 most 8 systems 80
+WITHOUT 2 8 end 10 most 8 systems 132
+WITHOUT 3 4 end 12 most 8 systems 88
+WITHOUT 3 6 end 13 most 8 systems 88
+WITHOUT 4 5 end 16 most 8 systems 132
+WITHOUT 4 7 end 17 most 8 systems 132
+WITHOUT 5 6 end 20 most 8 systems 132
+WITHOUT 5 8 end 21 most 8 systems 100
+WITHOUT 6 7 end 24 most 8 systems 132
+WITHOUT 7 8 end 28 most 8 systems 100
+DRAWING 1-7-4-2-5-8
+WHOLE most 9 systems 136
+WITHOUT 0 1 end 0 most 8 systems 212
+WITHOUT 0 3 end 1 most 8 systems 172
+WITHOUT 0 6 end 2 most 8 systems 158
+WITHOUT 0 8 end 3 most 8 systems 230
+WITHOUT 1 2 end 4 most 8 systems 442
+WITHOUT 1 7 end 5 most 8 systems 206
+WITHOUT 1 8 end 6 most 8 systems 120
+WITHOUT 2 3 end 8 most 8 systems 212
+WITHOUT 2 4 end 9 most 8 systems 120
+WITHOUT 2 5 end 10 most 8 systems 206
+WITHOUT 3 4 end 12 most 8 systems 230
+WITHOUT 3 6 end 13 most 8 systems 158
+WITHOUT 4 5 end 16 most 8 systems 184
+WITHOUT 4 7 end 17 most 8 systems 336
+WITHOUT 5 6 end 20 most 8 systems 304
+WITHOUT 5 8 end 21 most 8 systems 336
+WITHOUT 6 7 end 24 most 8 systems 304
+WITHOUT 7 8 end 28 most 8 systems 184
+DRAWING 1-2-4-5-8-7
+WHOLE most 9 systems 1840
+WITHOUT 0 1 end 0 most 8 systems 1952
+WITHOUT 0 3 end 1 most 8 systems 1792
+WITHOUT 0 6 end 2 most 8 systems 1536
+WITHOUT 0 8 end 3 most 10 systems 16
+WITHOUT 1 2 end 4 most 8 systems 832
+WITHOUT 1 2 end 5 most 8 systems 832
+WITHOUT 1 7 end 6 most 10 systems 16
+WITHOUT 2 3 end 8 most 8 systems 1568
+WITHOUT 2 4 end 9 most 8 systems 2400
+WITHOUT 3 4 end 12 most 8 systems 1568
+WITHOUT 3 6 end 13 most 8 systems 1792
+WITHOUT 4 5 end 16 most 8 systems 832
+WITHOUT 4 5 end 17 most 8 systems 832
+WITHOUT 5 6 end 20 most 8 systems 1952
+WITHOUT 5 8 end 21 most 10 systems 16
+WITHOUT 6 7 end 24 most 10 systems 16
+WITHOUT 7 8 end 28 most 8 systems 776
+WITHOUT 7 8 end 29 most 8 systems 776
+DRAWING 1-2-4-8-7-5
+WHOLE most 9 systems 1056
+WITHOUT 0 1 end 0 most 10 systems 8
+WITHOUT 0 3 end 1 most 8 systems 776
+WITHOUT 0 6 end 2 most 8 systems 776
+WITHOUT 0 8 end 3 most 10 systems 8
+WITHOUT 1 2 end 4 most 8 systems 484
+WITHOUT 1 2 end 5 most 8 systems 484
+WITHOUT 1 5 end 6 most 10 systems 8
+WITHOUT 2 3 end 8 most 8 systems 1200
+WITHOUT 2 4 end 9 most 8 systems 1056
+WITHOUT 3 4 end 12 most 8 systems 880
+WITHOUT 3 6 end 13 most 10 systems 8
+WITHOUT 4 5 end 16 most 8 systems 1064
+WITHOUT 4 8 end 17 most 10 systems 8
+WITHOUT 5 6 end 20 most 8 systems 880
+WITHOUT 5 7 end 21 most 8 systems 1056
+WITHOUT 6 7 end 24 most 8 systems 1200
+WITHOUT 7 8 end 28 most 8 systems 484
+WITHOUT 7 8 end 29 most 8 systems 484
+DRAWING 1-2-5-7-8-4
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 10 systems 8
+WITHOUT 0 3 end 1 most 8 systems 632
+WITHOUT 0 6 end 2 most 8 systems 808
+WITHOUT 0 8 end 3 most 8 systems 1232
+WITHOUT 1 2 end 4 most 8 systems 352
+WITHOUT 1 2 end 5 most 8 systems 352
+WITHOUT 1 4 end 6 most 8 systems 1080
+WITHOUT 2 3 end 8 most 8 systems 1224
+WITHOUT 2 5 end 9 most 10 systems 8
+WITHOUT 3 4 end 12 most 10 systems 8
+WITHOUT 3 6 end 13 most 8 systems 864
+WITHOUT 4 5 end 16 most 8 systems 816
+WITHOUT 4 8 end 17 most 8 systems 1088
+WITHOUT 5 6 end 20 most 8 systems 736
+WITHOUT 5 7 end 21 most 8 systems 888
+WITHOUT 6 7 end 24 most 8 systems 936
+WITHOUT 7 8 end 28 most 8 systems 408
+WITHOUT 7 8 end 29 most 8 systems 408
+DRAWING 1-2-7-4-8-5
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 440
+WITHOUT 0 3 end 1 most 8 systems 256
+WITHOUT 0 6 end 2 most 8 systems 252
+WITHOUT 0 8 end 3 most 8 systems 536
+WITHOUT 1 2 end 4 most 8 systems 110
+WITHOUT 1 2 end 5 most 8 systems 110
+WITHOUT 1 5 end 6 most 8 systems 568
+WITHOUT 2 3 end 8 most 8 systems 440
+WITHOUT 2 7 end 9 most 8 systems 568
+WITHOUT 3 4 end 12 most 8 systems 536
+WITHOUT 3 6 end 13 most 8 systems 252
+WITHOUT 4 5 end 16 most 8 systems 312
+WITHOUT 4 7 end 17 most 8 systems 272
+WITHOUT 4 8 end 18 most 8 systems 212
+WITHOUT 5 6 end 20 most 8 systems 408
+WITHOUT 5 8 end 21 most 8 systems 272
+WITHOUT 6 7 end 24 most 8 systems 408
+WITHOUT 7 8 end 28 most 8 systems 312
+DRAWING 1-2-7-8-5-4
+WHOLE most 9 systems 1104
+WITHOUT 0 1 end 0 most 8 systems 1856
+WITHOUT 0 3 end 1 most 8 systems 1088
+WITHOUT 0 6 end 2 most 8 systems 1088
+WITHOUT 0 8 end 3 most 8 systems 1856
+WITHOUT 1 2 end 4 most 8 systems 512
+WITHOUT 1 2 end 5 most 8 systems 512
+WITHOUT 1 4 end 6 most 8 systems 2352
+WITHOUT 2 3 end 8 most 8 systems 1568
+WITHOUT 2 7 end 9 most 10 systems 16
+WITHOUT 3 4 end 12 most 8 systems 1520
+WITHOUT 3 6 end 13 most 8 systems 960
+WITHOUT 4 5 end 16 most 8 systems 504
+WITHOUT 4 5 end 17 most 8 systems 504
+WITHOUT 5 6 end 20 most 8 systems 1520
+WITHOUT 5 8 end 21 most 8 systems 2352
+WITHOUT 6 7 end 24 most 8 systems 1568
+WITHOUT 7 8 end 28 most 8 systems 512
+WITHOUT 7 8 end 29 most 8 systems 512
+DRAWING 1-2-8-5-7-4
+WHOLE most 9 systems 256
+WITHOUT 0 1 end 0 most 8 systems 776
+WITHOUT 0 3 end 1 most 8 systems 304
+WITHOUT 0 6 end 2 most 8 systems 280
+WITHOUT 0 8 end 3 most 8 systems 440
+WITHOUT 1 2 end 4 most 8 systems 128
+WITHOUT 1 2 end 5 most 8 systems 128
+WITHOUT 1 4 end 6 most 8 systems 872
+WITHOUT 2 3 end 8 most 8 systems 776
+WITHOUT 2 8 end 9 most 8 systems 872
+WITHOUT 3 4 end 12 most 8 systems 440
+WITHOUT 3 6 end 13 most 8 systems 280
+WITHOUT 4 5 end 16 most 8 systems 472
+WITHOUT 4 7 end 17 most 8 systems 472
+WITHOUT 5 6 end 20 most 8 systems 512
+WITHOUT 5 7 end 21 most 8 systems 200
+WITHOUT 5 8 end 22 most 8 systems 472
+WITHOUT 6 7 end 24 most 8 systems 512
+WITHOUT 7 8 end 28 most 8 systems 472
+DRAWING 1-4-2-5-8-7
+WHOLE most 9 systems 256
+WITHOUT 0 1 end 0 most 8 systems 440
+WITHOUT 0 3 end 1 most 8 systems 280
+WITHOUT 0 6 end 2 most 8 systems 304
+WITHOUT 0 8 end 3 most 8 systems 776
+WITHOUT 1 2 end 4 most 8 systems 472
+WITHOUT 1 4 end 5 most 8 systems 472
+WITHOUT 1 7 end 6 most 8 systems 872
+WITHOUT 2 3 end 8 most 8 systems 512
+WITHOUT 2 4 end 9 most 8 systems 200
+WITHOUT 2 5 end 10 most 8 systems 472
+WITHOUT 3 4 end 12 most 8 systems 512
+WITHOUT 3 6 end 13 most 8 systems 280
+WITHOUT 4 5 end 16 most 8 systems 472
+WITHOUT 5 6 end 20 most 8 systems 440
+WITHOUT 5 8 end 21 most 8 systems 872
+WITHOUT 6 7 end 24 most 8 systems 776
+WITHOUT 7 8 end 28 most 8 systems 128
+WITHOUT 7 8 end 29 most 8 systems 128
+DRAWING 1-4-2-8-7-5
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 10 systems 4
+WITHOUT 0 3 end 1 most 8 systems 516
+WITHOUT 0 6 end 2 most 8 systems 500
+WITHOUT 0 8 end 3 most 8 systems 764
+WITHOUT 1 2 end 4 most 8 systems 600
+WITHOUT 1 4 end 5 most 8 systems 452
+WITHOUT 1 5 end 6 most 8 systems 576
+WITHOUT 2 3 end 8 most 8 systems 544
+WITHOUT 2 4 end 9 most 8 systems 456
+WITHOUT 2 8 end 10 most 10 systems 4
+WITHOUT 3 4 end 12 most 8 systems 660
+WITHOUT 3 6 end 13 most 8 systems 728
+WITHOUT 4 5 end 16 most 8 systems 692
+WITHOUT 5 6 end 20 most 8 systems 476
+WITHOUT 5 7 end 21 most 8 systems 700
+WITHOUT 6 7 end 24 most 8 systems 572
+WITHOUT 7 8 end 28 most 8 systems 250
+WITHOUT 7 8 end 29 most 8 systems 250
+DRAWING 1-4-5-8-2-7
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 408
+WITHOUT 0 3 end 1 most 8 systems 252
+WITHOUT 0 6 end 2 most 8 systems 252
+WITHOUT 0 8 end 3 most 8 systems 408
+WITHOUT 1 2 end 4 most 8 systems 272
+WITHOUT 1 4 end 5 most 8 systems 568
+WITHOUT 1 7 end 6 most 8 systems 312
+WITHOUT 2 3 end 8 most 8 systems 536
+WITHOUT 2 7 end 9 most 8 systems 212
+WITHOUT 2 8 end 10 most 8 systems 312
+WITHOUT 3 4 end 12 most 8 systems 440
+WITHOUT 3 6 end 13 most 8 systems 256
+WITHOUT 4 5 end 16 most 8 systems 110
+WITHOUT 4 5 end 17 most 8 systems 110
+WITHOUT 5 6 end 20 most 8 systems 440
+WITHOUT 5 8 end 21 most 8 systems 568
+WITHOUT 6 7 end 24 most 8 systems 536
+WITHOUT 7 8 end 28 most 8 systems 272
+DRAWING 1-4-7-8-2-5
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 536
+WITHOUT 0 3 end 1 most 8 systems 252
+WITHOUT 0 6 end 2 most 8 systems 256
+WITHOUT 0 8 end 3 most 8 systems 440
+WITHOUT 1 2 end 4 most 8 systems 272
+WITHOUT 1 4 end 5 most 8 systems 312
+WITHOUT 1 5 end 6 most 8 systems 212
+WITHOUT 2 3 end 8 most 8 systems 408
+WITHOUT 2 5 end 9 most 8 systems 312
+WITHOUT 2 8 end 10 most 8 systems 568
+WITHOUT 3 4 end 12 most 8 systems 408
+WITHOUT 3 6 end 13 most 8 systems 252
+WITHOUT 4 5 end 16 most 8 systems 272
+WITHOUT 4 7 end 17 most 8 systems 568
+WITHOUT 5 6 end 20 most 8 systems 536
+WITHOUT 6 7 end 24 most 8 systems 440
+WITHOUT 7 8 end 28 most 8 systems 110
+WITHOUT 7 8 end 29 most 8 systems 110
+DRAWING 1-4-8-7-2-5
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 536
+WITHOUT 0 3 end 1 most 8 systems 252
+WITHOUT 0 6 end 2 most 8 systems 256
+WITHOUT 0 8 end 3 most 8 systems 440
+WITHOUT 1 2 end 4 most 8 systems 312
+WITHOUT 1 4 end 5 most 8 systems 272
+WITHOUT 1 5 end 6 most 8 systems 212
+WITHOUT 2 3 end 8 most 8 systems 408
+WITHOUT 2 5 end 9 most 8 systems 272
+WITHOUT 2 7 end 10 most 8 systems 568
+WITHOUT 3 4 end 12 most 8 systems 408
+WITHOUT 3 6 end 13 most 8 systems 252
+WITHOUT 4 5 end 16 most 8 systems 312
+WITHOUT 4 8 end 17 most 8 systems 568
+WITHOUT 5 6 end 20 most 8 systems 536
+WITHOUT 6 7 end 24 most 8 systems 440
+WITHOUT 7 8 end 28 most 8 systems 110
+WITHOUT 7 8 end 29 most 8 systems 110
+DRAWING 1-5-2-8-4-7
+WHOLE most 9 systems 80
+WITHOUT 0 1 end 0 most 8 systems 182
+WITHOUT 0 3 end 1 most 8 systems 94
+WITHOUT 0 6 end 2 most 8 systems 94
+WITHOUT 0 8 end 3 most 8 systems 182
+WITHOUT 1 2 end 4 most 8 systems 94
+WITHOUT 1 5 end 5 most 8 systems 94
+WITHOUT 1 7 end 6 most 8 systems 182
+WITHOUT 2 3 end 8 most 8 systems 182
+WITHOUT 2 5 end 9 most 8 systems 94
+WITHOUT 2 8 end 10 most 8 systems 182
+WITHOUT 3 4 end 12 most 8 systems 182
+WITHOUT 3 6 end 13 most 8 systems 94
+WITHOUT 4 5 end 16 most 8 systems 182
+WITHOUT 4 7 end 17 most 8 systems 94
+WITHOUT 4 8 end 18 most 8 systems 94
+WITHOUT 5 6 end 20 most 8 systems 182
+WITHOUT 6 7 end 24 most 8 systems 182
+WITHOUT 7 8 end 28 most 8 systems 94
+DRAWING 1-5-4-8-2-7
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 408
+WITHOUT 0 3 end 1 most 8 systems 252
+WITHOUT 0 6 end 2 most 8 systems 252
+WITHOUT 0 8 end 3 most 8 systems 408
+WITHOUT 1 2 end 4 most 8 systems 312
+WITHOUT 1 5 end 5 most 8 systems 568
+WITHOUT 1 7 end 6 most 8 systems 272
+WITHOUT 2 3 end 8 most 8 systems 536
+WITHOUT 2 7 end 9 most 8 systems 212
+WITHOUT 2 8 end 10 most 8 systems 272
+WITHOUT 3 4 end 12 most 8 systems 440
+WITHOUT 3 6 end 13 most 8 systems 256
+WITHOUT 4 5 end 16 most 8 systems 110
+WITHOUT 4 5 end 17 most 8 systems 110
+WITHOUT 4 8 end 18 most 8 systems 568
+WITHOUT 5 6 end 20 most 8 systems 440
+WITHOUT 6 7 end 24 most 8 systems 536
+WITHOUT 7 8 end 28 most 8 systems 312
+DRAWING 1-5-8-4-2-7
+WHOLE most 9 systems 112
+WITHOUT 0 1 end 0 most 8 systems 264
+WITHOUT 0 3 end 1 most 8 systems 154
+WITHOUT 0 6 end 2 most 8 systems 116
+WITHOUT 0 8 end 3 most 8 systems 264
+WITHOUT 1 2 end 4 most 8 systems 154
+WITHOUT 1 5 end 5 most 8 systems 264
+WITHOUT 1 7 end 6 most 8 systems 116
+WITHOUT 2 3 end 8 most 8 systems 166
+WITHOUT 2 4 end 9 most 8 systems 166
+WITHOUT 2 7 end 10 most 8 systems 154
+WITHOUT 3 4 end 12 most 8 systems 166
+WITHOUT 3 6 end 13 most 8 systems 154
+WITHOUT 4 5 end 16 most 8 systems 154
+WITHOUT 4 8 end 17 most 8 systems 154
+WITHOUT 5 6 end 20 most 8 systems 264
+WITHOUT 5 8 end 21 most 8 systems 116
+WITHOUT 6 7 end 24 most 8 systems 264
+WITHOUT 7 8 end 28 most 8 systems 264
+DRAWING 1-7-4-5-2-8
+WHOLE most 9 systems 256
+WITHOUT 0 1 end 0 most 8 systems 512
+WITHOUT 0 3 end 1 most 8 systems 280
+WITHOUT 0 6 end 2 most 8 systems 280
+WITHOUT 0 8 end 3 most 8 systems 512
+WITHOUT 1 2 end 4 most 8 systems 472
+WITHOUT 1 7 end 5 most 8 systems 472
+WITHOUT 1 8 end 6 most 8 systems 200
+WITHOUT 2 3 end 8 most 8 systems 440
+WITHOUT 2 5 end 9 most 8 systems 872
+WITHOUT 2 8 end 10 most 8 systems 472
+WITHOUT 3 4 end 12 most 8 systems 776
+WITHOUT 3 6 end 13 most 8 systems 304
+WITHOUT 4 5 end 16 most 8 systems 128
+WITHOUT 4 5 end 17 most 8 systems 128
+WITHOUT 4 7 end 18 most 8 systems 872
+WITHOUT 5 6 end 20 most 8 systems 776
+WITHOUT 6 7 end 24 most 8 systems 440
+WITHOUT 7 8 end 28 most 8 systems 472
+DRAWING 1-2-4-7-5-8
+WHOLE most 9 systems 768
+WITHOUT 0 1 end 0 most 8 systems 776
+WITHOUT 0 3 end 1 most 8 systems 800
+WITHOUT 0 6 end 2 most 8 systems 800
+WITHOUT 0 8 end 3 most 8 systems 656
+WITHOUT 1 2 end 4 most 8 systems 384
+WITHOUT 1 2 end 5 most 8 systems 384
+WITHOUT 1 8 end 6 most 8 systems 872
+WITHOUT 2 3 end 8 most 8 systems 776
+WITHOUT 2 4 end 9 most 8 systems 872
+WITHOUT 3 4 end 12 most 8 systems 656
+WITHOUT 3 6 end 13 most 8 systems 800
+WITHOUT 4 5 end 16 most 10 systems 4
+WITHOUT 4 7 end 17 most 10 systems 4
+WITHOUT 5 6 end 20 most 10 systems 4
+WITHOUT 5 7 end 21 most 8 systems 416
+WITHOUT 5 8 end 22 most 10 systems 4
+WITHOUT 6 7 end 24 most 10 systems 4
+WITHOUT 7 8 end 28 most 10 systems 4
+DRAWING 1-2-5-4-7-8
+WHOLE most 9 systems 1840
+WITHOUT 0 1 end 0 most 8 systems 1568
+WITHOUT 0 3 end 1 most 8 systems 1792
+WITHOUT 0 6 end 2 most 8 systems 1792
+WITHOUT 0 8 end 3 most 8 systems 1568
+WITHOUT 1 2 end 4 most 8 systems 832
+WITHOUT 1 2 end 5 most 8 systems 832
+WITHOUT 1 8 end 6 most 8 systems 2400
+WITHOUT 2 3 end 8 most 8 systems 1952
+WITHOUT 2 5 end 9 most 10 systems 16
+WITHOUT 3 4 end 12 most 10 systems 16
+WITHOUT 3 6 end 13 most 8 systems 1536
+WITHOUT 4 5 end 16 most 8 systems 776
+WITHOUT 4 5 end 17 most 8 systems 776
+WITHOUT 4 7 end 18 most 10 systems 16
+WITHOUT 5 6 end 20 most 10 systems 16
+WITHOUT 6 7 end 24 most 8 systems 1952
+WITHOUT 7 8 end 28 most 8 systems 832
+WITHOUT 7 8 end 29 most 8 systems 832
+DRAWING 1-2-5-8-4-7
+WHOLE most 9 systems 220
+WITHOUT 0 1 end 0 most 8 systems 440
+WITHOUT 0 3 end 1 most 8 systems 256
+WITHOUT 0 6 end 2 most 8 systems 252
+WITHOUT 0 8 end 3 most 8 systems 536
+WITHOUT 1 2 end 4 most 8 systems 110
+WITHOUT 1 2 end 5 most 8 systems 110
+WITHOUT 1 7 end 6 most 8 systems 568
+WITHOUT 2 3 end 8 most 8 systems 440
+WITHOUT 2 5 end 9 most 8 systems 568
+WITHOUT 3 4 end 12 most 8 systems 536
+WITHOUT 3 6 end 13 most 8 systems 252
+WITHOUT 4 5 end 16 most 8 systems 272
+WITHOUT 4 7 end 17 most 8 systems 312
+WITHOUT 4 8 end 18 most 8 systems 212
+WITHOUT 5 6 end 20 most 8 systems 408
+WITHOUT 5 8 end 21 most 8 systems 312
+WITHOUT 6 7 end 24 most 8 systems 408
+WITHOUT 7 8 end 28 most 8 systems 272
+DRAWING 1-2-7-5-4-8
+WHOLE most 9 systems 1056
+WITHOUT 0 1 end 0 most 8 systems 1200
+WITHOUT 0 3 end 1 most 8 systems 776
+WITHOUT 0 6 end 2 most 10 systems 8
+WITHOUT 0 8 end 3 most 8 systems 880
+WITHOUT 1 2 end 4 most 8 systems 484
+WITHOUT 1 2 end 5 most 8 systems 484
+WITHOUT 1 8 end 6 most 8 systems 1056
+WITHOUT 2 3 end 8 most 10 systems 8
+WITHOUT 2 7 end 9 most 10 systems 8
+WITHOUT 3 4 end 12 most 10 systems 8
+WITHOUT 3 6 end 13 most 8 systems 776
+WITHOUT 4 5 end 16 most 8 systems 484
+WITHOUT 4 5 end 17 most 8 systems 484
+WITHOUT 4 8 end 18 most 10 systems 8
+WITHOUT 5 6 end 20 most 8 systems 1200
+WITHOUT 5 7 end 21 most 8 systems 1056
+WITHOUT 6 7 end 24 most 8 systems 880
+WITHOUT 7 8 end 28 most 8 systems 1064
+DRAWING 1-2-8-4-5-7
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 8 systems 1224
+WITHOUT 0 3 end 1 most 8 systems 632
+WITHOUT 0 6 end 2 most 8 systems 864
+WITHOUT 0 8 end 3 most 10 systems 8
+WITHOUT 1 2 end 4 most 8 systems 352
+WITHOUT 1 2 end 5 most 8 systems 352
+WITHOUT 1 7 end 6 most 10 systems 8
+WITHOUT 2 3 end 8 most 10 systems 8
+WITHOUT 2 8 end 9 most 8 systems 1080
+WITHOUT 3 4 end 12 most 8 systems 1232
+WITHOUT 3 6 end 13 most 8 systems 808
+WITHOUT 4 5 end 16 most 8 systems 408
+WITHOUT 4 5 end 17 most 8 systems 408
+WITHOUT 4 8 end 18 most 8 systems 1088
+WITHOUT 5 6 end 20 most 8 systems 936
+WITHOUT 5 7 end 21 most 8 systems 888
+WITHOUT 6 7 end 24 most 8 systems 736
+WITHOUT 7 8 end 28 most 8 systems 816
+DRAWING 1-2-8-7-4-5
+WHOLE most 9 systems 1104
+WITHOUT 0 1 end 0 most 8 systems 1568
+WITHOUT 0 3 end 1 most 8 systems 1088
+WITHOUT 0 6 end 2 most 8 systems 960
+WITHOUT 0 8 end 3 most 8 systems 1520
+WITHOUT 1 2 end 4 most 8 systems 512
+WITHOUT 1 2 end 5 most 8 systems 512
+WITHOUT 1 5 end 6 most 10 systems 16
+WITHOUT 2 3 end 8 most 8 systems 1856
+WITHOUT 2 8 end 9 most 8 systems 2352
+WITHOUT 3 4 end 12 most 8 systems 1856
+WITHOUT 3 6 end 13 most 8 systems 1088
+WITHOUT 4 5 end 16 most 8 systems 512
+WITHOUT 4 5 end 17 most 8 systems 512
+WITHOUT 4 7 end 18 most 8 systems 2352
+WITHOUT 5 6 end 20 most 8 systems 1568
+WITHOUT 6 7 end 24 most 8 systems 1520
+WITHOUT 7 8 end 28 most 8 systems 504
+WITHOUT 7 8 end 29 most 8 systems 504
+DRAWING 1-4-2-7-5-8
+WHOLE most 9 systems 204
+WITHOUT 0 1 end 0 most 8 systems 260
+WITHOUT 0 3 end 1 most 8 systems 260
+WITHOUT 0 6 end 2 most 8 systems 260
+WITHOUT 0 8 end 3 most 8 systems 260
+WITHOUT 1 2 end 4 most 8 systems 308
+WITHOUT 1 4 end 5 most 8 systems 308
+WITHOUT 1 8 end 6 most 8 systems 208
+WITHOUT 2 3 end 8 most 8 systems 308
+WITHOUT 2 4 end 9 most 8 systems 164
+WITHOUT 2 7 end 10 most 10 systems 2
+WITHOUT 3 4 end 12 most 8 systems 308
+WITHOUT 3 6 end 13 most 8 systems 208
+WITHOUT 4 5 end 16 most 10 systems 2
+WITHOUT 5 6 end 20 most 8 systems 308
+WITHOUT 5 7 end 21 most 8 systems 164
+WITHOUT 5 8 end 22 most 8 systems 308
+WITHOUT 6 7 end 24 most 8 systems 308
+WITHOUT 7 8 end 28 most 8 systems 308
+DRAWING 1-4-5-2-7-8
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 8 systems 736
+WITHOUT 0 3 end 1 most 8 systems 864
+WITHOUT 0 6 end 2 most 8 systems 808
+WITHOUT 0 8 end 3 most 8 systems 936
+WITHOUT 1 2 end 4 most 8 systems 816
+WITHOUT 1 4 end 5 most 10 systems 8
+WITHOUT 1 8 end 6 most 8 systems 888
+WITHOUT 2 3 end 8 most 10 systems 8
+WITHOUT 2 5 end 9 most 8 systems 1080
+WITHOUT 2 7 end 10 most 8 systems 1088
+WITHOUT 3 4 end 12 most 8 systems 1224
+WITHOUT 3 6 end 13 most 8 systems 632
+WITHOUT 4 5 end 16 most 8 systems 352
+WITHOUT 4 5 end 17 most 8 systems 352
+WITHOUT 5 6 end 20 most 10 systems 8
+WITHOUT 6 7 end 24 most 8 systems 1232
+WITHOUT 7 8 end 28 most 8 systems 408
+WITHOUT 7 8 end 29 most 8 systems 408
+DRAWING 1-4-7-2-5-8
+WHOLE most 9 systems 56
+WITHOUT 0 1 end 0 most 8 systems 88
+WITHOUT 0 3 end 1 most 8 systems 88
+WITHOUT 0 6 end 2 most 8 systems 88
+WITHOUT 0 8 end 3 most 8 systems 88
+WITHOUT 1 2 end 4 most 8 systems 132
+WITHOUT 1 4 end 5 most 8 systems 132
+WITHOUT 1 8 end 6 most 8 systems 80
+WITHOUT 2 3 end 8 most 8 systems 132
+WITHOUT 2 5 end 9 most 8 systems 100
+WITHOUT 2 7 end 10 most 8 systems 100
+WITHOUT 3 4 end 12 most 8 systems 132
+WITHOUT 3 6 end 13 most 8 systems 80
+WITHOUT 4 5 end 16 most 8 systems 100
+WITHOUT 4 7 end 17 most 8 systems 100
+WITHOUT 5 6 end 20 most 8 systems 132
+WITHOUT 5 8 end 21 most 8 systems 132
+WITHOUT 6 7 end 24 most 8 systems 132
+WITHOUT 7 8 end 28 most 8 systems 132
+DRAWING 1-4-8-2-5-7
+WHOLE most 9 systems 56
+WITHOUT 0 1 end 0 most 8 systems 132
+WITHOUT 0 3 end 1 most 8 systems 80
+WITHOUT 0 6 end 2 most 8 systems 88
+WITHOUT 0 8 end 3 most 8 systems 132
+WITHOUT 1 2 end 4 most 8 systems 100
+WITHOUT 1 4 end 5 most 8 systems 100
+WITHOUT 1 7 end 6 most 8 systems 132
+WITHOUT 2 3 end 8 most 8 systems 132
+WITHOUT 2 5 end 9 most 8 systems 132
+WITHOUT 2 8 end 10 most 8 systems 100
+WITHOUT 3 4 end 12 most 8 systems 132
+WITHOUT 3 6 end 13 most 8 systems 88
+WITHOUT 4 5 end 16 most 8 systems 132
+WITHOUT 4 8 end 17 most 8 systems 100
+WITHOUT 5 6 end 20 most 8 systems 88
+WITHOUT 5 7 end 21 most 8 systems 80
+WITHOUT 6 7 end 24 most 8 systems 88
+WITHOUT 7 8 end 28 most 8 systems 132
+DRAWING 1-5-2-4-7-8
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 8 systems 476
+WITHOUT 0 3 end 1 most 8 systems 728
+WITHOUT 0 6 end 2 most 8 systems 500
+WITHOUT 0 8 end 3 most 8 systems 572
+WITHOUT 1 2 end 4 most 8 systems 692
+WITHOUT 1 5 end 5 most 8 systems 576
+WITHOUT 1 8 end 6 most 8 systems 700
+WITHOUT 2 3 end 8 most 8 systems 660
+WITHOUT 2 4 end 9 most 8 systems 456
+WITHOUT 2 5 end 10 most 8 systems 452
+WITHOUT 3 4 end 12 most 8 systems 544
+WITHOUT 3 6 end 13 most 8 systems 516
+WITHOUT 4 5 end 16 most 8 systems 600
+WITHOUT 4 7 end 17 most 10 systems 4
+WITHOUT 5 6 end 20 most 10 systems 4
+WITHOUT 6 7 end 24 most 8 systems 764
+WITHOUT 7 8 end 28 most 8 systems 250
+WITHOUT 7 8 end 29 most 8 systems 250
+DRAWING 1-5-4-2-7-8
+WHOLE most 9 systems 1056
+WITHOUT 0 1 end 0 most 8 systems 880
+WITHOUT 0 3 end 1 most 10 systems 8
+WITHOUT 0 6 end 2 most 8 systems 776
+WITHOUT 0 8 end 3 most 8 systems 1200
+WITHOUT 1 2 end 4 most 8 systems 1064
+WITHOUT 1 5 end 5 most 10 systems 8
+WITHOUT 1 8 end 6 most 8 systems 1056
+WITHOUT 2 3 end 8 most 8 systems 880
+WITHOUT 2 4 end 9 most 8 systems 1056
+WITHOUT 2 7 end 10 most 10 systems 8
+WITHOUT 3 4 end 12 most 8 systems 1200
+WITHOUT 3 6 end 13 most 8 systems 776
+WITHOUT 4 5 end 16 most 8 systems 484
+WITHOUT 4 5 end 17 most 8 systems 484
+WITHOUT 5 6 end 20 most 10 systems 8
+WITHOUT 6 7 end 24 most 10 systems 8
+WITHOUT 7 8 end 28 most 8 systems 484
+WITHOUT 7 8 end 29 most 8 systems 484
+DRAWING 1-5-7-2-4-8
+WHOLE most 9 systems 112
+WITHOUT 0 1 end 0 most 8 systems 154
+WITHOUT 0 3 end 1 most 8 systems 166
+WITHOUT 0 6 end 2 most 8 systems 166
+WITHOUT 0 8 end 3 most 8 systems 154
+WITHOUT 1 2 end 4 most 8 systems 264
+WITHOUT 1 5 end 5 most 8 systems 264
+WITHOUT 1 8 end 6 most 8 systems 116
+WITHOUT 2 3 end 8 most 8 systems 154
+WITHOUT 2 4 end 9 most 8 systems 116
+WITHOUT 2 7 end 10 most 8 systems 264
+WITHOUT 3 4 end 12 most 8 systems 154
+WITHOUT 3 6 end 13 most 8 systems 166
+WITHOUT 4 5 end 16 most 8 systems 264
+WITHOUT 4 8 end 17 most 8 systems 264
+WITHOUT 5 6 end 20 most 8 systems 154
+WITHOUT 5 7 end 21 most 8 systems 116
+WITHOUT 6 7 end 24 most 8 systems 154
+WITHOUT 7 8 end 28 most 8 systems 264
+DRAWING 1-7-2-4-5-8
+WHOLE most 9 systems 544
+WITHOUT 0 1 end 0 most 8 systems 660
+WITHOUT 0 3 end 1 most 8 systems 728
+WITHOUT 0 6 end 2 most 8 systems 516
+WITHOUT 0 8 end 3 most 8 systems 544
+WITHOUT 1 2 end 4 most 8 systems 692
+WITHOUT 1 7 end 5 most 8 systems 452
+WITHOUT 1 8 end 6 most 8 systems 456
+WITHOUT 2 3 end 8 most 8 systems 476
+WITHOUT 2 4 end 9 most 8 systems 700
+WITHOUT 2 7 end 10 most 8 systems 576
+WITHOUT 3 4 end 12 most 8 systems 572
+WITHOUT 3 6 end 13 most 8 systems 500
+WITHOUT 4 5 end 16 most 8 systems 250
+WITHOUT 4 5 end 17 most 8 systems 250
+WITHOUT 5 6 end 20 most 8 systems 764
+WITHOUT 5 8 end 21 most 10 systems 4
+WITHOUT 6 7 end 24 most 10 systems 4
+WITHOUT 7 8 end 28 most 8 systems 600
+DRAWING 1-7-5-2-4-8
+WHOLE most 9 systems 204
+WITHOUT 0 1 end 0 most 8 systems 308
+WITHOUT 0 3 end 1 most 8 systems 208
+WITHOUT 0 6 end 2 most 8 systems 260
+WITHOUT 0 8 end 3 most 8 systems 308
+WITHOUT 1 2 end 4 most 10 systems 2
+WITHOUT 1 7 end 5 most 8 systems 308
+WITHOUT 1 8 end 6 most 8 systems 164
+WITHOUT 2 3 end 8 most 8 systems 308
+WITHOUT 2 4 end 9 most 8 systems 164
+WITHOUT 2 5 end 10 most 8 systems 308
+WITHOUT 3 4 end 12 most 8 systems 308
+WITHOUT 3 6 end 13 most 8 systems 260
+WITHOUT 4 5 end 16 most 8 systems 308
+WITHOUT 4 8 end 17 most 10 systems 2
+WITHOUT 5 6 end 20 most 8 systems 260
+WITHOUT 5 7 end 21 most 8 systems 208
+WITHOUT 6 7 end 24 most 8 systems 260
+WITHOUT 7 8 end 28 most 8 systems 308
+DRAWING 1-2-4-7-8-5
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 8 systems 1232
+WITHOUT 0 3 end 1 most 8 systems 808
+WITHOUT 0 6 end 2 most 8 systems 632
+WITHOUT 0 8 end 3 most 10 systems 8
+WITHOUT 1 2 end 4 most 8 systems 408
+WITHOUT 1 2 end 5 most 8 systems 408
+WITHOUT 1 5 end 6 most 8 systems 1088
+WITHOUT 2 3 end 8 most 8 systems 936
+WITHOUT 2 4 end 9 most 8 systems 888
+WITHOUT 3 4 end 12 most 8 systems 736
+WITHOUT 3 6 end 13 most 8 systems 864
+WITHOUT 4 5 end 16 most 8 systems 816
+WITHOUT 4 7 end 17 most 10 systems 8
+WITHOUT 5 6 end 20 most 10 systems 8
+WITHOUT 5 8 end 21 most 8 systems 1080
+WITHOUT 6 7 end 24 most 8 systems 1224
+WITHOUT 7 8 end 28 most 8 systems 352
+WITHOUT 7 8 end 29 most 8 systems 352
+DRAWING 1-2-5-4-8-7
+WHOLE most 9 systems 1104
+WITHOUT 0 1 end 0 most 8 systems 1520
+WITHOUT 0 3 end 1 most 8 systems 960
+WITHOUT 0 6 end 2 most 8 systems 1088
+WITHOUT 0 8 end 3 most 8 systems 1568
+WITHOUT 1 2 end 4 most 8 systems 504
+WITHOUT 1 2 end 5 most 8 systems 504
+WITHOUT 1 7 end 6 most 8 systems 2352
+WITHOUT 2 3 end 8 most 8 systems 1520
+WITHOUT 2 5 end 9 most 8 systems 2352
+WITHOUT 3 4 end 12 most 8 systems 1568
+WITHOUT 3 6 end 13 most 8 systems 1088
+WITHOUT 4 5 end 16 most 8 systems 512
+WITHOUT 4 5 end 17 most 8 systems 512
+WITHOUT 4 8 end 18 most 10 systems 16
+WITHOUT 5 6 end 20 most 8 systems 1856
+WITHOUT 6 7 end 24 most 8 systems 1856
+WITHOUT 7 8 end 28 most 8 systems 512
+WITHOUT 7 8 end 29 most 8 systems 512
+DRAWING 1-2-5-8-7-4
+WHOLE most 9 systems 416
+WITHOUT 0 1 end 0 most 8 systems 1232
+WITHOUT 0 3 end 1 most 8 systems 424
+WITHOUT 0 6 end 2 most 8 systems 424
+WITHOUT 0 8 end 3 most 8 systems 1232
+WITHOUT 1 2 end 4 most 8 systems 208
+WITHOUT 1 2 end 5 most 8 systems 208
+WITHOUT 1 4 end 6 most 8 systems 888
+WITHOUT 2 3 end 8 most 8 systems 936
+WITHOUT 2 5 end 9 most 8 systems 1088
+WITHOUT 3 4 end 12 most 8 systems 760
+WITHOUT 3 6 end 13 most 8 systems 368
+WITHOUT 4 5 end 16 most 8 systems 496
+WITHOUT 4 7 end 17 most 8 systems 1088
+WITHOUT 5 6 end 20 most 8 systems 760
+WITHOUT 5 8 end 21 most 8 systems 888
+WITHOUT 6 7 end 24 most 8 systems 936
+WITHOUT 7 8 end 28 most 8 systems 208
+WITHOUT 7 8 end 29 most 8 systems 208
+DRAWING 1-2-7-5-8-4
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 740
+WITHOUT 0 3 end 1 most 8 systems 316
+WITHOUT 0 6 end 2 most 8 systems 416
+WITHOUT 0 8 end 3 most 8 systems 628
+WITHOUT 1 2 end 4 most 8 systems 148
+WITHOUT 1 2 end 5 most 8 systems 148
+WITHOUT 1 4 end 6 most 8 systems 688
+WITHOUT 2 3 end 8 most 8 systems 572
+WITHOUT 2 7 end 9 most 10 systems 4
+WITHOUT 3 4 end 12 most 8 systems 584
+WITHOUT 3 6 end 13 most 8 systems 328
+WITHOUT 4 5 end 16 most 8 systems 472
+WITHOUT 4 8 end 17 most 8 systems 316
+WITHOUT 5 6 end 20 most 8 systems 492
+WITHOUT 5 7 end 21 most 8 systems 304
+WITHOUT 5 8 end 22 most 8 systems 308
+WITHOUT 6 7 end 24 most 8 systems 364
+WITHOUT 7 8 end 28 most 8 systems 476
+DRAWING 1-2-8-4-7-5
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 572
+WITHOUT 0 3 end 1 most 8 systems 316
+WITHOUT 0 6 end 2 most 8 systems 328
+WITHOUT 0 8 end 3 most 8 systems 584
+WITHOUT 1 2 end 4 most 8 systems 148
+WITHOUT 1 2 end 5 most 8 systems 148
+WITHOUT 1 5 end 6 most 10 systems 4
+WITHOUT 2 3 end 8 most 8 systems 740
+WITHOUT 2 8 end 9 most 8 systems 688
+WITHOUT 3 4 end 12 most 8 systems 628
+WITHOUT 3 6 end 13 most 8 systems 416
+WITHOUT 4 5 end 16 most 8 systems 476
+WITHOUT 4 7 end 17 most 8 systems 308
+WITHOUT 4 8 end 18 most 8 systems 316
+WITHOUT 5 6 end 20 most 8 systems 364
+WITHOUT 5 7 end 21 most 8 systems 304
+WITHOUT 6 7 end 24 most 8 systems 492
+WITHOUT 7 8 end 28 most 8 systems 472
+DRAWING 1-2-8-7-5-4
+WHOLE most 9 systems 1840
+WITHOUT 0 1 end 0 most 10 systems 16
+WITHOUT 0 3 end 1 most 8 systems 1536
+WITHOUT 0 6 end 2 most 8 systems 1792
+WITHOUT 0 8 end 3 most 8 systems 1952
+WITHOUT 1 2 end 4 most 8 systems 776
+WITHOUT 1 2 end 5 most 8 systems 776
+WITHOUT 1 4 end 6 most 10 systems 16
+WITHOUT 2 3 end 8 most 10 systems 16
+WITHOUT 2 8 end 9 most 10 systems 16
+WITHOUT 3 4 end 12 most 8 systems 1952
+WITHOUT 3 6 end 13 most 8 systems 1792
+WITHOUT 4 5 end 16 most 8 systems 832
+WITHOUT 4 5 end 17 most 8 systems 832
+WITHOUT 5 6 end 20 most 8 systems 1568
+WITHOUT 5 7 end 21 most 8 systems 2400
+WITHOUT 6 7 end 24 most 8 systems 1568
+WITHOUT 7 8 end 28 most 8 systems 832
+WITHOUT 7 8 end 29 most 8 systems 832
+DRAWING 1-4-2-7-8-5
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 628
+WITHOUT 0 3 end 1 most 8 systems 416
+WITHOUT 0 6 end 2 most 8 systems 316
+WITHOUT 0 8 end 3 most 8 systems 740
+WITHOUT 1 2 end 4 most 8 systems 476
+WITHOUT 1 4 end 5 most 8 systems 308
+WITHOUT 1 5 end 6 most 8 systems 316
+WITHOUT 2 3 end 8 most 8 systems 364
+WITHOUT 2 4 end 9 most 8 systems 304
+WITHOUT 2 7 end 10 most 10 systems 4
+WITHOUT 3 4 end 12 most 8 systems 492
+WITHOUT 3 6 end 13 most 8 systems 328
+WITHOUT 4 5 end 16 most 8 systems 472
+WITHOUT 5 6 end 20 most 8 systems 584
+WITHOUT 5 8 end 21 most 8 systems 688
+WITHOUT 6 7 end 24 most 8 systems 572
+WITHOUT 7 8 end 28 most 8 systems 148
+WITHOUT 7 8 end 29 most 8 systems 148
+DRAWING 1-4-5-2-8-7
+WHOLE most 9 systems 416
+WITHOUT 0 1 end 0 most 8 systems 760
+WITHOUT 0 3 end 1 most 8 systems 368
+WITHOUT 0 6 end 2 most 8 systems 424
+WITHOUT 0 8 end 3 most 8 systems 936
+WITHOUT 1 2 end 4 most 8 systems 496
+WITHOUT 1 4 end 5 most 8 systems 1088
+WITHOUT 1 7 end 6 most 8 systems 888
+WITHOUT 2 3 end 8 most 8 systems 760
+WITHOUT 2 5 end 9 most 8 systems 888
+WITHOUT 2 8 end 10 most 8 systems 1088
+WITHOUT 3 4 end 12 most 8 systems 936
+WITHOUT 3 6 end 13 most 8 systems 424
+WITHOUT 4 5 end 16 most 8 systems 208
+WITHOUT 4 5 end 17 most 8 systems 208
+WITHOUT 5 6 end 20 most 8 systems 1232
+WITHOUT 6 7 end 24 most 8 systems 1232
+WITHOUT 7 8 end 28 most 8 systems 208
+WITHOUT 7 8 end 29 most 8 systems 208
+DRAWING 1-4-7-2-8-5
+WHOLE most 9 systems 80
+WITHOUT 0 1 end 0 most 8 systems 182
+WITHOUT 0 3 end 1 most 8 systems 94
+WITHOUT 0 6 end 2 most 8 systems 94
+WITHOUT 0 8 end 3 most 8 systems 182
+WITHOUT 1 2 end 4 most 8 systems 182
+WITHOUT 1 4 end 5 most 8 systems 94
+WITHOUT 1 5 end 6 most 8 systems 94
+WITHOUT 2 3 end 8 most 8 systems 182
+WITHOUT 2 7 end 9 most 8 systems 94
+WITHOUT 2 8 end 10 most 8 systems 94
+WITHOUT 3 4 end 12 most 8 systems 182
+WITHOUT 3 6 end 13 most 8 systems 94
+WITHOUT 4 5 end 16 most 8 systems 94
+WITHOUT 4 7 end 17 most 8 systems 182
+WITHOUT 5 6 end 20 most 8 systems 182
+WITHOUT 5 8 end 21 most 8 systems 182
+WITHOUT 6 7 end 24 most 8 systems 182
+WITHOUT 7 8 end 28 most 8 systems 94
+DRAWING 1-4-8-2-7-5
+WHOLE most 9 systems 112
+WITHOUT 0 1 end 0 most 8 systems 264
+WITHOUT 0 3 end 1 most 8 systems 116
+WITHOUT 0 6 end 2 most 8 systems 154
+WITHOUT 0 8 end 3 most 8 systems 264
+WITHOUT 1 2 end 4 most 8 systems 264
+WITHOUT 1 4 end 5 most 8 systems 116
+WITHOUT 1 5 end 6 most 8 systems 154
+WITHOUT 2 3 end 8 most 8 systems 264
+WITHOUT 2 7 end 9 most 8 systems 154
+WITHOUT 2 8 end 10 most 8 systems 116
+WITHOUT 3 4 end 12 most 8 systems 264
+WITHOUT 3 6 end 13 most 8 systems 154
+WITHOUT 4 5 end 16 most 8 systems 154
+WITHOUT 4 8 end 17 most 8 systems 264
+WITHOUT 5 6 end 20 most 8 systems 166
+WITHOUT 5 7 end 21 most 8 systems 166
+WITHOUT 6 7 end 24 most 8 systems 166
+WITHOUT 7 8 end 28 most 8 systems 154
+DRAWING 1-5-2-4-8-7
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 584
+WITHOUT 0 3 end 1 most 8 systems 328
+WITHOUT 0 6 end 2 most 8 systems 316
+WITHOUT 0 8 end 3 most 8 systems 572
+WITHOUT 1 2 end 4 most 8 systems 472
+WITHOUT 1 5 end 5 most 8 systems 316
+WITHOUT 1 7 end 6 most 8 systems 688
+WITHOUT 2 3 end 8 most 8 systems 492
+WITHOUT 2 4 end 9 most 8 systems 304
+WITHOUT 2 5 end 10 most 8 systems 308
+WITHOUT 3 4 end 12 most 8 systems 364
+WITHOUT 3 6 end 13 most 8 systems 416
+WITHOUT 4 5 end 16 most 8 systems 476
+WITHOUT 4 8 end 17 most 10 systems 4
+WITHOUT 5 6 end 20 most 8 systems 628
+WITHOUT 6 7 end 24 most 8 systems 740
+WITHOUT 7 8 end 28 most 8 systems 148
+WITHOUT 7 8 end 29 most 8 systems 148
+DRAWING 1-5-4-2-8-7
+WHOLE most 9 systems 816
+WITHOUT 0 1 end 0 most 10 systems 8
+WITHOUT 0 3 end 1 most 8 systems 864
+WITHOUT 0 6 end 2 most 8 systems 632
+WITHOUT 0 8 end 3 most 8 systems 1224
+WITHOUT 1 2 end 4 most 8 systems 816
+WITHOUT 1 5 end 5 most 8 systems 1088
+WITHOUT 1 7 end 6 most 8 systems 1080
+WITHOUT 2 3 end 8 most 8 systems 736
+WITHOUT 2 4 end 9 most 8 systems 888
+WITHOUT 2 8 end 10 most 10 systems 8
+WITHOUT 3 4 end 12 most 8 systems 936
+WITHOUT 3 6 end 13 most 8 systems 808
+WITHOUT 4 5 end 16 most 8 systems 408
+WITHOUT 4 5 end 17 most 8 systems 408
+WITHOUT 5 6 end 20 most 8 systems 1232
+WITHOUT 6 7 end 24 most 10 systems 8
+WITHOUT 7 8 end 28 most 8 systems 352
+WITHOUT 7 8 end 29 most 8 systems 352
+DRAWING 1-5-7-4-2-8
+WHOLE most 9 systems 204
+WITHOUT 0 1 end 0 most 8 systems 308
+WITHOUT 0 3 end 1 most 8 systems 260
+WITHOUT 0 6 end 2 most 8 systems 208
+WITHOUT 0 8 end 3 most 8 systems 308
+WITHOUT 1 2 end 4 most 8 systems 308
+WITHOUT 1 5 end 5 most 10 systems 2
+WITHOUT 1 8 end 6 most 8 systems 164
+WITHOUT 2 3 end 8 most 8 systems 260
+WITHOUT 2 4 end 9 most 8 systems 208
+WITHOUT 2 8 end 10 most 8 systems 308
+WITHOUT 3 4 end 12 most 8 systems 260
+WITHOUT 3 6 end 13 most 8 systems 260
+WITHOUT 4 5 end 16 most 8 systems 308
+WITHOUT 4 7 end 17 most 8 systems 308
+WITHOUT 5 6 end 20 most 8 systems 308
+WITHOUT 5 7 end 21 most 8 systems 164
+WITHOUT 6 7 end 24 most 8 systems 308
+WITHOUT 7 8 end 28 most 10 systems 2
+DRAWING 1-7-2-5-4-8
+WHOLE most 9 systems 316
+WITHOUT 0 1 end 0 most 8 systems 492
+WITHOUT 0 3 end 1 most 8 systems 328
+WITHOUT 0 6 end 2 most 8 systems 416
+WITHOUT 0 8 end 3 most 8 systems 364
+WITHOUT 1 2 end 4 most 8 systems 472
+WITHOUT 1 7 end 5 most 8 systems 308
+WITHOUT 1 8 end 6 most 8 systems 304
+WITHOUT 2 3 end 8 most 8 systems 584
+WITHOUT 2 5 end 9 most 8 systems 688
+WITHOUT 2 7 end 10 most 8 systems 316
+WITHOUT 3 4 end 12 most 8 systems 572
+WITHOUT 3 6 end 13 most 8 systems 316
+WITHOUT 4 5 end 16 most 8 systems 148
+WITHOUT 4 5 end 17 most 8 systems 148
+WITHOUT 4 8 end 18 most 10 systems 4
+WITHOUT 5 6 end 20 most 8 systems 740
+WITHOUT 6 7 end 24 most 8 systems 628
+WITHOUT 7 8 end 28 most 8 systems 476
+DRAWING 1-7-5-4-2-8
+WHOLE most 9 systems 768
+WITHOUT 0 1 end 0 most 10 systems 4
+WITHOUT 0 3 end 1 most 8 systems 800
+WITHOUT 0 6 end 2 most 8 systems 800
+WITHOUT 0 8 end 3 most 10 systems 4
+WITHOUT 1 2 end 4 most 10 systems 4
+WITHOUT 1 7 end 5 most 10 systems 4
+WITHOUT 1 8 end 6 most 8 systems 416
+WITHOUT 2 3 end 8 most 8 systems 656
+WITHOUT 2 4 end 9 most 8 systems 872
+WITHOUT 2 8 end 10 most 10 systems 4
+WITHOUT 3 4 end 12 most 8 systems 776
+WITHOUT 3 6 end 13 most 8 systems 800
+WITHOUT 4 5 end 16 most 8 systems 384
+WITHOUT 4 5 end 17 most 8 systems 384
+WITHOUT 5 6 end 20 most 8 systems 776
+WITHOUT 5 7 end 21 most 8 systems 872
+WITHOUT 6 7 end 24 most 8 systems 656
+WITHOUT 7 8 end 28 most 10 systems 4

@@ -1,0 +1,141 @@
+==============================================================================================================
+THE LINE 1-4-2-8-5-7 | torus systems: 136 | the open pairing crosses at no mark on: 4
+maps of the nine marks that keep the graph: 2 | ['(1>1 2>2 3>3 4>4 5>5 6>6 7>7 8>8 9>9)', '(1>8 2>7 3>6 4>5 5>4 6>3 7>2 8>1 9>9)']
+the stroke from the top: 9-1-7-8-5-4-1-2-8-9-6-7-5-6-3-4-2-3-9
+up to turning the surface over: 2 drawings
+--------------------------------------------------------------------------------------------------------------
+DRAWING 1 of 1-4-2-8-5-7 | rotation code at the marks 9, 1, ..., 8: 033055011
+  order of the ends round each mark (F forward arc, N nearer chord, R farther chord, B backward arc):
+    mark 1: F to 2, R to 7, B to 9, N to 4 | crossing pairing: closed
+    mark 2: F to 3, R to 8, B to 1, N to 4 | crossing pairing: closed
+    mark 3: F to 4, N to 6, R to 9, B to 2 | crossing pairing: crossed
+    mark 4: F to 5, B to 3, R to 2, N to 1 | crossing pairing: crossed
+    mark 5: F to 6, B to 4, R to 8, N to 7 | crossing pairing: crossed
+    mark 6: F to 7, N to 9, R to 3, B to 5 | crossing pairing: crossed
+    mark 7: F to 8, N to 1, B to 6, R to 5 | crossing pairing: closed
+    mark 8: F to 9, N to 2, B to 7, R to 5 | crossing pairing: closed
+    mark 9: F to 1, N to 3, R to 6, B to 8 | crossing pairing: crossed
+  marks in the flat order (the crossed pairing crosses): [3, 4, 5, 6, 9] | marks where the closed pairing crosses: [1, 2, 7, 8]
+  the map exchanging [(1, 8), (2, 7), (3, 6), (4, 5)] carries the drawing to itself, turned over | on the flat torus it is (x, y) -> (x, y) M + t with M = (0, 1; 1, 0) , determinant -1 , t = (0, 0) | every mark goes to its image: True
+  faces, by the marks round each: ['1-2-4', '2-3-4', '5-6-7', '5-7-8', '9-6-3', '3-6-5-4', '9-1-4-5-8', '9-3-2-8-7-1', '9-8-2-1-7-6']
+  face lengths: [6, 6, 5, 4, 3, 3, 3, 3, 3] | sum 36
+  classes in the first homology (basis: the two sides of the square): {'circle': (0, 0), 'line': (-1, -1), 'triangle': (0, 0), 'stroke': (-1, 1)}
+  winds: {'circle': False, 'line': True, 'triangle': False, 'stroke': True}
+  intersection numbers (determinants of pairs of classes): {('circle', 'line'): 0, ('circle', 'triangle'): 0, ('circle', 'stroke'): 0, ('line', 'triangle'): 0, ('line', 'stroke'): -2, ('triangle', 'stroke'): 0}
+  the circle does not wind; a side of it with Euler number 1: faces ['9-1-4-5-8', '1-2-4', '2-3-4', '5-6-7', '5-7-8'] | segments inside: ['chord 1-4', 'chord 2-4', 'chord 5-7', 'chord 5-8']
+  the circle does not wind; a side of it with Euler number -1: faces ['9-3-2-8-7-1', '9-6-3', '9-8-2-1-7-6', '3-6-5-4'] | segments inside: ['side 9-3', 'side 9-6', 'chord 1-7', 'chord 2-8', 'side 3-6']
+  the triangle does not wind; a side of it with Euler number -1: faces ['9-1-4-5-8', '9-3-2-8-7-1', '9-8-2-1-7-6', '1-2-4', '2-3-4', '3-6-5-4', '5-6-7', '5-7-8'] | segments inside: ['arc 9-1', 'arc 9-8', 'arc 1-2', 'chord 1-4', 'chord 1-7', 'arc 2-3', 'chord 2-4', 'chord 2-8', 'arc 3-4', 'arc 4-5', 'arc 5-6', 'chord 5-7', 'chord 5-8', 'arc 6-7', 'arc 7-8']
+  the triangle does not wind; a side of it with Euler number 1: faces ['9-6-3'] | segments inside: []
+  straight drawing on the flat torus: pairs of segments that cross or touch: [] | change of basis: (-1, -1, -1, 0) | sum of squared lengths: 23830/11729
+  positions (x, y) in the unit square, exact:
+    mark 1: (1425/23458, 8085/23458)
+    mark 2: (17967/23458, 1687/23458)
+    mark 3: (17667/23458, 19739/23458)
+    mark 4: (21233/23458, 957/23458)
+    mark 5: (957/23458, 21233/23458)
+    mark 6: (19739/23458, 17667/23458)
+    mark 7: (1687/23458, 17967/23458)
+    mark 8: (8085/23458, 1425/23458)
+    mark 9: (1/2, 1/2)
+  segments, with the lattice vector to be added at the second mark:
+    arc      9-1 9-8 1-2(-1,+0) 2-3(+0,-1) 3-4(+0,+1) 4-5(+1,-1) 5-6(-1,+0) 6-7(+1,+0) 7-8(+0,+1)
+    line     1-4(-1,+0) 1-7 2-4 2-8 5-7 5-8(+0,+1)
+    triangle 9-3 9-6 3-6
+--------------------------------------------------------------------------------------------------------------
+DRAWING 2 of 1-4-2-8-5-7 | rotation code at the marks 9, 1, ..., 8: 111505011
+  order of the ends round each mark (F forward arc, N nearer chord, R farther chord, B backward arc):
+    mark 1: F to 2, N to 4, B to 9, R to 7 | crossing pairing: closed
+    mark 2: F to 3, N to 4, B to 1, R to 8 | crossing pairing: closed
+    mark 3: F to 4, B to 2, R to 9, N to 6 | crossing pairing: crossed
+    mark 4: F to 5, N to 1, R to 2, B to 3 | crossing pairing: crossed
+    mark 5: F to 6, B to 4, R to 8, N to 7 | crossing pairing: crossed
+    mark 6: F to 7, N to 9, R to 3, B to 5 | crossing pairing: crossed
+    mark 7: F to 8, N to 1, B to 6, R to 5 | crossing pairing: closed
+    mark 8: F to 9, N to 2, B to 7, R to 5 | crossing pairing: closed
+    mark 9: F to 1, N to 3, B to 8, R to 6 | crossing pairing: closed
+  marks in the flat order (the crossed pairing crosses): [3, 4, 5, 6] | marks where the closed pairing crosses: [1, 2, 7, 8, 9]
+  the map exchanging [(1, 8), (2, 7), (3, 6), (4, 5)] carries the drawing to itself, the same way round | on the flat torus it is (x, y) -> (x, y) M + t with M = (-1, 0; 0, -1) , determinant 1 , t = (0, 0) | every mark goes to its image: True
+  faces, by the marks round each: ['1-4-2', '2-4-3', '5-6-7', '5-7-8', '1-2-8-7', '9-1-7-6', '9-8-2-3', '9-3-6-5-4-1', '9-6-3-4-5-8']
+  face lengths: [6, 6, 4, 4, 4, 3, 3, 3, 3] | sum 36
+  classes in the first homology (basis: the two sides of the square): {'circle': (-1, -1), 'line': (0, 0), 'triangle': (0, -1), 'stroke': (-1, 2)}
+  winds: {'circle': True, 'line': False, 'triangle': True, 'stroke': True}
+  intersection numbers (determinants of pairs of classes): {('circle', 'line'): 0, ('circle', 'triangle'): 1, ('circle', 'stroke'): -3, ('line', 'triangle'): 0, ('line', 'stroke'): 0, ('triangle', 'stroke'): -1}
+  the line does not wind; a side of it with Euler number -1: faces ['9-1-7-6', '9-3-6-5-4-1', '9-6-3-4-5-8', '9-8-2-3', '2-4-3', '5-6-7'] | segments inside: ['arc 9-1', 'side 9-3', 'side 9-6', 'arc 9-8', 'arc 2-3', 'arc 3-4', 'side 3-6', 'arc 4-5', 'arc 5-6', 'arc 6-7']
+  the line does not wind; a side of it with Euler number 1: faces ['1-2-8-7', '1-4-2', '5-7-8'] | segments inside: ['arc 1-2', 'arc 7-8']
+  straight drawing on the flat torus: pairs of segments that cross or touch: [] | change of basis: (-1, 0, 0, -1) | sum of squared lengths: 541/317
+  positions (x, y) in the unit square, exact:
+    mark 1: (69/634, 269/634)
+    mark 2: (571/634, 223/634)
+    mark 3: (423/634, 133/634)
+    mark 4: (593/634, 125/634)
+    mark 5: (41/634, 509/634)
+    mark 6: (211/634, 501/634)
+    mark 7: (63/634, 411/634)
+    mark 8: (565/634, 365/634)
+    mark 9: (1/2, 1/2)
+  segments, with the lattice vector to be added at the second mark:
+    arc      9-1 9-8 1-2(-1,+0) 2-3 3-4 4-5(+1,-1) 5-6 6-7 7-8(-1,+0)
+    line     1-4(-1,+0) 1-7 2-4 2-8 5-7 5-8(-1,+0)
+    triangle 9-3 9-6 3-6(+0,-1)
+==============================================================================================================
+THE LINE 1-5-2-8-4-7 | torus systems: 80 | the open pairing crosses at no mark on: 2
+maps of the nine marks that keep the graph: 18 | ['(1>1 2>2 3>3 4>4 5>5 6>6 7>7 8>8 9>9)', '(1>8 2>7 3>6 4>5 5>4 6>3 7>2 8>1 9>9)', '(1>9 2>6 3>5 4>4 5>3 6>2 7>8 8>7 9>1)', '(1>7 2>8 3>2 4>3 5>4 6>5 7>6 8>9 9>1)', '(1>3 2>9 3>1 4>7 5>6 6>5 7>4 8>8 9>2)', '(1>8 2>4 3>5 4>6 5>7 6>1 7>9 8>3 9>2)', '(1>2 2>5 3>6 4>7 5>1 6>9 7>8 8>4 9>3)', '(1>4 2>8 3>9 4>1 5>7 6>6 7>5 8>2 9>3)', '(1>3 2>6 3>7 4>1 5>9 6>8 7>2 8>5 9>4)', '(1>5 2>2 3>8 4>9 5>1 6>7 7>6 8>3 9>4)', '(1>4 2>7 3>1 4>9 5>8 6>2 7>3 8>6 9>5)', '(1>6 2>3 3>2 4>8 5>9 6>1 7>7 8>4 9>5)', '(1>5 2>1 3>9 4>8 5>2 6>3 7>4 8>7 9>6)', '(1>7 2>4 3>3 4>2 5>8 6>9 7>1 8>5 9>6)', '(1>1 2>5 3>4 4>3 5>2 6>8 7>9 8>6 9>7)', '(1>6 2>9 3>8 4>2 5>3 6>4 7>5 8>1 9>7)', '(1>9 2>3 3>4 4>5 5>6 6>7 7>1 8>2 9>8)', '(1>2 2>1 3>7 4>6 5>5 6>4 7>3 8>9 9>8)']
+the stroke from the top: 9-1-7-8-4-3-6-5-1-2-8-9-6-7-4-5-2-3-9
+up to turning the surface over: 1 drawings
+--------------------------------------------------------------------------------------------------------------
+DRAWING 1 of 1-5-2-8-4-7 | rotation code at the marks 9, 1, ..., 8: 111550011
+  order of the ends round each mark (F forward arc, N nearer chord, R farther chord, B backward arc):
+    mark 1: F to 2, N to 5, B to 9, R to 7 | crossing pairing: closed
+    mark 2: F to 3, N to 5, B to 1, R to 8 | crossing pairing: closed
+    mark 3: F to 4, B to 2, R to 9, N to 6 | crossing pairing: crossed
+    mark 4: F to 5, B to 3, R to 8, N to 7 | crossing pairing: crossed
+    mark 5: F to 6, N to 1, R to 2, B to 4 | crossing pairing: crossed
+    mark 6: F to 7, N to 9, R to 3, B to 5 | crossing pairing: crossed
+    mark 7: F to 8, N to 1, B to 6, R to 4 | crossing pairing: closed
+    mark 8: F to 9, N to 2, B to 7, R to 4 | crossing pairing: closed
+    mark 9: F to 1, N to 3, B to 8, R to 6 | crossing pairing: closed
+  marks in the flat order (the crossed pairing crosses): [3, 4, 5, 6] | marks where the closed pairing crosses: [1, 2, 7, 8, 9]
+  the map exchanging [(1, 8), (2, 7), (3, 6), (4, 5)] carries the drawing to itself, the same way round | on the flat torus it is (x, y) -> (x, y) M + t with M = (-1, 0; 0, -1) , determinant 1 , t = (0, 0) | every mark goes to its image: True
+  the map exchanging [(1, 9), (2, 6), (3, 5), (7, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 7), (2, 8), (8, 9)] carries the drawing to another rotation system
+  the map exchanging [(1, 3), (2, 9), (4, 7), (5, 6)] carries the drawing to another rotation system
+  the map exchanging [(1, 8), (2, 4), (3, 5), (4, 6), (5, 7), (7, 9)] carries the drawing to another rotation system
+  the map exchanging [(1, 2), (2, 5), (3, 6), (4, 7), (6, 9), (7, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 4), (2, 8), (3, 9), (5, 7)] carries the drawing to another rotation system
+  the map exchanging [(1, 3), (2, 6), (3, 7), (5, 9), (6, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 5), (3, 8), (4, 9), (6, 7)] carries the drawing to another rotation system
+  the map exchanging [(1, 4), (2, 7), (4, 9), (5, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 6), (2, 3), (4, 8), (5, 9)] carries the drawing to another rotation system
+  the map exchanging [(1, 5), (3, 9), (4, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 7), (2, 4), (5, 8), (6, 9)] carries the drawing to another rotation system
+  the map exchanging [(2, 5), (3, 4), (6, 8), (7, 9)] carries the drawing to another rotation system
+  the map exchanging [(1, 6), (2, 9), (3, 8)] carries the drawing to another rotation system
+  the map exchanging [(1, 9), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)] carries the drawing to another rotation system
+  the map exchanging [(1, 2), (3, 7), (4, 6), (8, 9)] carries the drawing to another rotation system
+  faces, by the marks round each: ['1-5-2', '4-7-8', '1-2-8-7', '2-5-4-3', '4-5-6-7', '9-1-7-6', '9-8-2-3', '9-3-6-5-1', '9-6-3-4-8']
+  face lengths: [5, 5, 4, 4, 4, 4, 4, 3, 3] | sum 36
+  classes in the first homology (basis: the two sides of the square): {'circle': (-1, -1), 'line': (0, 0), 'triangle': (0, -1), 'stroke': (-3, 2)}
+  winds: {'circle': True, 'line': False, 'triangle': True, 'stroke': True}
+  intersection numbers (determinants of pairs of classes): {('circle', 'line'): 0, ('circle', 'triangle'): 1, ('circle', 'stroke'): -5, ('line', 'triangle'): 0, ('line', 'stroke'): 0, ('triangle', 'stroke'): -3}
+  the line does not wind; a side of it with Euler number -1: faces ['9-1-7-6', '9-3-6-5-1', '9-6-3-4-8', '9-8-2-3', '2-5-4-3', '4-5-6-7'] | segments inside: ['arc 9-1', 'side 9-3', 'side 9-6', 'arc 9-8', 'arc 2-3', 'arc 3-4', 'side 3-6', 'arc 4-5', 'arc 5-6', 'arc 6-7']
+  the line does not wind; a side of it with Euler number 1: faces ['1-2-8-7', '1-5-2', '4-7-8'] | segments inside: ['arc 1-2', 'arc 7-8']
+  straight drawing on the flat torus: pairs of segments that cross or touch: [] | change of basis: (-1, 0, 0, -1) | sum of squared lengths: 17/9
+  positions (x, y) in the unit square, exact:
+    mark 1: (97/666, 269/666)
+    mark 2: (625/666, 209/666)
+    mark 3: (149/222, 31/222)
+    mark 4: (611/666, 589/666)
+    mark 5: (55/666, 77/666)
+    mark 6: (73/222, 191/222)
+    mark 7: (41/666, 457/666)
+    mark 8: (569/666, 397/666)
+    mark 9: (1/2, 1/2)
+  segments, with the lattice vector to be added at the second mark:
+    arc      9-1 9-8 1-2(-1,+0) 2-3 3-4(+0,-1) 4-5(+1,+1) 5-6(+0,-1) 6-7 7-8(-1,+0)
+    line     1-5 1-7 2-5(+1,+0) 2-8 4-7(+1,+0) 4-8
+    triangle 9-3 9-6 3-6(+0,-1)
+written: data/section_14_8_the_torus_drawings.json
+real 1.97
+user 1.93
+sys 0.03
+exit 0

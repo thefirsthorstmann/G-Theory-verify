@@ -1,0 +1,52 @@
+A. identities over the integers
+ok   T^3 Psi_7(T + 1/T) = Phi_7(T)
+ok   T^3 Psi_9(T + 1/T) = Phi_9(T)
+ok   Phi_7(X) - Psi_7(X) Psi_9(X) = 2 (3X^4 + 2X^3 - 3X^2 + 1)
+   difference T^6 Phi_7(T + 1/T) - Phi_7(T) Phi_9(T) = [0, 0, 6, 4, 18, 12, 26, 12, 18, 4, 6]
+ok   its content is exactly 2
+B. the general identity modulo p, q = p^f
+ok   p = 2, q = 2
+ok   p = 2, q = 4
+ok   p = 2, q = 8
+ok   p = 2, q = 16
+ok   p = 3, q = 3
+ok   p = 3, q = 9
+ok   p = 3, q = 27
+ok   p = 3, q = 81
+ok   p = 5, q = 5
+ok   p = 5, q = 25
+ok   p = 5, q = 125
+ok   p = 5, q = 625
+ok   p = 7, q = 7
+ok   p = 7, q = 49
+ok   p = 7, q = 343
+C. census at the prime 2, odd N1 from 3 to 255
+ok   the F_2 route equals the integer route reduced, N1 = 7
+ok   the F_2 route equals the integer route reduced, N1 = 9
+ok   the F_2 route equals the integer route reduced, N1 = 15
+ok   the F_2 route equals the integer route reduced, N1 = 21
+ok   the F_2 route equals the integer route reduced, N1 = 63
+   every odd d with phi(d) <= 508 is at most 1155 (sieve to 516130)
+   N1 =   3: degree   4, whole levels [5], partial (level, roots, phi) [], roots of larger order 0
+   N1 =   5: degree   8, whole levels [], partial (level, roots, phi) [], roots of larger order 8
+   N1 =   7: degree  12, whole levels [7, 9], partial (level, roots, phi) [], roots of larger order 0
+   N1 =   9: degree  12, whole levels [], partial (level, roots, phi) [], roots of larger order 12
+   N1 =  11: degree  20, whole levels [], partial (level, roots, phi) [], roots of larger order 20
+   N1 =  13: degree  24, whole levels [], partial (level, roots, phi) [], roots of larger order 24
+   N1 =  15: degree  16, whole levels [15], partial (level, roots, phi) [(17, 8, 16)], roots of larger order 0
+   N1 =  17: degree  32, whole levels [], partial (level, roots, phi) [], roots of larger order 32
+   N1 =  19: degree  36, whole levels [], partial (level, roots, phi) [], roots of larger order 36
+   N1 =  21: degree  24, whole levels [], partial (level, roots, phi) [], roots of larger order 24
+   N1 =  31: degree  60, whole levels [11, 31, 33], partial (level, roots, phi) [], roots of larger order 0
+   N1 =  63: degree  72, whole levels [13, 21], partial (level, roots, phi) [(63, 12, 36), (65, 36, 48)], roots of larger order 0
+   N1 = 127: degree 252, whole levels [43, 127, 129], partial (level, roots, phi) [], roots of larger order 0
+   sum of whole levels: [(3, [5]), (7, [7, 9]), (31, [11, 31, 33]), (127, [43, 127, 129])]
+   exactly two whole levels: [(7, [7, 9])]
+   level N1 plus exactly one other whole level: [(7, [7, 9])]
+ok   whole levels exactly at N1 = 3, 7, 31, 127 (those in range)
+ok   level N1 plus one other level only at N1 = 7, with level 9
+ALL CHECKS HOLD
+real 2.85
+user 2.78
+sys 0.03
+exit 0

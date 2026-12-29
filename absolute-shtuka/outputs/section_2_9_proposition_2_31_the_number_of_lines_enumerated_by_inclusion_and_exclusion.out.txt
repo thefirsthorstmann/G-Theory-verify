@@ -1,0 +1,10 @@
+K = 3, 9 marks: formula 16, brute force 16, equal True
+K = 4, 12 marks: formula 3800, brute force 3800, equal True
+K = 5, 15 marks: formula 3344008; the program of the no-uncrossing property printed 3344008; equal True
+K = 6, 18 marks: closed lines through the 15 marks off the triangle 43589145600; with no chord between neighbours 6917739416
+K = 7, 21 marks: closed lines through the 18 marks off the triangle 177843714048000; with no chord between neighbours 27347667050104
+K = 8, 24 marks: closed lines through the 21 marks off the triangle 1216451004088320000; with no chord between neighbours 183189705952712792
+real 0.10
+user 0.08
+sys 0.01
+exit 0

@@ -1,0 +1,67 @@
+27 December 2026.  The shortest relations prod_(t in S) gamma_t = 1 among distinct
+classes, gamma_t = z^t + z^(-t) in A_p = F_2[z]/(Phi_p), at every odd prime p below a bound.
+
+Question (version 8): are the shortest relations,
+at every prime, products over the orbits of doubling or over their halves?
+
+Method.  A set S of classes is a vector V in (Z/M)^g, M = 2^f - 1; R = ker psi is an
+ideal of (Z/M)[x]/(x^g - 2).  For each l^a || M, R_l is found from the primitive idempotents e_i
+of (Z/l^a)[x]/(x^g - 2) (l does not divide g): R_l meets the Galois ring e_i Lambda in
+l^(b_i) e_i Lambda, b_i the largest l-exponent of the order of psi((M/l^a) e_i x^k), k < g.
+When l divides g, every vector of (Z/l^a)^g is tested.  R is enumerated by the Chinese remainder
+theorem; l(p) = min(f, least number of binary digits of a nonzero vector of R).
+
+Every shortest relation is evaluated again as a product of binomials in F_2[z]/(z^p - 1) and
+compared with the unit E of A_p, and every set reported as a relation is checked.  For each
+divisor e < f of f it is recorded whether the product over some orbit of t -> 2^e t is 1 (the
+norm of some gamma_r to the field with 2^e elements is 1).
+
+Null: C(n, l(p)) |R| / M^g, the number of sets of l(p) classes expected to have product 1 if the
+products of such sets were spread uniformly over the image of psi.
+
+Second version (27 December 2026): section_13_4_library_the_relations_over_the_galois_rings_with_discrete_logarithms (a) classifies the single class at p = 3 as the
+orbit of doubling (the first version printed "kept by no power", since f = 1 there); (b) finds R_l
+by discrete logarithms in one component field when l divides g (the first version left 241
+undecided); (c) at every prime with g > 1, for every l^a || M with a = 1, l not dividing g and
+l <= 20000, R_l is found by both methods and compared; (d) reports the least e dividing f with
+R contained in (M/(2^e - 1)) times the ring (then every relation is a union of orbits of
+t -> 2^e t, a product of norms to the field with 2^e elements).
+
+Third version, section_13_4_proposition_13_4_45_the_module_of_relations_at_given_primes (27 December 2026): the same treatment with section_13_4_library_the_relations_over_the_galois_rings_with_lifted_logarithms (R_l by lifting
+when l divides g and a > 1), at the primes given on the command line.
+
+Usage: python3 -B <this file> P1,P2,... [PER_PRIME_SECONDS]
+
+bound 882 per-prime limit (s) 900.0
+
+p = 433: f = 36, g = 6, w = 19, M = 3^3 . 5 . 7 . 13 . 19 . 37 . 73 . 109, |R| = 1, l(p) = 36, shortest relations: 6
+   null C(n, l) |R| / M^g =  (about 1.27e-24)
+     6  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 36, 6, 6)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(5, True), (7, True), (13, True), (19, True), (37, True), (73, True), (109, True)]
+   (2.0 s)
+p = 617: f = 77, g = 4, w = 123, M = 23 . 89 . 127 . 581283643249112959, |R| = 23, l(p) = 77, shortest relations: 4
+   null C(n, l) |R| / M^g =  (about 3.83e-18)
+     4  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 77, 4, 4)]
+   R inside (M/(2^e - 1)) Lambda for e = 11; two methods compared at l = [(23, True), (89, True), (127, True)]
+   (1.6 s)
+p = 881: f = 55, g = 8, w = 106, M = 23 . 31 . 89 . 881 . 3191 . 201961, |R| = 31, l(p) = 55, shortest relations: 8
+   null C(n, l) |R| / M^g =  (about 6.22e-61)
+     8  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 55, 8, 8)]
+   R inside (M/(2^e - 1)) Lambda for e = 5; two methods compared at l = [(23, True), (31, True), (89, True), (881, True), (3191, True)]
+   (12.1 s)
+
+SUMMARY
+primes treated: 3  undecided or failed: []
+l(p) < f at: []
+primes with a shortest relation that is neither an orbit of doubling nor a half orbit:
+least e with R inside (M/(2^e-1)) Lambda, where e < f: [(433, 1, 36), (617, 11, 77), (881, 5, 55)]
+two methods compared at 15 prime factors l; all equal (else the run stops)
+R != 0 at: [617, 881]
+total time 72.4 s
+real 72.77
+user 71.97
+sys 0.64
+exit 0

@@ -1,0 +1,16 @@
+(A) n = 15
+  R = odd places: prod = +1 and the two equations leave 20 sign data; solutions (signs, equation, mu, m, tail): [('++-++-', 'second', 3, 5, 'Gc'), ('+-++-+', 'second', 3, 5, 'Gc'), ('-++-++', 'second', 3, 5, 'Gc')]
+     prod = -1 and 2q = rho1 - sigma1 leave: (signs, (A~(1), A~(2), A~(7)), closes): [('+-+-+-', (3, 1, 1), False), ('-+-+-+', (3, -1, -1), False)]
+  R = three consecutive: prod = +1 and the two equations leave 12 sign data; solutions (signs, equation, mu, m, tail): [('++-++-', 'second', 3, 5, 'Gc'), ('-++-++', 'second', 3, 5, 'Gc')]
+     prod = -1 and 2q = rho1 - sigma1 leave: (signs, (A~(1), A~(2), A~(7)), closes): [('+++---', (-5, 5, -3), False), ('---+++', (-5, 3, -5), False)]
+  R = edge and one apart: prod = +1 and the two equations leave 12 sign data; solutions (signs, equation, mu, m, tail): [('+-+++-', 'first', 1, 1, 'I'), ('-++++-', 'first', 9, -7, 'Gc'), ('-+++-+', 'first', 1, 1, 'I'), ('--++--', 'second', 1, 1, 'I')]
+     prod = -1 and 2q = rho1 - sigma1 leave: (signs, (A~(1), A~(2), A~(7)), closes): []
+(B) n = 9, classes (1,1,1,1,1,2)
+  closing sign data: [('-++--+', 'A(3) = -1', 'F^2 = -3', 'Gb'), ('-+-+-+', 'A(3) = 7', 'F^2 = -147', 'Ga'), ('--++-+', 'A(3) = -1', 'F^2 = -3', 'Gb')]
+(C) n = 5, classes (1,1,1,1,1,1)
+  closing sign data: {('signs -1: 2', 'distance 2', 'e3 = 4', 'F = 1', 'I'): 6, ('signs -1: 2', 'distance 3', 'e3 = -12', 'F = -15', 'Gc'): 3}
+every identity and every equivalence of the three parts holds on all sign data: True
+real 0.43
+user 0.25
+sys 0.06
+exit 0

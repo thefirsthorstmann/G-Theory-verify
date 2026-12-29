@@ -1,0 +1,118 @@
+the C enumeration of 70 x 6^9 rotation systems: 88.0 s
+every system printed by the C program has, traced again in Python, the number of faces printed: True | systems printed: 47412
+
+B2. the figure 1-4-2-8-5-7 + 3-6-9: rotation systems by number of faces: {1: 2141964, 3: 6536546, 5: 1358674, 7: 40376, 9: 136}
+    the earlier count printed {1: 2141964, 3: 6536546, 5: 1358674, 7: 40376, 9: 136}: equal: True
+    on the sphere (11 faces): 0 | on the torus (9 faces): 136 = 68 up to turning the surface over
+    kept by the mirror: the same way round 10 | turned over 6 | in all 16
+    the graph is simple (no two segments join the same two marks): True | its triangles: [(1, 2, 4), (2, 3, 4), (3, 6, 9), (5, 6, 7), (5, 7, 8)]
+    Euler count: on a sphere 11 faces, and the face lengths sum to 36 >= 3t + 4(11 - t) = 39 with t = 5 triangles: impossible
+    with one segment removed: 10 faces, 34 >= 3t + 4(10 - t) = 35: impossible
+
+B3. on the 136 torus systems of the figure: the open pairing crosses at no mark on 4 = 2 up to turning over | the closed pairing at no mark on 2 | the crossed pairing at no mark on 2 | flat order at every mark on 0
+    marks at which the open pairing does not cross, over the 136: {4: 4, 5: 18, 6: 40, 7: 40, 8: 30, 9: 4} | the earlier count printed {4: 4, 5: 18, 6: 40, 7: 40, 8: 30, 9: 4}: equal: True
+    the rotation system of the flat drawing itself (the order F, N, R, B at every mark): faces 3 -> genus 4
+    (circle winds, line winds, triangle winds) over the 136: {(True, True, False): 82, (True, True, True): 12, (True, False, False): 20, (False, True, False): 8, (True, False, True): 14} | among those the mirror keeps: {(False, True, False): 4, (True, False, True): 10, (True, True, False): 2}
+    the earlier count printed {TFT: 14, FTF: 8, TTF: 82, TTT: 12, TFF: 20} and {TFT: 10, FTF: 4, TTF: 2}: equal: True
+
+THE SEVENTY DRAWINGS WITH THE TRIANGLE 3-6-9. Columns: drawing | curves with every switch open | crossings of chords |
+least genus | systems on the sphere | on the torus | torus systems on which the open pairing crosses at no mark |
+systems of least genus on which the open pairing crosses at no mark | the same for the closed pairing | class
+  1-2-4-5-7-8   | 4 |  6 | 0 |    16 |   3440 | 1072 | 16 | 2 | polygon
+  1-2-4-5-8-7   | 4 |  7 | 1 |     0 |   1840 |  512 | 512 | 38 | 
+  1-2-4-7-5-8   | 3 | 11 | 1 |     0 |    768 |   96 | 96 | 30 | 
+  1-2-4-7-8-5   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-2-4-8-5-7   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-2-4-8-7-5   | 3 |  9 | 1 |     0 |   1056 |  224 | 224 | 30 | 
+  1-2-5-4-7-8   | 4 |  7 | 1 |     0 |   1840 |  512 | 512 | 38 | 
+  1-2-5-4-8-7   | 4 |  8 | 1 |     0 |   1104 |  320 | 320 | 16 | 
+  1-2-5-7-4-8   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-2-5-7-8-4   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-2-5-8-4-7   | 2 | 15 | 1 |     0 |    220 |    0 | 0 | 6 | 
+  1-2-5-8-7-4   | 3 | 11 | 1 |     0 |    416 |   64 | 64 | 6 | 
+  1-2-7-4-5-8   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-2-7-4-8-5   | 2 | 16 | 1 |     0 |    220 |   16 | 16 | 10 | 
+  1-2-7-5-4-8   | 3 |  9 | 1 |     0 |   1056 |  224 | 224 | 30 | 
+  1-2-7-5-8-4   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-2-7-8-4-5   | 4 |  9 | 1 |     0 |    912 |  320 | 320 | 22 | 
+  1-2-7-8-5-4   | 4 |  8 | 1 |     0 |   1104 |  320 | 320 | 16 | 
+  1-2-8-4-5-7   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-2-8-4-7-5   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-2-8-5-4-7   | 3 | 11 | 1 |     0 |    416 |   64 | 64 | 6 | 
+  1-2-8-5-7-4   | 3 | 12 | 1 |     0 |    256 |    0 | 0 | 2 | 
+  1-2-8-7-4-5   | 4 |  8 | 1 |     0 |   1104 |  320 | 320 | 16 | 
+  1-2-8-7-5-4   | 4 |  7 | 1 |     0 |   1840 |  512 | 512 | 38 | 
+  1-4-2-5-7-8   | 3 | 11 | 1 |     0 |    768 |   96 | 96 | 30 | 
+  1-4-2-5-8-7   | 3 | 12 | 1 |     0 |    256 |    0 | 0 | 2 | 
+  1-4-2-7-5-8   | 2 | 14 | 1 |     0 |    204 |   16 | 16 | 12 | 
+  1-4-2-7-8-5   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-4-2-8-5-7   | 1 | 15 | 1 |     0 |    136 |    4 | 4 | 2 | A
+  1-4-2-8-7-5   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-4-5-2-7-8   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-4-5-2-8-7   | 3 | 11 | 1 |     0 |    416 |   64 | 64 | 6 | 
+  1-4-5-7-2-8   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-4-5-8-2-7   | 2 | 15 | 1 |     0 |    220 |    0 | 0 | 6 | 
+  1-4-7-2-5-8   | 2 | 17 | 1 |     0 |     56 |    0 | 0 | 4 | 
+  1-4-7-2-8-5   | 1 | 19 | 1 |     0 |     80 |    2 | 2 | 6 | B
+  1-4-7-5-2-8   | 1 | 15 | 1 |     0 |    136 |    4 | 4 | 2 | A
+  1-4-7-8-2-5   | 2 | 15 | 1 |     0 |    220 |    0 | 0 | 6 | 
+  1-4-8-2-5-7   | 2 | 17 | 1 |     0 |     56 |    0 | 0 | 4 | 
+  1-4-8-2-7-5   | 2 | 18 | 1 |     0 |    112 |    0 | 0 | 8 | 
+  1-4-8-5-2-7   | 1 | 19 | 1 |     0 |     80 |    2 | 2 | 6 | B
+  1-4-8-7-2-5   | 2 | 16 | 1 |     0 |    220 |   16 | 16 | 10 | 
+  1-5-2-4-7-8   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-5-2-4-8-7   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-5-2-7-4-8   | 2 | 18 | 1 |     0 |    112 |    0 | 0 | 8 | 
+  1-5-2-8-4-7   | 1 | 19 | 1 |     0 |     80 |    2 | 2 | 6 | B
+  1-5-4-2-7-8   | 3 |  9 | 1 |     0 |   1056 |  224 | 224 | 30 | 
+  1-5-4-2-8-7   | 3 | 10 | 1 |     0 |    816 |  144 | 144 | 24 | 
+  1-5-4-7-2-8   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-5-4-8-2-7   | 2 | 16 | 1 |     0 |    220 |   16 | 16 | 10 | 
+  1-5-7-2-4-8   | 2 | 15 | 1 |     0 |    112 |    8 | 8 | 8 | 
+  1-5-7-4-2-8   | 2 | 14 | 1 |     0 |    204 |   16 | 16 | 12 | 
+  1-5-8-2-4-7   | 2 | 17 | 1 |     0 |     56 |    0 | 0 | 4 | 
+  1-5-8-4-2-7   | 2 | 18 | 1 |     0 |    112 |    0 | 0 | 8 | 
+  1-7-2-4-5-8   | 2 | 12 | 1 |     0 |    544 |   76 | 76 | 20 | 
+  1-7-2-5-4-8   | 2 | 13 | 1 |     0 |    316 |   32 | 32 | 12 | 
+  1-7-4-2-5-8   | 1 | 15 | 1 |     0 |    136 |    4 | 4 | 2 | A
+  1-7-4-5-2-8   | 3 | 12 | 1 |     0 |    256 |    0 | 0 | 2 | 
+  1-7-5-2-4-8   | 2 | 14 | 1 |     0 |    204 |   16 | 16 | 12 | 
+  1-7-5-4-2-8   | 3 | 11 | 1 |     0 |    768 |   96 | 96 | 30 | 
+  1-2-4+5-7-8   | 3 |  8 | 0 |     8 |   2808 |  536 | 8 | 2 | two triangles
+  1-2-5+4-7-8   | 3 | 12 | 1 |     0 |   1512 |  192 | 192 | 136 | two triangles
+  1-2-7+4-5-8   | 3 | 12 | 1 |     0 |   1512 |  192 | 192 | 136 | two triangles
+  1-2-8+4-5-7   | 3 |  8 | 0 |     8 |   2808 |  536 | 8 | 2 | two triangles
+  1-4-5+2-7-8   | 3 | 12 | 1 |     0 |   1512 |  192 | 192 | 136 | two triangles
+  1-4-7+2-5-8   | 1 | 18 | 1 |     0 |     80 |    2 | 2 | 24 | two triangles
+  1-4-8+2-5-7   | 1 | 16 | 1 |     0 |    136 |    8 | 8 | 52 | two triangles
+  1-5-7+2-4-8   | 1 | 16 | 1 |     0 |    136 |    8 | 8 | 52 | two triangles
+  1-5-8+2-4-7   | 1 | 16 | 1 |     0 |    136 |    8 | 8 | 52 | two triangles
+  1-7-8+2-4-5   | 3 |  8 | 0 |     8 |   2808 |  536 | 8 | 2 | two triangles
+
+SUMMARY over the 59 lines of Proposition 2.8 (the polygon and the pairs of triangles left out):
+  least genus -> lines: {1: 59}
+  (least genus, torus systems) -> lines: {(1, 56): 3, (1, 80): 3, (1, 112): 4, (1, 136): 3, (1, 204): 3, (1, 220): 6, (1, 256): 3, (1, 316): 6, (1, 416): 3, (1, 544): 6, (1, 768): 3, (1, 816): 6, (1, 912): 1, (1, 1056): 3, (1, 1104): 3, (1, 1840): 3}
+  lines with a torus system on which the open pairing crosses at no mark: 47 of 59 | their classes: {'other': 41, 'A': 3, 'B': 3}
+  lines of least genus 1 with such a system: 47 | of least genus 1 and one stroke with every switch open with such a system: ['1-4-2-8-5-7', '1-4-7-2-8-5', '1-4-7-5-2-8', '1-4-8-5-2-7', '1-5-2-8-4-7', '1-7-4-2-5-8']
+  the six lines in one stroke with every switch open:
+    1-4-2-8-5-7 class A: crossings 15, least genus 1, torus systems 136 (68 up to turning over), open pairing crossing nowhere on 4 (2 up to turning over)
+    1-4-7-2-8-5 class B: crossings 19, least genus 1, torus systems 80 (40 up to turning over), open pairing crossing nowhere on 2 (1 up to turning over)
+    1-4-7-5-2-8 class A: crossings 15, least genus 1, torus systems 136 (68 up to turning over), open pairing crossing nowhere on 4 (2 up to turning over)
+    1-4-8-5-2-7 class B: crossings 19, least genus 1, torus systems 80 (40 up to turning over), open pairing crossing nowhere on 2 (1 up to turning over)
+    1-5-2-8-4-7 class B: crossings 19, least genus 1, torus systems 80 (40 up to turning over), open pairing crossing nowhere on 2 (1 up to turning over)
+    1-7-4-2-5-8 class A: crossings 15, least genus 1, torus systems 136 (68 up to turning over), open pairing crossing nowhere on 4 (2 up to turning over)
+  one stroke with every switch open among the 70: ['1-4-2-8-5-7', '1-4-7-2-8-5', '1-4-7-5-2-8', '1-4-8-5-2-7', '1-5-2-8-4-7', '1-7-4-2-5-8', '1-4-7+2-5-8', '1-4-8+2-5-7', '1-5-7+2-4-8', '1-5-8+2-4-7']
+  planar drawings among the 70: ['1-2-4-5-7-8', '1-2-4+5-7-8', '1-2-8+4-5-7', '1-7-8+2-4-5']
+  drawings of least genus 2 among the 70: []
+  (one stroke with every switch open, not planar) over the 70: {(False, False): 4, (False, True): 56, (True, True): 10}
+seconds: 89.3
+
+second engine (numpy), 1-4-2-8-5-7 : {1: 2141964, 3: 6536546, 5: 1358674, 7: 40376, 9: 136} | equal to the C count: True | 23.6 s
+second engine (numpy), 1-4-7-2-8-5 : {1: 2248236, 3: 6557766, 5: 1241254, 7: 30360, 9: 80} | equal to the C count: True | 23.6 s
+second engine (numpy), 1-2-4-5-7-8 : {1: 1283040, 3: 6127808, 5: 2468512, 7: 194880, 9: 3440, 11: 16} | equal to the C count: True | 23.6 s
+second engine (numpy), 1-2-4-5-8-7 : {1: 1381536, 3: 6227168, 5: 2311248, 7: 155904, 9: 1840} | equal to the C count: True | 23.9 s
+second engine (numpy), 1-2-4-7-5-8 : {1: 1756080, 3: 6419904, 5: 1812248, 7: 88696, 9: 768} | equal to the C count: True | 23.7 s
+real 207.95
+user 204.26
+sys 2.64
+exit 0

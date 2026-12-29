@@ -1,0 +1,64 @@
+R = O: 20 closing sign data; equal to the list of the text: True
+    ------ Gc a=7
+    ----++ I -1
+    ---++- I -1
+    --+--+ I -9
+    --++-- I -1
+    --++++ Gc a=3
+    -+--+- I -9
+    -++--- I -1
+    -++-++ Gc a=-5
+    -++++- Gc a=3
+    +----+ I -1
+    +--+-- I -9
+    +--+++ Gc a=3
+    +-++-+ Gc a=-5
+    ++---- I -1
+    ++--++ Gc a=3
+    ++-++- Gc a=-5
+    +++--+ Gc a=3
+    ++++-- Gc a=3
+    ++++++ I 11
+R = C: 16 closing sign data; equal to the list of the text: True
+    ---+-+ Gc a=3
+    --+--+ I -9
+    --+-+- Gc -5
+    --++-- I -1
+    -+-+++ I 11
+    -++-++ Gc a=-5
+    -++++- Gc a=3
+    +----+ I -1
+    +---+- Gc -5
+    +--+-- I -9
+    +-+--- Gc a=-1
+    ++--++ Gc a=3
+    ++-++- Gc a=-5
+    +++--+ Gc -5
+    +++-+- I -9
+    ++++-- Gc -5
+R = E: 12 closing sign data; equal to the list of the text: True
+    ----++ I 9
+    --+-+- Gc 5
+    --++++ Gc a=5
+    -+---+ Gc a=1
+    -+++-+ I 1
+    +---+- Gc a=1
+    +--+++ Gc 5
+    +-+--- Gc a=-3
+    +-+++- I 1
+    ++---- I -11
+    ++-++- Gc a=-3
+    ++++-- Gc a=1
+
+all 20 placements and one class on six places, kappa by tail and branch, exact in Z[zeta_5]:
+  C three consecutive: 6 placements, each with {('Gc', 'not rational', 5): 1, ('Gc', 'not rational', 45): 3, ('Gc', 'not rational', 125): 2, ('Gc', 'rational', 25): 4, ('I', 'rational', 1): 2, ('I', 'rational', 81): 3, ('I', 'rational', 121): 1}
+  E edge and one apart: 12 placements, each with {('Gc', 'not rational', 5): 3, ('Gc', 'not rational', 45): 2, ('Gc', 'not rational', 125): 1, ('Gc', 'rational', 25): 2, ('I', 'rational', 1): 2, ('I', 'rational', 81): 1, ('I', 'rational', 121): 1}
+  O odd or even places: 2 placements, each with {('Gc', 'not rational', 45): 6, ('Gc', 'not rational', 125): 3, ('Gc', 'not rational', 245): 1, ('I', 'rational', 1): 6, ('I', 'rational', 81): 3, ('I', 'rational', 121): 1}
+  one class: 2 placements, each with {('Gc', 'rational', 225): 3, ('I', 'rational', 1): 6}
+  kappa over the 298 pairs: {1: 60, 5: 42, 25: 48, 45: 54, 81: 36, 121: 20, 125: 30, 225: 6, 245: 2} total 298
+  by tail and branch: {('Gc', 'not rational'): 128, ('Gc', 'rational'): 54, ('I', 'rational'): 116}
+every formula, every list and every count of the text holds: True
+real 0.29
+user 0.26
+sys 0.01
+exit 0

@@ -1,0 +1,22 @@
+PASS 17 = 3 mod 7, 1 mod 4; 17^2 = 9 mod 28; 17^6 = 1
+PASS level 7, letter 3, 96 walks: count = 16 third turns x 6 unit momenta
+PASS level 7, letter 3, 96 walks: (T) tr V = -5/8, det V = 1, S^2 = 1, Y s3(e+-) = e+- Y, Q s2(e+-) = e+- Q
+PASS level 7, letter 3, 96 walks: (i) det Y = det Q = 1, denominators powers of 2, pi Y, 2Q, 2Q^-1 integral at P+-, Y and pi Q not integral at 2
+     least valuation of Y: {'P+': -1, 'P-': -1}; of pi Q: {'P+': -1, 'P-': -1}
+PASS level 7, letter 3, 96 walks: (ii) the eight matrices integral at P+ and P- with rho; not all with -rho; e+ integral
+PASS level 7, letter 3, 96 walks: (P) the four products, exactly
+PASS level 7, letter 3, 96 walks: (iv) det X = 1, Z = X(u1) s3(X)(u2), X1^-1 Z(a1,a2) phi_A(X1) = s3(Z(a2,a1^2)) identically
+     elapsed 50.7 s
+PASS level 14, letter 3, 192 walks: count = 16 third turns x 12 unit momenta
+PASS level 14, letter 3, 192 walks: (T) tr V = -5/8, det V = 1, S^2 = 1, Y s3(e+-) = e+- Y, Q s2(e+-) = e+- Q
+PASS level 14, letter 3, 192 walks: (i) det Y = det Q = 1, denominators powers of 2, pi Y, 2Q, 2Q^-1 integral at P+-, Y and pi Q not integral at 2
+     least valuation of Y: {'P+': -1, 'P-': -1}; of pi Q: {'P+': -1, 'P-': -1}
+PASS level 14, letter 3, 192 walks: (ii) the eight matrices integral at P+ and P- with rho; not all with -rho; e+ integral
+PASS level 14, letter 3, 192 walks: (P) the four products, exactly
+PASS level 14, letter 3, 192 walks: (iv) det X = 1, Z = X(u1) s3(X)(u2), X1^-1 Z(a1,a2) phi_A(X1) = s3(Z(a2,a1^2)) identically
+     elapsed 148.5 s
+checks failed: 0; run time 148.5 s
+real 148.55
+user 145.14
+sys 1.27
+exit 0

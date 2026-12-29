@@ -1,0 +1,68 @@
+p=701 f=350 g=1 e_max=2 shortest_single_norm=175 nontrivial_subgroups(index:size:single_norm_e)=2:175:2
+p=709 f=354 g=1 e_max=2 shortest_single_norm=177 nontrivial_subgroups(index:size:single_norm_e)=2:177:2
+p=733 f=122 g=3 e_max=1 shortest_single_norm=122 nontrivial_subgroups(index:size:single_norm_e)=2:183:-
+p=757 f=378 g=1 e_max=2 shortest_single_norm=189 nontrivial_subgroups(index:size:single_norm_e)=2:189:2
+p=769 f=192 g=2 e_max=2 shortest_single_norm=96 nontrivial_subgroups(index:size:single_norm_e)=4:96:2
+p=787 f=393 g=1 e_max=3 shortest_single_norm=131 nontrivial_subgroups(index:size:single_norm_e)=3:131:3
+p=829 f=414 g=1 e_max=2 shortest_single_norm=207 nontrivial_subgroups(index:size:single_norm_e)=2:207:2
+p=877 f=438 g=1 e_max=2 shortest_single_norm=219 nontrivial_subgroups(index:size:single_norm_e)=2:219:2
+p=997 f=166 g=3 e_max=1 shortest_single_norm=166 nontrivial_subgroups(index:size:single_norm_e)=2:249:-
+p=1051 f=175 g=3 e_max=1 shortest_single_norm=175 nontrivial_subgroups(index:size:single_norm_e)=5:105:-  CERTIFICATE size 105 < 175
+p=1129 f=282 g=2 e_max=3 shortest_single_norm=94 nontrivial_subgroups(index:size:single_norm_e)=3:188:-,4:141:2,6:94:3
+p=1213 f=606 g=1 e_max=2 shortest_single_norm=303 nontrivial_subgroups(index:size:single_norm_e)=2:303:2
+p=1229 f=614 g=1 e_max=2 shortest_single_norm=307 nontrivial_subgroups(index:size:single_norm_e)=2:307:2
+p=1249 f=78 g=8 e_max=1 shortest_single_norm=78 nontrivial_subgroups(index:size:single_norm_e)=3:208:-
+p=1291 f=645 g=1 e_max=3 shortest_single_norm=215 nontrivial_subgroups(index:size:single_norm_e)=3:215:3
+p=1301 f=650 g=1 e_max=2 shortest_single_norm=325 nontrivial_subgroups(index:size:single_norm_e)=2:325:2
+p=1373 f=686 g=1 e_max=2 shortest_single_norm=343 nontrivial_subgroups(index:size:single_norm_e)=2:343:2
+p=1409 f=352 g=2 e_max=2 shortest_single_norm=176 nontrivial_subgroups(index:size:single_norm_e)=4:176:2
+p=1483 f=741 g=1 e_max=3 shortest_single_norm=247 nontrivial_subgroups(index:size:single_norm_e)=3:247:3
+p=1567 f=783 g=1 e_max=3 shortest_single_norm=261 nontrivial_subgroups(index:size:single_norm_e)=3:261:3
+p=1613 f=26 g=31 e_max=1 shortest_single_norm=26 nontrivial_subgroups(index:size:single_norm_e)=2:403:-
+p=1831 f=305 g=3 e_max=1 shortest_single_norm=305 nontrivial_subgroups(index:size:single_norm_e)=5:183:-  CERTIFICATE size 183 < 305
+p=1861 f=930 g=1 e_max=2 shortest_single_norm=465 nontrivial_subgroups(index:size:single_norm_e)=2:465:2
+p=1901 f=950 g=1 e_max=2 shortest_single_norm=475 nontrivial_subgroups(index:size:single_norm_e)=2:475:2
+p=1949 f=974 g=1 e_max=2 shortest_single_norm=487 nontrivial_subgroups(index:size:single_norm_e)=2:487:2
+p=1973 f=986 g=1 e_max=2 shortest_single_norm=493 nontrivial_subgroups(index:size:single_norm_e)=2:493:2
+p=2011 f=201 g=5 e_max=1 shortest_single_norm=201 nontrivial_subgroups(index:size:single_norm_e)=3:335:-
+p=2029 f=1014 g=1 e_max=3 shortest_single_norm=338 nontrivial_subgroups(index:size:single_norm_e)=3:338:3
+p=2053 f=1026 g=1 e_max=3 shortest_single_norm=342 nontrivial_subgroups(index:size:single_norm_e)=3:342:3
+p=2069 f=1034 g=1 e_max=2 shortest_single_norm=517 nontrivial_subgroups(index:size:single_norm_e)=2:517:2
+p=2213 f=1106 g=1 e_max=7 shortest_single_norm=158 nontrivial_subgroups(index:size:single_norm_e)=2:553:2,7:158:7
+p=2221 f=1110 g=1 e_max=2 shortest_single_norm=555 nontrivial_subgroups(index:size:single_norm_e)=2:555:2
+p=2269 f=1134 g=1 e_max=2 shortest_single_norm=567 nontrivial_subgroups(index:size:single_norm_e)=2:567:2
+p=2341 f=390 g=3 e_max=2 shortest_single_norm=195 nontrivial_subgroups(index:size:single_norm_e)=2:585:-,6:195:2
+p=2357 f=1178 g=1 e_max=2 shortest_single_norm=589 nontrivial_subgroups(index:size:single_norm_e)=2:589:2
+p=2377 f=594 g=2 e_max=2 shortest_single_norm=297 nontrivial_subgroups(index:size:single_norm_e)=4:297:2
+p=2557 f=1278 g=1 e_max=2 shortest_single_norm=639 nontrivial_subgroups(index:size:single_norm_e)=2:639:2
+p=2621 f=1310 g=1 e_max=5 shortest_single_norm=262 nontrivial_subgroups(index:size:single_norm_e)=2:655:2,5:262:5
+p=2677 f=1338 g=1 e_max=2 shortest_single_norm=669 nontrivial_subgroups(index:size:single_norm_e)=2:669:2
+p=2719 f=1359 g=1 e_max=3 shortest_single_norm=453 nontrivial_subgroups(index:size:single_norm_e)=3:453:3
+p=2797 f=1398 g=1 e_max=2 shortest_single_norm=699 nontrivial_subgroups(index:size:single_norm_e)=2:699:2
+p=2801 f=700 g=2 e_max=1 shortest_single_norm=700 nontrivial_subgroups(index:size:single_norm_e)=5:280:-  CERTIFICATE size 280 < 700
+p=2837 f=1418 g=1 e_max=2 shortest_single_norm=709 nontrivial_subgroups(index:size:single_norm_e)=2:709:2
+p=2857 f=51 g=28 e_max=1 shortest_single_norm=51 nontrivial_subgroups(index:size:single_norm_e)=3:476:-
+p=2917 f=486 g=3 e_max=1 shortest_single_norm=486 nontrivial_subgroups(index:size:single_norm_e)=2:729:-
+p=3109 f=222 g=7 e_max=1 shortest_single_norm=222 nontrivial_subgroups(index:size:single_norm_e)=2:777:-
+p=3181 f=530 g=3 e_max=2 shortest_single_norm=265 nontrivial_subgroups(index:size:single_norm_e)=2:795:-,6:265:2
+p=3209 f=802 g=2 e_max=2 shortest_single_norm=401 nontrivial_subgroups(index:size:single_norm_e)=4:401:2
+p=3217 f=402 g=4 e_max=1 shortest_single_norm=402 nontrivial_subgroups(index:size:single_norm_e)=3:536:-
+p=3221 f=322 g=5 e_max=1 shortest_single_norm=322 nontrivial_subgroups(index:size:single_norm_e)=2:805:-
+p=3229 f=538 g=3 e_max=1 shortest_single_norm=538 nontrivial_subgroups(index:size:single_norm_e)=2:807:-
+p=3301 f=330 g=5 e_max=1 shortest_single_norm=330 nontrivial_subgroups(index:size:single_norm_e)=2:825:-,3:550:-
+p=3413 f=1706 g=1 e_max=2 shortest_single_norm=853 nontrivial_subgroups(index:size:single_norm_e)=2:853:2
+p=3529 f=441 g=4 e_max=1 shortest_single_norm=441 nontrivial_subgroups(index:size:single_norm_e)=3:588:-
+p=3571 f=1785 g=1 e_max=3 shortest_single_norm=595 nontrivial_subgroups(index:size:single_norm_e)=3:595:3
+p=3697 f=924 g=2 e_max=1 shortest_single_norm=924 nontrivial_subgroups(index:size:single_norm_e)=3:616:-  CERTIFICATE size 616 < 924
+p=3709 f=1854 g=1 e_max=2 shortest_single_norm=927 nontrivial_subgroups(index:size:single_norm_e)=2:927:2
+p=3769 f=942 g=2 e_max=1 shortest_single_norm=942 nontrivial_subgroups(index:size:single_norm_e)=3:628:-  CERTIFICATE size 628 < 942
+p=3797 f=1898 g=1 e_max=2 shortest_single_norm=949 nontrivial_subgroups(index:size:single_norm_e)=2:949:2
+p=3821 f=382 g=5 e_max=1 shortest_single_norm=382 nontrivial_subgroups(index:size:single_norm_e)=2:955:-
+p=3853 f=1926 g=1 e_max=2 shortest_single_norm=963 nontrivial_subgroups(index:size:single_norm_e)=2:963:2
+p=3877 f=1938 g=1 e_max=2 shortest_single_norm=969 nontrivial_subgroups(index:size:single_norm_e)=2:969:2
+p=3889 f=324 g=6 e_max=1 shortest_single_norm=324 nontrivial_subgroups(index:size:single_norm_e)=4:486:-
+range 700..4000 done; certificates: 5
+real 2.40
+user 2.36
+sys 0.02
+exit 0

@@ -1,0 +1,53 @@
+h2
+  pair (7, 3) leg 0 : kappa = 1 + ( 0 ) i | in Q(i): True | c(kappa) = kappa: True
+  pair (7, 3) leg zeta_N^0 : kappa = 0 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^1 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^2 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^3 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^4 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^5 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 3) leg zeta_N^6 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+pair (7, 3) cases of part E: 21 x 8 parameters
+  pair (7, 5) leg 0 : kappa = 1 + ( 0 ) i | in Q(i): True | c(kappa) = kappa: True
+  pair (7, 5) leg zeta_N^0 : kappa = 0 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^1 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^2 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^3 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^4 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^5 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (7, 5) leg zeta_N^6 : kappa = 7/8 + ( -1 ) i | in Q(i): True | c(kappa) = kappa: False
+pair (7, 5) cases of part E: 21 x 8 parameters
+  pair (9, 2) leg 0 : kappa = 1 + ( 0 ) i | in Q(i): True | c(kappa) = kappa: True
+  pair (9, 2) leg zeta_N^0 : kappa = 0 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^1 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^2 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^3 : kappa = -9/8 + ( -23/4 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^4 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^5 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^6 : kappa = -9/8 + ( -23/4 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^7 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 2) leg zeta_N^8 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+pair (9, 2) cases of part E: 21 x 8 parameters
+  pair (9, 5) leg 0 : kappa = 1 + ( 0 ) i | in Q(i): True | c(kappa) = kappa: True
+  pair (9, 5) leg zeta_N^0 : kappa = 0 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^1 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^2 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^3 : kappa = -9/8 + ( -23/4 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^4 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^5 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^6 : kappa = -9/8 + ( -23/4 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^7 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+  pair (9, 5) leg zeta_N^8 : kappa = 3/4 + ( -1/8 ) i | in Q(i): True | c(kappa) = kappa: False
+pair (9, 5) cases of part E: 21 x 8 parameters
+HOLDS 672 of 672 | E  X''(mu) sigma_b commutes with e+ (the two lines are stable)
+HOLDS 672 of 672 | E  X''(mu)* X''(mu) = 1: the lift with the conjugate pair of legs keeps the torus form
+HOLDS 672 of 672 | E  X(mu) keeps the torus form exactly when c(mu) = mu
+HOLDS 672 of 672 | E  det X''(mu) = c(mu)/mu and det X(mu) = 1
+HOLDS 36 of 36 | F  c(kappa) = kappa exactly at the leg 0
+HOLDS 36 of 36 | F  kappa lies in Q(i)
+HOLDS 36 of 36 | F  the six conjugates of t/c(t) multiply to kappa/c(kappa)
+FAILS in all: 0
+real 53.56
+user 53.34
+sys 0.10
+exit 0

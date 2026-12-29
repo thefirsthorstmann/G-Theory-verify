@@ -1,0 +1,14 @@
+holds  (a) traces of x^k in T^q + pT - a are q, 0, ..., 0, -(q-1)p
+holds  (b) |2(q-1)/q| = 2^(h-1) for h = 1..8
+holds  (c) two steps at q = 4: trace 36, average 9/4 of 2-adic absolute value 4
+holds  (d) rank of D*L is |S|; discriminants [-3, -31, 229] are odd
+holds  (e) Phi0 is invariant under (a1 + e t, a2 - e w), and Phi0(a1, a2 + c0 u) - Phi0 = s t u
+holds  (f) weights of the chart for coprime d > h, h <= 8, d <= 40
+holds  (g) phi(N) = 2N, c0 v2 = N/alpha, phi^h(v2) = 2^g v2, for h = 1..8
+holds  (i) exponential and logarithm estimates for |l| <= 1/4, n <= 300
+holds  (k) the difference of a monomial and its image vanishes at c = 1
+ALL HOLD
+real 1.44
+user 1.35
+sys 0.08
+exit 0

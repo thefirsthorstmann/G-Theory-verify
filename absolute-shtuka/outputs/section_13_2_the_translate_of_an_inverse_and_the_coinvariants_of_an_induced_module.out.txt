@@ -1,0 +1,10 @@
+PASS (a) 1/(z - e - c) = sum_{j<J} e^j t^(j+1) + e^J t^(J+1)/(1 - e t), J = 0..12, on a rational grid
+PASS (b) (t/(1 - e t))^m = sum_j binomial(j+m-1, m-1) e^j t^(m+j), m = 1..8, j < 12; lowest term t^m
+PASS (c1) gamma^N acts as tau on every component (116 cases)
+PASS (c2) dim M/(gamma - 1)M = dim V/(tau - 1)V (116 cases, with and without the eigenvalue 1)
+PASS (c3) Phi (gamma - 1) M lies in (tau - 1) V (116 cases)
+ALL PASS
+real 1.70
+user 1.63
+sys 0.02
+exit 0

@@ -1,0 +1,54 @@
+(1) the identity of the text
+   the 24 pairs (R, delta) of the identity (12 sets R, 2 sign data) are split with one-block sums 1, 1, 1, 1; as pairs (partition, delta) they are 12, since R and R' give one partition: True
+
+(2) all split pairs with at least two blocks, up to rotation and reflection
+      split pairs with at least two blocks: 180
+      blocks (0, 0, 0, 0, 0, 1), delta ----+-, tail Gb, orbit of 12; one-block sums [[1, -3, -2, -2, -3, 1], [1, -1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta ----++, tail I, orbit of 12; one-block sums [[1, -3, -2, -2, -3, 1], [1, 1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta --+-+-, tail Gc, orbit of 12; one-block sums [[1, -1, 2, -2, 1, -1], [1, -1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta --+-++, tail Ga, orbit of 12; one-block sums [[1, -1, 2, -2, 1, -1], [1, 1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta -+-++-, tail Gb, orbit of 12; one-block sums [[1, 1, 2, 2, 1, 1], [1, -1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta -+-+++, tail I, orbit of 12; one-block sums [[1, 1, 2, 2, 1, 1], [1, 1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta -++++-, tail Gc, orbit of 12; one-block sums [[1, 3, -2, 2, -3, -1], [1, -1]]; in the identity (1): False
+      blocks (0, 0, 0, 0, 0, 1), delta -+++++, tail Ga, orbit of 12; one-block sums [[1, 3, -2, 2, -3, -1], [1, 1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 0, 1), delta ---+++, tail Gb, orbit of 12; one-block sums [[1, 0, -6, 0, 1], [1, 0, -1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 0, 1), delta -+--++, tail Gb, orbit of 12; one-block sums [[1, 0, 2, 0, 1], [1, 0, -1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 0, 1), delta -+-+--, tail Gc, orbit of 6; one-block sums [[1, 0, 2, 0, 1], [1, -2, 1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 0, 1), delta -+++-+, tail I, orbit of 6; one-block sums [[1, 0, 2, 0, 1], [1, 2, 1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 1, 1), delta -+---+, tail Gc, orbit of 12; one-block sums [[1, -1, 1, -1], [1, -1, 1, -1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 1, 1), delta -+-++-, tail Gb, orbit of 12; one-block sums [[1, 1, 1, 1], [1, -1, 1, -1]]; in the identity (1): False
+      blocks (0, 0, 1, 0, 1, 1), delta -+++-+, tail I, orbit of 12; one-block sums [[1, 1, 1, 1], [1, 1, 1, 1]]; in the identity (1): True
+      blocks (0, 0, 1, 0, 1, 1), delta +--+-+, tail Gb, orbit of 12; one-block sums [[1, 1, 1, 1], [1, -1, 1, -1]]; in the identity (1): False
+      split pairs by the number of blocks: [(2, 180)]
+   every pair of the identity (1) is in the list, and the list is closed under rotation and reflection: True
+
+(3) the value of the identity (1) at the primes
+      p = 5: (classes, rational value or None): [(('all', 1), 4)]
+   at 5 the value is 1 for all classes: True
+      p = 7: (classes, rational value or None): [(('all', None), 9)]
+   at 7 the value is rational for no classes: True
+      p = 11: (classes, rational value or None): [(('all', None), 25)]
+   at 11 the value is rational for no classes: True
+      p = 13: (classes, rational value or None): [(('all', None), 36)]
+   at 13 the value is rational for no classes: True
+      p = 17: (classes, rational value or None): [(('b = 4a up to sign', -1), 8), (('other', None), 56)]
+   at 17 the value is -1 when the classes are a and 4a up to sign, and not rational otherwise: True
+   at the fifteenth roots of unity the value is 1 when the classes are a and 4a (a = 1, 2, 4, 7): True
+
+(4), (5) the closing pairs whose partition by equal classes is split
+      p = 5: closing pairs 298; on one class 18; on two or more classes with a split partition 48; given by the identity (1): 36
+      p = 7: closing pairs 288; on one class 0; on two or more classes with a split partition 0; given by the identity (1): 0
+      p = 11: closing pairs 60; on one class 0; on two or more classes with a split partition 0; given by the identity (1): 0
+      p = 13: closing pairs 228; on one class 0; on two or more classes with a split partition 0; given by the identity (1): 0
+      p = 17: closing pairs 96; on one class 0; on two or more classes with a split partition 96; given by the identity (1): 96
+   the closing pairs number 298, 288, 60, 228, 96: True
+   at 68 all 96 closing pairs are given by the identity (1): True
+   at 44 and at 52 no closing pair is split: True
+   at 20 the identity (1) gives 36 closing pairs, 12 of them on one class: True
+
+ALL HOLD: True
+(26.7 s)
+real 26.80
+user 26.48
+sys 0.18
+exit 0

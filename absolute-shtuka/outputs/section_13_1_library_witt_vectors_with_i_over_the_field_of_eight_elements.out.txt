@@ -1,0 +1,6 @@
+the Witt vectors with i over the field of eight elements: self-checks passed (pi^2 = 2i, pi^4 = -4, Teichmueller map multiplicative,
+  tau = [w] a primitive seventh root of unity with Phi_7(tau) = 0, digits round-trip) modulo 2^12
+real 0.05
+user 0.03
+sys 0.01
+exit 0

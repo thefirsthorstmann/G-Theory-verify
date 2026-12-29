@@ -1,0 +1,31 @@
+level N = 31, exponent r = 3 = 3 mod N; order of r: h = 30; order of 2: f = 5; places over 2: g = 6
+powers of r modulo N: [1, 3, 9, 27, 19, 26, 16, 17, 20, 29, 25, 13, 8, 24, 10, 30, 28, 22, 4, 12, 5, 15, 14, 11, 2, 6, 18, 23, 7, 21]
+degrees: 24 + 30Z; degree checked: k = -6, n = 6 legs; tau = sigma_21; tau^n = sigma_2 and tau^h = 1: True
+2-adic precision: 2^88; momenta: 1-3; third turns: 16; crossings: 48
+  det(pi Y0) = pi^2, exactly                                           48 of   48
+  tau(t) = t, exactly                                                  48 of   48
+  t is a unit at every place over 2                                    48 of   48
+  t mod pi is the product formula                                      48 of   48
+  x+ x- = pi^(2h)                                                      48 of   48
+  x+ is pi^(2h) times a unit                                           48 of   48
+  tau(x+) = x+                                                         48 of   48
+  e+ e+ = e+, e+ e- = 0, e+ + e- = 1, tr e+ = 1                        48 of   48
+  Y0 tau(e+) = e+ Y0 and Y0 tau(e-) = e- Y0                            48 of   48
+  e+ Y0/pi integral, unit entry at each place                          48 of   48
+  pi e- Y0 integral, unit entry at each place                          48 of   48
+  pi Y0^-1 e+ integral, unit entry at each place                       48 of   48
+  Y0^-1 e-/pi integral, unit entry at each place                       48 of   48
+  e+ Q0/pi^n integral, unit entry at each place                        48 of   48
+  pi^n e- Q0 integral, unit entry at each place                        48 of   48
+  pi^n Q0^-1 e+ integral, unit entry at each place                     48 of   48
+  Q0^-1 e-/pi^n integral, unit entry at each place                     48 of   48
+  pi^n Q0 is not zero modulo pi at any place (exactly n coroots)       48 of   48
+  Q0 sigma_2(e+) = e+ Q0                                               48 of   48
+  det(P^2 M+ + M-) = P^2 for every P                                   48 of   48
+  the 2^n coefficient products are e+Q0, e-Q0 or 0                     16 of   16
+crossings: 48; clauses that failed: 0
+momentum m = N (not admissible): t is a unit at every place over 2: False
+real 21.27
+user 21.13
+sys 0.04
+exit 0

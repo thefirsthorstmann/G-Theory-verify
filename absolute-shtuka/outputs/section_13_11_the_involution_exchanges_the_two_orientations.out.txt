@@ -1,0 +1,13 @@
+pair (7, 3) done
+pair (7, 5) done
+pair (9, 2) done
+pair (9, 5) done
+(7, 3) b^3 mod N = 6 | least |k| with b^k = 2: 2 | 2^k = -1 for k in []
+(7, 5) b^3 mod N = 6 | least |k| with b^k = 2: -2 | 2^k = -1 for k in []
+(9, 2) b^3 mod N = 8 | least |k| with b^k = 2: 1 | 2^k = -1 for k in [3]
+(9, 5) b^3 mod N = 8 | least |k| with b^k = 2: -1 | 2^k = -1 for k in [3]
+checks held 3076 failed 0
+real 100.85
+user 99.82
+sys 0.71
+exit 0

@@ -1,0 +1,21 @@
+independent sets: 18; terms (K, C): 416
+p = 5: (1) Q_r equals the class sums of F^2 on 100 random placements: True; Q_(-r) = Q_r on all placements: True
+   (2) placements 64, equations 1; sign data with Q_r = Q_1: 298; closing pairs: 298; not closing among them: 0; the same sets: True
+   (3) placements with closing sign data: 22; sizes of S(t) {size: placements}: {9: 2, 12: 12, 16: 6, 20: 2}; largest number on one tail: 10
+p = 7: (1) Q_r equals the class sums of F^2 on 100 random placements: True; Q_(-r) = Q_r on all placements: True
+   (2) placements 729, equations 2; sign data with Q_r = Q_1: 288; closing pairs: 288; not closing among them: 0; the same sets: True
+   (3) placements with closing sign data: 90; sizes of S(t) {size: placements}: {2: 36, 3: 36, 4: 6, 7: 12}; largest number on one tail: 4
+p = 11: (1) Q_r equals the class sums of F^2 on 100 random placements: True; Q_(-r) = Q_r on all placements: True
+   (2) placements 15625, equations 4; sign data with Q_r = Q_1: 60; closing pairs: 60; not closing among them: 0; the same sets: True
+   (3) placements with closing sign data: 60; sizes of S(t) {size: placements}: {1: 60}; largest number on one tail: 1
+p = 13: (1) Q_r equals the class sums of F^2 on 100 random placements: True; Q_(-r) = Q_r on all placements: True
+   (2) placements 46656, equations 5; sign data with Q_r = Q_1: 228; closing pairs: 228; not closing among them: 0; the same sets: True
+   (3) placements with closing sign data: 216; sizes of S(t) {size: placements}: {1: 204, 2: 12}; largest number on one tail: 1
+p = 17: (1) Q_r equals the class sums of F^2 on 100 random placements: True; Q_(-r) = Q_r on all placements: True
+   (2) placements 262144, equations 7; sign data with Q_r = Q_1: 96; closing pairs: 96; not closing among them: 0; the same sets: True
+   (3) placements with closing sign data: 48; sizes of S(t) {size: placements}: {2: 48}; largest number on one tail: 2
+CONTROLS: PASS
+real 15.93
+user 14.82
+sys 0.97
+exit 0

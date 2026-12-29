@@ -1,0 +1,20 @@
+A. first level with d != o: N = 11, letter 7: n = 10, f = 10, least positive degree 3, d = 3, o = 1
+A. first level with d != o: N = 11, letter 8: n = 10, f = 10, least positive degree 7, d = 3, o = 1
+A. pairs 767, d = o at 167, differ at 600; generators 437, of which d = o at 79
+B. level 5: 16 cases, 3223 checks so far, 0 failures, 0 s
+B. level 7: 32 cases, 3531 checks so far, 0 failures, 0 s
+B. level 9: 24 cases, 3761 checks so far, 0 failures, 0 s
+B. level 11, letter 2: r = 13, order 10, degrees 1 + 10Z, least absolute value +1
+B. level 11, letter 6: r = 17, order 10, degrees 9 + 10Z, least absolute value -1
+B. level 11, letter 7: r = 7, order 10, degrees 3 + 10Z, least absolute value +3
+B. level 11, letter 8: r = 19, order 10, degrees 7 + 10Z, least absolute value -3
+B. level 11: 128 cases, 4981 checks so far, 0 failures, 1 s
+B. level 13: 32 cases, 5289 checks so far, 0 failures, 1 s
+B. level 15: 24 cases, 5519 checks so far, 0 failures, 1 s
+B. level 17: 96 cases, 6443 checks so far, 0 failures, 2 s
+B. level 21: 24 cases, 6673 checks so far, 0 failures, 2 s
+ALL CHECKS HOLD
+real 2.35
+user 2.29
+sys 0.02
+exit 0

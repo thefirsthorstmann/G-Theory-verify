@@ -1,0 +1,25 @@
+p=1129 f=282 g=2 e_max=3 f/e_max=94: components (l, order of 2 mod l, dimension) [(3, 2, 2), (7, 3, 1), (7, 3, 1)]; least digits 94
+p=1213 f=606 g=1 e_max=2 f/e_max=303: components (l, order of 2 mod l, dimension) [(3, 2, 1)]; least digits 303
+p=1229 f=614 g=1 e_max=2 f/e_max=307: components (l, order of 2 mod l, dimension) [(3, 2, 1)]; least digits 307
+p=1249 f=78 g=8 e_max=1 f/e_max=78: components (l, order of 2 mod l, dimension) [(7, 3, 1)]; least digits 208
+p=1291 f=645 g=1 e_max=3 f/e_max=215: components (l, order of 2 mod l, dimension) [(7, 3, 1)]; least digits 215
+p=1297 f=324 g=2 e_max=1 f/e_max=324: components (l, order of 2 mod l, dimension) [(5, 4, 2)]; least digits 162  CERTIFICATE
+p=1301 f=650 g=1 e_max=2 f/e_max=325: components (l, order of 2 mod l, dimension) [(3, 2, 1)]; least digits 325
+p=1321 f=30 g=22: nothing found; l | g skipped: [11]
+p=1373 f=686 g=1 e_max=2 f/e_max=343: components (l, order of 2 mod l, dimension) [(3, 2, 1)]; least digits 343
+p=1381 f=690 g=1 e_max=1 f/e_max=690: components (l, order of 2 mod l, dimension) [(151, 15, 1)]; least digits 230  CERTIFICATE
+p=1409 f=352 g=2 e_max=2 f/e_max=176: components (l, order of 2 mod l, dimension) [(3, 2, 2)]; least digits 176
+p=1483 f=741 g=1 e_max=3 f/e_max=247: components (l, order of 2 mod l, dimension) [(7, 3, 1)]; least digits 247
+p=1489 f=372 g=2 e_max=1 f/e_max=372: components (l, order of 2 mod l, dimension) [(7, 3, 1)]; least digits 372
+p=1567 f=783 g=1 e_max=3 f/e_max=261: components (l, order of 2 mod l, dimension) [(7, 3, 1)]; least digits 261
+p=1597 f=266 g=3 e_max=1 f/e_max=266: components (l, order of 2 mod l, dimension) [(43, 14, 1)]; least digits 399  [l | g skipped: [3]]
+p=1607 f=803 g=1 e_max=1 f/e_max=803: components (l, order of 2 mod l, dimension) [(23, 11, 1)]; least digits 292  CERTIFICATE
+p=1609 f=201 g=4 e_max=1 f/e_max=201: components (l, order of 2 mod l, dimension) [(7, 3, 2)]; least digits 201
+p=1613 f=26 g=31 e_max=1 f/e_max=26: components (l, order of 2 mod l, dimension) [(3, 2, 1)]; least digits 403
+p=1657 f=46 g=18: nothing found; l | g skipped: [3]
+p=1697 f=424 g=2 e_max=1 f/e_max=424: components (l, order of 2 mod l, dimension) [(17, 8, 1)]; least digits 424
+range 1100..1700: 82 primes, certificates 3
+real 14.51
+user 14.35
+sys 0.10
+exit 0

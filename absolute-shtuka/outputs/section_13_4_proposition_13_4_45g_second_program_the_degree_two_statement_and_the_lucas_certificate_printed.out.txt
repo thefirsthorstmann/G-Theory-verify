@@ -1,0 +1,26 @@
+535347624791488552837151 - 1 = 2 * 5^2 * 7 * 97 * 137 * 331 * 261389 * 1330332599
+   2: prime by trial division: True
+   5: prime by trial division: True
+   7: prime by trial division: True
+   97: prime by trial division: True
+   137: prime by trial division: True
+   331: prime by trial division: True
+   261389: prime by trial division: True
+   1330332599 - 1 = 2 * 7 * 6203 * 15319
+      2: prime by trial division: True
+      7: prime by trial division: True
+      6203: prime by trial division: True
+      15319: prime by trial division: True
+   base 7: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 1330332599 is prime
+base 7: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 535347624791488552837151 is prime
+(A) True
+(B) p=5: placements with closing sign data 22, closing pairs 298, cut out in degree <= 2 at 22, affine at 0
+(B) p=7: placements with closing sign data 90, closing pairs 288, cut out in degree <= 2 at 90, affine at 42
+(B) p=11: placements with closing sign data 60, closing pairs 60, cut out in degree <= 2 at 60, affine at 60
+(B) p=13: placements with closing sign data 216, closing pairs 228, cut out in degree <= 2 at 216, affine at 216
+(B) p=17: placements with closing sign data 48, closing pairs 96, cut out in degree <= 2 at 48, affine at 48
+RESULT (B): PASS
+real 11.68
+user 11.47
+sys 0.08
+exit 0

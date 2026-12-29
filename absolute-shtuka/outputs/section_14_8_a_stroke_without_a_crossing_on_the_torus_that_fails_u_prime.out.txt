@@ -1,0 +1,6 @@
+pairings that cross at no mark: {1: 'OX', 2: 'OX', 3: 'CO', 4: 'CO', 5: 'CO', 6: 'CO', 7: 'OX', 8: 'OX', 9: 'CO'}
+one stroke: 151  meeting U': ['OOOOOOOOO']  failing U', no closed switch: ['OOOOOOOXO', 'OOOOOOXOO', 'OOOOOOXXO', 'OXOOOOOOO', 'OXOOOOXXO', 'XOOOOOOOO']
+real 1.76
+user 1.73
+sys 0.02
+exit 0

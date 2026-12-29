@@ -1,0 +1,13 @@
+A  level 7 : orbits of doubling [[1, 2, 4], [3, 6, 5]] | -1 in the orbit of 1: False | powers of 2 equal to -1: []
+A  level 9 : orbits of doubling [[1, 2, 4, 8, 7, 5]] | -1 in the orbit of 1: True | powers of 2 equal to -1: [3]
+cases: 96  order K up to 2
+P | in 32 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(1, True), (1, True), (1, True)]
+P | in 64 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(0, True), (0, True), (0, True)]
+C | in 32 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(1, True), (1, True), (5, False)]
+C | in 64 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(0, True), (0, True), (4, False)]
+Mi | in 32 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(1, True), (1, True), (5, False)]
+Mi | in 64 cases | (v_pi of the index of L_K in L_0 relative, perfect form in L_K) for K = 0..2: [(0, True), (0, True), (4, False)]
+real 51.74
+user 51.07
+sys 0.43
+exit 0

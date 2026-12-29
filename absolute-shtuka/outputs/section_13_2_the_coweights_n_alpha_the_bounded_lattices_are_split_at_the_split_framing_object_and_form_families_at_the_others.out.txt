@@ -1,0 +1,23 @@
+q = 2, box B = 10, n = 3, b = diag(pi^3, pi^-3): 6119 lattices in the box, 121 stable, 0 of them not split; all split
+q = 2, box B = 10, n = 3, b = diag(pi^2, pi^-2): 6119 lattices in the box, 221 stable, 100 of them not split; stable exactly when v(beta) >= x - 1; q^1 = 2 for each x >= 1, y <= 9
+q = 2, box B = 10, n = 3, b = diag(pi^1, pi^-1): 6119 lattices in the box, 383 stable, 262 of them not split; stable exactly when v(beta) >= x - 2; q^2 = 4 for each x >= 2, y <= 8
+q = 2, box B = 10, n = 3, b = diag(pi^0, pi^-0): 6119 lattices in the box, 6119 stable, 5998 of them not split; stable exactly when v(sigma(beta) - beta) >= x - 3
+q = 2, box B = 10, n = 4, b = diag(pi^4, pi^-4): 6119 lattices in the box, 121 stable, 0 of them not split; all split
+q = 2, box B = 10, n = 4, b = diag(pi^3, pi^-3): 6119 lattices in the box, 221 stable, 100 of them not split; stable exactly when v(beta) >= x - 1; q^1 = 2 for each x >= 1, y <= 9
+q = 2, box B = 10, n = 4, b = diag(pi^2, pi^-2): 6119 lattices in the box, 383 stable, 262 of them not split; stable exactly when v(beta) >= x - 2; q^2 = 4 for each x >= 2, y <= 8
+q = 2, box B = 10, n = 4, b = diag(pi^1, pi^-1): 6119 lattices in the box, 639 stable, 518 of them not split; stable exactly when v(beta) >= x - 3; q^3 = 8 for each x >= 3, y <= 7
+q = 2, box B = 10, n = 4, b = diag(pi^0, pi^-0): 6119 lattices in the box, 6119 stable, 5998 of them not split; stable exactly when v(sigma(beta) - beta) >= x - 4
+q = 4, box B = 7, n = 3, b = diag(pi^3, pi^-3): 36403 lattices in the box, 64 stable, 0 of them not split; all split
+q = 4, box B = 7, n = 3, b = diag(pi^2, pi^-2): 36403 lattices in the box, 211 stable, 147 of them not split; stable exactly when v(beta) >= x - 1; q^1 = 4 for each x >= 1, y <= 6
+q = 4, box B = 7, n = 3, b = diag(pi^1, pi^-1): 36403 lattices in the box, 643 stable, 579 of them not split; stable exactly when v(beta) >= x - 2; q^2 = 16 for each x >= 2, y <= 5
+q = 4, box B = 7, n = 3, b = diag(pi^0, pi^-0): 36403 lattices in the box, 5555 stable, 5491 of them not split; stable exactly when v(sigma(beta) - beta) >= x - 3
+q = 4, box B = 8, n = 4, b = diag(pi^4, pi^-4): 145629 lattices in the box, 81 stable, 0 of them not split; all split
+q = 4, box B = 8, n = 4, b = diag(pi^3, pi^-3): 145629 lattices in the box, 273 stable, 192 of them not split; stable exactly when v(beta) >= x - 1; q^1 = 4 for each x >= 1, y <= 7
+q = 4, box B = 8, n = 4, b = diag(pi^2, pi^-2): 145629 lattices in the box, 861 stable, 780 of them not split; stable exactly when v(beta) >= x - 2; q^2 = 16 for each x >= 2, y <= 6
+q = 4, box B = 8, n = 4, b = diag(pi^1, pi^-1): 145629 lattices in the box, 2589 stable, 2508 of them not split; stable exactly when v(beta) >= x - 3; q^3 = 64 for each x >= 3, y <= 5
+q = 4, box B = 8, n = 4, b = diag(pi^0, pi^-0): 145629 lattices in the box, 22237 stable, 22156 of them not split; stable exactly when v(sigma(beta) - beta) >= x - 4
+ALL CHECKS PASS
+real 128.51
+user 128.02
+sys 0.22
+exit 0

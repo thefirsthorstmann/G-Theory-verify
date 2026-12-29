@@ -1,0 +1,6 @@
+N = 20: units 8, six-tuples 262144, passed the screen 19072, max |Im T| 6.08e-14, float time 0.0s
+   exact: closing 19072, kappa {1: 3840, 5: 2688, 25: 3072, 45: 3456, 81: 2304, 121: 1280, 125: 1920, 225: 384, 245: 128}; screened, not closing 0; total 1.0s
+real 1.54
+user 1.43
+sys 0.09
+exit 0

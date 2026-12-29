@@ -1,0 +1,24 @@
+Part 1: free lines of (O/pi^(2k))^2 = lattices of exact position k alpha
+  q = 2, k = 1: |R| = 4, units 2, lines 6, predicted q^(2k-1)(q+1) = 6
+  q = 2, k = 2: |R| = 16, units 8, lines 24, predicted q^(2k-1)(q+1) = 24
+  q = 2, k = 3: |R| = 64, units 32, lines 96, predicted q^(2k-1)(q+1) = 96
+  q = 2, k = 4: |R| = 256, units 128, lines 384, predicted q^(2k-1)(q+1) = 384
+  q = 4, k = 1: |R| = 16, units 12, lines 20, predicted q^(2k-1)(q+1) = 20
+  q = 4, k = 2: |R| = 256, units 192, lines 320, predicted q^(2k-1)(q+1) = 320
+Part 1, totals 1 + sum_k: q = 2: [127, 511]  q = 4: [5461, 87381]
+Part 2: lines of (O/pi^(2N))^2 moved by 1 + pi^(2N-1) E12
+  q = 2, N = 1: 6 lines in the open cell, 4 moved, predicted q^(2N) = 4
+  q = 2, N = 2: 24 lines in the open cell, 16 moved, predicted q^(2N) = 16
+  q = 2, N = 3: 96 lines in the open cell, 64 moved, predicted q^(2N) = 64
+  q = 2, N = 4: 384 lines in the open cell, 256 moved, predicted q^(2N) = 256
+  q = 4, N = 1: 20 lines in the open cell, 16 moved, predicted q^(2N) = 16
+  q = 4, N = 2: 320 lines in the open cell, 256 moved, predicted q^(2N) = 256
+Part 3: lattices in the box pi^B Lam0 <= Lam <= Lam0 bounded by N alpha relative to b_a sigma
+  q = 2, B = 10, N = 3: 6119 lattices, 121 split; stable for a = 0..N: one inclusion [6119, 383, 221, 121], both inclusions [6119, 383, 221, 121]; predicted [6119, 383, 221, 121]
+  q = 2, B = 10, N = 4: 6119 lattices, 121 split; stable for a = 0..N: one inclusion [6119, 639, 383, 221, 121], both inclusions [6119, 639, 383, 221, 121]; predicted [6119, 639, 383, 221, 121]
+  q = 4, B = 7, N = 3: 36403 lattices, 64 split; stable for a = 0..N: one inclusion [5555, 643, 211, 64], both inclusions [5555, 643, 211, 64]; predicted [5555, 643, 211, 64]
+ALL CHECKS PASS
+real 123.25
+user 122.35
+sys 0.58
+exit 0

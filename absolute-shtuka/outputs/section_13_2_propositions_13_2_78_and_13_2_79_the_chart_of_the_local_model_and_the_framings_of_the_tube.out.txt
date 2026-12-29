@@ -1,0 +1,15 @@
+PASS (a) b_xi^-1 n+(beta) b_xi = n+(xi^-4 beta)
+PASS (b) b_0^-1 j b_0 = [[a, pi^-4 beta], [pi^4 c, d]]
+PASS (c) D^-1 b_0 sigma(D) = b_xi
+PASS (d) D [[a,0],[x c,d]] D^-1 = [[a,0],[h^-4 x c,d]]
+PASS (d) sigma(h^-4 c) = pi^4 h^-4 c
+PASS (e) [[a,0],[c,d]] diag(a^-1,d^-1) = n-(c/a)
+PASS (f) reduction of the second row to (0, 1)
+PASS (g) xi^-2 [[xi^4, B], [0, 1]] = n+(B) b_xi
+PASS (h) (1 + i)^4 = -4
+PASS (i) x_2^(n-2)(a x_2 - b t) is invariant under the kernel, n = 2..6
+ALL PASS
+real 0.56
+user 0.45
+sys 0.08
+exit 0

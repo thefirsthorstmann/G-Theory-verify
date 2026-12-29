@@ -1,0 +1,31 @@
+level N = 7, exponent r = 9 = 2 mod N; order of r: h = 3; order of 2: f = 3; places over 2: g = 2
+powers of r modulo N: [1, 2, 4]
+degrees: 1 + 3Z; degree checked: k = 1, n = 1 legs; tau = sigma_2; tau^n = sigma_2 and tau^h = 1: True
+2-adic precision: 2^48; momenta: 1-13; third turns: 16; crossings: 192
+  det(pi Y0) = pi^2, exactly                                          192 of  192
+  tau(t) = t, exactly                                                 192 of  192
+  t is a unit at every place over 2                                   192 of  192
+  t mod pi is the product formula                                     192 of  192
+  x+ x- = pi^(2h)                                                     192 of  192
+  x+ is pi^(2h) times a unit                                          192 of  192
+  tau(x+) = x+                                                        192 of  192
+  e+ e+ = e+, e+ e- = 0, e+ + e- = 1, tr e+ = 1                       192 of  192
+  Y0 tau(e+) = e+ Y0 and Y0 tau(e-) = e- Y0                           192 of  192
+  e+ Y0/pi integral, unit entry at each place                         192 of  192
+  pi e- Y0 integral, unit entry at each place                         192 of  192
+  pi Y0^-1 e+ integral, unit entry at each place                      192 of  192
+  Y0^-1 e-/pi integral, unit entry at each place                      192 of  192
+  e+ Q0/pi integral, unit entry at each place                         192 of  192
+  pi e- Q0 integral, unit entry at each place                         192 of  192
+  pi Q0^-1 e+ integral, unit entry at each place                      192 of  192
+  Q0^-1 e-/pi integral, unit entry at each place                      192 of  192
+  pi^n Q0 is not zero modulo pi at any place (exactly n coroots)      192 of  192
+  Q0 sigma_2(e+) = e+ Q0                                              192 of  192
+  det(P^2 M+ + M-) = P^2 for every P                                  192 of  192
+  the 2^n coefficient products are e+Q0, e-Q0 or 0                    192 of  192
+crossings: 192; clauses that failed: 0
+momentum m = N (not admissible): t is a unit at every place over 2: False
+real 1.22
+user 1.16
+sys 0.01
+exit 0

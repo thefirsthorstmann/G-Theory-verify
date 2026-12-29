@@ -1,7 +1,7 @@
 # Programs for "The Absolute Shtuka on Discrete Terms"
 
 Christian Horstmann, *The Absolute Shtuka on Discrete Terms: A candidate object through the division of one by seven,
-with two legs at level seven and one at level nine* (2026), version 8. doi:10.5281/zenodo.25643628. ORCID 0009-0006-8623-9937.
+with two legs at level seven and one at level nine* (2026), version 9. doi:10.5281/zenodo.25717472. ORCID 0009-0006-8623-9937.
 
 These programs check the finite statements of the paper, in the order of its Section 15 (Verification), and make the
 computations of its Appendix A, which proves Theorem 7.9. Each program opens with a docstring, or for a C file a comment,
@@ -18,13 +18,24 @@ statements they check by the paper's numbering and cite no identifier. Some docs
 of the notes from which the programs were written; the section Working labels in the recorded outputs gives the
 statements of the paper to which they correspond.
 
-The folder holds 311 programs and modules: 273 programs that are run on their own, 262 in Python and 11 in C; 25 helper
-modules, which programs import, 10 of which can also be run on their own: the two of version 7, and eight of version 8,
+The 198 program files added in version 9 check the statements added in version 9: Section 2.9 (Proposition 2.31 on
+eighteen marks, the weight of a crossed switch), Proposition 9.17a, the census after Proposition 10.4, Proposition 11.9,
+Sections 13.1, 13.2 and 13.4, Sections 13.5, 13.6, 13.7 and 13.9 to 13.12, Definition 14.4a to Corollary 14.4e and
+Definition 14.4g to Remark 14.4l in Section 14.4, and Section 14.8. They are 175 programs, 21 helper modules, one kernel in C and one shell script, listed
+under Programs added in version 9. Three of the programs stand in the folder
+`the_two_orientations_the_leg_one_and_the_scalar_multiples/`, named for what they check.
+Each program's docstring names the statements it checks by the paper's numbering, or by the labels given in the section
+Working labels of the files added in version 9.
+
+The folder holds 509 program files: 448 programs that are run on their own, 434 in Python and 14 in C; 46 helper
+modules, which programs import; 14 C kernels, which programs run; and one shell script, the commands of the 148 parts of
+an enumeration. Twelve of the helper modules can also be run on their own: the two of version 7, two of version 9, which
+test their arithmetic, and eight of version 8,
 three that check the candidates for P5 on the family of settings, the no-uncrossing property on nine to eighteen marks
 and the residual cases at the levels 60 and 20, one that prints the orbits of the closing two-axis words at the odd
 levels under the symmetries of the tails, the three helper modules of Section 14.4, which run their own tests, and the
-helper module of the records of the search runs, which merges the run folders named on its command line; and 13 C
-kernels, which programs run. It also holds the folder `data/`, with the files that programs read, and the folder
+helper module of the records of the search runs, which merges the run folders named on its command line. It also holds
+the folder `data/`, with the files that programs read, and the folder
 `outputs/`, with the outputs of the runs reported below.
 
 ## Requirements
@@ -35,7 +46,7 @@ kernels, which programs run. It also holds the folder `data/`, with the files th
   `section_2_second_program_the_switches_the_premises_and_the_middle.py`,
   `front_matter_the_marks_carry_the_product_formula_at_every_place.py` and
   `appendix_a_4_second_program_the_irrational_values_of_b_at_17_and_19_at_60_digits.py`.
-- A C compiler with POSIX threads, for the 24 C files of Appendix A. The runs reported below used Apple clang 17.0.0 on
+- A C compiler with POSIX threads, for the 24 C files of Appendix A; the four C files of version 9 use no threads. The runs reported below used Apple clang 17.0.0 on
   macOS (x86_64).
 - pytest (8.4.2), optional: the ten programs of version 6 that define tests, the four of the front matter, the two of
   Section 2.8, the two of the proof of Theorem 7.3, `section_6_the_twist_has_no_leg_above_an_odd_prime_at_any_level.py`
@@ -91,7 +102,7 @@ run from this folder. `data/` holds the files they read, copied byte for byte fr
   `appendix_a_5_second_program_the_pair_49_81_with_an_enumerated_side.c` read.
 - the recorded outputs of fourteen programs of Appendix A.5 (`appendix_a_5_*.out.txt` and `the_coarse_binary_condition_table.out.txt`), with the controls of a run of `appendix_a_5_every_word_at_listed_levels.py` at 540 that was stopped before the level was done, which the two programs of Theorem A.5.7 and several programs of Proposition A.5.5 read; and five lists of levels: `remaining_levels_by_cost.txt`, the 1,212 levels left after the pair sieve of Proposition A.5.5(i), with their costs, cheapest first, which several programs read; `excluded_by_binary_and_125_L.txt`, `excluded_by_full_binary_L.txt` and `excluded_by_triple_join_L.txt`, the recorded copies of the lists that the coarse binary table, the full binary table and the triple join write to `work/`; and `remaining_after_every_exclusion_U.txt`, which is empty.
 
-The 682 files of `data/`, the 347 of version 7 and the 335 added in version 8, are listed with their sha256 in
+The 1,132 files of `data/`, the 347 of version 7, the 335 added in version 8 and the 450 added in version 9, are listed with their sha256 in
 `data/SHA256SUMS.txt`; from `data/`, the command `shasum -a 256 -c SHA256SUMS.txt` (or `sha256sum -c SHA256SUMS.txt`)
 checks them. Some contents occur under more than one name: 111 contents, whose further copies take 3,262,793 bytes. In
 the data of version 7 a content occurs under two or three names because programs read it under each name; among the
@@ -125,7 +136,7 @@ Work files go to `work/` in this folder; each program that writes there creates 
 accepted, and `appendix_a_4_the_prime_power_cases_flags_retested.py` and
 `appendix_a_4_the_prime_power_cases_flags_retested_at_the_remaining_moduli.py` write there the lifts that pass
 (`prime_power_passing_*.txt`), which they read back. A program that reads a file written there by another program says so
-in its docstring ("Run it after ..."), and the commands below are in an order that respects this. No program writes into
+in its docstring ("Run it after ..."), and the commands below are in an order that respects this. No program of versions 1 to 8 writes into
 `data/`. Some programs of Appendices A.2 to A.4 write elsewhere, as their docstrings state:
 
 - `appendix_a_2_the_closing_six_tuples_at_one_level_by_one_embedding_modulo_a_prime_and_exact_confirmation.py` writes
@@ -217,10 +228,10 @@ file and executes its lines 1 to 285, its definitions, with their printing silen
 `section_13_1_library_matrices_and_polynomials_over_f2_for_the_third_case.py` as a module. The files added to `data/` in
 version 8:
 
-- `section_2_9_the_records_of_the_search_runs/`: the records of the 25 runs of the C search of Lemma 2.23 (folders
+- `section_2_9_the_records_of_the_searches/`: the records of the 25 runs of the C search of Lemma 2.23 (folders
   `v3_*`, 293 files), copied byte for byte; the search itself, a program in C in its third version, is not part of the
   folder. The two programs of Lemma 2.23 read them through
-  `section_2_9_library_the_merged_records_of_the_search_runs.py`, which, run on its own, merges the run folders named on
+  `section_2_9_library_the_merged_records_of_the_searches.py`, which, run on its own, merges the run folders named on
   its command line.
 - `section_13_4_the_closing_two_axis_words_at_the_odd_levels/`: the closing two-axis words at the odd levels from 3 to
   21, one file for each tail and level (36 files), written by an enumeration that is not part of the folder; nine
@@ -234,6 +245,25 @@ version 8:
   Section 14.4 that are checked before they are imported, as they stand in this folder.
 
 Eight programs of subsection 13.4 also read `data/closing_words/` of version 7.
+
+The files added to `data/` in version 9:
+
+- `section_2_9_the_148_parts_on_eighteen_marks/`: the 148 outputs of the enumeration of Proposition 2.31 on eighteen marks,
+  which the program that merges them reads.
+- `section_2_9_proposition_2_31_second_program_the_200_parts_on_eighteen_marks/`: the 200 outputs of the same enumeration by
+  the second program.
+- `section_13_4_the_closing_pairs_at_the_levels_20_28_44_52_and_68.txt` and
+  `section_13_4_the_closing_pairs_at_the_levels_36_60_and_84.txt`: the closing pairs at these levels, which programs of
+  Section 13.4 write and others read.
+- `section_14_8_the_lines_on_eighteen_marks_by_parts/` (91 files) and
+  `section_14_8_the_lines_on_fifteen_marks_from_mark_1.raw.out.txt`: the lines that the readings of the graph beyond nine
+  marks use.
+- `section_14_8_every_rotation_system_of_a_drawing_on_nine_marks.raw.out.txt`,
+  `section_14_8_the_most_faces_with_one_segment_removed.raw.out.txt` and
+  `section_14_8_the_sixty_drawings_for_the_most_faces.input.txt`: the outputs of the two C programs of Section 14.8 and the
+  input of the second.
+- `section_14_8_the_torus_drawings.json`: the torus drawings on which the open stroke crosses at no mark, with the two
+  figures of Section 14.8.4 drawn from them, each as `.svg` and `.preview.png`.
 
 `outputs/` also holds the output of each run of a program added in version 8, and of each helper module of version 8
 that can be run on its own, from which its runtime in the tables below is taken, named in the same way and ending with
@@ -251,7 +281,8 @@ Sections 2 to 14 and the front matter, every program from this folder, each outp
 status printed:
 
 ```
-for f in section_*.py sections_*.py front_matter_*.py; do case "$f" in *_library_*|*_transcribed.py) continue;; esac; python3 "$f" > "${f%.py}.out" 2>&1; echo "$? $f"; done
+SKIP="section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py section_13_1_over_f2_the_pairs_with_legs_not_separated_the_fixed_vectors_of_degree_two_in_a_box.py section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py section_13_4_proposition_13_4_45_the_module_of_relations_at_given_primes.py section_13_4_proposition_13_4_45_the_module_of_relations_at_the_odd_primes_in_a_range.py section_13_4_propositions_13_4_45b_and_13_4_45e_the_part_of_the_module_of_relations_at_the_small_primes.py section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes.py section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_from_the_matrices.py section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_with_a_fast_exact_stage.py section_13_4_the_octave_product_second_program_the_pairs_at_17_31_33_63_and_65_by_parity_classes_and_squaring.py section_13_4_the_octave_product_the_closing_pairs_at_the_five_primes_by_conjugates_with_tail_and_branch.py section_13_4_the_octave_product_the_levels_36_60_and_84_every_pair_on_unit_classes_at_9_15_and_21.py section_13_4_the_octave_product_the_words_at_36_60_and_84_from_the_matrices_screened_and_decided_exactly.py section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py section_14_8_the_parts_read_from_the_graph_a_torus_premise_and_one_segment_removed.py section_13_2_the_twisted_period_the_identities_of_the_text_first_version.py section_13_1_on_o_plus_o1_the_fixed_vector_of_degree_two_over_q.py section_14_4_the_systems_of_weights_that_write_the_count_weights_to_40.py"
+for f in section_*.py sections_*.py front_matter_*.py; do case "$f" in *_library_*|*_transcribed.py) continue;; esac; case " $SKIP " in *" $f "*) continue;; esac; python3 "$f" > "${f%.py}.out" 2>&1; echo "$? $f"; done
 python3 section_11_the_frobenius_at_the_ramified_prime_at_the_four_levels.py --true-lift
 python3 the_chords_of_the_regular_nine_mark_circle_are_pairwise_incommensurable.py
 python3 section_13_1_commuting_partial_twists_bounded_by_two_alpha.py --search
@@ -286,7 +317,7 @@ The loop skips the helper modules of version 8, whose names contain `_library_`;
 their own are run by name, the one that merges the records of the search runs with the 25 run folders as its arguments:
 
 ```
-python3 section_2_9_library_the_merged_records_of_the_search_runs.py data/section_2_9_the_records_of_the_search_runs/v3_*
+python3 section_2_9_library_the_merged_records_of_the_searches.py data/section_2_9_the_records_of_the_searches/v3_*
 python3 section_2_9_library_the_candidates_on_the_family_of_settings.py
 python3 section_2_9_library_the_no_uncrossing_property_on_nine_to_eighteen_marks.py
 python3 section_13_4_library_the_orbits_of_the_closing_two_axis_words.py
@@ -338,6 +369,97 @@ python3 -m pytest front_matter_*.py section_2_the_crossings_of_a_step_in_dedekin
 
 `appendix_a_5_second_program_the_pair_sieve_by_exact_linear_algebra.py` has a function named `test_exact` that takes
 arguments; the program is run with python3, not under pytest, which reports that function as an error.
+
+### The programs added in version 9
+
+The programs added in version 9 are run from this folder and find their modules and data in it. `SKIP`, in the loop above,
+holds the 18 programs of version 9 that are run with arguments and the three whose recorded runs did not end. These are the
+runs with arguments whose outputs are in `outputs/`; a program with several runs has one output file for each:
+
+```
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 3 5 1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 3 5 -1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 7 3 2
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 7 5 -2
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 7 9 1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 7 13
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 9 5 -1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 11 7 3
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 11 7 -7 1-5
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 11 101 1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 11 227 3
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 13 7 -1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 15 17 1
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 17 3 -2
+python3 section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py 31 3 -6 1-3
+python3 section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py full
+python3 section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py pilot
+python3 section_13_11_the_kept_forms_over_the_series_ring_at_level_9.py 2
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 14 3 2
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 14 5 -2
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 18 11 1
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 18 5 -1
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 7 3 2
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 7 3 -4
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 7 5 4
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 7 5 -2
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 9 2 1
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 9 2 -5
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 9 5 5
+python3 section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py 9 5 -1
+python3 section_13_1_over_f2_the_pairs_with_legs_not_separated_the_fixed_vectors_of_degree_two_in_a_box.py 1 1
+python3 section_13_1_over_f2_the_pairs_with_legs_not_separated_the_fixed_vectors_of_degree_two_in_a_box.py 2 1
+python3 section_13_1_over_f2_the_pairs_with_legs_not_separated_the_two_leg_step_for_degree_two_in_boxes.py big
+python3 section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py 14
+python3 section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py 18
+python3 section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py 7
+python3 section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py 9
+python3 section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py 14
+python3 section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py 18
+python3 section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py 7
+python3 section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py 9
+python3 section_13_4_proposition_13_4_45_the_module_of_relations_at_given_primes.py 433,617,881 900
+python3 section_13_4_proposition_13_4_45_the_module_of_relations_at_the_odd_primes_in_a_range.py 3 400
+python3 section_13_4_proposition_13_4_45_the_module_of_relations_at_the_odd_primes_in_a_range.py 400 700 240
+python3 section_13_4_proposition_13_4_45p_the_moment_systems_in_the_signed_classes.py 29 31
+python3 section_13_4_propositions_13_4_45b_and_13_4_45e_the_part_of_the_module_of_relations_at_the_small_primes.py 1100 1700
+python3 section_13_4_propositions_13_4_45b_and_13_4_45e_the_part_of_the_module_of_relations_at_the_small_primes.py 120 1100
+python3 section_13_4_propositions_13_4_45b_and_13_4_45e_the_part_of_the_module_of_relations_at_the_small_primes.py 3 120
+python3 section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes.py 3 700
+python3 section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes.py 4000 12000
+python3 section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes.py 700 4000
+python3 section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_from_the_matrices.py 20
+python3 section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_from_the_matrices.py 68
+python3 section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_with_a_fast_exact_stage.py 132
+python3 section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_with_a_fast_exact_stage.py 20
+python3 section_13_4_the_octave_product_second_program_the_pairs_at_17_31_33_63_and_65_by_parity_classes_and_squaring.py 31 33 63 65
+python3 section_13_4_the_octave_product_second_program_the_pairs_at_17_31_33_63_and_65_by_parity_classes_and_squaring.py 5 17
+python3 section_13_4_the_octave_product_second_program_the_pairs_at_17_31_33_63_and_65_by_parity_classes_and_squaring.py 7 11 13
+python3 section_13_4_the_octave_product_the_closing_pairs_at_the_five_primes_by_conjugates_with_tail_and_branch.py data/section_13_4_the_closing_pairs_at_the_levels_20_28_44_52_and_68.txt
+python3 section_13_4_the_octave_product_the_levels_36_60_and_84_every_pair_on_unit_classes_at_9_15_and_21.py data/section_13_4_the_closing_pairs_at_the_levels_36_60_and_84.txt
+python3 section_13_4_the_octave_product_the_words_at_36_60_and_84_from_the_matrices_screened_and_decided_exactly.py data/section_13_4_the_closing_pairs_at_the_levels_36_60_and_84.txt
+python3 section_13_6_theorem_13_6_5_the_mirror_quotient_identity_and_its_census_at_the_prime_2.py 511
+python3 section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py --numpy
+python3 section_14_8_the_parts_read_from_the_graph_a_torus_premise_and_one_segment_removed.py --numpy
+```
+
+The three programs of the folder `the_two_orientations_the_leg_one_and_the_scalar_multiples/` are run from this folder as well:
+
+```
+python3 the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_12_the_scalar_multiples_of_the_twist_of_the_walk_and_the_coroot_bound.py
+python3 the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_11_the_involution_exchanges_the_two_orientations.py .
+python3 the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_11_the_twist_from_an_exchanged_idempotent_is_not_the_lifted_twist_at_the_leg_one_at_level_7.py
+```
+
+Some programs of version 9 write files into `data/`. The program of the genus writes the list of the rotation systems, which
+it obtains from its kernel `section_14_8_every_rotation_system_of_a_drawing_on_nine_marks`, compiled first; the program of the
+torus drawings writes `data/section_14_8_the_torus_drawings.json`, and the drawing program the two figures; two programs of
+the closing pairs write the lists at the levels 20, 28, 44, 52 and 68 and at 36, 60 and 84; and the shell script writes the
+148 parts of the enumeration on eighteen marks. Run again here, each of the programs wrote the file that `data/` holds. The
+opening comment of each C file gives its command line; the parts of the recorded runs of the two enumerations on eighteen
+marks are in `data/`.
+
+### Appendix A
 
 Appendix A, after the C files are compiled, in the order of the text, except where a program reads what another writes.
 Each program's docstring gives its command line, its runtime and the programs it must follow. The runtimes are in the
@@ -497,7 +619,7 @@ In the runs reported below, the first 74 programs added in version 8 and the eig
 be run on their own each exited with status 0. Each output was compared line by line with the output recorded when the
 program was written, with the lines written by the shell and the times printed set aside, and 45 of the 81 with a
 recorded output agree, the helper module that merges the records of the search runs apart from the path it prints for
-each run folder, which here begins with `data/section_2_9_the_records_of_the_search_runs/`; the helper module
+each run folder, which here begins with `data/section_2_9_the_records_of_the_searches/`; the helper module
 `section_13_4_library_the_orbits_of_the_closing_two_axis_words.py` was not run on its own when it was written, so there
 is no recorded output to compare its output with. In the other 36, the lines that differ are of three kinds. Four print
 the sha256 of a file of this folder that they import or read, which changed when the files were given their names here
@@ -510,7 +632,7 @@ and `section_13_2_proposition_13_2_3_every_lift_of_the_square_reaches_the_walk_t
 name and the sha256 of the program of Proposition 13.2.3, part of which they run. Thirty-three print lines whose wording
 was changed for this folder, where the recorded output names a program, a statement, a note or a folder otherwise than
 this folder does; the number of such lines in each is given below, and apart from them and the sha256 their outputs
-agree with the recorded ones. `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search_run.py` reports
+agree with the recorded ones. `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search.py` reports
 one run of the search more than its recorded output, a run made after that output was written.
 
 - `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py`: 1 line
@@ -617,7 +739,7 @@ was reworded for this folder: `section_13_4_necessity_at_20_the_prime_above_5_an
 `section_13_4_necessity_at_36_the_equation_in_sixth_roots_of_unity.py`,
 `section_13_4_necessity_at_84_and_60_the_class_conditions_modulo_4_and_the_reality_conditions.py`,
 `section_13_4_necessity_at_84_the_product_lemma_and_the_fourteen_placements.py`,
-`section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py` and
+`section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py` and
 `section_9_proposition_9_18_double_prime_the_canonical_lift_at_levels_9_and_63.py`. Each exited with status 0, and each
 output agrees with the output that `outputs/` held before, apart from the times printed and, in
 `section_13_4_necessity_at_84_and_60_the_class_conditions_modulo_4_and_the_reality_conditions.py`, the printed line
@@ -744,6 +866,17 @@ the text:
 `section_13_4_theorem_13_4_1_the_representatives_at_36_60_84_and_the_candidates_at_84_by_orbits_negative_controls.py`,
 the negative controls of the program of Theorem 13.4.1.
 
+Three more programs are superseded in version 9. `section_2_9_the_exchange_description_on_eighteen_marks.py` and
+`section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py` sample descents on eighteen marks;
+version 8 cited them, and version 9 decides the statement by an exhaustive enumeration. The first version of the program of
+the twisted period, `section_13_2_the_twisted_period_the_identities_of_the_text_first_version.py`, did not end within ten
+minutes, and the program after it in the table replaces it. Two programs of version 9 are kept with the output of a run that
+was stopped, and no statement of the paper rests on them: `section_13_1_on_o_plus_o1_the_fixed_vector_of_degree_two_over_q.py`,
+whose statement, Theorem 13.1.55zg over Q, is proved by hand, and
+`section_14_4_the_systems_of_weights_that_write_the_count_weights_to_40.py`, in whose place the program to the weight 20
+decides the range that Corollary 14.4e states. With the seven superseded programs above and the supplementary one, thirteen
+of the 448 programs are not cited, and 435 are.
+
 ### Sections 2 to 11 and the front matter
 
 | Program | Statements checked | Runtime |
@@ -758,7 +891,7 @@ the negative controls of the program of Theorem 13.4.1.
 | `section_2_second_program_the_figures_at_nine_and_729_marks.py` | Proposition 2.8, Corollary 2.12 and Remark 2.14 | 80 s |
 | `section_2_second_program_the_staircase_the_completions_and_the_splitting_of_2.py` | Theorem 2.11, Corollary 2.12, Remark 2.14 and Propositions 2.9 and 2.17 | 6 s |
 | `section_2_the_crossings_of_a_step_in_dedekind_sums_and_the_fewest_at_every_prime.py` | Lemmas 2.19 and 2.20, Theorems 2.21 and 2.22 | 41 s |
-| Lemma 2.23 | `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search_run.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py` | covered |
+| Lemma 2.23 | `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py` | covered |
 | Proposition 2.24 | `section_2_9_proposition_2_24_the_one_drawing_at_nine_and_eight_marks.py`, `section_2_9_proposition_2_24_the_accounting_on_nine_marks.py` | covered, in two programs |
 | Corollary 2.25 | `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py`, `section_2_9_library_the_candidates_on_the_family_of_settings.py` | covered |
 | Proposition 2.26 | `section_2_9_proposition_2_26_the_mirror_and_the_stabilizers.py`, `section_14_4_which_mirror_keeps_each_line_of_class_a.py` | covered, in two programs |
@@ -766,7 +899,7 @@ the negative controls of the program of Theorem 13.4.1.
 | Theorem 2.27′, with each premise needed | `section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py`, `section_2_9_theorem_2_27_prime_the_drawings_on_twenty_five_marks_on_a_second_engine.py` | covered |
 | Corollary 2.28 and Proposition 2.29 | `section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py`, `section_2_9_proposition_2_29_every_grouping_of_the_switches_n_with_u_prime_and_the_orbit_form.py`, `section_2_9_proposition_2_29_the_item_on_s_on_nine_marks_under_two_readings_of_p6.py` | covered |
 | Definition 2.30 and Proposition 2.31 | `section_2_9_proposition_2_31_the_exchange_description_on_nine_to_fifteen_marks.py` | covered |
-| Section 2.9, eighteen marks | `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py`, `section_2_9_the_exchange_description_on_eighteen_marks.py`, `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py` | covered |
+| Section 2.9, eighteen marks | `section_2_9_proposition_2_31_every_admissible_line_on_eighteen_marks_and_its_least_exchange.c`, `section_2_9_proposition_2_31_the_148_parts_of_the_enumeration_on_eighteen_marks.sh`, `section_2_9_proposition_2_31_the_number_of_lines_enumerated_by_inclusion_and_exclusion.py`, `section_2_9_proposition_2_31_the_148_parts_on_eighteen_marks_merged_and_every_listed_line_checked.py`, `section_2_9_proposition_2_31_second_program_the_exchanges_on_eighteen_marks.c` | covered (version 9) |
 | Section 2.9, twenty-five marks | `section_2_9_v_is_needed_the_bound_for_the_scalar_through_the_twenty_marks_off_the_pentagon.py`, `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_with_the_scalar_on_an_orbit_of_ten.py`, `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_with_the_ten_other_closed_lines_as_the_vector.py`, `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_on_their_passed_marks.py`, `section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py`, `section_2_9_theorem_2_27_prime_the_drawings_on_twenty_five_marks_on_a_second_engine.py` | covered |
 | `section_2_second_program_the_crossings_and_the_dedekind_sums_in_whole_numbers.py` | Lemmas 2.19 and 2.20, Theorems 2.21 and 2.22, in whole numbers with a different count | 5 s |
 | `section_2_second_program_the_figure_at_nine_marks.py` | Section 2.1 and Propositions 2.9 and 2.15 | under 1 s |
@@ -775,7 +908,7 @@ the negative controls of the program of Theorem 13.4.1.
 | `section_6_the_frame_classes_and_their_axes.py` | Proposition 6.4 | under 1 s |
 | `section_6_the_twist_has_no_leg_above_an_odd_prime_at_any_level.py` | Proposition 6.8 | 4 s |
 | `sections_6_7_the_closing_tuples_and_the_sign_of_the_step.py` | Lemma 6.6 and Theorem 7.3 | 10 s |
-| `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py` | Propositions 6.3, 6.4, 6.5 and 7.4 | 10 s |
+| `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py` | Propositions 6.3, 6.4, 6.5 and 7.4 | 10 s |
 | `sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py` | Lemma 6.6, Theorems 7.3 and 7.6, and Proposition 8.3 | 9 s |
 | `sections_6_to_11_the_statements_in_exact_arithmetic.py` | Propositions 6.3 and 6.4, Theorem 7.1, Corollary 7.2, Theorems 7.5 and 7.7, Proposition 8.3, Propositions 9.1, 9.4, 9.8 and 9.15, and Propositions 11.1 and 11.2 | 9 s |
 | `section_7_the_whole_number_trace_on_three_pairs_of_units.py` | Theorem 7.5 | 9 s |
@@ -824,8 +957,8 @@ the negative controls of the program of Theorem 13.4.1.
 
 | Program | Statements checked | Arithmetic | Runtime |
 |---|---|---|---|
-| `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search_run.py` | Lemma 2.23 | exact integer counts, read from the records of the search runs in data/ through the helper module of the merged records | under 1 s |
-| `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py` | Lemma 2.23; the paragraph on eighteen marks (the eight admissible lines with 21 crossings) | exact finite enumeration on the drawings of the helper module of Definitions 2.1 and 2.2, compared with the records of the search runs; it shares no code with the C search | 20.0 min |
+| `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search.py` | Lemma 2.23 | exact integer counts, read from the records of the search runs in data/ through the helper module of the merged records | under 1 s |
+| `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py` | Lemma 2.23; the paragraph on eighteen marks (the eight admissible lines with 21 crossings) | exact finite enumeration on the drawings of the helper module of Definitions 2.1 and 2.2, compared with the records of the search runs; it shares no code with the C search | 20.0 min |
 | `section_2_9_proposition_2_24_the_one_drawing_at_nine_and_eight_marks.py` | Proposition 2.24 | exact finite enumeration | under 1 s |
 | `section_2_9_proposition_2_24_the_accounting_on_nine_marks.py` | Proposition 2.24 | exact finite enumeration, each step against the traced strokes | under 1 s |
 | `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py` | Corollary 2.25 | exact finite enumeration | 42 s |
@@ -838,15 +971,15 @@ the negative controls of the program of Theorem 13.4.1.
 | `section_2_9_proposition_2_29_every_grouping_of_the_switches_n_with_u_prime_and_the_orbit_form.py` | the paragraph on the two classes of U′ (the orbit form); Proposition 2.29 | exact finite enumeration | 9 s |
 | `section_2_9_proposition_2_29_the_item_on_s_on_nine_marks_under_two_readings_of_p6.py` | Proposition 2.29 (the item on S on nine marks, under two readings of P6) | exact enumeration of the drawings on seven, eight and nine marks under three readings of P6, each drawing in one stroke recounted by a second tracer written in the program, which walks the curves and counts the crossings of chords by the positions of their ends; it reads the output in outputs/ and the source of the program of Theorem 2.27 with one switch for the vector and one for the scalar | 5 s |
 | `section_2_9_proposition_2_31_the_exchange_description_on_nine_to_fifteen_marks.py` | Definition 2.30, Proposition 2.31 | exact enumeration on 9, 12 and 15 marks, with numpy over chord sets; seeded samples and descents (seeds 20261226, 20261229 and 20261230) | 6.1 min |
-| `section_2_9_the_exchange_description_on_eighteen_marks.py` | the paragraph on eighteen marks (E_3 on the eight lines with 21 crossings; the 2,000 descents) | exact, on seeded samples and descents (seeds 20261224 and 20261225) | 18.1 min |
-| `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py` | the paragraph on eighteen marks (the twelve lines with 26 or 29 crossings) | exact; replays seeded descents (seed 20261225) and a seeded sample on twelve marks (seed 20261231); numpy | 13.4 min |
+| `section_2_9_the_exchange_description_on_eighteen_marks.py` | superseded, no longer cited: the paragraph on eighteen marks of version 8 (E_3 on the eight lines with 21 crossings; the 2,000 descents) | exact, on seeded samples and descents (seeds 20261224 and 20261225) | 18.1 min |
+| `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py` | superseded, no longer cited: the paragraph on eighteen marks of version 8 (the twelve lines with 26 or 29 crossings) | exact; replays seeded descents (seed 20261225) and a seeded sample on twelve marks (seed 20261231); numpy | 13.4 min |
 | `section_2_9_v_is_needed_the_bound_for_the_scalar_through_the_twenty_marks_off_the_pentagon.py` | the paragraph on the bound on 25 marks, with the pentagon as the vector and the scalar's switch open: the two paths through a gap's four marks that avoid neighbours, a chord between neighbours closing with its arc, no closed switch giving one stroke; the paragraph on the fewest crossings on 25 marks: the 384 lines with five chords between gaps, 35 to 45 crossings with the pentagon | exact finite enumeration of the 768 sequences (384 closed lines), with the curve counter and crossing count of the Section 14.4 battery | under 1 s |
 | `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_with_the_scalar_on_an_orbit_of_ten.py` | the paragraph on the fewest crossings on 25 marks: with the scalar on an orbit of ten, the fewest crossings under the nine settings of U′, 25 with the pentagon (285 drawings for each orbit) and 30 with the pentagram | exact finite enumeration of the 181,439 closed lines through ten marks other than their polygon, under the nine settings of U′, with the curve counter and crossing count of the Section 14.4 battery | 5.2 min |
 | `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_with_the_ten_other_closed_lines_as_the_vector.py` | the paragraphs on the bound and on the fewest crossings on 25 marks: the ten other closed lines through the five marks, two orbits of five under the turns whose representatives the mirror through 25 keeps and no turn does; with the scalar through four, six or eight marks, the fewest crossings, 11 on eight drawings for 25-10-5-20-15 and none at 11 or fewer for 25-5-15-10-20; the pentagram's 384 lines with five chords between gaps (40 to 60 crossings); the pentagram's sides crossed by chords within a gap and between gaps | exact finite enumeration of every closed line through four, six and eight marks made of the pairs {a, 25 - a} (45, 120 and 210 sets) under the nine settings of U′, and of the pentagram's 768 sequences (384 lines), with the curve counter and crossing count of the Section 14.4 battery | 1.6 min |
 | `section_2_9_v_is_needed_the_drawings_on_twenty_five_marks_on_their_passed_marks.py` | the paragraph on what P5 leaves on 25 marks: the eight drawings with 11 crossings on 25-10-5-20-15 are one drawing on nine passed marks (V V S V S S V S V), in one stroke with 11 crossings and kept by the mirror through its start, and the forty under the five turns reduce to it; with the pentagon, the 285 drawings with 25 crossings are drawings on fifteen passed marks, 31 up to the ten maps, five of them kept by the mirror | exact finite enumeration: the eight drawings reduced to their passed marks and compared under the eighteen maps of the nine-mark circle; on the fifteen-mark circle, the 181,439 closed lines through the ten places off the pentagon under the nine settings of U′, with the curve counter and crossing count of the Section 14.4 battery | 31 s |
-| `section_2_9_library_the_drawings_of_definitions_2_1_and_2_2.py` | helper module: the drawings of Definitions 2.1 and 2.2, their crossings and closed curves | exact, finite | imported by `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py`, `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py`, `section_2_9_library_the_candidates_on_the_family_of_settings.py`, `section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py`, `section_2_9_proposition_2_24_the_accounting_on_nine_marks.py`, `section_2_9_proposition_2_24_the_one_drawing_at_nine_and_eight_marks.py`, `section_2_9_proposition_2_26_the_mirror_and_the_stabilizers.py`, `section_2_9_proposition_2_29_every_grouping_of_the_switches_n_with_u_prime_and_the_orbit_form.py`, `section_2_9_proposition_2_29_the_item_on_s_on_nine_marks_under_two_readings_of_p6.py`, `section_2_9_theorem_2_27_order_without_measure.py`, `section_2_9_theorem_2_27_prime_the_drawings_on_twenty_five_marks_on_a_second_engine.py`, `section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py`, `section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py`, `section_2_9_theorem_2_27_with_the_forks_taken_each_premise_needed.py` |
+| `section_2_9_library_the_drawings_of_definitions_2_1_and_2_2.py` | helper module: the drawings of Definitions 2.1 and 2.2, their crossings and closed curves | exact, finite | imported by `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py`, `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py`, `section_2_9_library_the_candidates_on_the_family_of_settings.py`, `section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py`, `section_2_9_proposition_2_24_the_accounting_on_nine_marks.py`, `section_2_9_proposition_2_24_the_one_drawing_at_nine_and_eight_marks.py`, `section_2_9_proposition_2_26_the_mirror_and_the_stabilizers.py`, `section_2_9_proposition_2_29_every_grouping_of_the_switches_n_with_u_prime_and_the_orbit_form.py`, `section_2_9_proposition_2_29_the_item_on_s_on_nine_marks_under_two_readings_of_p6.py`, `section_2_9_theorem_2_27_order_without_measure.py`, `section_2_9_theorem_2_27_prime_the_drawings_on_twenty_five_marks_on_a_second_engine.py`, `section_2_9_theorem_2_27_prime_without_p6_and_the_start_read_off_the_drawing.py`, `section_2_9_theorem_2_27_with_one_switch_for_the_vector_and_one_for_the_scalar.py`, `section_2_9_theorem_2_27_with_the_forks_taken_each_premise_needed.py` |
 | `section_2_9_library_the_drawings_on_3k_marks_with_every_switch_open.py` | helper module: the setting (3k, 3) with every switch open, two curve counts | exact, finite | imported by `section_2_9_library_the_no_uncrossing_property_on_nine_to_eighteen_marks.py`, `section_2_9_proposition_2_31_the_exchange_description_on_nine_to_fifteen_marks.py`, `section_2_9_theorem_2_27_with_the_forks_taken_each_premise_needed.py` |
-| `section_2_9_library_the_merged_records_of_the_search_runs.py` | helper module (runs on its own, with the run folders of a search named on its command line): merges the records of a search run | exact integer counts | under 1 s (run); imported by `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search_run.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py` |
+| `section_2_9_library_the_merged_records_of_the_searches.py` | helper module (runs on its own, with the run folders of a search named on its command line): merges the records of a search run | exact integer counts | under 1 s (run); imported by `section_2_9_lemma_2_23_the_bounds_on_the_crossings_against_every_search.py`, `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py` |
 | `section_2_9_library_the_candidates_on_the_family_of_settings.py` | helper module (runs on its own): the candidates for P5 on the family of settings | exact finite enumeration | 42 s (run); imported by `section_2_9_corollary_2_25_the_necessity_form_on_the_family.py`, `section_2_9_theorem_2_27_with_the_forks_taken_each_premise_needed.py` |
 | `section_2_9_library_the_no_uncrossing_property_on_nine_to_eighteen_marks.py` | helper module (runs on its own): the no-uncrossing property on nine to eighteen marks | exact enumeration on 9, 12 and 15 marks; on 18 marks seeded samples and descents (seeds 20261224 to 20261230) | 3.8 min (run); imported by `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py`, `section_2_9_proposition_2_29_every_grouping_of_the_switches_n_with_u_prime_and_the_orbit_form.py`, `section_2_9_proposition_2_31_the_exchange_description_on_nine_to_fifteen_marks.py`, `section_2_9_the_exchange_description_on_eighteen_marks.py` |
 
@@ -1152,6 +1285,303 @@ from the paper, as Lemmas 20.1, 20.2 and 21.1 to 21.14. The table gives the pape
 | `appendix_a_5_second_program_the_assignment_of_the_divisors_to_the_classes_of_table_a_4.py` | Theorem A.5.7 and Table A.4 | 1 s |
 | `appendix_a_5_the_coarse_binary_condition_table.py` | The coarse binary table of class 3 of Table A.4 (68 divisors in the proof of Theorem A.5.7) | 3.3 min |
 
+## Programs added in version 9
+
+The programs below were run for this folder, two at a time, while other computations were running on the machine, and exited
+with status 0; the runtimes are those of these runs, and their outputs are in `outputs/`. Runtimes marked recorded are those
+of the first runs: the enumeration on eighteen marks, in 148 parts and by the second program in 200 parts, was made once in
+full, its parts are in `data/`, and one part of each was run again; and four programs were not run again. A program run with
+arguments or in parts has a runtime for each run. Programs that count their checks print the number of checks that failed,
+which is 0 in each output here; the result is read from the output together with the exit status.
+
+### Section 2.9, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_2_9_the_weight_of_a_crossed_switch_the_polygon_and_the_premises_left_out.py` | The paragraphs on the settings of the polygon and on the weight of a crossed switch after Corollary 2.28; link 22 of the chain of Section 14.8 (2.9, 14.8) | 2 s |
+| `section_2_9_proposition_2_31_every_admissible_line_on_eighteen_marks_and_its_least_exchange.c` | Proposition 2.31, the paragraph on eighteen marks (C program) | validation under 1 min; part 0 of 148: 175 s of cpu (recorded 255 s) |
+| `section_2_9_proposition_2_31_the_148_parts_of_the_enumeration_on_eighteen_marks.sh` | Proposition 2.31, the paragraph on eighteen marks (the commands of the 148 parts) | 36 min (recorded) |
+| `section_2_9_proposition_2_31_the_number_of_lines_enumerated_by_inclusion_and_exclusion.py` | Proposition 2.31, the paragraph on eighteen marks: the count 6,917,739,416 | under 1 s |
+| `section_2_9_proposition_2_31_the_148_parts_on_eighteen_marks_merged_and_every_listed_line_checked.py` | Proposition 2.31, the paragraph on eighteen marks | 2 s |
+| `section_2_9_proposition_2_31_second_program_the_exchanges_on_eighteen_marks.c` | Proposition 2.31, the paragraph on eighteen marks, second program (C) | 15 marks: 5 s pruned, 16 s unpruned; part 0 of 200: 76 s |
+
+### Section 9, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_9_proposition_9_17a_the_local_data_place_by_place_at_levels_7_9_14_18.py` | Proposition 9.17a and the paragraphs after it | 3 s |
+
+### Section 10, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_10_proposition_10_4_the_pairs_of_odd_levels_joined_as_seven_and_nine.py` | The census after Proposition 10.4 | 2 s |
+
+### Section 11, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_11_proposition_11_9_an_explicit_extension_integral_at_3_at_levels_9_and_18_and_the_solutions_on_the_component_of_level_n_over_l.py` | Proposition 11.9 | 5.8 min |
+| `section_11_library_exact_arithmetic_in_the_ring_of_the_levels_and_its_components.py` | helper module (11, 13.1) | imported by `section_11_proposition_11_9_an_explicit_extension_integral_at_3_at_levels_9_and_18_and_the_solutions_on_the_component_of_level_n_over_l.py` |
+
+### Section 13.1, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_1_proposition_13_1_9a_the_residue_shtuka_checked_independently_and_the_extent_of_its_comparison_with_the_chain.py` | Proposition 13.1.9a | under 1 s |
+| `section_13_1_proposition_13_1_54_the_pair_whose_legs_are_not_separated_over_f2.py` | Proposition 13.1.54; Theorem 13.1.28 (both forms of det M) | recorded output, not run again |
+| `section_13_1_library_matrices_and_polynomials_over_f2_with_symbols_and_with_integers.py` | helper module | imported by `section_13_1_proposition_13_1_54_the_pair_whose_legs_are_not_separated_over_f2.py` |
+| `section_13_1_the_family_for_the_letter_5_at_level_7_through_the_inverse_twist.py` | Propositions 13.1.68 to 13.1.71, Remark 13.1.73 | 94 s |
+| `section_13_1_levels_9_and_18_the_relative_curve_through_z_zeta_36_and_the_family_at_2_with_one_leg.py` | Propositions 13.1.75 and 13.1.78 to 13.1.80 | 20 s |
+| `section_13_1_the_shifted_tower_identity_for_drinfelds_lemma_with_one_leg.py` | Proposition 13.1.75(ii), the prime 3 | under 1 s |
+| `section_13_1_levels_9_and_18_the_displacements_of_the_two_lifts_of_the_structure_at_2_for_the_letter_5.py` | Proposition 13.1.79 | 4 s |
+| `section_13_1_the_phi_squared_identity_of_the_letter_5_square_at_level_7.py` | Theorem 13.1.106, the paragraph on the two lifts for the letter 5 | 6 s |
+| `section_13_1_level_14_both_letters_the_integral_split_form_and_the_conjugation_of_the_inverse_twist_of_the_letter_5.py` | Theorem 13.1.106 at level 14 | 6 s |
+| `section_13_1_the_four_leg_lift_of_the_letter_5_at_level_7_the_finite_inputs_of_its_definition_over_four_copies.py` | Proposition 13.1.110, Remark 13.1.73 | 7 s |
+| `section_13_1_the_rings_z_zeta_28_and_z_zeta_36_their_places_over_2_the_letters_and_the_2_adic_roots.py` | Propositions 13.1.112 to 13.1.115, the rings (23 statements) | under 1 s |
+| `section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py` | Propositions 13.1.112 and 13.1.113, the gluing | level 14 letter 3 lift 2 6 s; level 14 letter 5 lift minus 2 6 s; level 18 letter 11 lift 1 3 s; level 18 letter 5 lift minus 1 3 s; level 7 letter 3 lift 2 6 s; level 7 letter 3 lift minus 4 13 s; level 7 letter 5 lift 4 13 s; level 7 letter 5 lift minus 2 7 s; level 9 letter 2 lift 1 3 s; level 9 letter 2 lift minus 5 19 s; level 9 letter 5 lift 5 19 s; level 9 letter 5 lift minus 1 4 s |
+| `section_13_1_where_the_route_stops_for_the_letter_5_when_its_own_crossing_is_used_with_the_frobenius.py` | Proposition 13.1.114 | 8 s |
+| `section_13_1_at_level_9_the_two_lifts_of_one_crossing_over_the_frobenius_and_the_formal_isomorphism_between_them.py` | Proposition 13.1.115 | 21 s |
+| `section_13_1_at_level_9_the_first_two_coefficients_of_the_formal_isomorphism_in_closed_form_and_the_lines_of_the_two_letters.py` | Proposition 13.1.115 | 5 s |
+| `section_13_1_at_level_9_the_formal_isomorphism_is_integral_in_u_over_pi_and_the_position_of_the_second_lift_at_the_leg.py` | Proposition 13.1.115 | 30 s |
+| `section_13_1_library_exact_arithmetic_in_q_zeta_28_and_q_zeta_36_with_a_2_adic_square_root.py` | helper module | imported by `section_13_1_the_rings_z_zeta_28_and_z_zeta_36_their_places_over_2_the_letters_and_the_2_adic_roots.py`, `section_13_1_every_identity_of_the_gluing_for_one_level_one_letter_and_one_lift_in_every_walk.py`, `section_13_1_where_the_route_stops_for_the_letter_5_when_its_own_crossing_is_used_with_the_frobenius.py`, `section_13_1_at_level_9_the_two_lifts_of_one_crossing_over_the_frobenius_and_the_formal_isomorphism_between_them.py`, `section_13_1_at_level_9_the_first_two_coefficients_of_the_formal_isomorphism_in_closed_form_and_the_lines_of_the_two_letters.py`, `section_13_1_at_level_9_the_formal_isomorphism_is_integral_in_u_over_pi_and_the_position_of_the_second_lift_at_the_leg.py`, `section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py`, `section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py` |
+| `section_13_1_remark_13_1_72_the_phi_squared_identity_at_level_seven_with_the_legs_as_symbols.py` | Remark 13.1.72 | 52 s |
+| `section_13_1_level_fourteen_the_letter_three_proposition_13_1_59_and_the_eight_matrices.py` | Proposition 13.1.59 at level 14 (the paragraph after Remark 13.1.85) | 2.1 min |
+| `section_13_1_level_fourteen_the_letter_five_the_inverse_twist_and_the_phi_squared_identity.py` | Propositions 13.1.68 to 13.1.71 and Remark 13.1.72 at level 14 | 4.4 min |
+| `section_13_1_library_the_field_q_zeta_28_with_a_square_root_of_minus_231_and_laurent_matrices.py` | helper module | imported by `section_13_1_remark_13_1_72_the_phi_squared_identity_at_level_seven_with_the_legs_as_symbols.py`, `section_13_1_level_fourteen_the_letter_three_proposition_13_1_59_and_the_eight_matrices.py`, `section_13_1_level_fourteen_the_letter_five_the_inverse_twist_and_the_phi_squared_identity.py` |
+| `section_13_1_library_the_two_places_of_q_zeta_28_over_2_and_the_valuation_there.py` | helper module | imported by `section_13_1_level_fourteen_the_letter_three_proposition_13_1_59_and_the_eight_matrices.py`, `section_13_1_level_fourteen_the_letter_five_the_inverse_twist_and_the_phi_squared_identity.py` |
+| `section_13_1_lemma_13_1_105b_the_order_identities_of_the_cover_and_of_the_neighbourhoods_for_one_to_six_factors.py` | Lemma 13.1.105b(ii) and (iii) | 3.8 min |
+| `section_13_1_lemma_13_1_109b_a_cover_is_recovered_from_the_algebra_of_its_functions_over_a_ring_without_idempotents.py` | Lemma 13.1.109b | under 1 s |
+| `section_13_1_propositions_13_1_115l_and_13_1_115m_the_two_columns_of_the_formal_isomorphism_between_the_family_and_a_second_lift.py` | Propositions 13.1.115l and 13.1.115m | level 14 34 s; level 18 23 s; level 7 34 s; level 9 23 s |
+| `section_13_1_proposition_13_1_115l_bounded_lifts_of_the_form_family_times_an_integral_matrix_and_the_two_unipotent_directions.py` | Proposition 13.1.115l; Lemma 13.1.115b(iii), Proposition 13.1.115g | level 14 62 s; level 18 47 s; level 7 63 s; level 9 47 s |
+| `section_13_1_theorem_13_1_119_the_open_cells_of_two_alpha_are_isomorphic_by_an_explicit_digit_map.py` | Lemma 13.1.116, Theorems 13.1.119 and 13.1.122 | 104 s |
+| `section_13_1_proposition_13_1_117_the_two_points_of_the_open_cell_of_two_alpha_to_fourth_order.py` | Proposition 13.1.117 | under 1 s |
+| `section_13_1_library_witt_vectors_with_i_over_any_finite_field_of_characteristic_two.py` | helper module | under 1 s (run); imported by `section_13_1_theorem_13_1_119_the_open_cells_of_two_alpha_are_isomorphic_by_an_explicit_digit_map.py` |
+| `section_13_1_library_witt_vectors_with_i_over_the_field_of_eight_elements.py` | helper module | under 1 s (run); imported by `section_13_1_proposition_13_1_117_the_two_points_of_the_open_cell_of_two_alpha_to_fourth_order.py` |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_the_parity_lemma_and_the_hankel_determinant.py` | Lemma 13.1.55t and the determinant in Theorem 13.1.55u | 3 s |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_the_fixed_vectors_of_degree_two_in_a_box.py` | Theorem 13.1.55u, the case of degree two | box 1 1 2 s; box 2 1 3.3 min |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_the_two_leg_step_for_degree_two_in_boxes.py` | Theorem 13.1.55u, the step that uses both legs | five boxes 6 s; three boxes under 1 s |
+| `section_13_1_on_o_plus_o1_the_fixed_vector_of_degree_three_over_f2.py` | Theorem 13.1.55zg over F2 | under 1 s |
+| `section_13_1_on_o_plus_o1_the_fixed_vector_of_degree_two_over_q.py` | None: Theorem 13.1.55zg over Q is proved by hand; the run did not end | stopped at 10 min (recorded) |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_second_program_the_fixed_vectors_of_degree_one_and_two.py` | Theorem 13.1.55u | 48 s |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_the_identities_and_one_pair_followed_through.py` | Proposition 13.1.55zc(d), Theorem 13.1.55zg, Lemma 13.1.55s, Corollary 13.1.55w | 1 s |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_the_exchanged_residue_is_never_square_zero.py` | The consequence of Corollary 13.1.55w(a) that over F2 a square-zero exchanged residue forces separated legs | under 1 s |
+| `section_13_1_over_f2_the_pairs_with_legs_not_separated_no_other_m_in_a_box.py` | Proposition 13.1.55p(b), Theorem 13.1.55v | under 1 s |
+
+### Section 13.2, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_2_lemma_13_2_73_the_tower_of_closed_discs_and_the_normalized_traces.py` | Lemma 13.2.73, Remark 13.2.77 | 4 s |
+| `section_13_2_propositions_13_2_78_and_13_2_79_the_chart_of_the_local_model_and_the_framings_of_the_tube.py` | Propositions 13.2.78 and 13.2.79 | under 1 s |
+| `section_13_2_theorem_13_2_82_the_identities_of_the_tube_and_of_the_correspondence.py` | Lemma 13.2.81, Theorem 13.2.82 | under 1 s |
+| `section_13_2_proposition_13_2_84_the_identities_of_the_period_map.py` | Proposition 13.2.84 | 2 s |
+| `section_13_2_theorems_13_2_88_and_13_2_89_the_identities_of_the_two_legged_normal_form_and_correspondence.py` | Proposition 13.2.87, Theorems 13.2.88 and 13.2.89 | 1 s |
+| `section_13_2_proposition_13_2_91_the_identities_of_the_comparison_with_levins_model.py` | Proposition 13.2.91 | under 1 s |
+| `section_13_2_propositions_13_2_93_to_13_2_96_the_identities_of_the_chart_for_slopes_above_one.py` | Lemma 13.2.93, Propositions 13.2.94 and 13.2.96 | 1 s |
+| `section_13_2_theorem_13_2_109_the_identities_of_the_standard_trivialization_and_of_the_split_lattices.py` | Theorem 13.2.109 | under 1 s |
+| `section_13_2_proposition_13_2_110_a_constant_matrix_carries_the_framed_family_of_the_letter_3_to_the_letter_5_at_level_7.py` | Proposition 13.2.110 | 2 s |
+| `section_13_2_theorems_13_2_115_and_13_2_122_the_matrix_identities_of_the_one_leg_diagram_bounded_by_one_coroot.py` | Propositions 13.2.112 and 13.2.114, Theorem 13.2.115, Lemma 13.2.120, Theorem 13.2.122, Remark 13.2.125 | under 1 s |
+| `section_13_2_propositions_13_2_113_and_13_2_114_the_stable_lattices_at_level_9_are_the_split_ones_and_the_open_cell_is_one_orbit.py` | Propositions 13.2.113 and 13.2.114 | 50 s |
+| `section_13_2_proposition_13_2_112_the_crossings_at_levels_9_and_18_satisfy_the_hypotheses_of_lemma_13_1_111_and_split_over_o2.py` | Proposition 13.2.112 | 11 s |
+| `section_13_2_the_coweights_n_alpha_the_bounded_lattices_are_split_at_the_split_framing_object_and_form_families_at_the_others.py` | Propositions 13.2.128(iv) and 13.2.137 | 2.1 min |
+| `section_13_2_the_coweights_n_alpha_the_matrix_identities_of_the_diagram_for_a_general_bound_element.py` | The setting for 13.2.126 to 13.2.139 | 1 s |
+| `section_13_2_the_coweights_n_alpha_the_schubert_variety_and_its_cells_counted_over_f2_and_f4.py` | Proposition 13.2.126 | 22 s |
+| `section_13_2_the_coweights_n_alpha_the_cells_are_the_orbits_of_the_jet_group_of_order_2n_and_the_order_is_sharp.py` | Lemma 13.2.127 | 55 s |
+| `section_13_2_library_the_finite_chain_rings_of_witt_vectors_with_i_and_the_hermite_forms.py` | helper module | imported by `section_13_2_the_coweights_n_alpha_the_bounded_lattices_are_split_at_the_split_framing_object_and_form_families_at_the_others.py`, `section_13_2_the_coweights_n_alpha_the_schubert_variety_and_its_cells_counted_over_f2_and_f4.py`, `section_13_2_the_coweights_n_alpha_the_cells_are_the_orbits_of_the_jet_group_of_order_2n_and_the_order_is_sharp.py` |
+| `section_13_2_the_coweights_n_alpha_for_which_numbers_of_legs_an_nth_root_of_sigma_2_exists.py` | Proposition 13.2.135(v) | under 1 s |
+| `section_13_2_the_coweights_n_alpha_second_program_the_cells_counted_by_lines_and_the_stable_lattices_by_both_inclusions.py` | Proposition 13.2.126, Lemma 13.2.127, Propositions 13.2.128 and 13.2.137 | 2.0 min |
+| `section_13_2_the_twisted_period_the_identities_of_the_text_first_version.py` | None: superseded by the next program; its run did not end | more than 10 min (recorded) |
+| `section_13_2_the_twisted_period_the_identities_of_the_text_and_the_lubin_tate_series.py` | The setting for 13.2.111a to 13.2.111m, 13.2.111b, 13.2.111e, 13.2.111k and 13.2.111l | 7 s |
+| `section_13_2_the_twisted_period_second_program_the_lubin_tate_series_and_the_powers_of_pi.py` | 13.2.111e, 13.2.111l(ii) | 9 s |
+| `section_13_2_a_translation_minus_the_identity_on_the_functions_of_a_closed_disc.py` | Lemma 13.2.48a | under 1 s |
+| `section_13_2_slopes_above_one_the_constants_of_the_proof_for_every_prime.py` | Lemmas 13.2.95a and 13.2.95b, Proposition 13.2.95c | under 1 s |
+| `section_13_2_the_lubin_tate_group_the_lift_the_product_formula_and_the_formal_group.py` | For the Lubin-Tate group: the lift, the product formula and the formal group | under 1 s |
+| `section_13_2_the_translate_of_an_inverse_and_the_coinvariants_of_an_induced_module.py` | Propositions 13.2.48b(iii) and 13.2.48c | 2 s |
+| `section_13_2_slopes_above_one_second_program_the_constants_at_3_the_difference_identity_and_the_lift.py` | Lemmas 13.2.95a, 13.2.95b and 13.2.48a, Proposition 13.2.95c, and the lift for the Lubin-Tate group | under 1 s |
+
+### Section 13.4, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_4_proposition_13_4_50_the_matrix_omega_at_17_31_41_and_43_is_invertible_without_logarithms.py` | Proposition 13.4.50 | 53 s |
+| `section_13_4_proposition_13_4_51_and_lemma_13_4_52_the_sufficiency_at_68_the_orders_and_the_orbits_at_84.py` | Proposition 13.4.51, Lemma 13.4.52 | under 1 s |
+| `section_13_4_lemmas_13_4_46_and_13_4_55_the_shortest_relations_at_97_and_199_the_short_divisors_and_the_nine_sign_data.py` | Lemma 13.4.46 (part C), Lemma 13.4.55 (part D) | 4 s |
+| `section_13_4_proposition_13_4_43_the_sign_data_whose_signed_sums_split_over_the_classes_and_the_closing_pairs_they_give.py` | Proposition 13.4.43 | 27 s |
+| `section_13_4_lemma_13_4_42_the_values_of_the_trace_on_the_closing_pairs_and_the_degree_bound_on_a_relation.py` | Lemma 13.4.42; the table after Proposition 13.4.43 | 26 s |
+| `section_13_4_proposition_13_4_43_the_companion_identity_for_the_tail_gc_and_the_words_at_20_and_60.py` | Proposition 13.4.43, Lemma 13.4.56 | under 1 s |
+| `section_13_4_lemma_13_4_56_the_case_counts_of_the_rules_counted_from_their_wording.py` | Lemma 13.4.56 | 2 s |
+| `section_13_4_library_the_class_sums_and_the_exact_test_of_closing_at_an_odd_prime.py` | helper module | imported by `section_13_4_proposition_13_4_50_the_matrix_omega_at_17_31_41_and_43_is_invertible_without_logarithms.py`, `section_13_4_proposition_13_4_51_and_lemma_13_4_52_the_sufficiency_at_68_the_orders_and_the_orbits_at_84.py`, `section_13_4_proposition_13_4_43_the_sign_data_whose_signed_sums_split_over_the_classes_and_the_closing_pairs_they_give.py`, `section_13_4_lemma_13_4_42_the_values_of_the_trace_on_the_closing_pairs_and_the_degree_bound_on_a_relation.py`, `section_13_4_proposition_13_4_43_the_companion_identity_for_the_tail_gc_and_the_words_at_20_and_60.py`, `section_13_4_library_the_relations_among_the_binomials_as_an_ideal.py` |
+| `section_13_4_library_the_relations_among_the_binomials_as_an_ideal.py` | helper module | imported by `section_13_4_proposition_13_4_50_the_matrix_omega_at_17_31_41_and_43_is_invertible_without_logarithms.py` |
+| `section_13_4_proposition_13_4_45_the_shortest_relations_at_97_and_199_from_the_definitions.py` | Proposition 13.4.45 | 2 s |
+| `section_13_4_proposition_13_4_45_every_subset_of_the_classes_at_the_primes_up_to_43.py` | Proposition 13.4.45 | 39 s |
+| `section_13_4_proposition_13_4_45_at_97_the_six_relations_as_norms_to_the_field_of_eight_elements.py` | Proposition 13.4.45 | under 1 s |
+| `section_13_4_proposition_13_4_45_the_module_of_relations_at_the_odd_primes_in_a_range.py` | The paragraph after Proposition 13.4.45 on the 124 odd primes below 700 | 3-to-400 78 s; 400-to-700 10.4 min |
+| `section_13_4_proposition_13_4_45_the_module_of_relations_at_given_primes.py` | The paragraph after Proposition 13.4.45, at 433, 617 and 881 | 73 s |
+| `section_13_4_library_the_relations_over_the_galois_rings_first_version.py` | helper module | imported by `section_13_4_proposition_13_4_45_every_subset_of_the_classes_at_the_primes_up_to_43.py` |
+| `section_13_4_library_the_relations_over_the_galois_rings_with_discrete_logarithms.py` | helper module | imported by `section_13_4_proposition_13_4_45_the_module_of_relations_at_the_odd_primes_in_a_range.py` |
+| `section_13_4_library_the_relations_over_the_galois_rings_with_lifted_logarithms.py` | helper module | imported by `section_13_4_proposition_13_4_45_the_module_of_relations_at_given_primes.py` |
+| `section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes.py` | Propositions 13.4.45c and 13.4.45e(a) | 3-700 under 1 s; 4000-12000 23 s; 700-4000 2 s |
+| `section_13_4_proposition_13_4_45c_at_1051_the_relation_of_105_classes_checked_two_other_ways.py` | Proposition 13.4.45c; the table of Proposition 13.4.45e | under 1 s |
+| `section_13_4_proposition_13_4_45c_at_1051_the_module_of_relations_and_the_shortest_length.py` | Proposition 13.4.45c | 1 s |
+| `section_13_4_proposition_13_4_37_the_orbits_of_the_closing_pairs_the_invariant_rho_and_the_family_v.py` | Proposition 13.4.37(ii), the totals (the paragraph after Proposition 13.4.45g) | 7.9 min |
+| `section_13_4_proposition_13_4_45e_the_families_of_subgroups_counted_below_12000.py` | The paragraph on the families of subgroups after Proposition 13.4.45e | 4 s |
+| `section_13_4_proposition_13_4_45g_the_least_degree_of_the_equations_in_the_six_bits.py` | Proposition 13.4.45g and the paragraph after it | 23 s |
+| `section_13_4_proposition_13_4_45e_the_eleven_primes_below_12000_checked_with_sets_of_exponents.py` | Proposition 13.4.45e(a) | 40 s |
+| `section_13_4_proposition_13_4_45g_second_program_the_degree_two_statement_and_the_lucas_certificate_printed.py` | Proposition 13.4.45g; the certificate of Proposition 13.4.45c | 12 s |
+| `section_13_4_propositions_13_4_45b_and_13_4_45e_the_part_of_the_module_of_relations_at_the_small_primes.py` | Propositions 13.4.45b and 13.4.45e(b) | 1100-1700 15 s; 120-1100 7 s; 3-120 under 1 s |
+| `section_13_4_proposition_13_4_45b_at_821_the_relations_of_205_classes_and_the_module_of_relations.py` | Proposition 13.4.45b; the table of Proposition 13.4.45e | 2 s |
+| `section_13_4_proposition_13_4_45b_lucas_certificates_for_the_two_large_factors_of_2_410_minus_1.py` | Proposition 13.4.45b | 3 s |
+| `section_13_4_proposition_13_4_45e_the_relations_at_1297_1381_and_1607_checked_with_sets_of_exponents.py` | The table of Proposition 13.4.45e | under 1 s |
+| `section_13_4_proposition_13_4_45e_the_whole_module_of_relations_at_the_sixteen_primes_from_701_to_811.py` | Proposition 13.4.45e(c) | 5.0 min |
+| `section_13_4_proposition_13_4_45e_at_719_gamma_1_generates_the_multiplicative_group.py` | Proposition 13.4.45e(c), at 719 | 8 s |
+| `section_13_4_proposition_13_4_45e_the_order_of_gamma_1_at_821_and_lucas_certificates.py` | Proposition 13.4.45e, the certificates at 821 and 1051 | 4 s |
+| `section_13_4_proposition_13_4_45e_lucas_certificates_for_the_large_factors_from_701_to_811.py` | Proposition 13.4.45e, the certificates in (c) | 3.6 min |
+| `section_13_4_proposition_13_4_45e_the_lucas_certificates_checked_with_products.py` | Proposition 13.4.45e, the certificates | 42 s |
+| `section_13_4_proposition_13_4_45g_the_degree_two_statement_against_random_subsets_of_the_affine_hull.py` | The paragraph after Proposition 13.4.45g | 10 s |
+| `section_13_4_propositions_13_4_45k_to_13_4_45p_the_identities_checked_as_polynomial_identities.py` | Propositions 13.4.45k and 13.4.45l and the closed forms before Proposition 13.4.45p | 2 s |
+| `section_13_4_propositions_13_4_45h_and_13_4_45p_the_five_levels_which_moduli_decide_closing.py` | Propositions 13.4.45h and 13.4.45p | 3.1 min |
+| `section_13_4_proposition_13_4_45p_the_moment_systems_in_the_signed_classes.py` | Proposition 13.4.45p | at 29 and 31 2.1 min; without arguments 31 s |
+| `section_13_4_proposition_13_4_45p_the_equations_in_the_six_signs_on_every_placement.py` | The equations in the six signs after Proposition 13.4.45p | 16 s |
+| `section_13_4_proposition_13_4_45h_every_modulus_at_once_by_the_gcd_of_the_differences.py` | Proposition 13.4.45h | 22 s |
+| `section_13_4_the_octave_product_on_the_hexagon_every_partition_and_the_steps_of_the_hand_proof.py` | Lemma 13.4.43c, Theorem 13.4.43d | 4 s |
+| `section_13_4_the_octave_product_the_closing_pairs_at_the_five_primes_by_conjugates_with_tail_and_branch.py` | Proposition 13.4.43f, and the closing pairs at the five primes by conjugates, with tail and branch | 20 s |
+| `section_13_4_the_octave_product_level_68_the_field_of_sixteen_elements_and_the_eight_multisets.py` | Necessity at the level 68: the field of sixteen elements and the eight multisets | 1 s |
+| `section_13_4_the_octave_product_the_values_31_33_63_and_65_the_admissible_multisets_and_every_pair_on_them.py` | The values 31, 33, 63 and 65: the admissible multisets and every pair on them | 2.0 min |
+| `section_13_4_the_octave_product_the_levels_36_60_and_84_every_pair_on_unit_classes_at_9_15_and_21.py` | The computation at 36, 60 and 84 after Proposition 13.4.43i | 19 s |
+| `section_13_4_the_octave_product_the_words_at_36_60_and_84_from_the_matrices_screened_and_decided_exactly.py` | The computation at 36, 60 and 84 after Proposition 13.4.43i | 6 s |
+| `section_13_4_the_octave_product_level_20_the_two_equations_on_two_blocks_of_three_and_the_count_298.py` | Proposition 13.4.43h(iii) | under 1 s |
+| `section_13_4_the_octave_product_level_20_every_formula_of_the_hand_solution_on_the_three_arrangements.py` | Proposition 13.4.43i | under 1 s |
+| `section_13_4_the_octave_product_second_program_against_the_free_trace_on_all_203_divisions.py` | Lemma 13.4.43c, Theorem 13.4.43d | 3 s |
+| `section_13_4_the_octave_product_second_program_the_pairs_at_17_31_33_63_and_65_by_parity_classes_and_squaring.py` | The pairs at 17, 31, 33, 63 and 65, by parity classes and squaring | at 31 33 63 and 65 48 s; at 5 and 17 under 1 s; at 7 11 and 13 1 s |
+| `section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_from_the_matrices.py` | The counts at 20 and 68 | level 20 43 s; level 68 6.5 min |
+| `section_13_4_the_octave_product_second_program_the_arrangements_at_5_9_and_15_and_the_steps_at_31_and_65.py` | Propositions 13.4.43g to 13.4.43i, and the steps at 31 and 65 | 7 s |
+| `section_13_4_the_octave_product_second_program_every_six_tuple_at_one_level_with_a_fast_exact_stage.py` | The counts at 20 and 132 | level 132 4.0 min; level 20 2 s |
+| `section_13_4_proposition_13_4_45g_which_sets_of_points_of_f2_6_are_cut_out_in_degree_two.py` | Proposition 13.4.45g and the paragraph after it | 14 s |
+| `section_13_4_the_octave_product_the_steps_of_the_derivations_at_60_36_and_20.py` | Propositions 13.4.43g to 13.4.43i | under 1 s |
+
+### Section 13.5, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_5_theorem_13_5_1_at_every_odd_level_the_torus_twist_restricts_to_the_twist_of_the_division.py` | Theorem 13.5.1 | 1 s |
+| `section_13_5_theorem_13_5_1_the_exponent_classes_and_the_restrictions_of_the_torus_twist_at_levels_7_9_14_18.py` | Theorem 13.5.1 | 30 s |
+| `section_13_5_lemmas_13_5_2_to_13_5_4_the_twists_over_psi_p_that_commute_with_the_torus_twist_as_a_finite_linear_system.py` | Lemmas 13.5.2 to 13.5.4 | 7 s |
+| `section_13_5_library_the_cyclotomic_fields_and_the_laurent_ring_of_the_torus.py` | helper module | imported by `section_13_5_theorem_13_5_1_at_every_odd_level_the_torus_twist_restricts_to_the_twist_of_the_division.py`, `section_13_5_theorem_13_5_1_the_exponent_classes_and_the_restrictions_of_the_torus_twist_at_levels_7_9_14_18.py`, `section_13_5_lemmas_13_5_2_to_13_5_4_the_twists_over_psi_p_that_commute_with_the_torus_twist_as_a_finite_linear_system.py` |
+
+### Section 13.6, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_6_theorem_13_6_5_the_mirror_quotient_joins_the_levels_seven_and_nine_over_two.py` | Proposition 13.6.2, Theorem 13.6.5, Proposition 13.6.7 | 5 s |
+| `section_13_6_propositions_13_6_6_to_13_6_9_the_labellings_the_pairs_of_levels_and_the_third_turn_as_an_elementary_modification.py` | Propositions 13.6.6, 13.6.8 and 13.6.9; the facts that join the two levels | under 1 s |
+| `section_13_6_theorem_13_6_16_the_third_turns_on_lines_and_the_split_lift_on_the_perfected_torus.py` | Lemma 13.6.10, Theorem 13.6.16 | 11.7 min |
+| `section_13_6_theorem_13_6_5_the_mirror_quotient_identity_and_its_census_at_the_prime_2.py` | The census of the mirror quotient after Proposition 13.6.9, for Theorem 13.6.5 | without arguments 3 s; to-511 20 s |
+| `section_13_6_theorem_13_6_5_the_same_census_at_the_odd_primes.py` | The census at the odd primes after Proposition 13.6.9, for Theorem 13.6.5 | 14 s |
+| `section_13_6_lemma_13_6_18_the_commuting_twists_over_a_second_frobenius_and_the_two_levels_as_disjoint_subschemes.py` | Lemma 13.6.18, Theorem 13.6.19 | 11 s |
+| `section_13_6_lemma_13_6_18_the_commuting_twists_for_all_sixteen_third_turn_matrices.py` | Lemma 13.6.18 | 82 s |
+
+### Section 13.7, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_7_theorem_13_7_7_the_degrees_of_the_levels_the_frobenius_loci_and_the_predictions.py` | Theorem 13.7.7, Proposition 13.7.16 | under 1 s |
+| `section_13_7_theorems_13_7_10_and_13_7_12_the_fibres_at_the_levels_7_and_9_against_the_published_matrices.py` | Theorems 13.7.10 and 13.7.12; Proposition 13.9.6(iv) (13.7, 13.9) | 2.3 min |
+| `section_13_7_theorem_13_7_14_the_least_displacement_at_the_levels_5_to_21_and_the_two_counts_to_99.py` | Theorem 13.7.14, Proposition 13.7.16(iv) | 2 s |
+
+### Section 13.9, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_9_the_data_of_definition_d_at_the_level_points.py` | The finite identities of Section 13.9 | 12 s |
+| `section_13_9_library_exact_arithmetic_in_q_zeta_4n_and_a_quadratic_extension.py` | helper module | imported by `section_13_9_the_data_of_definition_d_at_the_level_points.py` |
+
+### Section 13.10, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_10_the_trace_of_the_step_at_several_levels_and_whether_it_is_rational.py` | The paragraph on hypothesis (H3) before Lemma 13.10.1 | 5 s |
+| `section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py` | Lemma 13.10.3, Theorem 13.10.13 and the cases computed (module of the program of the trace) | level 03 exponent 05 degree 1 under 1 s; level 03 exponent 05 degree minus 1 under 1 s; level 07 exponent 03 degree 2 1 s; level 07 exponent 05 degree minus 2 1 s; level 07 exponent 09 degree 1 1 s; level 07 exponent 13 no degree under 1 s; level 09 exponent 05 degree minus 1 1 s; level 11 exponent 07 degree 3 7 s; level 11 exponent 07 degree minus 7 momenta 1 to 5 6 s; level 11 exponent 101 degree 1 3 s; level 11 exponent 227 degree 3 7 s; level 13 exponent 07 degree minus 1 5 s; level 15 exponent 17 degree 1 4 s; level 17 exponent 03 degree minus 2 15 s; level 31 exponent 03 degree minus 6 momenta 1 to 3 21 s |
+| `section_13_10_library_the_ring_z_zeta_4n_exactly_and_modulo_a_power_of_two.py` | helper module | imported by `section_13_10_the_trace_of_the_step_at_several_levels_and_whether_it_is_rational.py`, `section_13_10_theorem_13_10_13_the_family_of_a_degree_at_one_admissible_level.py` |
+
+### Section 13.11, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py` | Lemma 13.11.1, Propositions 13.11.2 and 13.11.15 | without arguments 60 s; pilot 9 s |
+| `section_13_11_the_hermitian_form_where_the_leg_moves_the_lift_with_the_conjugate_pair_of_legs_and_the_unit_legs.py` | Propositions 13.11.15(v) and 13.11.17 | 54 s |
+| `section_13_11_the_hermitian_form_where_the_leg_moves_the_truncations_of_the_infinite_product_for_one_leg.py` | Proposition 13.11.10, Example 13.11.12 | under 1 s |
+| `section_13_11_library_the_field_q_zeta_4n_with_a_square_root_and_its_involution.py` | helper module | imported by `section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py`, `section_13_11_the_hermitian_form_where_the_leg_moves_the_lift_with_the_conjugate_pair_of_legs_and_the_unit_legs.py` |
+| `section_13_11_the_hermitian_form_where_the_leg_moves_second_program_the_product_of_the_conjugates_at_every_leg_of_the_level_frames.py` | Proposition 13.11.15(v) | under 1 s |
+| `section_13_11_the_kept_forms_over_the_series_ring_at_level_9.py` | Proposition 13.11.17e(ii) and (iii) | to order 2 52 s; to order 8 9.1 min |
+| `section_13_11_the_involution_at_the_levels_7_and_9.py` | Proposition 13.11.17f | under 1 s |
+| `section_13_11_both_orientations_keep_the_torus_form_at_the_level.py` | Proposition 13.11.17b, at the level | 2.3 min |
+| `section_13_11_library_the_field_q_i_zeta_n_in_exact_arithmetic.py` | helper module | imported by `section_13_11_the_kept_forms_over_the_series_ring_at_level_9.py`, `section_13_11_both_orientations_keep_the_torus_form_at_the_level.py`, `section_13_11_the_involution_exchanges_the_two_orientations.py`, `section_13_11_library_the_level_model_and_its_products_with_the_involutions.py` |
+| `section_13_11_the_two_orientations_and_their_mixtures_at_the_four_pairs.py` | Theorem 13.11.17i(ii), Corollary 13.11.17j, Propositions 13.11.17l and 13.11.17n | 4.2 min |
+| `section_13_11_the_split_twists_indexed_by_idempotents.py` | Theorems 13.11.17i, 13.11.17m and 13.11.17u | 39 s |
+| `section_13_11_library_the_level_model_and_its_products_with_the_involutions.py` | helper module | imported by `section_13_11_the_two_orientations_and_their_mixtures_at_the_four_pairs.py`, `section_13_11_the_split_twists_indexed_by_idempotents.py` |
+
+### Section 13.12, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_13_12_a_base_over_the_integers_the_solutions_of_bounded_degree_of_the_cocycle_identity_on_the_torus.py` | Theorem 13.12.8, Corollary 13.12.9 (the enumerations) | 32 s |
+| `section_13_12_a_base_over_the_integers_the_two_sided_formal_solutions_and_two_other_matrices_on_the_torus.py` | Propositions 13.12.11(iv) and 13.12.15 (the enumerations) | 38 s |
+| `section_13_12_a_base_over_the_integers_commuting_twists_with_a_leg_over_an_odd_prime_at_the_levels_7_and_9.py` | Proposition 13.12.12(i), (iii) and (iv) | 6 s |
+| `section_13_12_a_base_over_the_integers_unitary_commuting_twists_with_a_leg_over_an_odd_prime_at_the_levels_7_and_9.py` | Proposition 13.12.12 | 4 s |
+| `section_13_12_a_base_over_the_integers_the_two_sided_formal_solutions_for_the_exponents_and_units_of_the_walk.py` | Proposition 13.12.11(iv) (the enumerations) | 13 s |
+| `section_13_12_a_base_over_the_integers_one_endomorphism_of_the_line_that_lifts_the_frobenius_at_two_primes.py` | Proposition 13.12.13(iv) | under 1 s |
+| `section_13_12_a_base_over_the_integers_second_program_the_cocycle_identity_for_the_walk.py` | Theorem 13.12.8, Corollary 13.12.10 | 6 s |
+| `section_13_12_a_base_over_the_integers_the_positions_of_the_leg_on_the_frame_of_the_perfection_of_f_p_a.py` | Proposition 13.12.13(iv) | under 1 s |
+| `section_13_12_the_cycles_of_doubling_at_the_levels_7_and_9.py` | The paragraphs before Lemma 13.12.15a on the classes of the units and the cycles of doubling | under 1 s |
+
+### Section 14.4, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_14_4_the_systems_of_weights_that_write_the_count_weights_to_40.py` | None: the enumeration of Corollary 14.4e to the weight 40, which did not end; the next program makes it to 20 | stopped at 180 s (recorded) |
+| `section_14_4_the_systems_of_weights_that_write_the_count_weights_to_20.py` | Corollary 14.4e, on the 424,995 systems of one to four weights at most 20 | 40 s |
+| `section_14_4_the_places_a_count_needs_are_the_powers_of_two.py` | Theorem 14.4b and Corollary 14.4c, with every bound 1 | under 1 s |
+| `section_14_4_the_places_a_count_needs_with_a_multiplicity_or_a_sign.py` | Theorem 14.4b with one bound d, and Remark 14.4d | 2 s |
+| `section_14_4_the_places_of_a_count_with_a_bound_for_each_weight.py` | Definition 14.4a, Theorem 14.4b and Corollary 14.4c, with a bound for each weight | 3 s |
+| `section_14_4_the_places_of_a_count_second_program_with_the_numerals_built_explicitly.py` | Definition 14.4a, Theorem 14.4b and Remark 14.4d, by a second program | 11 s |
+| `section_14_4_the_sevenths_are_a_field_with_one_element_in_the_register_of_six_places.py` | Definitions 14.4g and 14.4h, Theorem 14.4i, Theorem 14.4j by the survey at one to eight places, Remark 14.4l | under 1 s |
+| `section_14_4_the_least_places_with_a_field_with_one_element_by_base.py` | Remark 14.4k for the bases 2 to 12; its entry for base ten is Theorem 14.4j; the case of eighteen places in Remark 14.4l | under 1 s |
+| `section_14_4_the_sevenths_are_a_field_with_one_element_second_program.py` | Definitions 14.4g and 14.4h, Theorems 14.4i and 14.4j, Remarks 14.4k and 14.4l, by a second program | 2 s |
+
+### Section 14.8, version 9
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `section_14_8_a_stroke_without_a_crossing_on_the_torus_that_fails_u_prime.py` | The paragraph on P5 after Proposition F3 | 2 s |
+| `section_14_8_the_premises_left_out_with_the_polygon_admitted.py` | The row of the table of the chain on one closure and nothing else | 12 s |
+| `section_14_8_every_drawing_in_one_stroke_under_u_prime_has_a_torus_embedding_without_a_crossing.py` | Proposition F3(b), second engine | 118 s |
+| `section_14_8_the_alternation_in_place_of_u_prime_and_the_shape_of_the_least_figures_without_s.py` | The paragraph after Proposition F1 | under 1 s |
+| `section_14_8_the_one_stroke_with_every_switch_open_alternates_arcs_and_chords_and_what_that_adds.py` | Proposition F1 and the two paragraphs after it; link 22 | 31 s |
+| `section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py` | Propositions F2 and F3(a) | 3.4 min |
+| `section_14_8_tests_of_the_three_results_as_premises_of_theorem_2_27.py` | Proposition F3(b); the table of the eighteen classes | 2 s |
+| `section_14_8_the_parts_read_from_the_graph_a_torus_premise_and_one_segment_removed.py` | Proposition F2(b) and (c); the table of the eighteen classes; the two differences between A and B | 6.5 min |
+| `section_14_8_the_readings_of_the_graph_on_twelve_fifteen_and_eighteen_marks.py` | The paragraph on the two differences between A and B, beyond nine marks | 18 s |
+| `section_14_8_the_torus_drawings_on_which_the_open_stroke_crosses_at_no_mark_data.py` | Section 14.8.4, the two embeddings and their positions | 2 s |
+| `section_14_8_draw_the_two_torus_drawings.py` | Section 14.8.4, the two figures | 16 s |
+| `section_14_8_library_the_drawings_of_definitions_2_1_and_2_2_on_a_second_engine.py` | helper module | imported by `section_14_8_the_one_stroke_with_every_switch_open_alternates_arcs_and_chords_and_what_that_adds.py`, `section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py`, `section_14_8_tests_of_the_three_results_as_premises_of_theorem_2_27.py`, `section_14_8_the_parts_read_from_the_graph_a_torus_premise_and_one_segment_removed.py`, `section_14_8_the_readings_of_the_graph_on_twelve_fifteen_and_eighteen_marks.py`, `section_14_8_the_torus_drawings_on_which_the_open_stroke_crosses_at_no_mark_data.py`, `section_14_8_library_the_rotation_systems_the_faces_the_classes_and_the_flat_torus_coordinates.py` |
+| `section_14_8_library_the_rotation_systems_the_faces_the_classes_and_the_flat_torus_coordinates.py` | helper module | imported by `section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py`, `section_14_8_tests_of_the_three_results_as_premises_of_theorem_2_27.py`, `section_14_8_the_parts_read_from_the_graph_a_torus_premise_and_one_segment_removed.py`, `section_14_8_the_torus_drawings_on_which_the_open_stroke_crosses_at_no_mark_data.py` |
+| `section_14_8_every_rotation_system_of_a_drawing_on_nine_marks.c` | Proposition F2 (C program, run by the program of the genus) | 86 to 87 s (inside the genus program) |
+| `section_14_8_the_most_faces_with_one_segment_removed.c` | Proposition F2(b) (C program) | 8.3 min in one process (recorded 3.3 min in four processes, 11.7 min of cpu) |
+
+### Listed apart: `the_two_orientations_the_leg_one_and_the_scalar_multiples/`
+
+Three independent programs, in a folder named for what they check: that the involution exchanges the two orientations of the
+lift; that at the leg 1 of the level 7 the twist from an exchanged idempotent is not the lifted twist; and the scalar
+multiples of the twist of the walk against the bound by coroots. The text does not name them. The archive keeps every program
+on whose output a statement of the paper, or its check, rests.
+
+| Program | Statements checked | Runtime |
+|---|---|---|
+| `the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_12_the_scalar_multiples_of_the_twist_of_the_walk_and_the_coroot_bound.py` | The paragraph on the twists 3 Theta and x Theta after Theorem 13.12.15b | 2 s |
+| `the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_11_the_involution_exchanges_the_two_orientations.py` | Corollary 13.11.17j, and the integer facts of Proposition 13.11.17f | 101 s |
+| `the_two_orientations_the_leg_one_and_the_scalar_multiples/section_13_11_the_twist_from_an_exchanged_idempotent_is_not_the_lifted_twist_at_the_leg_one_at_level_7.py` | Proposition 13.11.17o(ii) | under 1 s |
+
 ## Long runs
 
 The following runs were made once, in full, on the machine above, and were not repeated for this folder. The table gives
@@ -1197,7 +1627,7 @@ added last, described under What exit status 0 means:
 
 | Program | Run | Recorded runtime | Runtime here |
 |---|---|---|---|
-| `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_search_runs.py` | in full | 20.4 min | 20.0 min |
+| `section_2_9_lemma_2_23_the_fewest_crossings_on_nine_to_eighteen_marks_against_the_searches.py` | in full | 20.4 min | 20.0 min |
 | `section_2_9_the_exchange_description_on_eighteen_marks.py` | in full | 18.0 min | 18.1 min |
 | `section_2_9_exchanges_of_four_chords_at_the_ends_of_the_descents_on_eighteen_marks.py` | in full | 13.5 min | 13.4 min |
 | `section_13_1_the_determinant_of_the_linear_system_is_delta_to_the_eighth.py` | in full | 7.5 min | 11.0 min |
@@ -1251,7 +1681,7 @@ The second programs of version 6:
 - `section_2_second_program_the_figure_at_nine_marks.py`
 - `section_2_second_program_the_crossings_and_the_dedekind_sums_in_whole_numbers.py`
 - `sections_4_5_second_program_the_step_on_andersons_motive.py`
-- `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py`
+- `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py`
 - `sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py`
 - `section_7_second_program_theorem_7_5_at_every_level.py`
 - `section_7_second_program_theorem_7_6_the_closing_levels_at_every_level.py`
@@ -1337,7 +1767,7 @@ described above.
 
 Each row of the table in Section 15 of the paper, with the programs that check it. The rows of Section 2.9 were added in
 version 8; the programs of the other statements added in version 8, in Sections 9, 13 and 14, are listed under
-Programs and runtimes.
+Programs and runtimes, and those of the statements added in version 9 under Programs added in version 9.
 
 | Statement (row of Section 15) | Programs | Coverage |
 | Lemma 2.4 | `section_2_second_program_the_statements_of_the_figure.py`, `section_2_second_program_the_least_circle_and_the_complete_figures.py` | covered |
@@ -1357,15 +1787,15 @@ Programs and runtimes.
 | Lemmas 2.19 and 2.20, Theorems 2.21 and 2.22 | `section_2_the_crossings_of_a_step_in_dedekind_sums_and_the_fewest_at_every_prime.py`, `section_2_second_program_the_crossings_and_the_dedekind_sums_in_whole_numbers.py` | covered |
 | Remark 4.2 | `sections_4_5_second_program_the_step_on_andersons_motive.py` | covered; the Carlitz module is computed at every irreducible P of degree 1 to 6, t^2 + t + 1 among them |
 | Proposition 5.2 | `section_5_the_rank_two_drinfeld_modules_counted_by_degree.py`, `sections_4_5_second_program_the_step_on_andersons_motive.py` | covered |
-| Proposition 6.3 | `sections_6_to_11_the_statements_in_exact_arithmetic.py`, `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py`, `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py`, `section_11_the_ring_of_nine_and_the_levels_with_six_units.py` | covered |
-| Proposition 6.4 | `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py`, `section_6_the_frame_classes_and_their_axes.py`, `sections_6_to_11_the_statements_in_exact_arithmetic.py` | covered |
-| Proposition 6.5 | `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py`, `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py` | covered |
+| Proposition 6.3 | `sections_6_to_11_the_statements_in_exact_arithmetic.py`, `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py`, `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py`, `section_11_the_ring_of_nine_and_the_levels_with_six_units.py` | covered |
+| Proposition 6.4 | `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py`, `section_6_the_frame_classes_and_their_axes.py`, `sections_6_to_11_the_statements_in_exact_arithmetic.py` | covered |
+| Proposition 6.5 | `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py`, `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py` | covered |
 | Lemma 6.6 | `sections_6_7_the_closing_tuples_and_the_sign_of_the_step.py`, `sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py`, `section_11_the_frobenius_at_the_ramified_prime_at_the_four_levels.py` | covered |
 | Proposition 6.8 | `section_6_the_twist_has_no_leg_above_an_odd_prime_at_any_level.py` | covered |
 | Theorem 7.1 | `sections_6_to_11_the_statements_in_exact_arithmetic.py`, `sections_7_8_the_frame_table_the_units_over_2_and_level_13_in_exact_arithmetic.py`, `section_7_second_program_the_trace_formula_on_the_step_matrices.py` | covered; the second program checks the identity for each of the sixteen elements of SU(2) over the eight third turns, and the step's twelve matrices against 4e1 - e3 modulo a prime for every triple of units and every third turn at the eleven closing levels and at 13 |
 | Corollary 7.2 | `sections_6_to_11_the_statements_in_exact_arithmetic.py`, `section_11_the_ring_of_nine_and_the_levels_with_six_units.py` | covered |
 | Theorem 7.3 | `section_7_the_converse_of_theorem_7_3_by_two_counts_of_signed_sums.py`, `section_7_second_program_theorem_7_3_for_the_sixteen_matrices_by_images_modulo_a_prime.py`, `sections_6_7_the_closing_tuples_and_the_sign_of_the_step.py`, `sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py` | covered |
-| Proposition 7.4 | `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py`, `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py` | covered |
+| Proposition 7.4 | `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py`, `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py` | covered |
 | Theorem 7.5 | `section_7_second_program_theorem_7_5_at_every_level.py`, `section_7_the_exact_sweep_of_the_whole_number_trace_and_the_closures.py`, `section_7_the_whole_number_trace_on_three_pairs_of_units.py`, `section_9_second_program_the_chart_and_the_sweep_of_the_trace.py`, `sections_6_to_11_the_statements_in_exact_arithmetic.py`; the Lean proof in `absolute-shtuka-lean.zip` | covered at every level: the exhaustion of Step 6 over the 805,080 triples of the 42 candidate levels, in Z[zeta_N] and by images modulo a prime; the second exhaustion over 375,172,559 triples at the 132 further levels; every level from 3 to 2000 and level 2520 |
 | Theorem 7.6 | `section_7_second_program_theorem_7_6_the_closing_levels_at_every_level.py`, `section_7_the_exact_sweep_of_the_whole_number_trace_and_the_closures.py`, `sections_6_7_the_closing_tuples_and_the_sign_of_the_step.py`, `sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py`; the Lean proof in `absolute-shtuka-lean.zip` | covered at every level: the exhaustion of Step 7 over 69,077, 389 and 14 words at the levels dividing 2520, 840 and 120, by images modulo a prime and in Z[zeta_N]; every level from 3 to 2000 |
 | Theorem 7.7 | `sections_7_8_the_frame_table_the_units_over_2_and_level_13_in_exact_arithmetic.py`, `sections_6_to_11_the_statements_in_exact_arithmetic.py`, `section_7_the_frame_classes_the_levels_to_400_and_the_weight.py` | covered; (a) in F_2[x] at the 594 pairs, see below |
@@ -1429,6 +1859,21 @@ are copies and keep their own labels. The labels correspond to the statements of
 | `foundations_battery` | four programs of Section 2.9 on V and `section_14_4_the_turns_alone_and_the_lines_that_all_six_maps_keep.py` | the module name under which they import the battery of Section 14.4, `section_14_4_theorem_14_3_without_a_count_the_records_of_the_returns_and_the_single_field.py` |
 | `Theorem 1`; Results 1, 2, 7 and 8 and Results 47 to 60; `Result P5.5`; the file names of notes | the battery of Section 14.4, `section_14_4_library_the_crossings_of_the_line_stated_as_a_description.py`, `section_14_4_library_the_premise_ledger_and_its_count.py`, and the four notes in `data/section_14_4_the_notes_that_the_twelfth_test_reads/` | the statements of the four notes, which the twelfth test of the battery finds in place and the two helper modules read, under the labels of the notes |
 
+## Working labels of the files added in version 9
+
+The docstrings of the programs added in version 9 name the statements they check by the paper's numbering. A few labels
+remain in docstrings, printed lines and code. They correspond to the statements of the paper as follows.
+
+| Label | Where it occurs | Program or statement |
+|---|---|---|
+| `Definition 6.1`, `Definition 6.2` | the docstrings and outputs of the programs of Theorem 13.5.1, and the docstring of the program of the data of Definition D | Definitions 6.1 and 6.2 of the paper (Section 6), as printed |
+| `Proposition F1`, `F2`, `F3(a)`, `F3 (b)`; `B2`, `B3` | the docstrings of three programs of Section 14.8; `B2` and `B3` are printed by `section_14_8_the_genus_and_the_torus_drawings_of_the_figure_and_of_the_seventy_drawings_with_the_triangle.py` | F1, F2 and F3 of Section 14.8, as printed; `B2` is Proposition F2 and `B3` is Proposition F3(a) |
+| `R1`, `R2`, `R3`, `R4` | the docstring and printed lines of `section_13_11_the_two_orientations_and_their_mixtures_at_the_four_pairs.py` | R1 and R2 are Corollary 13.11.17j, R3 is Proposition 13.11.17l, R4 is Proposition 13.11.17n |
+| `C4`, `C1''` | printed lines of `section_13_11_the_hermitian_form_where_the_leg_moves_the_level_points_the_four_equations_and_two_examples.py` | the two examples of Proposition 13.11.15(iii) and (iv): `C4` the one with w = c(alpha)/alpha, `C1''` the one with u = zeta_N^e |
+| `B-3`, `B-4` | the docstring and printed lines of the program of the two-sided formal solutions in Section 13.12 | two other matrices, for comparison, which the docstring defines |
+| `r4_o_definitions` | one line of the code of `section_13_1_the_family_for_the_letter_5_at_level_7_through_the_inverse_twist.py` | the module name under which it runs the definitions of the program of the leg space over the integers |
+| `e4_enumerate`, `EXCHANGE-SUBSETS-TRIED` | the usage line and a printed line of `section_2_9_proposition_2_31_every_admissible_line_on_eighteen_marks_and_its_least_exchange.c` | the name of the compiled enumeration of Proposition 2.31, and the numbers of pairs, triples and quadruples of exchanges that it tried |
+
 ## How the computations of Section 7 are made exact
 
 - **Theorem 7.3.** `section_7_the_converse_of_theorem_7_3_by_two_counts_of_signed_sums.py` checks each step of the proof: the 64 weights of Step 1 from the matrix entries and the trace formula as an identity of Laurent polynomials in six variables, for each of the sixteen matrices; the sum of Step 2 against the trace, term by term, as sums of powers of eta with Gaussian integer coefficients, for every tuple at the four levels and each matrix; and each part of Steps 3 and 4 on every tuple it treats, in integers modulo 7 and 9. `section_7_second_program_theorem_7_3_for_the_sixteen_matrices_by_images_modulo_a_prime.py` decides every word at the four levels for each of the sixteen matrices without the proof, by the images of T at every unit of L = lcm(2N, 4) modulo a prime l = 1 (mod 252) below 2^30, with numpy int64 arithmetic; the criterion of the program for Theorem 7.5 below, applied to T^2 - D with D the common image, gives both verdicts exactly.
@@ -1449,7 +1894,7 @@ Every statement in the coverage table has an exact check in the package. The fol
 floating point, with the tolerances given; each entry names the programs that check the same statement exactly.
 
 - Proposition 2.15: the position of the middle crossing, 1/(2 cos 20 degrees) of the radius (`section_2_second_program_the_figure_at_nine_marks.py`, `section_2_second_program_the_statements_of_the_figure.py`, `section_2_second_program_the_switches_the_premises_and_the_middle.py`); its exact value is checked in `section_2_second_program_the_complete_figures_and_the_premises.py`.
-- Proposition 6.4: the axes of the 24 rotations of the cube are classified in floating point at 1e-9 in `section_6_the_frame_classes_and_their_axes.py`; `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_rivals.py` checks the statement with the frames as signed permutation matrices in integer arithmetic.
+- Proposition 6.4: the axes of the 24 rotations of the cube are classified in floating point at 1e-9 in `section_6_the_frame_classes_and_their_axes.py`; `sections_6_7_second_program_the_admitted_levels_the_frames_and_the_cases_that_fail_one_clause.py` checks the statement with the frames as signed permutation matrices in integer arithmetic.
 - Theorem 7.5 and Section 8: floating-point screens over all embeddings, at 1e-7 to level 300 (`section_9_second_program_the_chart_and_the_sweep_of_the_trace.py`) and at 1e-9 for every N and b to 200 (`section_8_the_division_writes_the_walk.py`). Exact: `section_7_the_exact_sweep_of_the_whole_number_trace_and_the_closures.py` at every level to 2000 and at 2520, and `section_7_the_whole_number_trace_on_three_pairs_of_units.py`. The six-letter divisions with complement halves are among the words `section_7_the_exact_sweep_of_the_whole_number_trace_and_the_closures.py` decides, since their momenta a, ab, ab^2 lie on three distinct pairs.
 - Theorem 7.6: kappa = 175 at level 28 and 3 at level 36, at 1e-9 with invariance under every unit (`sections_6_to_8_second_program_the_number_side_in_exact_arithmetic.py`). Exact: `section_7_the_exact_sweep_of_the_whole_number_trace_and_the_closures.py`.
 - Theorem 7.7(a): the values Phi_n(-1), formed as products of complex numbers and checked to be odd whole numbers at 1e-6 (`section_7_the_frame_classes_the_levels_to_400_and_the_weight.py`). Exact: `sections_7_8_the_frame_table_the_units_over_2_and_level_13_in_exact_arithmetic.py`.

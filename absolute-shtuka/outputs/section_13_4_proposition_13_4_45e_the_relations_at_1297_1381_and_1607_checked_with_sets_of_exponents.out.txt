@@ -1,0 +1,8 @@
+p=1297 f=324 g=2 l=5: least digits of k*M/l is 162 (k=1; all values [162]); the 162 classes have product 1: True; N_q(gamma_1) = 1 for q | f: [(2, False), (3, False)]; PASS
+p=1381 f=690 g=1 l=151: least digits of k*M/l is 230 (k=1; all values [230, 276, 322, 368, 414, 460]); the 230 classes have product 1: True; N_q(gamma_1) = 1 for q | f: [(2, False), (3, False), (5, False), (23, False)]; PASS
+p=1607 f=803 g=1 l=23: least digits of k*M/l is 292 (k=1; all values [292, 511]); the 292 classes have product 1: True; N_q(gamma_1) = 1 for q | f: [(11, False), (73, False)]; PASS
+RESULT: PASS
+real 0.35
+user 0.30
+sys 0.01
+exit 0

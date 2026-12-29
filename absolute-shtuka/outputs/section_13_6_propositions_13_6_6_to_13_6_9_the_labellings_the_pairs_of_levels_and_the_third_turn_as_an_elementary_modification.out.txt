@@ -1,0 +1,16 @@
+Section 1. The digits
+Section 2. The 720 bijections
+  one exchange: 54  with the exchange (4 5): 18
+Section 3. The mirror quotient on labels, in F_64 = F_2[w]/(w^6 + w^3 + 1)
+  bijections covering kappa: 8  by number of mirror exchanges: {1: 6, 3: 2}
+Section 4. Pairs of odd levels up to 99
+  legs of N1 are points over the residue field of N2 (ord N1 divides ord N2): 316 of 2352 ordered pairs
+  and the map is the quotient by a Frobenius power equal to the mirror of N2: 27 pairs; with N1 = 7: [(7, 9)]
+  two cycles of length f at N1, one of length 2f at N2 (one exchange for some bijection): [(7, 9), (21, 13), (33, 25), (57, 37), (77, 61), (99, 61)]
+Section 5. The turning unit as an elementary modification at t = pi
+  third-turn matrices with F O^2 = M1(pi) O^2: 8 of 16;  values of l = F21/F11 (re, im): {(0, 1): 4, (-1, 0): 4, (1, 0): 4, (0, -1): 4}
+CHECKS: 34  FAILS: 0
+real 0.24
+user 0.17
+sys 0.01
+exit 0

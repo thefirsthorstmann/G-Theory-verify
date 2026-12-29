@@ -1,0 +1,7 @@
+b* polynomial, by the formulas of Lemma 13.1.55d(c): {'1': 1022, 's': 512, 's+1': 512, 's(s+1)': 256}
+predicted by Proposition 13.1.55p(b):                {'1': 1022, 's': 512, 's+1': 512, 's(s+1)': 256}
+pairs with Y* square-zero: 0
+real 0.18
+user 0.16
+sys 0.01
+exit 0

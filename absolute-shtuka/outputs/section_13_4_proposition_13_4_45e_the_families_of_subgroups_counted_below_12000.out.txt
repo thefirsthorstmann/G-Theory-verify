@@ -1,0 +1,16 @@
+certificates read from the outputs of section_13_4_propositions_13_4_45c_and_13_4_45e_the_products_over_the_subgroups_of_the_classes: [(1051, (175, 3, 5)), (1831, (305, 3, 5)), (2801, (700, 2, 5)), (3697, (924, 2, 3)), (3769, (942, 2, 3)), (4441, (1110, 2, 3)), (5281, (1320, 2, 3)), (7297, (1824, 2, 3)), (8737, (2184, 2, 3)), (10321, (2580, 2, 3)), (11833, (2958, 2, 3))]
+
+family (g, index k): number of primes below 12000, expected number under the even spread, primes with a relation
+  g=2 k=3 e'=3: 53 primes, expected 7.57, found 8 [3697, 3769, 4441, 5281, 7297, 8737, 10321, 11833]
+  g=2 k=5 e'=5: 25 primes, expected 0.81, found 1 [2801]
+  g=3 k=5 e'=5: 36 primes, expected 1.16, found 2 [1051, 1831]
+  g=4 k=5 e'=5: 22 primes, expected 0.71, found 0 []
+  g=4 k=6 e'=3: 35 primes, expected 0.71, found 0 []
+all listed families together: expected 11.12, found 11
+least prime in the family g=2, k=3: 97 ; first ten: [97, 193, 313, 409, 769, 1009, 1129, 1297, 1489, 1873]
+
+31*71*127*601*1801*39551*122921*60816001*535347624791488552837151 == 2^175 - 1: True
+real 3.60
+user 3.56
+sys 0.03
+exit 0

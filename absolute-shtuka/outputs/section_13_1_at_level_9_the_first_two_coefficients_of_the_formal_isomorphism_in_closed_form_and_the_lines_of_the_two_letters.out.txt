@@ -1,0 +1,20 @@
+level 9: 96 crossing matrices
+  PASS  M1  each letter's two lines are stable under its own twist  [96 of 96]
+  PASS  M2  the lines of the letter 5 are not stable under Y*sigma_2, nor those of sigma_2 under Y*sigma_5  [96 of 96]
+  PASS  M3  e+(2) - e+(5) has least valuation 0 at the place over 2; e+(5) is neither e+(2) nor e-(2)  [96 of 96]
+  PASS  M4  the closed forms of Q_1 and Q_2 satisfy the equation in the coefficients of u and u^2  [96 of 96]
+  PASS  M5  Q_1 has least valuation 1, Q_2 has least valuation -2, Q_2 - D/pi^2 has valuation at least -1  [96 of 96]
+  PASS  M6  (pi - u)*X(u) = pi*Y - 2 e+Y u + (e+Y/pi) u^2, integral at 2, for both lifts  [96 of 96]
+level 18: 96 crossing matrices
+  PASS  M1  each letter's two lines are stable under its own twist  [96 of 96]
+  PASS  M2  the lines of the letter 5 are not stable under Y*sigma_2, nor those of sigma_2 under Y*sigma_5  [96 of 96]
+  PASS  M3  e+(2) - e+(5) has least valuation 0 at the place over 2; e+(5) is neither e+(2) nor e-(2)  [96 of 96]
+  PASS  M4  the closed forms of Q_1 and Q_2 satisfy the equation in the coefficients of u and u^2  [96 of 96]
+  PASS  M5  Q_1 has least valuation 1, Q_2 has least valuation -2, Q_2 - D/pi^2 has valuation at least -1  [96 of 96]
+  PASS  M6  (pi - u)*X(u) = pi*Y - 2 e+Y u + (e+Y/pi) u^2, integral at 2, for both lifts  [96 of 96]
+
+FAILS: 0
+real 5.21
+user 5.14
+sys 0.03
+exit 0

@@ -1,0 +1,8 @@
+(1) psi(f) = f^p modulo p and f^q modulo q for the four polynomials: True
+(2) at p = 3, modulo 3^4: number of residues a0 by number of solutions: {1: 9} True
+(3) at q = 5, modulo 5^3: number of residues a0 by number of solutions: {1: 25} True
+(4) P(u) = P(u') modulo ell^(k+1) when u = u' modulo ell^k, 1200 random pairs: True
+real 0.19
+user 0.15
+sys 0.01
+exit 0

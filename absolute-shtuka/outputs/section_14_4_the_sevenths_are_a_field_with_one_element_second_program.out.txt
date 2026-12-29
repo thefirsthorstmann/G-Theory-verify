@@ -1,0 +1,61 @@
+== Theorem 14.4i ==
+7e == M: True  e mod 7: 1  e = 7*20408+1: True
+e*e = 20408122449  e*e mod M = 142857  (i): True
+F: [0, 142857, 285714, 428571, 571428, 714285, 857142]  distinct: True
+closed +: True  closed *: True  k->ke ring hom Z/7->F, 49 pairs: True
+unit e acts as identity on F: True
+ideal (multiples of e mod M) equals F: True
+10e mod M == 3e: True  3e = 428571
+powers of 3e: [428571, 285714, 857142, 571428, 714285, 142857]
+non-zero F strings == rotations of 142857: True  6 distinct rotations: True
+shift(x)=10x mod M is digit rotation on all F: True
+orbit of e under shift: [142857, 428571, 285714, 857142, 571428, 714285]
+thirds closed +: True  products zero: True  with F zero: True
+333333 == 7*47619: True  333333^2 == 111111*M: True
+factor 999999: {3: 3, 7: 1, 11: 1, 13: 1, 37: 1}
+idempotent at 7 via CRT: e = 1 mod 7, 0 mod 142857: True  gcd(7,142857)=1: True
+== Theorem 14.4j (base 10, n = 1..12): field direct factors Z/p (p || 10^n-1), orbits = (p-1)/ord ==
+1 []  one-orbit: []
+2 [(11, 5)]  one-orbit: []
+3 [(37, 12)]  one-orbit: []
+4 [(11, 5), (101, 25)]  one-orbit: []
+5 [(41, 8), (271, 54)]  one-orbit: []
+6 [(7, 1), (11, 5), (13, 2), (37, 12)]  one-orbit: [7]
+7 [(239, 34), (4649, 664)]  one-orbit: []
+8 [(11, 5), (73, 9), (101, 25), (137, 17)]  one-orbit: []
+9 [(37, 12), (333667, 37074)]  one-orbit: []
+10 [(11, 5), (41, 8), (271, 54), (9091, 909)]  one-orbit: []
+11 [(21649, 1968), (513239, 46658)]  one-orbit: []
+12 [(7, 1), (11, 5), (13, 2), (37, 12), (101, 25), (9901, 825)]  one-orbit: [7]
+== brute force small n: idempotents of Z/(10^n-1) whose ideal is a field with one shift orbit ==
+1 one-orbit field factors (unit, size): []
+2 one-orbit field factors (unit, size): []
+3 one-orbit field factors (unit, size): []
+4 one-orbit field factors (unit, size): []
+5 one-orbit field factors (unit, size): []
+6 one-orbit field factors (unit, size): [(142857, 7)]
+== Remark 14.4l ==
+primes <2000, full period, p^2 not dividing: 115  unit == c at: [7]  p^2 divides at: [487]
+k and 'unit is a rotation of c' at 7,17,19: {7: (1, True), 17: (15, True), 19: (14, True)}
+487: c*c mod M == 0: True
+other one-orbit fields in the register of p-1 places, p=19: [7, 19]
+p=17: [17]  p=23: [23]
+== by base, least n with a one-orbit field factor ==
+base 2 least n 2 primes [3]
+base 3 least n 1 primes [2]
+base 5 least n 2 primes [3]
+base 6 least n 10 primes [11]
+base 7 least n 1 primes [2]
+base 8 least n 4 primes [5]
+base 10 least n 6 primes [7]
+base 11 least n 1 primes [2]
+base 12 least n 4 primes [5]
+== addendum: counts and the squares bases ==
+full-period primes below 2000: 116  487 among them: True
+base 4 any odd p with ord_p(b) = p-1 below 1000: []  2 divides b^n-1 exactly once for some n<=40: False
+base 9 any odd p with ord_p(b) = p-1 below 1000: []  2 divides b^n-1 exactly once for some n<=40: False
+base 2, n=1: 2^1-1 = 1 (the zero ring)
+real 1.75
+user 1.62
+sys 0.12
+exit 0

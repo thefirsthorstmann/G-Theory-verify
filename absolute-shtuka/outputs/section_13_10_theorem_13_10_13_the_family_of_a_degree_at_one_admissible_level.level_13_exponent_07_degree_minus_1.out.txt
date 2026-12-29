@@ -1,0 +1,31 @@
+level N = 13, exponent r = 7 = 7 mod N; order of r: h = 12; order of 2: f = 12; places over 2: g = 1
+powers of r modulo N: [1, 7, 10, 5, 9, 11, 12, 6, 3, 8, 4, 2]
+degrees: 11 + 12Z; degree checked: k = -1, n = 1 legs; tau = sigma_2; tau^n = sigma_2 and tau^h = 1: True
+2-adic precision: 2^48; momenta: 1-25; third turns: 16; crossings: 384
+  det(pi Y0) = pi^2, exactly                                          384 of  384
+  tau(t) = t, exactly                                                 384 of  384
+  t is a unit at every place over 2                                   384 of  384
+  t mod pi is the product formula                                     384 of  384
+  x+ x- = pi^(2h)                                                     384 of  384
+  x+ is pi^(2h) times a unit                                          384 of  384
+  tau(x+) = x+                                                        384 of  384
+  e+ e+ = e+, e+ e- = 0, e+ + e- = 1, tr e+ = 1                       384 of  384
+  Y0 tau(e+) = e+ Y0 and Y0 tau(e-) = e- Y0                           384 of  384
+  e+ Y0/pi integral, unit entry at each place                         384 of  384
+  pi e- Y0 integral, unit entry at each place                         384 of  384
+  pi Y0^-1 e+ integral, unit entry at each place                      384 of  384
+  Y0^-1 e-/pi integral, unit entry at each place                      384 of  384
+  e+ Q0/pi integral, unit entry at each place                         384 of  384
+  pi e- Q0 integral, unit entry at each place                         384 of  384
+  pi Q0^-1 e+ integral, unit entry at each place                      384 of  384
+  Q0^-1 e-/pi integral, unit entry at each place                      384 of  384
+  pi^n Q0 is not zero modulo pi at any place (exactly n coroots)      384 of  384
+  Q0 sigma_2(e+) = e+ Q0                                              384 of  384
+  det(P^2 M+ + M-) = P^2 for every P                                  384 of  384
+  the 2^n coefficient products are e+Q0, e-Q0 or 0                    384 of  384
+crossings: 384; clauses that failed: 0
+momentum m = N (not admissible): t is a unit at every place over 2: False
+real 5.42
+user 5.06
+sys 0.10
+exit 0

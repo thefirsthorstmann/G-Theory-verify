@@ -1,0 +1,15 @@
+PASS  A. q = 2, n = 8: 1515 lattices between pi^n O^2 and O^2; 81 stable under diag(pi^2, 1) sigma, of which 81 split; (n + 1)^2 = 81
+PASS  A. q = 4, n = 6: 9097 lattices between pi^n O^2 and O^2; 49 stable under diag(pi^2, 1) sigma, of which 49 split; (n + 1)^2 = 49
+PASS  B. q = 2: 7 lattices in the special fibre; 1 + q + q^2 = 7
+PASS  B. q = 2: GL2(F_q[t]/t^2) has 96 elements
+PASS  B. q = 2: the orbit of Lambda_std is the set of the 6 free lines, q (q + 1) = 6; the lattice L0 is fixed
+PASS  B. q = 2: the stabilizer of Lambda_std is the upper triangular group, of order 16; orbit times stabilizer = 96
+PASS  B. q = 4: 21 lattices in the special fibre; 1 + q + q^2 = 21
+PASS  B. q = 4: GL2(F_q[t]/t^2) has 46080 elements
+PASS  B. q = 4: the orbit of Lambda_std is the set of the 20 free lines, q (q + 1) = 20; the lattice L0 is fixed
+PASS  B. q = 4: the stabilizer of Lambda_std is the upper triangular group, of order 2304; orbit times stabilizer = 46080
+checks failed: 0
+real 50.29
+user 50.07
+sys 0.15
+exit 0

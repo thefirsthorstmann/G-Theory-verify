@@ -1,0 +1,16 @@
+p=1051 f=175 g=3: the 5-th powers are 105 classes (index 5: True); product 1: True; 105 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(5, False), (7, False)]; orbit of doubling has product 1 (control); PASS
+p=1831 f=305 g=3: the 5-th powers are 183 classes (index 5: True); product 1: True; 183 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(5, False), (61, False)]; orbit of doubling has product 1 (control); PASS
+p=2801 f=700 g=2: the 5-th powers are 280 classes (index 5: True); product 1: True; 280 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (5, False), (7, False)]; orbit of doubling has product 1 (control); PASS
+p=3697 f=924 g=2: the 3-th powers are 616 classes (index 3: True); product 1: True; 616 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (7, False), (11, False)]; orbit of doubling has product 1 (control); PASS
+p=3769 f=942 g=2: the 3-th powers are 628 classes (index 3: True); product 1: True; 628 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (157, False)]; orbit of doubling has product 1 (control); PASS
+p=4441 f=1110 g=2: the 3-th powers are 740 classes (index 3: True); product 1: True; 740 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (5, False), (37, False)]; orbit of doubling has product 1 (control); PASS
+p=5281 f=1320 g=2: the 3-th powers are 880 classes (index 3: True); product 1: True; 880 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (5, False), (11, False)]; orbit of doubling has product 1 (control); PASS
+p=7297 f=1824 g=2: the 3-th powers are 1216 classes (index 3: True); product 1: True; 1216 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (19, False)]; orbit of doubling has product 1 (control); PASS
+p=8737 f=2184 g=2: the 3-th powers are 1456 classes (index 3: True); product 1: True; 1456 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (7, False), (13, False)]; orbit of doubling has product 1 (control); PASS
+p=10321 f=2580 g=2: the 3-th powers are 1720 classes (index 3: True); product 1: True; 1720 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (5, False), (43, False)]; orbit of doubling has product 1 (control); PASS
+p=11833 f=2958 g=2: the 3-th powers are 1972 classes (index 3: True); product 1: True; 1972 < f: True; N_q(gamma_1) = 1 for the primes q | f: [(2, False), (3, False), (17, False), (29, False)]; orbit of doubling has product 1 (control); PASS
+RESULT: PASS
+real 40.40
+user 39.90
+sys 0.28
+exit 0

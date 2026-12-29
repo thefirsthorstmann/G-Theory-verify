@@ -1,0 +1,21 @@
+(1) factors of Phi_17 over F_2 of degree 8: ['0b100111001', '0b111010111'] | product equals Phi_17: True
+    order of alpha = gamma_1 in the first field: 15 | alpha^5 = 1: False | alpha^3 = 1: False
+    gamma_3 = alpha^e with e = 9 | gamma_9 = gamma_8 = alpha^8: True
+    gamma_(2^i) = alpha^(2^i) for i = 0..3: True | gamma_(3*2^i) = alpha^(e*2^i): True
+    8 - e^2 modulo 15 at this e: 2 | gcd(8 - e^2, 15) = 1 for every e modulo 15: True
+    gamma_1 gamma_4 + 1, times z^5, modulo z^17 - 1: exponents [0, 2, 5, 8, 10] (degree 10 < 16, not a multiple of Phi_17)
+(2) multisets of six classes: 1716 tried; d(r) odd off 0 and d(0) even on 12; prod gamma = 1 in both fields on 12; same sets: True
+    the twelve of the hand list u{1,1,1,4,4,4} (four) and u{1,1,1,2,2,8} (eight): True | [(1, 1, 1, 2, 2, 8), (1, 1, 1, 4, 4, 4), (1, 1, 4, 8, 8, 8), (1, 2, 2, 2, 4, 4), (2, 2, 2, 8, 8, 8), (2, 4, 4, 4, 8, 8), (3, 3, 3, 5, 5, 5), (3, 3, 3, 6, 6, 7), (3, 3, 5, 7, 7, 7), (3, 5, 5, 6, 6, 6), (5, 5, 5, 6, 7, 7), (6, 6, 6, 7, 7, 7)]
+(3) {1,1,1,2,2,8}: placements 60, pairs 3840; disagreements with the formulas for A(15), A(13), A(16), A(11), A(3), A(0): 0
+    pairs with product of signs +1 passing A(1) = A(3) = A(11) = A(13) = A(15) = 1: 24 | by (tail, A(7), A(9)): {('Gc', -3, 1): 12, ('I', 5, 1): 12}
+       e.g. classes (1, 1, 2, 2, 1, 8) signs -++-++ tail Gc A(7) = -3
+       e.g. classes (1, 1, 2, 2, 1, 8) signs -+-+++ tail I A(7) = 5
+    pairs passing the Legendre values at 1, 3, 11, 13, 15 = (1, -1, -1, 1, 1): 24 | by (tail, A(7), A(9)): {('I', 1, 1): 12, ('Gc', 1, -3): 12}
+       e.g. classes (1, 1, 1, 2, 2, 8) signs ++-+-+ tail I A(9) = 1
+       e.g. classes (1, 1, 1, 2, 2, 8) signs ++--++ tail Gc A(9) = -3
+    Legendre symbols modulo 17 at 7 and 9: -1 1 | squares modulo 17: [1, 2, 4, 8, 9, 13, 15, 16]
+(4) {1,1,1,4,4,4}: d(r) = [0, 3, 1, 9, 3, 9, 3, 3, 1, 1, 3, 3, 9, 3, 9, 1, 3] | {1,1,1,2,2,8}: d(r) = [0, 1, 1, 3, 3, 5, 5, 7, 7, 7, 7, 5, 5, 3, 3, 1, 1]
+real 1.10
+user 1.04
+sys 0.01
+exit 0

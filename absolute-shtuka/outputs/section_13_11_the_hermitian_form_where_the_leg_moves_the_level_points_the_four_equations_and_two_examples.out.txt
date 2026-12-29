@@ -1,0 +1,28 @@
+h1, mode full
+pair (7, 3) t = -5 D = -231 cases of parts B to D: 21
+pair (7, 5) t = -5 D = -231 cases of parts B to D: 21
+pair (9, 2) t = 1 D = -255 cases of parts B to D: 21
+pair (9, 5) t = 1 D = -255 cases of parts B to D: 21
+HOLDS 384 of 384 | A  8 tr V = t (-5 at level 7, 1 at level 9)
+HOLDS 384 of 384 | A  det V = 1 and Y*Y = 1
+HOLDS 84 of 84 | B  Phi(v_x) = alpha0 v_x and Phi(v_y) = beta0 v_y
+HOLDS 84 of 84 | B  c(alpha0) beta0 eta = sigma_b(eta)   (Lemma 13.11.1 at the level)
+HOLDS 84 of 84 | B  h(v_x,v_x) = h(v_y,v_y) = 0 and eta = h(v_x,v_y) is not 0
+HOLDS 84 of 84 | B  the six conjugates of alpha0 multiply to lambda_x, those of beta0 to lambda_y
+HOLDS 84 of 84 | B  v_x = (1,x), v_y = (1,y) are eigenvectors of V for (t-w)/16 and (t+w)/16
+HOLDS 84 of 84 | C  leg 0: (E12) product is 1; (E22), (E11) products are lambda_y^2, lambda_x^2, not 1
+HOLDS 84 of 84 | C  leg 1: (E22) product = nu^2, (E11) product = nu^-2, nu = (t+w)/128, neither is 1
+HOLDS 84 of 84 | C  leg 1: t/c(t) = i
+HOLDS 84 of 84 | C  leg 1: the coefficients of (E12) and (E21) have six-conjugate product -1
+HOLDS 84 of 84 | D  C1'': u = zeta_N^e, sigma_b(u) = zeta_N^-2 u; u e- + c(u) e+ = H_w with w = c(u); hermitian, nondegenerate, kept; h not kept
+HOLDS 84 of 84 | D  C4: (g^-1)* g^-1 = H_w with w = c(alpha)/alpha; hermitian, nondegenerate, kept; h not kept; c(w) != w
+HOLDS 84 of 84 | D  e+ is the projector on v_y along v_x, and its adjoint is 1 - e+
+HOLDS 84 of 84 | D  leg 0: H_i = i(e+ - e-) is hermitian, nondegenerate, kept, and not a multiple of h
+HOLDS 84 of 84 | D  leg 0: X(1) = Y, H_1 is the torus form h, and the twist keeps it
+HOLDS 84 of 84 | D  leg 1: det X = 1 and the torus form is not kept
+HOLDS 84 of 84 | D  sigma_b(w) = (mu/c(mu)) w for the w of C4 and of C1''
+FAILS in all: 0
+real 58.22
+user 57.86
+sys 0.28
+exit 0

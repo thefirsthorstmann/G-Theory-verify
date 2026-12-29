@@ -1,0 +1,7 @@
+level 7: 960 cases, 10626 checks so far, 0 failures, 67 s
+level 9: 960 cases, 21252 checks so far, 0 failures, 140 s
+ALL CHECKS HOLD
+real 140.03
+user 138.95
+sys 0.61
+exit 0

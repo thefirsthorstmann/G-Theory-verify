@@ -1,0 +1,11 @@
+R = three consecutive: 6 placements; closing sign data per placement by (tail, F): {((('Gc', 'not rational'), 6), (('Gc', 'rational'), 4), (('I', 'rational'), 6)): 6}
+R = edge and one apart: 12 placements; closing sign data per placement by (tail, F): {((('Gc', 'not rational'), 6), (('Gc', 'rational'), 2), (('I', 'rational'), 4)): 12}
+R = odd or even places: 2 placements; closing sign data per placement by (tail, F): {((('Gc', 'not rational'), 10), (('I', 'rational'), 10)): 2}
+pairs on {1,1,1,2,2,2}: 280 {('Gc', 'not rational'): 128, ('Gc', 'rational'): 48, ('I', 'rational'): 104}
+pairs on {1,1,1,1,1,1} and {2,2,2,2,2,2}: 18 {('Gc', 'rational'): 6, ('I', 'rational'): 12}
+level 20 in all: 298 {('Gc', 'not rational'): 128, ('Gc', 'rational'): 54, ('I', 'rational'): 116}
+every identity and every equivalence holds on all 20 x 64 pairs: True
+real 0.57
+user 0.50
+sys 0.03
+exit 0

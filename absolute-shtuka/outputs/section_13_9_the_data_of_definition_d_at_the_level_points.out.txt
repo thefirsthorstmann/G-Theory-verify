@@ -1,0 +1,37 @@
+    12  1 sigma_p is the stated power of the letter
+     4  1 the letter has order 6
+     4  10 the class of r modulo 126
+     1  10 the four classes are inverse in pairs
+     2  10 the prime of the example is 1 modulo 4N
+   768  2 (1+i)Y and (1+i)Y^-1 are integral
+   768  2 Y* Y = 1
+   768  2 det Y = 1
+  1152  3 Y has a pole at each place over 2
+   768  4 Y and Y^-1 have denominators powers of 2
+  2304  4 the structure at p has determinant 1 and denominators powers of 2
+   768  5 8 tr V is -5 at level 7 and 1 at level 9
+     4  5 D is -231 or -255 and is 1 modulo 8
+   768  5 V* V = 1
+   768  6 V e+ = ((t + w)/16) e+
+   768  6 Y sigma_b(e+) = e+ Y
+   768  6 adjoint of e+ is e+ when w is negated
+   768  6 adjoint of e+ is e- when w is fixed
+   768  6 e+ is an idempotent and e+ + e- = 1
+  1008  7 X* X = 1 exactly when predicted, w fixed
+  1008  7 X* X = 1 exactly when predicted, w negated
+   504  7 fibres that keep the form, w fixed
+   672  7 fibres that keep the form, w negated
+  1008  7 formula for X* X, w fixed
+  1008  7 formula for X* X, w negated
+  1008  7 the sample mu and its inverse
+   768  8 F^-1 is one of the sixteen matrices and -r'^2 m is prime to N
+   768  8 the inverse twist is the walk (F^-1, -r'^2 m) of the other letter
+   768  8 the step of that walk is g^-1 V^-1 g
+     4  8 the two letters of a level are inverse to each other
+   336  9 the image of a generator of Sigma has norm a power of l, not 1
+FAILURES: 0 []
+ALL CHECKS HOLD
+real 12.04
+user 11.93
+sys 0.04
+exit 0

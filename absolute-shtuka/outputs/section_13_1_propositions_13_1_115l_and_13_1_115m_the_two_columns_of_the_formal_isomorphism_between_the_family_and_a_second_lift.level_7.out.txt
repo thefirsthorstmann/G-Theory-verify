@@ -1,0 +1,22 @@
+level 7: 96 crossing matrices; first letter 3 (tau = z -> z^17), second letter 5 (z -> z^5); n = 2; orders 1 to 8; places ['P+', 'P-']
+  PASS  C1  control: the recursion returns g = 1 + u*E12  [96 of 96]
+  PASS  C2  explicit lift: Q_k kills n-, maps n+ into the line of n-, and Q_1 has valuation -2n on n+  [96 of 96]
+  PASS  T0a lam*X and lam*X(5) are integral at 2 through order 8, and pi*Y is  [96 of 96]
+  PASS  T0b the two lifts have the same value at u = 0, of determinant 1, and differ at order 1  [96 of 96]
+  PASS  T0c B = (n+ | n-) is integral with unit determinant, e+ n+ = n+, e- n- = n-  [96 of 96]
+  PASS  T1  the column of B^-1 Q_k B on n- is integral at 2 for k = 1..8  [96 of 96]
+  PASS  T2  the column on n+ is not integral at 2 at some order k <= 8  [96 of 96]
+  Q_1: (least valuation on n+, on n-) at each place, in units of pi: ((-1, -1), (5, 5)) in 96
+  Q_2: (least valuation on n+, on n-) at each place, in units of pi: ((-5, -5), (2, 2)) in 96
+  Q_3: (least valuation on n+, on n-) at each place, in units of pi: ((-2, -2), (7, 7)) in 96
+  Q_4: (least valuation on n+, on n-) at each place, in units of pi: ((-9, -9), (2, 2)) in 96
+  Q_5: (least valuation on n+, on n-) at each place, in units of pi: ((-6, -6), (5, 5)) in 96
+  Q_6: (least valuation on n+, on n-) at each place, in units of pi: ((-9, -9), (2, 2)) in 96
+  Q_7: (least valuation on n+, on n-) at each place, in units of pi: ((-8, -8), (7, 7)) in 96
+  Q_8: (least valuation on n+, on n-) at each place, in units of pi: ((-13, -13), (2, 2)) in 96
+  first order at which the column on n+ is not integral: [(1, 96)]
+FAILS: 0
+real 33.90
+user 33.63
+sys 0.10
+exit 0

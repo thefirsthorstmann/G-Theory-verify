@@ -1,0 +1,17 @@
+PASS  (a) n-(y)^-1 b12 n-(sigma y) - b12 = [[0, 0], [(sigma y - x^2 y)/x, 0]]
+PASS  (b) n-(x^2 y) - 1 = x^2 [[0, 0], [y, 0]]
+PASS  (c) b12^-1 Lambda_0 = Lambda_std; b12 Lambda_0 has the basis matrix w0 diag(1/x, x) w0 = diag(x, 1/x)
+PASS  (d) lower left entry in I^2: Lambda_std is kept
+PASS  (d) lower left entry c0 + x c1: the conjugate has the entry (c0 + x c1)/x^2, a pole
+PASS  (d) a diagonal matrix keeps Lambda_std
+PASS  (e) n-(y) keeps w0 Lambda_std
+PASS  (e) n-(y) does not keep Lambda_std (entry y/x^2)
+PASS  (f) N^-1 b12 sigma(N) = b12' exactly when sigma(v) = u v, for N = diag(v, 1/v)
+PASS  (g) (k, t) -> (k t, k) and (s, k) -> (k, k^-1 s) are inverse
+PASS  (h) F^n (X e1 + Y e2) = pi^(4n) sigma^n(X) e1 + sigma^n(Y) e2 for n = 1, 2, 3
+
+sympy 1.14.0; checks failed: 0
+real 0.62
+user 0.51
+sys 0.06
+exit 0

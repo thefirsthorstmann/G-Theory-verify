@@ -1,0 +1,17 @@
+BOX P=1 D=3: 4 functions satisfy (i); 4 x 32 = 128 pairs of triples; numerator a product u(s1) v(s2): 52
+    one leg degenerate         (ii) holds: 4;  (ii) and (iii) hold: 4
+    both legs non-degenerate   (ii) holds: 0;  (ii) and (iii) hold: 0
+    seconds: 0
+BOX P=2 D=4: 8 functions satisfy (i); 16 x 128 = 2048 pairs of triples; numerator a product u(s1) v(s2): 244
+    one leg degenerate         (ii) holds: 4;  (ii) and (iii) hold: 4
+    both legs non-degenerate   (ii) holds: 0;  (ii) and (iii) hold: 0
+    seconds: 0
+BOX P=3 D=4: 32 functions satisfy (i); 256 x 2048 = 524288 pairs of triples; numerator a product u(s1) v(s2): 4084
+    one leg degenerate         (ii) holds: 22;  (ii) and (iii) hold: 22
+    both legs non-degenerate   (ii) holds: 0;  (ii) and (iii) hold: 0
+    seconds: 0
+NO PAIR WITH BOTH LEGS NON-DEGENERATE SATISFIES (i), (ii) AND (iii)
+real 0.24
+user 0.23
+sys 0.01
+exit 0

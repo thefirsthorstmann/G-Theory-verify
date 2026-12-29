@@ -1,0 +1,25 @@
+p =  3, N1 from 3 to 127 prime to p:
+   roots in levels d with phi(d) above the degree (never whole), summed over N1: 6956
+   (a) sum of whole levels, each once: [(4, [8]), (8, [5, 10]), (16, [16, 20]), (52, [52, 56])]
+   (b) level N1 plus exactly one other whole level: [(16, [16, 20]), (52, [52, 56])]
+p =  5, N1 from 3 to 127 prime to p:
+   roots in levels d with phi(d) above the degree (never whole), summed over N1: 7874
+   (a) sum of whole levels, each once: [(8, [8, 12])]
+   (b) level N1 plus exactly one other whole level: [(8, [8, 12])]
+p =  7, N1 from 3 to 127 prime to p:
+   roots in levels d with phi(d) above the degree (never whole), summed over N1: 8444
+   (a) sum of whole levels, each once: [(16, [5, 10, 24])]
+   (b) level N1 plus exactly one other whole level: []
+p = 11, N1 from 3 to 127 prime to p:
+   roots in levels d with phi(d) above the degree (never whole), summed over N1: 8810
+   (a) sum of whole levels, each once: []
+   (b) level N1 plus exactly one other whole level: []
+p = 13, N1 from 3 to 127 prime to p:
+   roots in levels d with phi(d) above the degree (never whole), summed over N1: 8984
+   (a) sum of whole levels, each once: []
+   (b) level N1 plus exactly one other whole level: []
+number of (p, N1) with rule (b) at the odd primes tried: 3
+real 14.21
+user 14.11
+sys 0.05
+exit 0

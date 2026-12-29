@@ -1,0 +1,6 @@
+{2: (2, [3]), 3: (1, [2]), 4: None, 5: (2, [3]), 6: (10, [11]), 7: (1, [2]), 8: (4, [5]), 9: None, 10: (6, [7]), 11: (1, [2]), 12: (4, [5])}
+agrees with the sentence of Remark 14.4k; at eighteen places both 7 and 19 give such a field
+real 0.05
+user 0.02
+sys 0.01
+exit 0

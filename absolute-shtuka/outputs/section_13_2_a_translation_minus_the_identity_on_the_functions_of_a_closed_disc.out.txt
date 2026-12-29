@@ -1,0 +1,11 @@
+PASS (a) (v-e)^m - v^m = sum (-e)^k d^k/k! v^m = d(M v^m), m = 0..24
+PASS (b) entries of d^k/k! on monomials are binomial coefficients
+PASS (c) 2^(v_2(k)) <= k for k = 1..4096
+PASS (d) Delta (u)_(k+1) = (k+1)(u)_k, k = 0..24
+PASS (d) tau - 1 = -Delta o tau on (u)_k, k = 0..24
+PASS (e) a_m/(m+1) = 2^(-k) at m = 2^(2k) - 1, k = 1..12 (absolute value 2^k)
+ALL PASS
+real 0.29
+user 0.25
+sys 0.01
+exit 0

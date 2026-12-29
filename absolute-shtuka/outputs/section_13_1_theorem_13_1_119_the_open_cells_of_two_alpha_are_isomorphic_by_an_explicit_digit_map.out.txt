@@ -1,0 +1,51 @@
+== 1. The rings O_q/pi^n and F_q[t]/t^n ==
+   [pass] 2 = pi^2 + pi^3 modulo pi^4
+   [pass] -1 = 1 + pi^2 + pi^3 modulo pi^4
+   [pass] i = 1 + pi + pi^2 + pi^3 modulo pi^4
+   [pass] q = 2, n = 1: the digit map is a ring isomorphism (4 pairs)
+   [pass] q = 2, n = 2: the digit map is a ring isomorphism (16 pairs)
+   [pass] q = 2, n = 3: multiplicative on all 64 pairs, not additive on 16 of them
+   [pass] q = 2, n = 4: not additive on 112 and not multiplicative on 16 of 256 pairs
+   [pass] q = 4, n = 1: the digit map is a ring isomorphism (16 pairs)
+   [pass] q = 4, n = 2: the digit map is a ring isomorphism (256 pairs)
+   [pass] q = 4, n = 3: multiplicative on all 4096 pairs, not additive on 2304 of them
+   [pass] q = 4, n = 4: not additive on 52992 and not multiplicative on 20736 of 65536 pairs
+   [pass] q = 8, n = 1: the digit map is a ring isomorphism (64 pairs)
+   [pass] q = 8, n = 2: the digit map is a ring isomorphism (4096 pairs)
+== 2. Inverse digits and the gluing of the two charts ==
+   [pass] q = 2: the inverse digit formula holds at all 8 units of O_q/pi^4
+   [pass] q = 2: Phi_1(1/x) = 1/Phi_0(x) at all 8 units
+   [pass] q = 2: the mirror pair glues at all 8 units
+   [pass] q = 2: the plain digit map fails to glue at the 4 units with x1 != 0, by (x1/x0^2) t^3 exactly
+   [pass] q = 4: the inverse digit formula holds at all 192 units of O_q/pi^4
+   [pass] q = 4: Phi_1(1/x) = 1/Phi_0(x) at all 192 units
+   [pass] q = 4: the mirror pair glues at all 192 units
+   [pass] q = 4: the plain digit map fails to glue at the 144 units with x1 != 0, by (x1/x0^2) t^3 exactly
+   [pass] q = 8: the inverse digit formula holds at all 3584 units of O_q/pi^4
+   [pass] q = 8: Phi_1(1/x) = 1/Phi_0(x) at all 3584 units
+   [pass] q = 8: the mirror pair glues at all 3584 units
+   [pass] q = 8: the plain digit map fails to glue at the 3136 units with x1 != 0, by (x1/x0^2) t^3 exactly
+   [pass] q = 16: the inverse digit formula holds at all 61440 units of O_q/pi^4
+   [pass] q = 16: Phi_1(1/x) = 1/Phi_0(x) at all 61440 units
+   [pass] q = 16: the mirror pair glues at all 61440 units
+   [pass] q = 16: the plain digit map fails to glue at the 57600 units with x1 != 0, by (x1/x0^2) t^3 exactly
+== 3. Translations of the fibres and the congruence subgroup ==
+   [pass] q = 2: Phi_0(x + pi^2 h) = Phi_0(x) + t^2 h for all 64 pairs (x, h)
+   [pass] q = 4: Phi_0(x + pi^2 h) = Phi_0(x) + t^2 h for all 4096 pairs (x, h)
+   [pass] q = 8: Phi_0(x + pi^2 h) = Phi_0(x) + t^2 h for all 262144 pairs (x, h)
+   [pass] q = 2: (1 + pi^2 X)(1 : x) = (1 : x + pi^2 (X21 + (X22 - X11) x - X12 x^2)) for all 256 pairs (X, x)
+   [pass] q = 4: (1 + pi^2 X)(1 : x) = (1 : x + pi^2 (X21 + (X22 - X11) x - X12 x^2)) for all 65536 pairs (X, x)
+== 4. The walk's point against the residue family's point, over F_8 ==
+   [pass] z = 2: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 7
+   [pass] z = 3: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 4
+   [pass] z = 4: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 3
+   [pass] z = 5: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 6
+   [pass] z = 6: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 5
+   [pass] z = 7: digits (1, 1, 1 + c, 1 + c + c^2), Phi_0(P) - P' = t^2 (c + (c + c^2) t), c + c^2 = 1/(z + 1/z); c = 2
+   [pass] the class of (c, c + c^2) modulo F_2 x F_2 separates the three pairs {z, 1/z} and nothing more
+   [pass] the class of c modulo F_2 is non-zero for every walk
+ALL CHECKS PASSED
+real 103.63
+user 103.22
+sys 0.30
+exit 0

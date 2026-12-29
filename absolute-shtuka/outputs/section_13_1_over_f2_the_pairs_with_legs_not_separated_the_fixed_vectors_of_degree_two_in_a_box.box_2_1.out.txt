@@ -1,0 +1,12 @@
+CONTROL delta=1 box (1, 1): found 18, Proposition 13.1.55k predicts 18, equal sets: True
+CONTROL delta=1 box (2, 1): found 78, Proposition 13.1.55k predicts 78, equal sets: True
+CONTROL delta=1 box (2, 2): found 306, Proposition 13.1.55k predicts 306, equal sets: True
+CONTROL delta=1 box (3, 1): found 294, Proposition 13.1.55k predicts 294, equal sets: True
+SEARCH delta=2 box (2, 1): 16777216 candidates, 16764208 with coprime entries, 0 satisfy the relations of the first leg with (a1, b1) != 0, 0 satisfy those of both legs
+hits: []
+seconds: 197
+NO FIXED VECTOR OF DEGREE TWO IN THE BOX
+real 198.19
+user 196.92
+sys 0.86
+exit 0

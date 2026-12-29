@@ -1,0 +1,12 @@
+(a) holds
+(b) holds
+(c) holds
+(d) holds
+(e) holds
+(f) holds
+(g) holds
+all hold
+real 2.15
+user 2.05
+sys 0.08
+exit 0

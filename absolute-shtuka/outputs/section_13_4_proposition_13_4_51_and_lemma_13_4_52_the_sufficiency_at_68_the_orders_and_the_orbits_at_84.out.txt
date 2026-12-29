@@ -1,0 +1,76 @@
+(A) step 7: the orders of theta = z + 1/z modulo 2
+   n = 5: theta^2 + theta + 1 is Phi_5, so it vanishes: True
+   n = 9: theta^8 = theta as elements of F_2[z]/(z^9 - 1): True
+   n = 9: theta + 1 = z^8 (z^2 + z + 1) is not divisible by Phi_9: True
+   n = 9: theta^7 = 1 modulo Phi_9: True
+   n = 15: the multiples of Phi_15 are exactly the 128 elements u(r mod 5) + v(r mod 3): True
+   n = 15: theta^16 = theta in F_2[z]/(z^15 - 1): True
+   n = 15: theta^15 = 1 modulo Phi_15: True
+      theta^3 + 1 has the support [0, 1, 3, 12, 14]
+   n = 15: theta^3 is not 1 modulo Phi_15: True
+      theta^5 + 1 has the support [0, 3, 5, 10, 12]
+   n = 15: theta^5 is not 1 modulo Phi_15: True
+   n = 21: the multiples of Phi_21 are exactly the 512 elements u(r mod 7) + v(r mod 3): True
+   n = 21: theta^64 = theta in F_2[z]/(z^21 - 1): True
+   n = 21: theta^63 = 1 modulo Phi_21: True
+      theta^9 + 1 has the support [0, 7, 9, 12, 14]
+   n = 21: theta^9 is not 1 modulo Phi_21: True
+      theta^21 + 1 has the support [0, 2, 8, 10, 11, 13, 19]
+   n = 21: theta^21 is not 1 modulo Phi_21: True
+   n = 15: support of theta^3 + 1 is {0, 1, 3, 12, 14}: True
+   n = 15: its mixed difference at rows 1, 2 and columns 0, 1 is 1: True
+   n = 15: support of theta^5 + 1 is {0, 3, 5, 10, 12}: True
+   n = 15: its mixed difference at rows 0, 1 and columns 1, 2 is 1: True
+   n = 21: support of theta^9 + 1 is {0, 7, 9, 12, 14}: True
+   n = 21: its mixed difference at rows 0, 1 and columns 1, 2 is 1: True
+   n = 21: support of theta^21 + 1 is {0, 2, 8, 10, 11, 13, 19}: True
+   n = 21: its mixed difference at rows 0, 1 and columns 0, 1 is 1: True
+
+(B) step 8 and Proposition 13.4.36(i) at 17
+   p = 17: 12 multisets of six classes have product 1, and they are those merging to one orbit: True
+   p = 17: gamma_1 gamma_4 (= gamma_1^5) and gamma_1 gamma_2 (= gamma_1^3) are not 1, each with 4 terms: True
+
+(C) step 4: the two counts at 36
+   there are 90 vectors t with each value twice: True
+   15 matchings, 6 labellings each, and the condition depends only on the matching: True
+      matchings by kind: {'three edges': 2, 'an edge and two short diagonals': 6, 'an axis and two edges': 3, 'an axis and two short diagonals': 3, 'three axes': 1}
+      matchings whose edge sums take each value twice, by kind: {'three edges': 2, 'an axis and two short diagonals': 3, 'three axes': 1}
+   the kinds are 2, 3, 1, 3 and 6 matchings; the balanced ones are the 2, 1 and 3: True
+   balanced vectors: 36 (expected 36); of them with distinct values on the odd places: 18 (expected 18): True
+   the 18 are exactly those whose pairs are three edges or three axes: True
+
+(D) sufficiency at 68
+   the words of Proposition 13.4.40 number 96 (expected 96): True
+   at each of them the sixteen fibre sums are 1, A(0) = 0 and A(r) = 1 off 0: True
+   at each of them the sums over R and R' are 1, the four edges between R and R' sum to 0, A(1,1) = 1 - 2.0 = 1, and the sum of the class sums is +16: True
+   the residues 15 - 2i - 8j and -9 - 2i + 8j (0 <= i, j <= 3) are the sixteen nonzero residues, once each: True
+
+(E) the fourteen orbits of placements at 84
+   the group has 72 elements: True
+      elements with fixed placements (kind, c, h, number fixed):
+         ('r', 'c=0', 'h=0', 720)
+         ('r', 'c=1', 'h=1', 6)
+         ('r', 'c=1', 'h=5', 6)
+         ('r', 'c=2', 'h=2', 18)
+         ('r', 'c=2', 'h=4', 18)
+         ('r', 'c=3', 'h=3', 48)
+         ('r', 'c=4', 'h=2', 18)
+         ('r', 'c=4', 'h=4', 18)
+         ('r', 'c=5', 'h=1', 6)
+         ('r', 'c=5', 'h=5', 6)
+         ('s', 'c=1', 'h=3', 48)
+         ('s', 'c=3', 'h=3', 48)
+         ('s', 'c=5', 'h=3', 48)
+   the fixed-point counts are 720; 6 four times; 18 four times; 48 for the half turn with the shift 3; 48 for each reflection through two edge midpoints with the shift 3; 0 otherwise: True
+   the sum of the fixed-point counts is 1008 = 72 x 14: True
+   orbit sizes: [(12, 1), (24, 1), (36, 5), (72, 7)]: True
+   placements by the order of their stabiliser: [(1, 504), (2, 180), (3, 24), (6, 12)]: True
+   the 12 placements with stabiliser of order 6 are those with one step 1 or 5 at every edge: True
+   fixed by the half turn with the shift 3 and not of one step: 36 (expected 36); fixed by a reflection with the shift 3: 144 (expected 144): True
+
+ALL HOLD: True
+(0.6 s)
+real 0.72
+user 0.62
+sys 0.07
+exit 0

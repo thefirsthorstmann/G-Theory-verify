@@ -1,0 +1,18 @@
+level 7: 96 crossing matrices; first letter 3; n = 2; orders 1 to 8
+  PASS  R1  for the three lifts Z0*(1 + u*M) the column on n- is integral for k = 1..8  [96 of 96]
+  PASS  R2  the lift that keeps the line of n+: Q_k is zero outside the entry (n+, n-), integral for k = 1..8, of valuation 2n at k = 1  [96 of 96]
+  PASS  R3  the opposite direction: Q_k is zero outside the entry (n-, n+), and Q_1 has valuation -2n there  [96 of 96]
+  R1, reported: lifts Z0*(1 + u*M) whose column on n+ is not integral at some order: 288 of 288
+  R2, valuation of the entry (n+, n-) of Q_1 at each place: (4, 4) in 96
+  R2, valuation of the entry (n+, n-) of Q_2 at each place: (7, 7) in 96
+  R2, valuation of the entry (n+, n-) of Q_3 at each place: (4, 4) in 96
+  R2, valuation of the entry (n+, n-) of Q_4 at each place: (5, 5) in 96
+  R2, valuation of the entry (n+, n-) of Q_5 at each place: (0, 0) in 96
+  R2, valuation of the entry (n+, n-) of Q_6 at each place: (4, 4) in 96
+  R2, valuation of the entry (n+, n-) of Q_7 at each place: (11, 11) in 96
+  R2, valuation of the entry (n+, n-) of Q_8 at each place: (7, 7) in 96
+FAILS: 0
+real 63.05
+user 61.74
+sys 0.44
+exit 0

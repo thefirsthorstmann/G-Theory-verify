@@ -1,0 +1,31 @@
+level N = 11, exponent r = 7 = 7 mod N; order of r: h = 10; order of 2: f = 10; places over 2: g = 1
+powers of r modulo N: [1, 7, 5, 2, 3, 10, 4, 6, 9, 8]
+degrees: 3 + 10Z; degree checked: k = -7, n = 7 legs; tau = sigma_8; tau^n = sigma_2 and tau^h = 1: True
+2-adic precision: 2^50; momenta: 1-5; third turns: 16; crossings: 80
+  det(pi Y0) = pi^2, exactly                                           80 of   80
+  tau(t) = t, exactly                                                  80 of   80
+  t is a unit at every place over 2                                    80 of   80
+  t mod pi is the product formula                                      80 of   80
+  x+ x- = pi^(2h)                                                      80 of   80
+  x+ is pi^(2h) times a unit                                           80 of   80
+  tau(x+) = x+                                                         80 of   80
+  e+ e+ = e+, e+ e- = 0, e+ + e- = 1, tr e+ = 1                        80 of   80
+  Y0 tau(e+) = e+ Y0 and Y0 tau(e-) = e- Y0                            80 of   80
+  e+ Y0/pi integral, unit entry at each place                          80 of   80
+  pi e- Y0 integral, unit entry at each place                          80 of   80
+  pi Y0^-1 e+ integral, unit entry at each place                       80 of   80
+  Y0^-1 e-/pi integral, unit entry at each place                       80 of   80
+  e+ Q0/pi^n integral, unit entry at each place                        80 of   80
+  pi^n e- Q0 integral, unit entry at each place                        80 of   80
+  pi^n Q0^-1 e+ integral, unit entry at each place                     80 of   80
+  Q0^-1 e-/pi^n integral, unit entry at each place                     80 of   80
+  pi^n Q0 is not zero modulo pi at any place (exactly n coroots)       80 of   80
+  Q0 sigma_2(e+) = e+ Q0                                               80 of   80
+  det(P^2 M+ + M-) = P^2 for every P                                   80 of   80
+  the 2^n coefficient products are e+Q0, e-Q0 or 0                     16 of   16
+crossings: 80; clauses that failed: 0
+momentum m = N (not admissible): t is a unit at every place over 2: False
+real 6.42
+user 6.30
+sys 0.05
+exit 0

@@ -1,0 +1,12 @@
+n = 1: 16 configurations, failures: none
+n = 2: 175 configurations, failures: none
+n = 3: 2376 configurations, failures: none
+n = 4: 38416 configurations, failures: none
+n = 5: 720896 configurations, failures: none
+n = 6: 15411789 configurations, failures: none
+exponent identity and monotonicity: 6912 triples, all hold
+RESULT: all identities hold
+real 225.11
+user 222.53
+sys 0.94
+exit 0

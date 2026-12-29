@@ -1,0 +1,14 @@
+s^8 + s^5 in wp(F2(s)): False (the text says: no)
+wp(1/s) = (s+1)/s^2 in wp: True (must be True)
+CHECK 1  P=1 D=3  alpha with a != 0: 62;  s^2 a in wp: 2;  s^2 a and s^4 a in wp: 0
+CHECK 1  P=2 D=4  alpha with a != 0: 510;  s^2 a in wp: 6;  s^2 a and s^4 a in wp: 0
+CHECK 1  P=3 D=4  alpha with a != 0: 2046;  s^2 a in wp: 30;  s^2 a and s^4 a in wp: 0
+CHECK 1  P=3 D=6  alpha with a != 0: 8190;  s^2 a in wp: 62;  s^2 a and s^4 a in wp: 0
+CHECK 1  P=4 D=6  alpha with a != 0: 32766;  s^2 a in wp: 62;  s^2 a and s^4 a in wp: 0
+CHECK 2  degree 2: 1977 random pairs with N != 0, det Hankel = N^(d-1) in each
+CHECK 2  degree 3: 1987 random pairs with N != 0, det Hankel = N^(d-1) in each
+ALL CHECKS PASSED
+real 2.74
+user 2.71
+sys 0.02
+exit 0

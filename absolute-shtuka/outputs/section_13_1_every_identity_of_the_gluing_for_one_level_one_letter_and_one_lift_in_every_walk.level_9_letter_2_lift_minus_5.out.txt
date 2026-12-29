@@ -1,0 +1,30 @@
+level 9, letter 2, lift k = -5: n = 5 leg(s); sigma_b = z -> z^29, tau = z -> z^5, sigma_2 = z -> z^29; D = 255, root = -1 modulo 128
+192 walks (F, m): 16 third-turn matrices, 12 momenta modulo 18; 96 distinct crossing matrices, each from 2 walks
+PASS  A1  det Y0 = 1, and pi*Y0 has entries in Z[zeta_L]  [96 of 96]
+PASS  A2  Y0 has least valuation -1 at each place over 2 (it is not integral at 2)  [96 of 96]
+PASS  A3  Y0*tau(Y) = 1: Y0*tau is the inverse of the twist Y*sigma_b  [96 of 96]
+PASS  B1  det Q0 = 1; pi^n*Q0 and pi^n*Q0^-1 have entries in Z[zeta_L]  [96 of 96]
+PASS  B2  Q0 has least valuation -n at each place over 2: Phi^k moves the standard lattice by n coroots  [96 of 96]
+PASS  B3  Q0*sigma_2(W) = 1 with Phi^n = W*sigma_b^n: Q0*sigma_2 is Phi^k  [96 of 96]
+PASS  C1  tr V0 = 1/8 and det V0 = 1  [96 of 96]
+PASS  C2  (16*V0 - 8*tr V0)^2 = -D  [96 of 96]
+PASS  C3  Y0*tau(V0) = V0*Y0 and Q0*sigma_2(V0) = V0*Q0  [96 of 96]
+PASS  C4  V0 is the step V = (Y*sigma_b)^6 of the walk for k > 0, and its inverse for k < 0  [96 of 96]
+PASS  D1  S0^2 = 1; e+ + e- = 1; e+e- = e-e+ = 0; tr e+ = tr e- = 1  [96 of 96]
+PASS  D2  Y0*tau(e+-) = e+-*Y0 and Q0*sigma_2(e+-) = e+-*Q0  [96 of 96]
+PASS  E1  e+ and e- have entries in O_2  [96 of 96]
+PASS  E2  e+Y0/pi, pi*e-Y0, pi*Y0^-1e+, Y0^-1e-/pi have entries in O_2, each with a unit entry at each place  [96 of 96]
+PASS  E3  e+Q0/pi^n, pi^n*e-Q0, pi^n*Q0^-1e+, Q0^-1e-/pi^n have entries in O_2, each with a unit entry at each place  [96 of 96]
+PASS  E4  for the other root none of e+Y0/pi, Y0^-1e-/pi, e+Q0/pi^n, Q0^-1e-/pi^n is integral at 2  [96 of 96]
+PASS  E5  for the other root the matrices with e+ and e- exchanged are integral at 2  [96 of 96]
+PASS  F1  the 2^n coefficients of X0(c1)*tau(X0)(c2)*...*tau^(n-1)(X0)(cn) are those of (c*e+ + c^-1*e-)*Q0  [96 of 96]
+PASS  F2  the 2^n coefficients of X_2*...*X_n*sigma_2(X0)(c1') are those of tau((c*e+ + c^-1*e-)*Q0)  [96 of 96]
+PASS  F3  e+Q0 and e-Q0 are not zero  [96 of 96]
+PASS  G1  Y0 = G*Y''*tau(G)^-1 with G = E_z(-beta*m) and Y'' = F^-1*E_z(-beta^2*m), a crossing for tau  [192 of 192]
+PASS  G2  (F, m) -> (F^-1, -beta^2*m modulo 2N) is a bijection of the walks (beta = 5)  [1 of 1]
+
+FAILS: 0
+real 19.03
+user 18.86
+sys 0.09
+exit 0

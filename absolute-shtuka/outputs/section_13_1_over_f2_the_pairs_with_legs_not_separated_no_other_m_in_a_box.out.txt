@@ -1,0 +1,7 @@
+pairs (m, e) tested: 32254
+b* polynomial, by m (as bits) and whether 55p(b) predicts it: [((1, True), 510), ((2, True), 256), ((3, True), 256), ((6, True), 128)]
+any m outside {1, s, s+1, s(s+1)} or any e outside the conditions: False
+real 0.51
+user 0.47
+sys 0.01
+exit 0

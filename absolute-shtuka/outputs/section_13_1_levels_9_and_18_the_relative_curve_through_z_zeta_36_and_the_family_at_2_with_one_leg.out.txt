@@ -1,0 +1,104 @@
+Part 0: the ring Z[zeta_36] and its place over 2
+PASS  0.1 x^6 + x^3 + 1 is irreducible over F_2 (x^64 = x, and no common factor with x^2 - x, x^4 - x, x^8 - x)
+PASS  0.2 Phi_36 = x^12 - x^6 + 1 is (x^6 + x^3 + 1)^2 modulo 2: one prime over 2, e = 2, f = 6
+PASS  0.3 2 has order 6 modulo 9
+PASS  0.4 the norm of pi = 1 + i is 2^6, pi (1 - i) = 2 and pi^2 = 2i: (2) = (pi)^2 and Z[zeta_36]/(pi) has 64 elements
+PASS  0.5 1/pi = (1 - i)/2
+PASS  0.6 sigma_29 and sigma_5 fix i, are inverse to each other, have order 6, sigma_5^5 = sigma_29; 29 = 2 mod 9 = 11 mod 18
+PASS  0.7 sigma_29(zeta_9) = zeta_9^2 and sigma_5(zeta_9) = zeta_9^5
+PASS  0.8 (1 + 2 zeta_9^3)^2 = -3, and the letters 2 and 5 negate this square root of -3
+PASS  0.9 rho^2 = -255 in Z_2, rho = -1 modulo 128, v_2(1 + rho) = 7 and v_2(1 - rho) = 1
+PASS  0.10 z -> i x^7 is a ring map from Z[zeta_36] to W(F_64)[i] (its image is a root of z^12 - z^6 + 1)
+PASS  0.11 the embedding carries sigma_29 to the Frobenius x -> x^2 of W(F_64), with i fixed
+PASS  0.12 v_pi(pi) = 1, v_pi(2) = 2, and sqrt(-3) and omega are units at the place over 2
+      elapsed 0.0 s
+Part A: level 9, letters 2 (sigma_29) and 5 (sigma_5), 16 third turns, 12 momenta modulo 18
+PASS  level 9, letter 2, 192 crossings: det Y = 1
+PASS  level 9, letter 2, 192 crossings: pi Y and pi Y^-1 have entries in Z[zeta_36], and the denominators of Y are powers of 2
+PASS  level 9, letter 2, 192 crossings: Y is not integral at 2 (least valuation -1)
+PASS  level 9, letter 2, 192 crossings: the six-step product has trace 1/8 and determinant 1, with entries in Q(zeta_36)
+PASS  level 9, letter 2, 192 crossings: Y s(V) = V Y
+PASS  level 9, letter 2, 192 crossings: S^2 = 1 for S = (16 V - 1)/omega
+PASS  level 9, letter 2, 192 crossings: e+ + e- = 1, e+ e- = 0, tr e+- = 1, det e+- = 0
+PASS  level 9, letter 2, 192 crossings: Y s(e+-) = e+- Y, the letter fixing omega
+PASS  level 9, letter 2, 192 crossings: e+ Y/pi, pi e- Y, pi Y^-1 e+ and Y^-1 e-/pi are integral at 2 for rho = -1 mod 128
+PASS  level 9, letter 2, 192 crossings: e+ and e- are integral at 2 for rho
+PASS  level 9, letter 2, 192 crossings: pi e- Y and pi Y^-1 e+ each have an entry that is a unit at 2
+PASS  level 9, letter 2, 192 crossings: with -rho in place of rho the four matrices are not all integral
+PASS  level 9, letter 2, 192 crossings: e+ = (e+ Y/pi)(pi Y^-1)
+      distinct valuation patterns of the four matrices at rho: [(0, 0, 0, 0)]
+      elapsed 2.4 s
+PASS  level 9, letter 5, 192 crossings: det Y = 1
+PASS  level 9, letter 5, 192 crossings: pi Y and pi Y^-1 have entries in Z[zeta_36], and the denominators of Y are powers of 2
+PASS  level 9, letter 5, 192 crossings: Y is not integral at 2 (least valuation -1)
+PASS  level 9, letter 5, 192 crossings: the six-step product has trace 1/8 and determinant 1, with entries in Q(zeta_36)
+PASS  level 9, letter 5, 192 crossings: Y s(V) = V Y
+PASS  level 9, letter 5, 192 crossings: S^2 = 1 for S = (16 V - 1)/omega
+PASS  level 9, letter 5, 192 crossings: e+ + e- = 1, e+ e- = 0, tr e+- = 1, det e+- = 0
+PASS  level 9, letter 5, 192 crossings: Y s(e+-) = e+- Y, the letter fixing omega
+PASS  level 9, letter 5, 192 crossings: e+ Y/pi, pi e- Y, pi Y^-1 e+ and Y^-1 e-/pi are integral at 2 for rho = -1 mod 128
+PASS  level 9, letter 5, 192 crossings: e+ and e- are integral at 2 for rho
+PASS  level 9, letter 5, 192 crossings: pi e- Y and pi Y^-1 e+ each have an entry that is a unit at 2
+PASS  level 9, letter 5, 192 crossings: with -rho in place of rho the four matrices are not all integral
+PASS  level 9, letter 5, 192 crossings: e+ = (e+ Y/pi)(pi Y^-1)
+      distinct valuation patterns of the four matrices at rho: [(0, 0, 0, 0)]
+      elapsed 4.8 s
+Part B: the letter 5 at level 9 through the inverse twist, and the five crossings of Phi^5
+PASS  level 9, letter 5, 192 crossings: Y' sigma_29(Y) = 1 for Y' = sigma_29(Y)^-1, so that (Y sigma_5)^-1 = Y' sigma_29
+PASS  level 9, letter 5, 192 crossings: V' = (Y' sigma_29)^6 is the inverse of V
+PASS  level 9, letter 5, 192 crossings: S' = -S, e'+ = e- and e'- = e+
+PASS  level 9, letter 5, 192 crossings: e'+ Y'/pi, pi e'- Y', pi Y'^-1 e'+ and Y'^-1 e'-/pi are integral at 2 for the same rho
+PASS  level 9, letter 5, 192 crossings: pi e'- Y' and pi Y'^-1 e'+ each have an entry that is a unit at 2
+PASS  level 9, letter 5, 192 crossings: Y' sigma_29(e'+-) = e'+- Y'
+PASS  level 9, letter 5, 192 crossings: det X(t) = det X'(t) = 1 and X(1) = Y
+PASS  level 9, letter 5, 192 crossings: X'(t) sigma_29(X(t)) = 1 at central samples t: X' = sigma_29(X)^-1
+PASS  level 9, letter 5, 192 crossings: Q5 = Y s(Y) s^2(Y) s^3(Y) s^4(Y) equals V Y', so Phi^5 = V Phi^-1
+PASS  level 9, letter 5, 192 crossings: Q5 sigma_29(e+-) = e+- Q5
+PASS  level 9, letter 5, 192 crossings: X(t1) s(X)(t2) s^2(X)(t3) s^3(X)(t4) s^4(X)(t5) = (c e+ + e-/c) Q5, c = t1 t2 t3 t4 t5
+PASS  level 9, letter 5, 192 crossings: e+ Q5/pi^5, pi^5 e- Q5, pi^5 Q5^-1 e+ and Q5^-1 e-/pi^5 are integral at 2
+      elapsed 10.3 s
+Part C: the change of generator, at two samples of central scalars and one control
+PASS  level 9, both letters, 384 crossings: g_v X(xi) = X(v xi) phi_A(g_v) at two samples with alpha = v phi(alpha)
+PASS  level 9, both letters, 384 crossings: the identity fails when alpha is not v phi(alpha) (control)
+      elapsed 15.5 s
+Part D: level 18, letters 11 (sigma_29) and 5 (sigma_5), 16 third turns, 12 unit momenta modulo 36
+PASS  level 18, letter 11, 192 crossings: det Y = 1
+PASS  level 18, letter 11, 192 crossings: pi Y and pi Y^-1 have entries in Z[zeta_36], and the denominators of Y are powers of 2
+PASS  level 18, letter 11, 192 crossings: Y is not integral at 2 (least valuation -1)
+PASS  level 18, letter 11, 192 crossings: the six-step product has trace 1/8 and determinant 1, with entries in Q(zeta_36)
+PASS  level 18, letter 11, 192 crossings: Y s(V) = V Y
+PASS  level 18, letter 11, 192 crossings: S^2 = 1 for S = (16 V - 1)/omega
+PASS  level 18, letter 11, 192 crossings: e+ + e- = 1, e+ e- = 0, tr e+- = 1, det e+- = 0
+PASS  level 18, letter 11, 192 crossings: Y s(e+-) = e+- Y, the letter fixing omega
+PASS  level 18, letter 11, 192 crossings: e+ Y/pi, pi e- Y, pi Y^-1 e+ and Y^-1 e-/pi are integral at 2 for rho = -1 mod 128
+PASS  level 18, letter 11, 192 crossings: e+ and e- are integral at 2 for rho
+PASS  level 18, letter 11, 192 crossings: pi e- Y and pi Y^-1 e+ each have an entry that is a unit at 2
+PASS  level 18, letter 11, 192 crossings: with -rho in place of rho the four matrices are not all integral
+PASS  level 18, letter 11, 192 crossings: e+ = (e+ Y/pi)(pi Y^-1)
+      distinct valuation patterns of the four matrices at rho: [(0, 0, 0, 0)]
+      elapsed 17.8 s
+PASS  level 18, letter 5, 192 crossings: det Y = 1
+PASS  level 18, letter 5, 192 crossings: pi Y and pi Y^-1 have entries in Z[zeta_36], and the denominators of Y are powers of 2
+PASS  level 18, letter 5, 192 crossings: Y is not integral at 2 (least valuation -1)
+PASS  level 18, letter 5, 192 crossings: the six-step product has trace 1/8 and determinant 1, with entries in Q(zeta_36)
+PASS  level 18, letter 5, 192 crossings: Y s(V) = V Y
+PASS  level 18, letter 5, 192 crossings: S^2 = 1 for S = (16 V - 1)/omega
+PASS  level 18, letter 5, 192 crossings: e+ + e- = 1, e+ e- = 0, tr e+- = 1, det e+- = 0
+PASS  level 18, letter 5, 192 crossings: Y s(e+-) = e+- Y, the letter fixing omega
+PASS  level 18, letter 5, 192 crossings: e+ Y/pi, pi e- Y, pi Y^-1 e+ and Y^-1 e-/pi are integral at 2 for rho = -1 mod 128
+PASS  level 18, letter 5, 192 crossings: e+ and e- are integral at 2 for rho
+PASS  level 18, letter 5, 192 crossings: pi e- Y and pi Y^-1 e+ each have an entry that is a unit at 2
+PASS  level 18, letter 5, 192 crossings: with -rho in place of rho the four matrices are not all integral
+PASS  level 18, letter 5, 192 crossings: e+ = (e+ Y/pi)(pi Y^-1)
+      distinct valuation patterns of the four matrices at rho: [(0, 0, 0, 0)]
+      elapsed 20.2 s
+Negative controls
+PASS  the integrality test rejects a crossing Y
+PASS  the integrality test rejects the four matrices with e+ and e- exchanged
+PASS  Y sigma_5(e+) = e+ Y fails for a crossing of the letter 2 (the letter matters)
+
+CHECKS: 81   FAILS: 0   elapsed 20.2 s
+real 20.27
+user 20.10
+sys 0.10
+exit 0

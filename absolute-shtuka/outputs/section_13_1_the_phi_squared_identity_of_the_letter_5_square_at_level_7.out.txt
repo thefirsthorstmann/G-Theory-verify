@@ -1,0 +1,20 @@
+PASS  5^2 = 9^2 = 25 mod 28; 25 = 4 = 2^-1 mod 7; 5, 9 and 25 are 1 mod 4 (the automorphisms fix i)
+PASS  the walks with the letter 5 number 96 (sixteen frames, six units modulo 14)
+PASS  det Y = 1, and V = (Y sigma_5)^6 has trace -5/8 and determinant 1: 96 of 96
+PASS  e+ and e- are complementary idempotents: 96 of 96
+PASS  Y sigma_5(e+-) = e+- Y: 96 of 96
+PASS  X(u) . adj X(u) = 1 as Laurent polynomials, so det X = 1: 96 of 96
+PASS  (1) X(u1) sigma_5(X)(u2) = (c1 c2 e+ + (c1 c2)^-1 e-) W: 96 of 96
+PASS  (2) the phi^2 identity, Z5 in closed form, three independent scalars: 96 of 96
+PASS  (2) the phi^2 identity, Z5 as the product of the two lifts: 96 of 96
+PASS  (2) literally at (u1, u2) = (2, 3) and (3, -2), with u1^4: 192 of 192
+PASS  control, phi_A in place of phi_A^2 (sigma_2 once): holds in 0 walks
+PASS  control, no sigma_5 on the right side: holds in 0 walks
+PASS  control, sigma_3 in place of sigma_5 on the right side: holds in 0 walks
+PASS  control, u1^2 in place of u1^4 on the left side only: holds at 0 of 192 samples
+
+checks: 14, FAILS: 0
+real 6.36
+user 6.30
+sys 0.04
+exit 0

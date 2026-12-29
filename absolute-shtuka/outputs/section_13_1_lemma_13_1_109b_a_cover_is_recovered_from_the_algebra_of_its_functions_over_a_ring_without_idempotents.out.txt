@@ -1,0 +1,54 @@
+ring  idempotents        |S| |S'|  algebra homs  maps of sets  every hom is a pullback
+Z/3   [0, 1]               0   0             1             1  True
+Z/3   [0, 1]               0   1             1             1  True
+Z/3   [0, 1]               0   2             1             1  True
+Z/3   [0, 1]               0   3             1             1  True
+Z/3   [0, 1]               1   0             0             0  True
+Z/3   [0, 1]               1   1             1             1  True
+Z/3   [0, 1]               1   2             2             2  True
+Z/3   [0, 1]               1   3             3             3  True
+Z/3   [0, 1]               2   0             0             0  True
+Z/3   [0, 1]               2   1             1             1  True
+Z/3   [0, 1]               2   2             4             4  True
+Z/3   [0, 1]               2   3             9             9  True
+Z/3   [0, 1]               3   0             0             0  True
+Z/3   [0, 1]               3   1             1             1  True
+Z/3   [0, 1]               3   2             8             8  True
+Z/3   [0, 1]               3   3            27            27  True
+Z/9   [0, 1]               0   0             1             1  True
+Z/9   [0, 1]               0   1             1             1  True
+Z/9   [0, 1]               0   2             1             1  True
+Z/9   [0, 1]               0   3             1             1  True
+Z/9   [0, 1]               1   0             0             0  True
+Z/9   [0, 1]               1   1             1             1  True
+Z/9   [0, 1]               1   2             2             2  True
+Z/9   [0, 1]               1   3             3             3  True
+Z/9   [0, 1]               2   0             0             0  True
+Z/9   [0, 1]               2   1             1             1  True
+Z/9   [0, 1]               2   2             4             4  True
+Z/9   [0, 1]               2   3             9             9  True
+Z/9   [0, 1]               3   0             0             0  True
+Z/9   [0, 1]               3   1             1             1  True
+Z/9   [0, 1]               3   2             8             8  True
+Z/9   [0, 1]               3   3            27            27  True
+Z/15  [0, 1, 6, 10]        0   0             1             1  True
+Z/15  [0, 1, 6, 10]        0   1             1             1  True
+Z/15  [0, 1, 6, 10]        0   2             1             1  True
+Z/15  [0, 1, 6, 10]        0   3             1             1  True
+Z/15  [0, 1, 6, 10]        1   0             0             0  True
+Z/15  [0, 1, 6, 10]        1   1             1             1  True
+Z/15  [0, 1, 6, 10]        1   2             4             2  False
+Z/15  [0, 1, 6, 10]        1   3             9             3  False
+Z/15  [0, 1, 6, 10]        2   0             0             0  True
+Z/15  [0, 1, 6, 10]        2   1             1             1  True
+Z/15  [0, 1, 6, 10]        2   2            16             4  False
+Z/15  [0, 1, 6, 10]        2   3            81             9  False
+Z/15  [0, 1, 6, 10]        3   0             0             0  True
+Z/15  [0, 1, 6, 10]        3   1             1             1  True
+Z/15  [0, 1, 6, 10]        3   2            64             8  False
+Z/15  [0, 1, 6, 10]        3   3           729            27  False
+cases: 48  failures: 0
+real 0.50
+user 0.46
+sys 0.01
+exit 0

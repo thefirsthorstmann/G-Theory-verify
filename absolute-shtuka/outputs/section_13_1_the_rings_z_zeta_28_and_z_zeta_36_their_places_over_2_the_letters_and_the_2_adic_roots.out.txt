@@ -1,0 +1,29 @@
+PASS  R1  Phi_28 = x^12 - x^10 + x^8 - x^6 + x^4 - x^2 + 1
+PASS  R1  Phi_36 = x^12 - x^6 + 1
+PASS  R2  Phi_28 = ((x^3+x+1)(x^3+x^2+1))^2 modulo 2, both cubics irreducible
+PASS  R2  Phi_36 = (x^6+x^3+1)^2 modulo 2, and x^6+x^3+1 is irreducible modulo 2
+PASS  R3  gcd(Phi_28, x^7 + 1) = (x^3+x+1)(x^3+x^2+1) modulo 2: Z[zeta_28]/(pi) = F_8 x F_8, two places over 2
+PASS  R3  gcd(Phi_36, x^9 + 1) = x^6+x^3+1 modulo 2: Z[zeta_36]/(pi) = F_64, one place over 2
+PASS  R4  modulo 28: sigma_2 = 9 has order 3; sigma_3 = 17 and sigma_5 = 5 have order 6; 17^2 = 9; 5*17 = 1; 5^2 = 9^-1
+PASS  R4  level 7 and 14: sigma_3^k = sigma_2 for k = 2 modulo 6 (lifts 2, -4); sigma_5^k = sigma_2 for k = 4 modulo 6 (lifts -2, 4)
+PASS  R4  modulo 36: sigma_2 = 29 (the letter 2 at level 9, the letter 11 at level 18) and sigma_5 = 5 have order 6; 5*29 = 1
+PASS  R4  level 9 and 18: the letter sigma_2 has lifts k = 1, -5; sigma_5^k = sigma_2 for k = 5 modulo 6 (lifts -1, 5)
+PASS  R3  L = 28: i^2 = -1, pi*pibar = 2, pi^2 = 2i
+PASS  R5  L = 28: zeta^9 - zeta^2 lies in (pi), so sigma_2 induces x -> x^2 on Z[zeta_28]/(pi)
+PASS  R6  L = 28: r^2 = -231 in Z_2 with r = 5 modulo 128; v_2(-5 + r) = 7 and v_2(-5 - r) = 1
+PASS  R6  L = 28: (-5 + w)/16 and (-5 - w)/16 have product 1 and pi-adic valuations 6 and -6 at each place over 2
+PASS  R7  L = 28: valuations 1 of pi, 2 of 2 and 0 of zeta at each place over 2 (2 place(s))
+PASS  R7  L = 28: theta has valuations (2, 0) at (P+, P-), its conjugate (0, 2); (1 + 2*theta)^2 = -7
+PASS  R8  L = 28: sixteen third-turn matrices, determinant 1, pi*F with entries in {1, -1, i, -i}, closed under inversion, cube +1 or -1
+PASS  R3  L = 36: i^2 = -1, pi*pibar = 2, pi^2 = 2i
+PASS  R5  L = 36: zeta^29 - zeta^2 lies in (pi), so sigma_2 induces x -> x^2 on Z[zeta_36]/(pi)
+PASS  R6  L = 36: r^2 = -255 in Z_2 with r = -1 modulo 128; v_2(1 + r) = 7 and v_2(1 - r) = 1
+PASS  R6  L = 36: (1 + w)/16 and (1 - w)/16 have product 1 and pi-adic valuations 6 and -6 at each place over 2
+PASS  R7  L = 36: valuations 1 of pi, 2 of 2 and 0 of zeta at each place over 2 (1 place(s))
+PASS  R8  L = 36: sixteen third-turn matrices, determinant 1, pi*F with entries in {1, -1, i, -i}, closed under inversion, cube +1 or -1
+
+FAILS: 0
+real 0.30
+user 0.27
+sys 0.01
+exit 0

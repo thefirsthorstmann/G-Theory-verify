@@ -1,0 +1,11 @@
+all 1-subsets of F_2^6: cut out in degree <= 2: 64 of 64
+all 2-subsets of F_2^6: cut out in degree <= 2: 2016 of 2016
+all 3-subsets of F_2^6: cut out in degree <= 2: 41664 of 41664
+p=5 t=(1, 1, 1, 2, 2, 2) |S|=16 hull dim 5 (32 points); S cut out in deg<=2: True; random 16-subsets of the hull cut out: 11 of 4000
+p=5 t=(1, 1, 2, 1, 2, 2) |S|=12 hull dim 5 (32 points); S cut out in deg<=2: True; random 12-subsets of the hull cut out: 1475 of 4000
+p=5 t=(1, 2, 1, 2, 1, 2) |S|=20 hull dim 5 (32 points); S cut out in deg<=2: True; random 20-subsets of the hull cut out: 0 of 4000
+summary (|S|, hull dim): [placements, cut-out count of 4000 random]: {(16, 5): [6, 11], (12, 5): [12, 1475], (20, 5): [2, 0]}
+real 10.09
+user 10.03
+sys 0.04
+exit 0

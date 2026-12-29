@@ -1,0 +1,17 @@
+pair (7, 3) cases 21 x 8 parameters
+pair (7, 5) cases 21 x 8 parameters
+pair (9, 2) cases 21 x 8 parameters
+pair (9, 5) cases 21 x 8 parameters
+HOLDS 84 of 84 | V e+ = ((t + w)/16) e+  (e+ is the projector of the eigenvalue (t + w)/16)
+HOLDS 672 of 672 | X* X = 1 exactly when c(mu) = mu
+HOLDS 672 of 672 | Xpp and Xs carry the stable lines: X sigma(e+) = e+ X
+HOLDS 672 of 672 | Xpp* Xpp = 1
+HOLDS 672 of 672 | Xs* Xs = 1
+HOLDS 84 of 84 | Y* Y = 1
+HOLDS 672 of 672 | det Xpp = c(mu)/mu and det Xs = mu/c(mu)
+HOLDS 84 of 84 | e+* = e-  (Lemma 13.9.4(iii) at the level)
+FAILS in all: 0
+real 136.31
+user 134.62
+sys 1.02
+exit 0

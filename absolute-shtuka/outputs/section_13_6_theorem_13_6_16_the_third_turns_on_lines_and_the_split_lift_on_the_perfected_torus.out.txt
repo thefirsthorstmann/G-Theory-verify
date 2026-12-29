@@ -1,0 +1,13 @@
+Section 1. The sixteen matrices of the eight third turns
+  kappa values: ['(-1+0j)', '(-1-0j)', '(1+0j)']  (l, rho) pairs: 8
+Section 2. Levels, letters, momenta: both iterations, the lines, the step
+Section 3. Comparison with version 8 (tr(8V) and the idempotents of the step), walks with n = 6
+   (7, "e' = (1 + S)/2") 576
+   (7, -5) 576
+   (9, "e' = (1 + S)/2") 448
+   (9, 1) 448
+CHECKS: 31696  FAILS: 0
+real 703.40
+user 698.72
+sys 1.86
+exit 0

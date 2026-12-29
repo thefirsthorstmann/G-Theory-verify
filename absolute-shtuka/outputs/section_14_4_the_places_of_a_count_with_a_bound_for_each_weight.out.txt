@@ -1,0 +1,11 @@
+1, 2 write 0 to 3 and not 4, with the rule holding: True
+1, 2, 6 with bounds 1, 2, 3 write 0 to 23 once each, and two is the weight 2 taken once: True
+signed: fills its interval, each once: [([1, 2], True, False), ([1, 2, 4], True, False), ([1, 2, 4, 8], True, False), ([1, 3], True, True), ([1, 3, 9], True, True)] | True
+product rule: 1364 lists of bounds, all write the count: True; every bound 1 for 5, and then powers of two: True; powers of two for 20, exactly when every bound but the last is 1: True; 1878 numbers c * w_i each written by w_i taken c times alone: True
+1, 2 with the bounds 1, 3 write 0 to 7 once each: True
+all systems of one to four weights within 1 to 12, bounds 1 to 3: 46665 systems, 48 write the count, and exactly those of the product rule: True
+all checks hold: True
+real 2.70
+user 2.61
+sys 0.03
+exit 0

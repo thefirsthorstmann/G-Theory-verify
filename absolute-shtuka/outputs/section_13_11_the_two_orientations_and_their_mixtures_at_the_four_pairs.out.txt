@@ -1,0 +1,28 @@
+pair (7, 3) cases 21
+pair (7, 5) cases 21
+pair (9, 2) cases 21
+pair (9, 5) cases 21
+HOLDS 84 of 84 | 13.11.15(iii): X* M X = sig(M)
+HOLDS 840 of 840 | 13.11.17i(ii) with M = 1: c(X) = J X J^-1 / det X
+HOLDS 84 of 84 | 13.11.17i(ii): c(X) = c(M)^-1 J X J^-1 sig(c(M)) / det X
+HOLDS 84 of 84 | J* J = 1
+HOLDS 84 of 84 | M* = M
+HOLDS 420 of 420 | R1: Xs = (mu/c(mu)) X''
+HOLDS 420 of 420 | R2: c(X'') = J Xs J^-1
+HOLDS 336 of 336 | R3: det = e c(mu)/mu + (1-e) mu/c(mu)
+HOLDS 336 of 336 | R3: e X'' + (1-e) Xs keeps h
+HOLDS 84 of 84 | R3: value Y at mu = 1
+HOLDS 840 of 840 | R4: X(lambda) keeps h
+HOLDS 84 of 84 | R4: c(E) = 1 - E
+HOLDS 840 of 840 | R4: c(lambda) = -i lambda
+HOLDS 840 of 840 | R4: det X(lambda) = 1
+HOLDS 840 of 840 | R4: in components, c(X2)^T X1 = 1
+HOLDS 840 of 840 | R4: lambda (E c(xi) - i (1-E) xi) = xi c(xi)
+HOLDS 84 of 84 | R4: lambda = pi at mu = 1
+HOLDS 84 of 84 | V e+ = ((t0 + w)/16) e+
+HOLDS 84 of 84 | e+* = e-
+FAILS in all: 0
+real 244.29
+user 242.95
+sys 1.10
+exit 0

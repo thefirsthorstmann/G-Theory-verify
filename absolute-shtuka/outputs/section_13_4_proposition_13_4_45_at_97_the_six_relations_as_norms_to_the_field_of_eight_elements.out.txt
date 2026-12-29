@@ -1,0 +1,36 @@
+27 December 2026.  At p = 97, the six shortest relations that are not orbits of
+doubling, written as relations among norms to the field with eight elements.  From the
+definitions; imports no other program.
+
+f = 24, M = 2^24 - 1, and 7 = 2^3 - 1 divides M.  M/7 = sum_(i<8) 2^(3i), so k (M/7) for
+1 <= k <= 6 has the binary digits of k repeated in each block of three: the classes 2^(3i + c),
+c a binary digit of k, which is the union of the orbits of t -> 8t through 2^c.  For a class r
+put N(r) = prod_(i<8) gamma_(8^i r), the norm of gamma_r from the field with 2^24 elements to the
+field with 8 elements (the product of its Frobenius conjugates under the cube of Frobenius).
+
+Pinned, all exact:
+  - for every (k0, k1) in {0..6}^2 the product N(1)^k0 N(w)^k1 is computed and compared with 1;
+    exactly the pairs (k0, k1) found are relations;
+  - each relation pair (k0, k1) != (0, 0) gives the set of classes 2^(3i+c) (c a digit of k0)
+    and 2^(3i+c) w (c a digit of k1); these sets are printed and multiplied out.
+
+w = 5 ; N(1) = 1: False ; N(w) = 1: False
+N(1)^7 = 1: True ; N(w)^7 = 1: True
+pairs (k0, k1) in {0..6}^2 with N(1)^k0 N(w)^k1 = 1: [(0, 0), (1, 3), (2, 6), (3, 2), (4, 5), (5, 1), (6, 4)]
+  (1, 3): 24 classes, product = 1: True
+     [1, 5, 7, 8, 10, 12, 13, 14, 15, 17, 18, 21, 22, 23, 26, 27, 29, 33, 37, 38, 39, 40, 41, 47]
+  (2, 6): 24 classes, product = 1: True
+     [2, 3, 10, 14, 15, 16, 17, 19, 20, 21, 23, 24, 26, 28, 30, 31, 34, 36, 39, 42, 43, 44, 45, 46]
+  (3, 2): 24 classes, product = 1: True
+     [1, 2, 3, 8, 10, 12, 14, 15, 16, 17, 18, 21, 22, 23, 24, 26, 27, 31, 33, 36, 39, 43, 44, 47]
+  (4, 5): 24 classes, product = 1: True
+     [4, 5, 6, 7, 9, 11, 13, 19, 20, 25, 28, 29, 30, 32, 34, 35, 37, 38, 40, 41, 42, 45, 46, 48]
+  (5, 1): 24 classes, product = 1: True
+     [1, 4, 5, 6, 7, 8, 9, 11, 12, 13, 18, 22, 25, 27, 29, 32, 33, 35, 37, 38, 40, 41, 47, 48]
+  (6, 4): 24 classes, product = 1: True
+     [2, 3, 4, 6, 9, 11, 16, 19, 20, 24, 25, 28, 30, 31, 32, 34, 35, 36, 42, 43, 44, 45, 46, 48]
+ALL HOLD: True
+real 0.05
+user 0.03
+sys 0.01
+exit 0

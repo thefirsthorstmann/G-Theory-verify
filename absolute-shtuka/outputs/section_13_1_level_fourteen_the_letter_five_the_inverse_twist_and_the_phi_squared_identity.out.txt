@@ -1,0 +1,30 @@
+PASS 5^2 = 25 = 9^-1, 5^4 = 9, 5^-1 = 17, 5^3 = 13 modulo 28
+PASS level 7, letter 5, 96 walks: 96 index pairs give 96 distinct crossing matrices, each from one index pair
+     the map (F, m) -> (F^-1, -9m mod 14): on the 96 index pairs it gives 96 distinct matrices, all crossing matrices: True;
+     on the 96 distinct matrices it is well defined, with 96 distinct images, a bijection of the 96 matrices: True
+PASS level 7, letter 5, 96 walks: the map (F, m) -> (F^-1, -9m mod 14) is well defined on the 96 matrices and a bijection of them
+PASS level 7, letter 5, 96 walks: (p) Y' s3(Y) = 1, Q' = s2(W)^-1, Q4 = V Q'
+PASS level 7, letter 5, 96 walks: (q)(i) det, denominators, pi Y, 2W, 2W^-1 integral; Y, pi W not integral at 2
+PASS level 7, letter 5, 96 walks: (q)(ii) V = W s2^-1(W) s2(W), tr -5/8, det 1, Y s5(V) = V Y, Y s5(e) = e Y, eight matrices with rho only
+PASS level 7, letter 5, 96 walks: (q)(iii) V' = V^-1, S' = -S, stability, integrality and the eight matrices for (Y', Q', e')
+PASS level 7, letter 5, 96 walks: (p') Y' = E_z(-17m) F^-1 not a crossing; conjugation of Y', Q', V', e' by G = E_z(-17m)
+PASS level 7, letter 5, 96 walks: (r) Z' = X'(u1) s3(X')(u2) and X'1^-1 Z' phi_A(X'1) = s3(Z'(a2, a1^2)) identically
+PASS level 7, letter 5, 96 walks: (s) Z5 = X(u1) s5(X)(u2) and X1^-1 Z5 phi_A^2(X1) = s5(Z5(a2, a1^4)) identically
+     elapsed 86.1 s
+PASS level 14, letter 5, 192 walks: 192 index pairs give 96 distinct crossing matrices, each from exactly the two pairs (F, m) and (-F, m + 14)
+     the map (F, m) -> (F^-1, -9m mod 28): on the 192 index pairs it gives 96 distinct matrices, all crossing matrices: True;
+     on the 96 distinct matrices it is well defined, with 96 distinct images, a bijection of the 96 matrices: True
+PASS level 14, letter 5, 192 walks: the map (F, m) -> (F^-1, -9m mod 28) is well defined on the 96 matrices and a bijection of them
+PASS level 14, letter 5, 192 walks: (p) Y' s3(Y) = 1, Q' = s2(W)^-1, Q4 = V Q'
+PASS level 14, letter 5, 192 walks: (q)(i) det, denominators, pi Y, 2W, 2W^-1 integral; Y, pi W not integral at 2
+PASS level 14, letter 5, 192 walks: (q)(ii) V = W s2^-1(W) s2(W), tr -5/8, det 1, Y s5(V) = V Y, Y s5(e) = e Y, eight matrices with rho only
+PASS level 14, letter 5, 192 walks: (q)(iii) V' = V^-1, S' = -S, stability, integrality and the eight matrices for (Y', Q', e')
+PASS level 14, letter 5, 192 walks: (p') Y' = E_z(-17m) F^-1 not a crossing; conjugation of Y', Q', V', e' by G = E_z(-17m)
+PASS level 14, letter 5, 192 walks: (r) Z' = X'(u1) s3(X')(u2) and X'1^-1 Z' phi_A(X'1) = s3(Z'(a2, a1^2)) identically
+PASS level 14, letter 5, 192 walks: (s) Z5 = X(u1) s5(X)(u2) and X1^-1 Z5 phi_A^2(X1) = s5(Z5(a2, a1^4)) identically
+     elapsed 261.0 s
+checks failed: 0; run time 261.0 s
+real 261.10
+user 255.74
+sys 2.52
+exit 0

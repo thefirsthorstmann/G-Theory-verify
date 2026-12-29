@@ -1,0 +1,19 @@
+p = 1051, n = 525, f = 175, g = 3
+classes of the nonzero fifth powers: 105
+is a subgroup of the classes: True
+contains the class of 2: False   contains the class of 2^5 = 32: True
+(a) product over the 105 classes equals 1 modulo Phi_p, coefficient lists: True
+(b) residues reached by an even number of subsets: [768]   (sum of the classes)/2 mod p = 768
+(b) every residue but (sum)/2 is reached an odd number of times: True
+(c) e =   1: orbit of 175 classes, product equals 1: True
+(c) e =   5: orbit of  35 classes, product equals 1: False
+(c) e =   7: orbit of  25 classes, product equals 1: False
+(c) e =  25: orbit of   7 classes, product equals 1: False
+(c) e =  35: orbit of   5 classes, product equals 1: False
+(c) e = 175: orbit of   1 classes, product equals 1: False
+classes of the relation: [1, 3, 9, 19, 20, 27, 28, 32, 44, 53, 57, 60, 81, 84, 85, 89, 96, 119, 130, 132, 134, 136, 137, 148, 149, 155, 159, 166, 167, 171, 173, 179, 180, 181, 182, 187, 188, 193, 206, 208, 215, 217, 230, 243, 248, 250, 252, 255, 267, 278, 281, 286, 288, 290, 295, 301, 305, 307, 322, 341, 344, 350, 357, 361, 365, 368, 380, 390, 395, 396, 400, 402, 406, 408, 410, 411, 413, 419, 422, 427, 433, 443, 444, 447, 452, 464, 465, 467, 472, 473, 477, 482, 487, 488, 490, 491, 498, 501, 505, 506, 508, 511, 513, 514, 519]
+RESULT: PASS
+real 0.19
+user 0.15
+sys 0.01
+exit 0

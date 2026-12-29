@@ -1,0 +1,36 @@
+n = 31 (level 124): 15 unit classes in 3 orbits of doubling of length 5: [[1, 2, 4, 8, 15], [3, 6, 12, 7, 14], [5, 10, 11, 9, 13]]
+  (2) multisets tried: 38760; admissible: 15; of these, merging to exactly one orbit of doubling: 15
+      block sizes of the admissible multisets: {(3, 1, 1, 1): 15}
+      the admissible multisets: [(1, 1, 1, 4, 8, 15), (1, 2, 2, 2, 8, 15), (1, 2, 4, 4, 4, 15), (1, 2, 4, 8, 8, 8), (2, 4, 8, 15, 15, 15), (3, 3, 3, 7, 12, 14), (3, 6, 6, 6, 7, 14), (3, 6, 7, 7, 7, 12), (3, 6, 12, 12, 12, 14), (5, 5, 5, 9, 11, 13), (5, 9, 9, 9, 10, 11), (5, 9, 10, 10, 10, 13), (5, 10, 11, 11, 11, 13), (6, 7, 12, 14, 14, 14), (9, 10, 11, 13, 13, 13)]
+  (3) pairs on the admissible multisets: 115200; closing: 0
+  (5) d(0) and the values of d off 0 (value, number of residues), by number of multisets: {(2, ((1, 14), (3, 16))): 15}
+      (residues off 0 with |A| = 1, with |A| = 3, |A(0)|): number of pairs: {(26, 4, 0): 57600, (26, 4, 2): 57600}
+  (4) control: 3,125 seeded random placements x 64 sign data = 200,000 pairs; closing: 0
+n = 33 (level 132): 10 unit classes in 2 orbits of doubling of length 5: [[1, 2, 4, 8, 16], [5, 10, 13, 7, 14]]
+  (2) multisets tried: 5005; admissible: 10; of these, merging to exactly one orbit of doubling: 10
+      block sizes of the admissible multisets: {(3, 1, 1, 1): 10}
+      the admissible multisets: [(1, 1, 1, 4, 8, 16), (1, 2, 2, 2, 8, 16), (1, 2, 4, 4, 4, 16), (1, 2, 4, 8, 8, 8), (2, 4, 8, 16, 16, 16), (5, 5, 5, 7, 13, 14), (5, 7, 7, 7, 10, 13), (5, 7, 10, 10, 10, 14), (5, 10, 13, 13, 13, 14), (7, 10, 13, 14, 14, 14)]
+  (3) pairs on the admissible multisets: 76800; closing: 0
+  (5) d(0) and the values of d off 0 (value, number of residues), by number of multisets: {(0, ((1, 16), (3, 16))): 10}
+      (residues off 0 with |A| = 1, with |A| = 3, |A(0)|): number of pairs: {(28, 4, 0): 76800}
+  (4) control: 3,125 seeded random placements x 64 sign data = 200,000 pairs; closing: 0
+n = 63 (level 252): 18 unit classes in 3 orbits of doubling of length 6: [[1, 2, 4, 8, 16, 31], [5, 10, 20, 23, 17, 29], [11, 22, 19, 25, 13, 26]]
+  (2) multisets tried: 100947; admissible: 3; of these, merging to exactly one orbit of doubling: 3
+      block sizes of the admissible multisets: {(1, 1, 1, 1, 1, 1): 3}
+      the admissible multisets: [(1, 2, 4, 8, 16, 31), (5, 10, 17, 20, 23, 29), (11, 13, 19, 22, 25, 26)]
+  (3) pairs on the admissible multisets: 138240; closing: 0
+  (5) d(0) and the values of d off 0 (value, number of residues), by number of multisets: {(2, ((1, 62),)): 3}
+      (residues off 0 with |A| = 1, with |A| = 3, |A(0)|): number of pairs: {(62, 0, 0): 69120, (62, 0, 2): 69120}
+  (4) control: 3,125 seeded random placements x 64 sign data = 200,000 pairs; closing: 0
+n = 65 (level 260): 24 unit classes in 4 orbits of doubling of length 6: [[1, 2, 4, 8, 16, 32], [3, 6, 12, 24, 17, 31], [7, 14, 28, 9, 18, 29], [11, 22, 21, 23, 19, 27]]
+  (2) multisets tried: 475020; admissible: 4; of these, merging to exactly one orbit of doubling: 4
+      block sizes of the admissible multisets: {(1, 1, 1, 1, 1, 1): 4}
+      the admissible multisets: [(1, 2, 4, 8, 16, 32), (3, 6, 12, 17, 24, 31), (7, 9, 14, 18, 28, 29), (11, 19, 21, 22, 23, 27)]
+  (3) pairs on the admissible multisets: 184320; closing: 0
+  (5) d(0) and the values of d off 0 (value, number of residues), by number of multisets: {(0, ((1, 64),)): 4}
+      (residues off 0 with |A| = 1, with |A| = 3, |A(0)|): number of pairs: {(64, 0, 0): 184320}
+  (4) control: 3,125 seeded random placements x 64 sign data = 200,000 pairs; closing: 0
+real 122.09
+user 113.23
+sys 8.63
+exit 0

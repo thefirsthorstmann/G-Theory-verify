@@ -1,0 +1,7 @@
+N = 68: units 32, six-tuples 1073741824, passed the screen 89088, max |Im T| 1.66e-13, float time 23.5s
+   exact: closing 6144, kappa: {1: 6144}; screened but not closing 82944; float/exact kappa mismatches 0
+   total time 390.5s
+real 391.31
+user 391.70
+sys 6.24
+exit 0

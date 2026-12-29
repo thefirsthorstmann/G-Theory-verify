@@ -1,0 +1,73 @@
+(1) the values on the closing pairs
+      p = 5: 298 closing pairs
+         character branch, tail Gc, mu = -5: 18 pairs
+         character branch, tail Gc, mu = -3: 24 pairs
+         character branch, tail Gc, mu = -1: 6 pairs
+         character branch, tail Gc, mu = 1: 36 pairs
+         character branch, tail Gc, mu = 3: 30 pairs
+         character branch, tail Gc, mu = 5: 12 pairs
+         character branch, tail Gc, mu = 7: 2 pairs
+         rational branch, tail Gc, F = A(0) - A(1) = -15: 6 pairs
+         rational branch, tail Gc, F = A(0) - A(1) = -5: 24 pairs
+         rational branch, tail Gc, F = A(0) - A(1) = 5: 24 pairs
+         rational branch, tail I, F = A(0) - A(1) = -11: 12 pairs
+         rational branch, tail I, F = A(0) - A(1) = -9: 24 pairs
+         rational branch, tail I, F = A(0) - A(1) = -1: 24 pairs
+         rational branch, tail I, F = A(0) - A(1) = 1: 36 pairs
+         rational branch, tail I, F = A(0) - A(1) = 9: 12 pairs
+         rational branch, tail I, F = A(0) - A(1) = 11: 8 pairs
+   p = 5: the values of F are [-15, -11, -9, -5, -1, 1, 5, 9, 11] and of mu are [-5, -3, -1, 1, 3, 5, 7]: True
+      p = 7: 288 closing pairs
+         character branch, tail Ga, mu = -5: 6 pairs
+         character branch, tail Ga, mu = -3: 24 pairs
+         character branch, tail Ga, mu = -1: 18 pairs
+         character branch, tail Ga, mu = 1: 24 pairs
+         character branch, tail Ga, mu = 3: 18 pairs
+         character branch, tail Gb, mu = -5: 6 pairs
+         character branch, tail Gb, mu = -3: 24 pairs
+         character branch, tail Gb, mu = -1: 18 pairs
+         character branch, tail Gb, mu = 1: 24 pairs
+         character branch, tail Gb, mu = 3: 18 pairs
+         rational branch, tail Gc, F = A(0) - A(1) = -7: 66 pairs
+         rational branch, tail Gc, F = A(0) - A(1) = 7: 24 pairs
+         rational branch, tail I, F = A(0) - A(1) = 5: 12 pairs
+         rational branch, tail I, F = A(0) - A(1) = 9: 6 pairs
+   p = 7: the values of F are [-7, 5, 7, 9] and of mu are [-5, -3, -1, 1, 3]: True
+      p = 11: 60 closing pairs
+         character branch, tail Ga, mu = -1: 18 pairs
+         character branch, tail Ga, mu = 1: 12 pairs
+         character branch, tail Gb, mu = -1: 18 pairs
+         character branch, tail Gb, mu = 1: 12 pairs
+   p = 11: the values of F are [] and of mu are [-1, 1]: True
+      p = 13: 228 closing pairs
+         character branch, tail Gc, mu = -3: 36 pairs
+         character branch, tail Gc, mu = -1: 60 pairs
+         character branch, tail Gc, mu = 1: 48 pairs
+         rational branch, tail I, F = A(0) - A(1) = -3: 36 pairs
+         rational branch, tail I, F = A(0) - A(1) = 3: 48 pairs
+   p = 13: the values of F are [-3, 3] and of mu are [-3, -1, 1]: True
+      p = 17: 96 closing pairs
+         rational branch, tail I, F = A(0) - A(1) = -1: 96 pairs
+   p = 17: the values of F are [-1] and of mu are []: True
+
+(2) the degree bound on the multisets of six classes with product 1
+   p = 5: 3 multisets; the least sum over the units is 6, at least (p - 1)/2 = 2: True
+   p = 7: 4 multisets; the least sum over the units is 7, at least (p - 1)/2 = 3: True
+   p = 11: 5 multisets; the least sum over the units is 15, at least (p - 1)/2 = 5: True
+   p = 13: 1 multisets; the least sum over the units is 21, at least (p - 1)/2 = 6: True
+   p = 17: 12 multisets; the least sum over the units is 15, at least (p - 1)/2 = 8: True
+
+(3) the sets of one to six distinct classes that the degree bound leaves at 19, 23, 29
+      p = 19: 465 sets of one to six distinct classes; the degree bound leaves 384
+   p = 19: the bound leaves some sets, so it does not give the weight condition alone: True
+      p = 23: 1485 sets of one to six distinct classes; the degree bound leaves 1298
+   p = 23: the bound leaves some sets, so it does not give the weight condition alone: True
+      p = 29: 6475 sets of one to six distinct classes; the degree bound leaves 5936
+   p = 29: the bound leaves some sets, so it does not give the weight condition alone: True
+
+ALL HOLD: True
+(26.1 s)
+real 26.11
+user 25.92
+sys 0.11
+exit 0

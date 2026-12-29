@@ -1,0 +1,31 @@
+(1) partitions: 203 | cases tried: 12992 | F = O: 12 | F = -O: 0
+    blocks (3, 3) on places 1..6 = 112122  sign datum +-+++-  tail I
+    blocks (3, 3) on places 1..6 = 112122  sign datum -+++-+  tail I
+    blocks (3, 3) on places 1..6 = 112212  sign datum +-+-++  tail I
+    blocks (3, 3) on places 1..6 = 112212  sign datum -+-+++  tail I
+    blocks (3, 3) on places 1..6 = 121122  sign datum +++-+-  tail I
+    blocks (3, 3) on places 1..6 = 121122  sign datum ++-+-+  tail I
+    blocks (3, 3) on places 1..6 = 121221  sign datum +++-+-  tail I
+    blocks (3, 3) on places 1..6 = 121221  sign datum -+++-+  tail I
+    blocks (3, 3) on places 1..6 = 122112  sign datum ++-+-+  tail I
+    blocks (3, 3) on places 1..6 = 122112  sign datum +-+-++  tail I
+    blocks (3, 3) on places 1..6 = 122121  sign datum +-+++-  tail I
+    blocks (3, 3) on places 1..6 = 122121  sign datum -+-+++  tail I
+    block sizes of the hits: [(3, 3)] | by block sizes tried: {(6,): 64, (5, 1): 384, (4, 2): 960, (4, 1, 1): 960, (3, 3): 640, (3, 2, 1): 3840, (3, 1, 1, 1): 1280, (2, 2, 2): 960, (2, 2, 1, 1): 2880, (2, 1, 1, 1, 1): 960, (1, 1, 1, 1, 1, 1): 64}
+(2) sum of sgn(J) over the 64 sets, by tail: {('Ga', 0): 16, ('Gb', 0): 16, ('Gc', 0): 16, ('I', -16): 6, ('I', 16): 10}
+(3) O(1,...,1) by block sizes: {(6,): 4, (5, 1): 8, (4, 2): 4, (4, 1, 1): 8, (3, 3): 16, (3, 2, 1): 16, (3, 1, 1, 1): 32, (2, 2, 2): 8, (2, 2, 1, 1): 16, (2, 1, 1, 1, 1): 32, (1, 1, 1, 1, 1, 1): 64}
+(4) sum of sgn(J) over J inside four consecutive places: values [-4, 4]
+(4) sum of sgn(J) over J inside one place and three consecutive: values [-8, 0, 8]
+(4) sum of sgn(J) over J inside two opposite edges: values [-4, 4]
+(5) blocks of size 1: own polynomial = octave factor in 6 cases (by edges inside: {0: 6}); disagreements with the stated rule: 0
+(5) blocks of size 2: own polynomial = octave factor in 12 cases (by edges inside: {1: 12}); disagreements with the stated rule: 0
+(5) blocks of size 3: own polynomial = octave factor in 24 cases (by edges inside: {1: 24}); disagreements with the stated rule: 0
+(5) blocks of size 4: own polynomial = octave factor in 0 cases (by edges inside: {}); disagreements with the stated rule: 0
+(5) blocks of size 5: own polynomial = octave factor in 0 cases (by edges inside: {}); disagreements with the stated rule: 0
+(5) blocks of size 6: own polynomial = octave factor in 0 cases (by edges inside: {}); disagreements with the stated rule: 0
+(6) the formula for c(1,1): disagreements over the 20 sets R and 64 sign data: 0
+(7) on the twelve cases all sixteen coefficients are 1: True | all of tail I: True
+real 4.03
+user 3.95
+sys 0.02
+exit 0

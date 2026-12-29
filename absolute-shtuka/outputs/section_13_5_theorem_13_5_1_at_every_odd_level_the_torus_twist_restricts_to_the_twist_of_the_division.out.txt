@@ -1,0 +1,13 @@
+Part A. The evaluation carries psi_r to sigma_b at every odd level
+  393 pairs (N, r), N in [3, 5, 7, 9, 11, 13, 15, 21, 25, 27, 33, 35, 45, 49], r from 2 to 40 prime to N: all intertwine
+Part B. The second iterate on the torus is the formula of Definition 6.1
+  306 cases at the levels 5, 11, 13, 15, 25, 27: the second iterate is F E_z(a) F E_z(ab)
+Part C. Control at the even levels 14 and 18
+  at the levels 14 and 18: intertwines for the 21 exponents r = 1 (mod 4) tested, not for the 23 with r = 3 (mod 4)
+Part D. Two levels do not determine the formula
+  W_r(F, 1) and W_r(F, 64): equal up to the sign -1 at the levels 7 and 9; at 5, 11, 13, 15, 25: [('N=5', 'different'), ('N=11', 'different'), ('N=13', 'different'), ('N=15', 'different'), ('N=25', 'different')]
+checks: 2148, failures: 0
+real 1.22
+user 1.17
+sys 0.02
+exit 0

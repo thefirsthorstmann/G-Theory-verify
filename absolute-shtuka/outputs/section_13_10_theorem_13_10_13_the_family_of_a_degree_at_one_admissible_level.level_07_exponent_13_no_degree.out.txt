@@ -1,0 +1,7 @@
+level N = 7, exponent r = 13 = 6 mod N; order of r: h = 2; order of 2: f = 3; places over 2: g = 2
+powers of r modulo N: [1, 6]
+2 is not a power of r modulo N: no power of sigma_r is sigma_2, and the level has no degree.
+real 0.04
+user 0.03
+sys 0.01
+exit 0

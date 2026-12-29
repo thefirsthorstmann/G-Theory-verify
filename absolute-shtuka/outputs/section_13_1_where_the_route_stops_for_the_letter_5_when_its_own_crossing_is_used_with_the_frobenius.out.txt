@@ -1,0 +1,54 @@
+level 7, letter 5, n = 2: 96 distinct crossing matrices; sigma_5 = z -> z^5, sigma_2 = z -> z^9
+  PASS  L1  e+W/pi^n, pi^n*e-W, pi^n*W^-1e+, W^-1e-/pi^n have entries in O_2: the family at 2 of the letter's own crossings exists  [96 of 96]
+  PASS  L2  pi^n*W and pi^n*W^-1 have entries in Z[zeta_L]: it glues at the infinity end, with value W  [96 of 96]
+  PASS  L3  sigma_5^n is not sigma_2; sigma_5^n*sigma_2 = 1  [96 of 96]
+  PASS  L4a W*sigma_5^n(e+-) = e+-*W  [96 of 96]
+  PASS  L4b W*sigma_2(e+) = e+*W FAILS (phi_A does not keep the two lines of the letter 5)  [96 of 96]
+  PASS  L5  levels 7, 14: (8*tr (W*sigma_2)^3 + 5)^2 = 28, so the trace is not rational and is no tr V^j: W*sigma_2 is no Phi^k of the datum, of either letter  [96 of 96]
+  PASS  L6  W is not the matrix of Phi^-n, nor of Phi^(6-n); and V*Qm = Qp  [96 of 96]
+  PASS  L7  the rotation identity of the first leg FAILS for the letter's own crossings with phi_A  [96 of 96]
+  PASS  L8  Qm = sigma_2(W)^-1 and Qm*sigma_2(e+-) = e+-*Qm: the inverse of the family is the family of the inverse twist  [96 of 96]
+  traces of (W*sigma_2)^(6/n), with the number of matrices: (-5*z^0 + -4*z^1 + 2*z^7 + -4*z^9 + 4*z^11)/8 in 48; (-5*z^0 + 4*z^1 + -2*z^7 + 4*z^9 + -4*z^11)/8 in 48 ... (2 distinct values)
+  traces of V^j for j = 0..6: 2/1, -5/8, -103/64, 835/512, 2417/4096, -65525/32768, 172937/262144
+level 14, letter 5, n = 2: 96 distinct crossing matrices; sigma_5 = z -> z^5, sigma_2 = z -> z^9
+  PASS  L1  e+W/pi^n, pi^n*e-W, pi^n*W^-1e+, W^-1e-/pi^n have entries in O_2: the family at 2 of the letter's own crossings exists  [96 of 96]
+  PASS  L2  pi^n*W and pi^n*W^-1 have entries in Z[zeta_L]: it glues at the infinity end, with value W  [96 of 96]
+  PASS  L3  sigma_5^n is not sigma_2; sigma_5^n*sigma_2 = 1  [96 of 96]
+  PASS  L4a W*sigma_5^n(e+-) = e+-*W  [96 of 96]
+  PASS  L4b W*sigma_2(e+) = e+*W FAILS (phi_A does not keep the two lines of the letter 5)  [96 of 96]
+  PASS  L5  levels 7, 14: (8*tr (W*sigma_2)^3 + 5)^2 = 28, so the trace is not rational and is no tr V^j: W*sigma_2 is no Phi^k of the datum, of either letter  [96 of 96]
+  PASS  L6  W is not the matrix of Phi^-n, nor of Phi^(6-n); and V*Qm = Qp  [96 of 96]
+  PASS  L7  the rotation identity of the first leg FAILS for the letter's own crossings with phi_A  [96 of 96]
+  PASS  L8  Qm = sigma_2(W)^-1 and Qm*sigma_2(e+-) = e+-*Qm: the inverse of the family is the family of the inverse twist  [96 of 96]
+  traces of (W*sigma_2)^(6/n), with the number of matrices: (-5*z^0 + -4*z^1 + 2*z^7 + -4*z^9 + 4*z^11)/8 in 48; (-5*z^0 + 4*z^1 + -2*z^7 + 4*z^9 + -4*z^11)/8 in 48 ... (2 distinct values)
+  traces of V^j for j = 0..6: 2/1, -5/8, -103/64, 835/512, 2417/4096, -65525/32768, 172937/262144
+level 9, letter 5, n = 1: 96 distinct crossing matrices; sigma_5 = z -> z^5, sigma_2 = z -> z^29
+  PASS  L1  e+W/pi^n, pi^n*e-W, pi^n*W^-1e+, W^-1e-/pi^n have entries in O_2: the family at 2 of the letter's own crossings exists  [96 of 96]
+  PASS  L2  pi^n*W and pi^n*W^-1 have entries in Z[zeta_L]: it glues at the infinity end, with value W  [96 of 96]
+  PASS  L3  sigma_5^n is not sigma_2; sigma_5^n*sigma_2 = 1  [96 of 96]
+  PASS  L4a W*sigma_5^n(e+-) = e+-*W  [96 of 96]
+  PASS  L4b W*sigma_2(e+) = e+*W FAILS (phi_A does not keep the two lines of the letter 5)  [96 of 96]
+  PASS  L5  levels 9, 18: (Y*sigma_2)^6 has trace 1/8: Y*sigma_2 is the twist of the same (F, m) with the other letter; its lines are not those of the letter 5  [96 of 96]
+  PASS  L6  W is not the matrix of Phi^-n, nor of Phi^(6-n); and V*Qm = Qp  [96 of 96]
+  PASS  L7  the rotation identity of the first leg FAILS for the letter's own crossings with phi_A  [96 of 96]
+  PASS  L8  Qm = sigma_2(W)^-1 and Qm*sigma_2(e+-) = e+-*Qm: the inverse of the family is the family of the inverse twist  [96 of 96]
+  traces of (W*sigma_2)^(6/n), with the number of matrices: (1*z^0)/8 in 96 ... (1 distinct values)
+  traces of V^j for j = 0..6: 2/1, 1/8, -127/64, -191/512, 7937/4096, 20161/32768, -487807/262144
+level 18, letter 5, n = 1: 96 distinct crossing matrices; sigma_5 = z -> z^5, sigma_2 = z -> z^29
+  PASS  L1  e+W/pi^n, pi^n*e-W, pi^n*W^-1e+, W^-1e-/pi^n have entries in O_2: the family at 2 of the letter's own crossings exists  [96 of 96]
+  PASS  L2  pi^n*W and pi^n*W^-1 have entries in Z[zeta_L]: it glues at the infinity end, with value W  [96 of 96]
+  PASS  L3  sigma_5^n is not sigma_2; sigma_5^n*sigma_2 = 1  [96 of 96]
+  PASS  L4a W*sigma_5^n(e+-) = e+-*W  [96 of 96]
+  PASS  L4b W*sigma_2(e+) = e+*W FAILS (phi_A does not keep the two lines of the letter 5)  [96 of 96]
+  PASS  L5  levels 9, 18: (Y*sigma_2)^6 has trace 1/8: Y*sigma_2 is the twist of the same (F, m) with the other letter; its lines are not those of the letter 5  [96 of 96]
+  PASS  L6  W is not the matrix of Phi^-n, nor of Phi^(6-n); and V*Qm = Qp  [96 of 96]
+  PASS  L7  the rotation identity of the first leg FAILS for the letter's own crossings with phi_A  [96 of 96]
+  PASS  L8  Qm = sigma_2(W)^-1 and Qm*sigma_2(e+-) = e+-*Qm: the inverse of the family is the family of the inverse twist  [96 of 96]
+  traces of (W*sigma_2)^(6/n), with the number of matrices: (1*z^0)/8 in 96 ... (1 distinct values)
+  traces of V^j for j = 0..6: 2/1, 1/8, -127/64, -191/512, 7937/4096, 20161/32768, -487807/262144
+
+FAILS: 0
+real 7.95
+user 7.89
+sys 0.02
+exit 0

@@ -1,0 +1,33 @@
+N=7 b=3 m=1 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+      c=1+1i: 8det=(1321i) norm {2: 1, 5: 1, 61: 1}
+      c=0+1i: 8det=(05i) norm {5: 2}
+      c=1+2i: 8det=(-1142i) norm {5: 1, 13: 1, 29: 1}
+      c=2+1i: 8det=(4237i) norm {13: 1, 241: 1}
+      c=-1+1i: 8det=(3-11i) norm {2: 1, 5: 1, 13: 1}
+      c=0+2i: 8det=(-2410i) norm {2: 2, 13: 2}
+N=7 b=3 m=1 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=7 b=3 m=2 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=7 b=3 m=2 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=7 b=5 m=1 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=7 b=5 m=1 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=7 b=5 m=2 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=7 b=5 m=2 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=9 b=2 m=1 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+      c=1+1i: 8det=(715i) norm {2: 1, 137: 1}
+      c=0+1i: 8det=(0-1i) norm {}
+      c=1+2i: 8det=(-1730i) norm {29: 1, 41: 1}
+      c=2+1i: 8det=(3031i) norm {1861: 1}
+      c=-1+1i: 8det=(9-17i) norm {2: 1, 5: 1, 37: 1}
+      c=0+2i: 8det=(-24-2i) norm {2: 2, 5: 1, 29: 1}
+N=9 b=2 m=1 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=9 b=2 m=2 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=9 b=2 m=2 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=9 b=5 m=1 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=9 b=5 m=1 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+N=9 b=5 m=2 turn=(-1, -1, -1, -1)  all x commute and are unitary so far: True
+N=9 b=5 m=2 turn=(1, 1, -1, 1)  all x commute and are unitary so far: True
+all checks hold: True
+real 3.97
+user 3.92
+sys 0.02
+exit 0

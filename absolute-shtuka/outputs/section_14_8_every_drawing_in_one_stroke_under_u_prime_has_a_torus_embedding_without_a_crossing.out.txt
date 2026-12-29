@@ -1,0 +1,47 @@
+(1, 2, 4, 7, 8, 5) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 2, 4, 8, 5, 7) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 2, 4, 8, 7, 5) XX torus embeddings whose own pairing crosses at no mark: 20
+(1, 2, 5, 7, 4, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 2, 5, 7, 8, 4) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 2, 5, 8, 7, 4) XX torus embeddings whose own pairing crosses at no mark: 8
+(1, 2, 7, 4, 5, 8) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 2, 7, 5, 4, 8) XX torus embeddings whose own pairing crosses at no mark: 20
+(1, 2, 7, 5, 8, 4) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 2, 8, 4, 5, 7) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 2, 8, 4, 7, 5) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 2, 8, 5, 4, 7) XX torus embeddings whose own pairing crosses at no mark: 8
+(1, 4, 2, 7, 8, 5) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 2, 8, 5, 7) OO torus embeddings whose own pairing crosses at no mark: 4
+(1, 4, 2, 8, 5, 7) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 2, 8, 5, 7) XO torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 2, 8, 7, 5) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 5, 2, 7, 8) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 4, 5, 2, 8, 7) XX torus embeddings whose own pairing crosses at no mark: 8
+(1, 4, 5, 7, 2, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 7, 2, 8, 5) OO torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 7, 2, 8, 5) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 7, 2, 8, 5) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 7, 5, 2, 8) OO torus embeddings whose own pairing crosses at no mark: 4
+(1, 4, 7, 5, 2, 8) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 7, 5, 2, 8) XO torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 8, 5, 2, 7) OO torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 8, 5, 2, 7) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 4, 8, 5, 2, 7) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 2, 4, 7, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 2, 4, 8, 7) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 2, 8, 4, 7) OO torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 2, 8, 4, 7) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 2, 8, 4, 7) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 5, 4, 2, 7, 8) XX torus embeddings whose own pairing crosses at no mark: 20
+(1, 5, 4, 2, 8, 7) XX torus embeddings whose own pairing crosses at no mark: 6
+(1, 5, 4, 7, 2, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 7, 2, 4, 5, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 7, 2, 5, 4, 8) XX torus embeddings whose own pairing crosses at no mark: 2
+(1, 7, 4, 2, 5, 8) OO torus embeddings whose own pairing crosses at no mark: 4
+(1, 7, 4, 2, 5, 8) OX torus embeddings whose own pairing crosses at no mark: 2
+(1, 7, 4, 2, 5, 8) XO torus embeddings whose own pairing crosses at no mark: 2
+drawings 42 | with at least one 42 | least 2
+real 118.04
+user 117.00
+sys 0.50
+exit 0

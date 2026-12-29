@@ -1,0 +1,65 @@
+p = 5: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 5, (L) tail Gc: with x_1 = 1, 1024 vectors pass the moments of order 1 and 2 and 176 solve the system; solutions 704, pairs 176, four vectors to a pair: True
+p = 5, (R) tail Gc: with x_1 = 1, 228 vectors pass the moments of order 1 and 2 and 228 solve the system; solutions 912, pairs 228, four vectors to a pair: True
+p = 5, (R) tail I : with x_1 = 1, 374 vectors pass the moments of order 1 and 2 and 374 solve the system; solutions 1496, pairs 374, four vectors to a pair: True
+   pairs that solve a system: 748; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 4): 298 pairs; pairs that close by the equalities: 298; the same pairs: True
+   closing pairs by branch and tail: [(('character', 'Gc'), 128), (('rational', 'Gc'), 54), (('rational', 'I'), 116)]
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: [(('rational', 'Gc'), [54, 54]), (('rational', 'I'), [116, 116])]
+p = 7: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 7, (L) tail Ga: with x_1 = 1, 1080 vectors pass the moments of order 1 and 2 and 132 solve the system; solutions 792, pairs 198, four vectors to a pair: True
+p = 7, (L) tail Gb: with x_1 = 1, 1080 vectors pass the moments of order 1 and 2 and 132 solve the system; solutions 792, pairs 198, four vectors to a pair: True
+p = 7, (R) tail Gc: with x_1 = 1, 1170 vectors pass the moments of order 1 and 2 and 168 solve the system; solutions 1008, pairs 252, four vectors to a pair: True
+p = 7, (R) tail I : with x_1 = 1, 150 vectors pass the moments of order 1 and 2 and 30 solve the system; solutions 180, pairs 45, four vectors to a pair: True
+   pairs that solve a system: 693; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 4): 288 pairs; pairs that close by the equalities: 288; the same pairs: True
+   closing pairs by branch and tail: [(('character', 'Ga'), 90), (('character', 'Gb'), 90), (('rational', 'Gc'), 90), (('rational', 'I'), 18)]
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: [(('character', 'Ga'), [90, 90]), (('character', 'Gb'), [90, 90]), (('rational', 'Gc'), [90, 90]), (('rational', 'I'), [18, 18])]
+p = 11: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 11, (L) tail Ga: with x_1 = 1, 9000 vectors pass the moments of order 1 and 2 and 12 solve the system; solutions 120, pairs 30, four vectors to a pair: True
+p = 11, (L) tail Gb: with x_1 = 1, 9000 vectors pass the moments of order 1 and 2 and 12 solve the system; solutions 120, pairs 30, four vectors to a pair: True
+p = 11, (R) tail Gc: with x_1 = 1, 9270 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 11, (R) tail I : with x_1 = 1, 810 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+   pairs that solve a system: 60; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 2): 60 pairs; pairs that close by the equalities: 60; the same pairs: True
+   closing pairs by branch and tail: [(('character', 'Ga'), 30), (('character', 'Gb'), 30)]
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: [(('character', 'Ga'), [30, 30]), (('character', 'Gb'), [30, 30])]
+p = 13: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 13, (L) tail Gc: with x_1 = 1, 19404 vectors pass the moments of order 1 and 2 and 48 solve the system; solutions 576, pairs 144, four vectors to a pair: True
+p = 13, (R) tail Gc: with x_1 = 1, 19404 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 13, (R) tail I : with x_1 = 1, 36830 vectors pass the moments of order 1 and 2 and 28 solve the system; solutions 336, pairs 84, four vectors to a pair: True
+   pairs that solve a system: 228; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 2): 228 pairs; pairs that close by the equalities: 228; the same pairs: True
+   closing pairs by branch and tail: [(('character', 'Gc'), 144), (('rational', 'I'), 84)]
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: [(('character', 'Gc'), [144, 144]), (('rational', 'I'), [84, 84])]
+p = 17: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 17, (L) tail Gc: with x_1 = 1, 62160 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 17, (R) tail Gc: with x_1 = 1, 62160 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 17, (R) tail I : with x_1 = 1, 119762 vectors pass the moments of order 1 and 2 and 24 solve the system; solutions 384, pairs 96, four vectors to a pair: True
+   pairs that solve a system: 96; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 1): 96 pairs; pairs that close by the equalities: 96; the same pairs: True
+   closing pairs by branch and tail: [(('rational', 'I'), 96)]
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: [(('rational', 'I'), [96, 96])]
+p = 19: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 19, (L) tail Ga: with x_1 = 1, 99144 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 19, (L) tail Gb: with x_1 = 1, 99144 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 19, (R) tail Gc: with x_1 = 1, 100062 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 19, (R) tail I : with x_1 = 1, 5202 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+   pairs that solve a system: 0; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 1): 0 pairs; pairs that close by the equalities: 0; the same pairs: True
+   closing pairs by branch and tail: []
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: []
+p = 23: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 23, (L) tail Ga: with x_1 = 1, 223608 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 23, (L) tail Gb: with x_1 = 1, 223608 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 23, (R) tail Gc: with x_1 = 1, 224994 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 23, (R) tail I : with x_1 = 1, 9702 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+   pairs that solve a system: 0; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 1): 0 pairs; pairs that close by the equalities: 0; the same pairs: True
+   closing pairs by branch and tail: []
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: []
+CONTROLS: PASS
+real 32.28
+user 26.74
+sys 5.46
+exit 0

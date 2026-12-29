@@ -1,0 +1,122 @@
+====================================================================================================
+lambda is not a square in Q(i, sqrt(-255)): primes p = 1 mod 4 at which -255 is a square and both roots of 8y^2 - y + 8 are non-squares:
+  p = 41, roots [12, 24], Euler criterion y^((p-1)/2) = -1 for both
+  p = 53, roots [34, 39], Euler criterion y^((p-1)/2) = -1 for both
+  p = 73, roots [31, 33], Euler criterion y^((p-1)/2) = -1 for both
+  the roots of 4x^2 - 4x - 255 are 17/2 and -15/2 (the two values of a^2 in (a + b delta)^2 = 1 + delta): True
+t_m = 2 modulo 7 for the step of levels 7 and 14, |m| <= 13: True; t_m = 2 modulo 3 for the step of levels 9 and 18, |m| <= 13: True
+====================================================================================================
+level 9, l = 3, component of level N/3 = 3
+  c(T) = Phi_9(T): 0 on level 9 and outside the levels [1, 3, 9], 3 on the levels [1, 3]
+----------------------------------------------------------------------------------------------------
+level 9, m = 1 (j = 3 and -3), t_m = 1/8; 3-adic precision of sqrt(85): 3^4
+  example: third turn (1, 1, 1, 1), letter 2, a = 1, u = i^2 T^5; r = 2, k = 1, eps = 1
+    G_0 (component of level 3 of the torsion extension), entries x0 + x1 s with s = sqrt(-3):
+      G_0[11] = [1/4 + (1/4)i] + [-1/4 + (-1/4)i] s
+      G_0[12] = [1/4 + (1/4)i] + [1/4 + (1/4)i] s
+      G_0[21] = [-1/4 + (1/4)i] + [1/4 + (-1/4)i] s
+      G_0[22] = [1/4 + (-1/4)i] + [1/4 + (-1/4)i] s
+    Y_low:
+      Y_low[11] = [-43657315/17768408 + (-14504839/4442102)i] + [-13293745/8884204 + (21099349/17768408)i] s
+      Y_low[12] = [71843117/17768408 + (-6251891/8884204)i] + [-346442/2221051 + (-48805615/17768408)i] s
+      Y_low[21] = [-328043/2538344 + (2839645/2221051)i] + [1627279/1269172 + (7240399/17768408)i] s
+      Y_low[22] = [-27719701/17768408 + (-20496271/8884204)i] + [-824669/2221051 + (12695107/17768408)i] s
+    g:
+      g[11] = [0] + [(2)i] s
+      g[12] = [(1)i] + [2 + (2)i] s
+      g[21] = [2 + (2)i] + [0] s
+      g[22] = [2 + (1)i] + [0] s
+  third turn (1, 1, 1, 1), letter 2, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 2, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  for each j with solutions on level 9, the solutions on the levels [1, 3] are 0 (checked above)
+  m = 1: 192 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 96, 1: 96}
+----------------------------------------------------------------------------------------------------
+level 9, m = -1 (j = -3 and 3), t_m = 1/8; 3-adic precision of sqrt(85): 3^4
+  third turn (1, 1, 1, 1), letter 2, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 2, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -3: 12, j = 3: 12
+  for each j with solutions on level 9, the solutions on the levels [1, 3] are 0 (checked above)
+  m = -1: 192 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 96, 1: 96}
+----------------------------------------------------------------------------------------------------
+level 9, m = 3 (j = 9 and -9), t_m = -191/512; 3-adic precision of sqrt(85): 3^12
+  third turn (1, 1, 1, 1), letter 2, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -9: 12, j = 9: 12
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^2 T^5 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -9: 12, j = 9: 12
+  third turn (-1, 1, -1, -1), letter 2, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -9: 12, j = 9: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^2 T^5 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: none; level 3: none; level 9: j = -9: 12, j = 9: 12
+  for each j with solutions on level 9, the solutions on the levels [1, 3] are 0 (checked above)
+  m = 3: 192 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 96, 1: 96}
+  distinct pairs (m, G_0) constructed: 96
+====================================================================================================
+level 18, l = 3, component of level N/3 = 6
+  c(T) = ((1 - T^9)/2) Phi_18(T): 0 on level 18 and outside the levels [2, 6, 18], 3 on the levels [2, 6]
+----------------------------------------------------------------------------------------------------
+level 18, m = 1 (j = 3 and -3), t_m = 1/8; 3-adic precision of sqrt(85): 3^4
+  example: third turn (1, 1, 1, 1), letter 5, a = 1, u = i^1 T^14; r = 2, k = 1, eps = -1
+    G_0 (component of level 6 of the torsion extension), entries x0 + x1 s with s = sqrt(-3):
+      G_0[11] = [-1/4 + (1/4)i] + [-1/4 + (1/4)i] s
+      G_0[12] = [1/4 + (-1/4)i] + [-1/4 + (1/4)i] s
+      G_0[21] = [-1/4 + (-1/4)i] + [-1/4 + (-1/4)i] s
+      G_0[22] = [-1/4 + (-1/4)i] + [1/4 + (1/4)i] s
+    Y_low:
+      Y_low[11] = [1063027685/1878064279 + (-7413468539/7512257116)i] + [3787861247/7512257116 + (-183710876/1878064279)i] s
+      Y_low[12] = [-49105682/268294897 + (352585321/3756128558)i] + [242429951/1073179588 + (-63419567/1878064279)i] s
+      Y_low[21] = [1129177997/1878064279 + (-1810829621/3756128558)i] + [-730240619/3756128558 + (193558076/1878064279)i] s
+      Y_low[22] = [3261037861/3756128558 + (1712034440/1878064279)i] + [1749019109/3756128558 + (-858029995/3756128558)i] s
+    g:
+      g[11] = [0] + [(2)i] s
+      g[12] = [(1)i] + [2] s
+      g[21] = [1 + (2)i] + [2 + (1)i] s
+      g[22] = [2 + (2)i] + [(2)i] s
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (1, 1, 1, 1), letter 11, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 11, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  for each j with solutions on level 18, the solutions on the levels [2, 6] are 0 (checked above)
+  m = 1: 384 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 192, 1: 192}
+----------------------------------------------------------------------------------------------------
+level 18, m = -1 (j = -3 and 3), t_m = 1/8; 3-adic precision of sqrt(85): 3^4
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (1, 1, 1, 1), letter 11, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  third turn (-1, 1, -1, -1), letter 11, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -3: 12, j = 3: 12
+  for each j with solutions on level 18, the solutions on the levels [2, 6] are 0 (checked above)
+  m = -1: 384 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 192, 1: 192}
+----------------------------------------------------------------------------------------------------
+level 18, m = 3 (j = 9 and -9), t_m = -191/512; 3-adic precision of sqrt(85): 3^12
+  third turn (1, 1, 1, 1), letter 5, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -9: 12, j = 9: 12
+  third turn (1, 1, 1, 1), letter 11, a = 1, u = i^1 T^14 (eps = -1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -7: 4, j = -5: 4, j = -1: 4, j = 1: 4, j = 5: 4, j = 7: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -9: 12, j = 9: 12
+  third turn (-1, 1, -1, -1), letter 5, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -9: 12, j = 9: 12
+  third turn (-1, 1, -1, -1), letter 11, a = 1, u = i^1 T^14 (eps = 1): dimensions over Q of the solutions, j in [-13, 13]: level 1: j = -13: 4, j = -11: 4, j = -10: 4, j = -8: 4, j = -7: 4, j = -5: 4, j = -4: 4, j = -2: 4, j = -1: 4, j = 1: 4, j = 2: 4, j = 4: 4, j = 5: 4, j = 7: 4, j = 8: 4, j = 10: 4, j = 11: 4, j = 13: 4; level 2: none; level 3: none; level 6: none; level 9: none; level 18: j = -9: 12, j = 9: 12
+  for each j with solutions on level 18, the solutions on the levels [2, 6] are 0 (checked above)
+  m = 3: 384 data (all third turns, letters, unit classes and units); every check of steps 4 and 5 holds: True; signs eps used: {-1: 192, 1: 192}
+  distinct pairs (m, G_0) constructed: 96
+====================================================================================================
+level 7, l = 7: the extensions of part 3 (companion matrix of y^2 - t_m y + 1 on the component of level 1)
+  m = 1, third turn (1, 1, 1, 1), letter 3: j = 6: 24 on level 7, 0 on level 1; j = -6: 24 on level 7, 0 on level 1
+  m = 1, third turn (1, 1, 1, 1), letter 5: j = 6: 24 on level 7, 0 on level 1; j = -6: 24 on level 7, 0 on level 1
+  m = 1, third turn (-1, 1, -1, -1), letter 3: j = 6: 24 on level 7, 0 on level 1; j = -6: 24 on level 7, 0 on level 1
+  m = 1, third turn (-1, 1, -1, -1), letter 5: j = 6: 24 on level 7, 0 on level 1; j = -6: 24 on level 7, 0 on level 1
+  m = 2, third turn (1, 1, 1, 1), letter 3: j = 12: 24 on level 7, 0 on level 1; j = -12: 24 on level 7, 0 on level 1
+  m = 2, third turn (1, 1, 1, 1), letter 5: j = 12: 24 on level 7, 0 on level 1; j = -12: 24 on level 7, 0 on level 1
+  m = 2, third turn (-1, 1, -1, -1), letter 3: j = 12: 24 on level 7, 0 on level 1; j = -12: 24 on level 7, 0 on level 1
+  m = 2, third turn (-1, 1, -1, -1), letter 5: j = 12: 24 on level 7, 0 on level 1; j = -12: 24 on level 7, 0 on level 1
+====================================================================================================
+level 14, l = 7: the extensions of part 3 (companion matrix of y^2 - t_m y + 1 on the component of level 2)
+  m = 1, third turn (1, 1, 1, 1), letter 3: j = 6: 24 on level 14, 0 on level 2; j = -6: 24 on level 14, 0 on level 2
+  m = 1, third turn (1, 1, 1, 1), letter 5: j = 6: 24 on level 14, 0 on level 2; j = -6: 24 on level 14, 0 on level 2
+  m = 1, third turn (-1, 1, -1, -1), letter 3: j = 6: 24 on level 14, 0 on level 2; j = -6: 24 on level 14, 0 on level 2
+  m = 1, third turn (-1, 1, -1, -1), letter 5: j = 6: 24 on level 14, 0 on level 2; j = -6: 24 on level 14, 0 on level 2
+  m = 2, third turn (1, 1, 1, 1), letter 3: j = 12: 24 on level 14, 0 on level 2; j = -12: 24 on level 14, 0 on level 2
+  m = 2, third turn (1, 1, 1, 1), letter 5: j = 12: 24 on level 14, 0 on level 2; j = -12: 24 on level 14, 0 on level 2
+  m = 2, third turn (-1, 1, -1, -1), letter 3: j = 12: 24 on level 14, 0 on level 2; j = -12: 24 on level 14, 0 on level 2
+  m = 2, third turn (-1, 1, -1, -1), letter 5: j = 12: 24 on level 14, 0 on level 2; j = -12: 24 on level 14, 0 on level 2
+
+elapsed: 346 s
+ALL CHECKS PASSED
+real 346.28
+user 571.73
+sys 3.07
+exit 0

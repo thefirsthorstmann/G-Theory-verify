@@ -1,0 +1,13 @@
+(a) holds
+(b) holds
+(c) holds
+(d) holds
+(e) holds
+(f) holds
+(g) holds
+(h) holds
+(i) holds
+real 1.27
+user 1.19
+sys 0.07
+exit 0

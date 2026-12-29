@@ -1,0 +1,21 @@
+pair (7, 3) done
+pair (7, 5) done
+pair (9, 2) done
+pair (9, 5) done
+HOLDS 1 of 1 | A: (Z^T)^-1 = J Z J^-1 / det Z
+HOLDS 1 of 1 | A: J^T N^-1 J = N^T / det N
+HOLDS 4 of 4 | C: g = (g1, (c(g1)^T)^-1) keeps h
+HOLDS 8 of 8 | C: in coordinates X2 = (X1^T)^-1
+HOLDS 8 of 8 | C: keeps h
+HOLDS 4 of 4 | C: the conjugated twist is not split (off-diagonal in the stable lines)
+HOLDS 96 of 96 | X_e = Y at mu = 1
+HOLDS 96 of 96 | X_e keeps h
+HOLDS 96 of 96 | c(X_e) = J X_(1-c(e)) J^-1
+HOLDS 96 of 96 | det X_e = 1 exactly when c(e) = 1 - e
+HOLDS 96 of 96 | det X_e = i c(lambda_e)/lambda_e
+HOLDS 4 of 4 | e+* = e-
+FAILS in all: 0
+real 39.18
+user 38.36
+sys 0.41
+exit 0

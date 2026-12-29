@@ -1,0 +1,26 @@
+Control
+PASS  the valuation at the place over 2 is 1 at pi, 2 at 2 and -5 at pi^-5
+Level 9, the letter 5
+PASS  level 9, letter 5, 192 crossings: det Y' = 1 and the least valuation of Y' = sigma_29(Y)^-1 is -1 (Phi^-1: one coroot)
+PASS  level 9, letter 5, 192 crossings: det Q5 = 1 and Q5 = V Y'
+PASS  level 9, letter 5, 192 crossings: the least valuation of Q5 is -5 (Phi^5: five coroots)
+PASS  level 9, letter 5, 192 crossings: the least valuation of the step V is -6 (six coroots), V the six-step product
+PASS  level 9, letter 5, 192 crossings: e+ Q5/pi^5, pi^5 e- Q5, pi^5 Q5^-1 e+ and Q5^-1 e-/pi^5 are integral at 2
+PASS  level 9, letter 5, 192 crossings: pi^5 e- Q5 and pi^5 Q5^-1 e+ each have an entry that is a unit at 2
+      distinct triples (least valuation of Y', of Q5, of V): [(-1, -5, -6)]
+      elapsed 1.9 s
+Level 18, the letter 5
+PASS  level 18, letter 5, 192 crossings: det Y' = 1 and the least valuation of Y' = sigma_29(Y)^-1 is -1 (Phi^-1: one coroot)
+PASS  level 18, letter 5, 192 crossings: det Q5 = 1 and Q5 = V Y'
+PASS  level 18, letter 5, 192 crossings: the least valuation of Q5 is -5 (Phi^5: five coroots)
+PASS  level 18, letter 5, 192 crossings: the least valuation of the step V is -6 (six coroots), V the six-step product
+PASS  level 18, letter 5, 192 crossings: e+ Q5/pi^5, pi^5 e- Q5, pi^5 Q5^-1 e+ and Q5^-1 e-/pi^5 are integral at 2
+PASS  level 18, letter 5, 192 crossings: pi^5 e- Q5 and pi^5 Q5^-1 e+ each have an entry that is a unit at 2
+      distinct triples (least valuation of Y', of Q5, of V): [(-1, -5, -6)]
+      elapsed 3.9 s
+
+CHECKS: 13   FAILS: 0   elapsed 3.9 s
+real 3.93
+user 3.88
+sys 0.03
+exit 0

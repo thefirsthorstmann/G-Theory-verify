@@ -1,0 +1,18 @@
+unit and the total before it, 201 terms, are the powers of two: True | the one before taken twice gives the same: True
+b^n = 1 + (b - 1) x (total of the lower places), b = 2..12, n = 1..12: True | bases with factor 1: [2]
+sets within 1..32 whose selections all have different totals: 90830 | of these, reaching every number up to their total: 6
+    [1]
+    [1, 2]
+    [1, 2, 4]
+    [1, 2, 4, 8]
+    [1, 2, 4, 8, 16]
+    [1, 2, 4, 8, 16, 32]
+places of base three, presence or absence: reached 15 of 1..40; first missed: 2
+Fibonacci places 1, 2, 3, 5, 8, 13: reached 32 of 1..32; reached in more than one way: 21
+repeating blocks in base two: {3: '01', 7: '001', 9: '000111', 63: '000001'}
+7 = 1+2+4: True | 9 = 8+1: True | 63 = 7 x 9 = 1+2+...+32: True | block of 1/7 over six places as a number: 9 | block of 1/9 as a number: 7
+modulo 2, (x + y)^2 - x^2 - y^2 is zero: True
+real 0.57
+user 0.46
+sys 0.06
+exit 0

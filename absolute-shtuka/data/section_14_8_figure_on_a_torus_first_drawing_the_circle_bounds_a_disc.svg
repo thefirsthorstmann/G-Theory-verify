@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880" width="720" height="880">
+<rect x="0" y="0" width="720" height="880" fill="#ffffff"/>
+<clipPath id="square"><rect x="80.00" y="96.00" width="560.00" height="560.00"/></clipPath>
+<g clip-path="url(#square)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+<path d="M 359.80 302.67 Q 358.76 303.46 360.82 308.34 L 434.28 451.80 Q 435.48 458.13 434.53 464.12" stroke="#000000" stroke-width="1.1"/>
+<path d="M 349.02 848.17 Q 352.46 845.67 353.58 840.00 L 348.12 634.08 Q 345.84 627.43 343.20 620.93" stroke="#000000" stroke-width="1.1"/>
+<path d="M 349.02 288.17 Q 352.46 285.67 353.58 280.00 L 348.12 74.08 Q 345.84 67.43 343.20 60.93" stroke="#000000" stroke-width="1.1"/>
+<path d="M 514.27 454.08 Q 510.41 451.16 504.44 451.00 L 455.75 461.88 Q 450.55 464.29 449.16 468.09" stroke="#000000" stroke-width="1.1"/>
+<path d="M 520.93 443.20 Q 527.43 445.84 534.08 448.12 L 740.00 453.58 Q 745.67 452.46 748.17 449.02" stroke="#000000" stroke-width="1.1"/>
+<path d="M -39.07 443.20 Q -32.57 445.84 -25.92 448.12 L 180.00 453.58 Q 185.67 452.46 188.17 449.02" stroke="#000000" stroke-width="1.1"/>
+<path d="M 368.09 549.16 Q 364.29 550.55 361.88 555.75 L 351.00 604.44 Q 351.16 610.41 354.08 614.27" stroke="#000000" stroke-width="1.1"/>
+<path d="M 364.12 534.53 Q 358.13 535.48 351.80 534.28 L 208.34 460.82 Q 203.46 458.76 202.67 459.80" stroke="#000000" stroke-width="1.1"/>
+<path d="M 670.64 764.43 Q 664.87 760.17 659.07 755.95 L 535.18 588.83 Q 532.83 582.04 530.39 575.29" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 670.64 204.43 Q 664.87 200.17 659.07 195.95 L 535.18 28.83 Q 532.83 22.04 530.39 15.29" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 110.64 204.43 Q 104.87 200.17 99.07 195.95 L -24.82 28.83 Q -27.17 22.04 -29.61 15.29" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 664.43 770.64 Q 660.17 764.87 655.95 759.07 L 488.83 635.18 Q 482.04 632.83 475.29 630.39" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 664.43 210.64 Q 660.17 204.87 655.95 199.07 L 488.83 75.18 Q 482.04 72.83 475.29 70.39" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 104.43 210.64 Q 100.17 204.87 95.95 199.07 L -71.17 75.18 Q -77.96 72.83 -84.71 70.39" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 519.07 576.30 Q 518.70 581.93 515.64 587.39 L 487.39 615.64 Q 481.93 618.70 476.30 619.07" stroke="#a81810" stroke-width="1.9"/>
+<path d="M 110.64 204.43 Q 116.41 208.69 122.14 213.00 L 339.84 289.99 Q 345.59 290.67 349.02 288.17" stroke="#000000" stroke-width="2.6"/>
+<path d="M 104.43 210.64 Q 108.69 216.41 113.00 222.14 L 189.99 439.84 Q 190.67 445.59 188.17 449.02" stroke="#000000" stroke-width="2.6"/>
+<path d="M 359.80 302.67 Q 360.85 301.88 364.99 305.18 L 508.07 437.54 Q 514.43 440.55 520.93 443.20" stroke="#000000" stroke-width="2.6"/>
+<path d="M 514.27 454.08 Q 518.14 457.01 519.91 462.70 L 525.41 561.80 Q 527.95 568.53 530.39 575.29" stroke="#000000" stroke-width="2.6"/>
+<path d="M 519.07 576.30 Q 519.45 570.67 517.15 564.85 L 450.21 477.08 Q 447.78 471.89 449.16 468.09" stroke="#000000" stroke-width="2.6"/>
+<path d="M 434.53 464.12 Q 433.59 470.11 430.51 475.76 L 375.76 530.51 Q 370.11 533.59 364.12 534.53" stroke="#000000" stroke-width="2.6"/>
+<path d="M 368.09 549.16 Q 371.89 547.78 377.08 550.21 L 464.85 617.15 Q 470.67 619.45 476.30 619.07" stroke="#000000" stroke-width="2.6"/>
+<path d="M 475.29 630.39 Q 468.53 627.95 461.80 625.41 L 362.70 619.91 Q 357.01 618.14 354.08 614.27" stroke="#000000" stroke-width="2.6"/>
+<path d="M 343.20 620.93 Q 340.55 614.43 337.54 608.07 L 205.18 464.99 Q 201.88 460.85 202.67 459.80" stroke="#000000" stroke-width="2.6"/>
+</g>
+<path d="M 0 0 H 720 V 880 H 0 Z M 80.00 96.00 V 656.00 H 640.00 V 96.00 Z" fill="#ffffff" fill-rule="evenodd"/>
+<rect x="80.00" y="96.00" width="560.00" height="560.00" fill="none" stroke="#000000" stroke-width="0.8" stroke-dasharray="1.5 4"/>
+<text x="80.0" y="46" font-family="DIN Condensed, DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="25" fill="#000000">THE FIGURE ON A TORUS, FIRST DRAWING</text>
+<text x="80.0" y="72" font-family="DIN Condensed, DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="19" fill="#000000">THE CIRCLE BOUNDS A DISC AND THE LINE WINDS</text>
+<path d="M 80.00 604.20 L 75.50 616.20 L 84.50 616.20 Z" fill="#000000"/>
+<path d="M 640.00 604.20 L 635.50 616.20 L 644.50 616.20 Z" fill="#000000"/>
+<path d="M 125.80 96.00 L 114.80 91.50 L 114.80 100.50 Z" fill="#000000"/>
+<path d="M 135.80 96.00 L 124.80 91.50 L 124.80 100.50 Z" fill="#000000"/>
+<path d="M 125.80 656.00 L 114.80 651.50 L 114.80 660.50 Z" fill="#000000"/>
+<path d="M 135.80 656.00 L 124.80 651.50 L 124.80 660.50 Z" fill="#000000"/>
+<text x="343.70" y="313.54" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">1</text>
+<text x="526.61" y="433.34" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">2</text>
+<text x="545.04" y="576.23" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">3</text>
+<text x="448.72" y="455.13" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">4</text>
+<text x="348.84" y="555.01" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">5</text>
+<text x="462.64" y="649.39" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">6</text>
+<text x="327.79" y="634.67" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">7</text>
+<text x="206.30" y="448.96" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">8</text>
+<text x="119.00" y="195.24" text-anchor="middle" font-family="DIN Alternate, Avenir Next, sans-serif" font-weight="bold" font-size="17" fill="#000000">9</text>
+<path d="M 80.0 685.5 L 114.0 685.5" stroke="#000000" stroke-width="2.6" fill="none"/>
+<text x="122.0" y="690.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">the circle</text>
+<path d="M 226.0 685.5 L 260.0 685.5" stroke="#000000" stroke-width="1.1" fill="none"/>
+<text x="268.0" y="690.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">the line 1-4-2-8-5-7</text>
+<path d="M 446.0 685.5 L 480.0 685.5" stroke="#a81810" stroke-width="1.9" fill="none"/>
+<text x="488.0" y="690.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">the triangle 3-6-9</text>
+<text x="80.0" y="716.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">Opposite sides of the square are joined. Every mark is the mean of its four neighbours.</text>
+<text x="80.0" y="735.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">The stroke with every switch open passes each mark twice and crosses itself nowhere;</text>
+<text x="80.0" y="754.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">each mark is opened to show the two passes.</text>
+<text x="80.0" y="773.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">Inside the circle: the chords 1-4, 2-4, 5-7 and 5-8. Across the sides: the triangle and the chords 2-8, 1-7.</text>
+<text x="80.0" y="792.0" font-family="Avenir Next, sans-serif" font-size="13" fill="#000000">The mirror of the figure (1 with 8, 2 with 7, 3 with 6, 4 with 5) is the reflection in the diagonal through 9.</text>
+</svg>

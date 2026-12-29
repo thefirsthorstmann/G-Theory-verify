@@ -1,0 +1,11 @@
+step 1: factors 718k + 1 below 4*10^9: [719, 855857, 778165529]
+step 2: the candidate 65877330027880703 divides M
+step 2: the candidate 370906580744492785430299503112990447 divides M
+step 3: cofactor with 39 digits: 100361196281293745682520861860411315001
+step 3: the factors found are prime: [True, True, True, True, True]; the cofactor is prime (Baillie-PSW): True
+step 4: gamma_1^(M/l) = 1 for l in the factors and the cofactor: [('719', False), ('855857', False), ('778165529', False), ('658773300278...', False), ('370906580744...', False), ('100361196281...', False)]
+RESULT: the factorisation is complete and squarefree, gamma_1 generates the multiplicative group, R = 0, l(719) = 359 = f/e_max: ATTAINED
+real 8.34
+user 8.19
+sys 0.09
+exit 0

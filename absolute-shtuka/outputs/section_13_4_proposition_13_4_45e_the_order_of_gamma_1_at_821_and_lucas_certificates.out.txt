@@ -1,0 +1,43 @@
+2^410 - 1 equals the product: True; distinct factors: True
+  3: prime True (below 2^64, deterministic)
+  11: prime True (below 2^64, deterministic)
+  31: prime True (below 2^64, deterministic)
+  83: prime True (below 2^64, deterministic)
+  13367: prime True (below 2^64, deterministic)
+  2940521: prime True (below 2^64, deterministic)
+  164511353: prime True (below 2^64, deterministic)
+  8831418697: prime True (below 2^64, deterministic)
+  70171342151: prime True (below 2^64, deterministic)
+  3655725065508797181674078959681: prime True (Lucas certificate)
+    3655725065508797181674078959681: witness 14; q-1 = 2^6 * 3 * 5 * 13 * 41 * 747529 * 9557560127332364219
+  2125820563389437533390243893834597846757304863651: prime True (Lucas certificate)
+    2125820563389437533390243893834597846757304863651: witness 7; q-1 = 2 * 3 * 5^2 * 17 * 29 * 31 * 41 * 131 * 61681 * 320552943358651 * 8732134251795343577
+2^175 - 1 equals the product: True; distinct factors: True
+  31: prime True (below 2^64, deterministic)
+  71: prime True (below 2^64, deterministic)
+  127: prime True (below 2^64, deterministic)
+  601: prime True (below 2^64, deterministic)
+  1801: prime True (below 2^64, deterministic)
+  39551: prime True (below 2^64, deterministic)
+  122921: prime True (below 2^64, deterministic)
+  60816001: prime True (below 2^64, deterministic)
+  535347624791488552837151: prime True (Lucas certificate)
+    535347624791488552837151: witness 7; q-1 = 2 * 5^2 * 7 * 97 * 137 * 331 * 261389 * 1330332599
+821: gamma_1^(M/3) = 1: False
+821: gamma_1^(M/11) = 1: True
+821: gamma_1^(M/31) = 1: False
+821: gamma_1^(M/83) = 1: False
+821: gamma_1^(M/13367) = 1: False
+821: gamma_1^(M/2940521) = 1: False
+821: gamma_1^(M/164511353) = 1: False
+821: gamma_1^(M/8831418697) = 1: False
+821: gamma_1^(M/70171342151) = 1: False
+821: gamma_1^(M/3655725065508797181674078959681) = 1: False
+821: gamma_1^(M/2125820563389437533390243893834597846757304863651) = 1: False
+821: index of <gamma_1> = 11
+821: binary weights of k*M/index, k = 1..index: [205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 410]
+821: l(821) = min = 205
+real 4.10
+user 3.99
+sys 0.08
+exit 0

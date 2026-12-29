@@ -1,0 +1,15 @@
+degree checked: 40
+PASS (1) [pi](X) integral at pi through degree 40
+PASS (1) [pi](X) = pi X + ...
+PASS (1) [pi](X) = X^2 modulo pi
+INFO (1) nonzero coefficients in degrees 3..40: 38
+INFO coefficients 1..6: ['1+1i', '0+-1i', '0+2i', '1+-7i', '-8+20i', '40+-56i']
+INFO min pi-adic valuation of coefficients 3..D: 1
+PASS (2) v_pi(pi) = 1, v_pi(2) = 2, v_pi(i) = 0
+PASS (3) pi^4 = -4 and |O_E/pi^4| = N(pi^4) = 16
+PASS (4) exponents -4+2n (in t_j) and -4-2n (in t_j') for n = 1..19
+ALL PASS
+real 8.99
+user 8.91
+sys 0.03
+exit 0

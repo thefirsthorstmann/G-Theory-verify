@@ -1,0 +1,32 @@
+Part A. Commuting twists M psi_p for G psi_r
+   r =   2 done, 22 s
+   r =   3 done, 34 s
+   r =   4 done, 41 s
+   r =   5 done, 47 s
+   r =   6 done, 52 s
+   r =   7 done, 57 s
+   r =   8 done, 60 s
+   r =   9 done, 64 s
+   r =  10 done, 67 s
+   r =  11 done, 70 s
+   r =  12 done, 73 s
+   r =  13 done, 76 s
+   r =  38 done, 77 s
+   r =  47 done, 79 s
+   r =  59 done, 81 s
+   r = 101 done, 82 s
+   cases per r (convention A): {2: 3072, 3: 3456, 4: 3456, 5: 3648, 6: 3648, 7: 3648, 8: 3648, 9: 3648, 10: 3648, 11: 3648, 12: 3648, 13: 3648, 38: 3840, 47: 3840, 59: 3840, 101: 3840}
+   convention A: 58176 cases, full column rank (only M = 0) in 58176; of the cases, 45920 have (p+1)|a| >= r-1
+   convention B: 13824 cases, full column rank (only M = 0) in 13824; of the cases, 9280 have (p+1)|a| >= r-1
+   controls (p = r: M = G is a solution and the rank is not full): hold
+Part B. The levels 7 and 9 on the torus
+   Phi_14, Phi_18: Bezout coefficients integral (the two levels are disjoint over Z): True
+   Phi_28, Phi_36: Bezout coefficients integral (the two levels are disjoint over Z): True
+   Phi_7, Phi_9: Bezout coefficients integral (the two levels are disjoint over Z): True
+   Phi_7, Phi_63: Bezout coefficients integral (the two levels are disjoint over Z): False
+   Phi_9, Phi_63: Bezout coefficients integral (the two levels are disjoint over Z): False
+ALL CHECKS HOLD
+real 82.22
+user 81.51
+sys 0.34
+exit 0

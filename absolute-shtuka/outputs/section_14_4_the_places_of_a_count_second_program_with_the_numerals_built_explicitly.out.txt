@@ -1,0 +1,16 @@
+A d=1: 4096 subsets of 1..12 (size<=12); (a) in range != (b): [()] | both: [(1,), (1, 2), (1, 2, 4), (1, 2, 4, 8)]
+A d=2: 6476 subsets of 1..14 (size<=6); (a) in range != (b): [()] | both: [(1,), (1, 3), (1, 3, 9)]
+A d=3: 3214 subsets of 1..17 (size<=4); (a) in range != (b): [()] | both: [(1,), (1, 4), (1, 4, 16)]
+A' (a) read with every positive whole number, for finite W=(1,2): writes 4? False while (b): True
+B d=1: windows W cut to 1..14 writing each of 1..14 once: [(1, 2, 4, 8)]
+B d=2: windows W cut to 1..12 writing each of 1..12 once: [(1, 3, 9)]
+B d=3: windows W cut to 1..10 writing each of 1..10 once: [(1, 4)]
+C varying bounds: 66379 pairs, disagreements [], 48 satisfy both, all with w_j = product of (d_i + 1), i < j
+D signed, every prefix fills -T..T as a set: 150 sets, e.g. [(1,), (1, 2), (1, 3), (1, 2, 3), (1, 2, 4), (1, 2, 5)] | each value once: [(1,), (1, 3), (1, 3, 9)]
+E 2,3,9,..,243 signed: -200..200 once each: True | prefix (2,3) misses 4: True
+F places 1,2,6 with bounds 1,2,3 count once: True - two is written by the place 2 once
+F Fibonacci places, presence or absence, no two neighbours: 0..20 once each: True
+real 10.30
+user 10.17
+sys 0.06
+exit 0

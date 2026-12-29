@@ -1,0 +1,32 @@
+level 9: 96 crossing matrices; orders 1 to 8
+  PASS  lam*X2 and lam*X5 are integral at 2 through order 8  [96 of 96]
+  PASS  control: the recursion returns g = 1 + u*E12 for the gauge transform of X2 by g  [96 of 96]
+  Q_1: least valuation of the entries, in units of pi: valuation 1 in 96
+  Q_2: least valuation of the entries, in units of pi: valuation -2 in 96
+  Q_3: least valuation of the entries, in units of pi: valuation 0 in 96
+  Q_4: least valuation of the entries, in units of pi: valuation -4 in 96
+  Q_5: least valuation of the entries, in units of pi: valuation -3 in 96
+  Q_6: least valuation of the entries, in units of pi: valuation -6 in 96
+  Q_7: least valuation of the entries, in units of pi: valuation -4 in 96
+  Q_8: least valuation of the entries, in units of pi: valuation -8 in 96
+  orders at which some crossing has a coefficient not integral at 2: [2, 4, 5, 6, 7, 8]
+  orders at which every crossing has a coefficient not integral at 2: [2, 4, 5, 6, 7, 8]
+level 18: 96 crossing matrices; orders 1 to 8
+  PASS  lam*X2 and lam*X5 are integral at 2 through order 8  [96 of 96]
+  PASS  control: the recursion returns g = 1 + u*E12 for the gauge transform of X2 by g  [96 of 96]
+  Q_1: least valuation of the entries, in units of pi: valuation 1 in 96
+  Q_2: least valuation of the entries, in units of pi: valuation -2 in 96
+  Q_3: least valuation of the entries, in units of pi: valuation 0 in 96
+  Q_4: least valuation of the entries, in units of pi: valuation -4 in 96
+  Q_5: least valuation of the entries, in units of pi: valuation -3 in 96
+  Q_6: least valuation of the entries, in units of pi: valuation -6 in 96
+  Q_7: least valuation of the entries, in units of pi: valuation -4 in 96
+  Q_8: least valuation of the entries, in units of pi: valuation -8 in 96
+  orders at which some crossing has a coefficient not integral at 2: [2, 4, 5, 6, 7, 8]
+  orders at which every crossing has a coefficient not integral at 2: [2, 4, 5, 6, 7, 8]
+
+FAILS: 0
+real 21.43
+user 20.77
+sys 0.30
+exit 0

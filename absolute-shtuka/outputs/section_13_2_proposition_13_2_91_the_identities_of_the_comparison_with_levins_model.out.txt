@@ -1,0 +1,14 @@
+(a) holds: Q(u) = (u - pi)(u - pibar), pi pibar = 2, Q(pi) = 0
+(b) holds: (pi - T)(pibar - T) = Q(T)
+(c) holds: norm of c + pi v is c^2 + 2 (c (v0 - v1) + v vbar), and pi v + pibar vbar = 2 (v0 - v1)
+(d) holds: pibar - pi = -2i
+(e) holds: F_2[u]/u^4: 83 submodules of (O/m^4)^2 in all, 31 of index 16, by least k: {2: 1, 3: 6, 4: 24}
+(e) holds: Z[i]/(pi^4): 83 submodules of (O/m^4)^2 in all, 31 of index 16, by least k: {2: 1, 3: 6, 4: 24}
+(f) holds: q = 2: positions (2,-2), (1,-1), (0,0) have 24, 6, 1 forms; total 31
+(f) holds: q = 4: positions (2,-2), (1,-1), (0,0) have 320, 20, 1 forms; total 341
+(f) holds: q = 8: positions (2,-2), (1,-1), (0,0) have 4608, 72, 1 forms; total 4681
+ALL HOLD
+real 0.94
+user 0.83
+sys 0.08
+exit 0

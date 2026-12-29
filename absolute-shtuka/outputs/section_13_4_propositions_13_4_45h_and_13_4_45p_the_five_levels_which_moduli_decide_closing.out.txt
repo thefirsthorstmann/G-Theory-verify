@@ -1,0 +1,60 @@
+p = 5: placements 64, with every d(r) odd off 0: 22; closing pairs 298 (control True); by branch and tail [(('character', 'Gc'), 128), (('rational', 'Gc'), 54), (('rational', 'I'), 116)]
+   pairs with F^2 rational: 298; they are exactly the closing pairs: True
+   m =   2: pairs with (R_m) or (L_m):     704; exactly the closing pairs: False; without the clause on A(0):     704
+   m =   4: pairs with (R_m) or (L_m):     512; exactly the closing pairs: False; without the clause on A(0):     560
+   m =   8: pairs with (R_m) or (L_m):     360; exactly the closing pairs: False; without the clause on A(0):     360
+   m =  16: pairs with (R_m) or (L_m):     298; exactly the closing pairs: True ; without the clause on A(0):     298
+   m =   5: pairs with (R_m) or (L_m):     748; exactly the closing pairs: False; without the clause on A(0):    1398
+   m =  10: pairs with (R_m) or (L_m):     322; exactly the closing pairs: False; without the clause on A(0):     492
+   m =  20: pairs with (R_m) or (L_m):     298; exactly the closing pairs: True ; without the clause on A(0):     346
+   m =  40: pairs with (R_m) or (L_m):     298; exactly the closing pairs: True ; without the clause on A(0):     298
+   m =  80: pairs with (R_m) or (L_m):     298; exactly the closing pairs: True ; without the clause on A(0):     298
+p = 7: placements 729, with every d(r) odd off 0: 108; closing pairs 288 (control True); by branch and tail [(('character', 'Ga'), 90), (('character', 'Gb'), 90), (('rational', 'Gc'), 90), (('rational', 'I'), 18)]
+   pairs with F^2 rational: 288; they are exactly the closing pairs: True
+   m =   2: pairs with (R_m) or (L_m):    6912; exactly the closing pairs: False; without the clause on A(0):    6912
+   m =   4: pairs with (R_m) or (L_m):    1728; exactly the closing pairs: False; without the clause on A(0):    1728
+   m =   8: pairs with (R_m) or (L_m):     540; exactly the closing pairs: False; without the clause on A(0):     540
+   m =  16: pairs with (R_m) or (L_m):     288; exactly the closing pairs: True ; without the clause on A(0):     288
+   m =   7: pairs with (R_m) or (L_m):     693; exactly the closing pairs: False; without the clause on A(0):     693
+   m =  14: pairs with (R_m) or (L_m):     288; exactly the closing pairs: True ; without the clause on A(0):     288
+   m =  28: pairs with (R_m) or (L_m):     288; exactly the closing pairs: True ; without the clause on A(0):     288
+   m =  56: pairs with (R_m) or (L_m):     288; exactly the closing pairs: True ; without the clause on A(0):     288
+   m = 112: pairs with (R_m) or (L_m):     288; exactly the closing pairs: True ; without the clause on A(0):     288
+p = 11: placements 15625, with every d(r) odd off 0: 600; closing pairs 60 (control True); by branch and tail [(('character', 'Ga'), 30), (('character', 'Gb'), 30)]
+   pairs with F^2 rational: 60; they are exactly the closing pairs: True
+   m =   2: pairs with (R_m) or (L_m):   38400; exactly the closing pairs: False; without the clause on A(0):   38400
+   m =   4: pairs with (R_m) or (L_m):    2400; exactly the closing pairs: False; without the clause on A(0):    2400
+   m =   8: pairs with (R_m) or (L_m):     180; exactly the closing pairs: False; without the clause on A(0):     180
+   m =  16: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+   m =  11: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+   m =  22: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+   m =  44: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+   m =  88: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+   m = 176: pairs with (R_m) or (L_m):      60; exactly the closing pairs: True ; without the clause on A(0):      60
+p = 13: placements 46656, with every d(r) odd off 0: 720; closing pairs 228 (control True); by branch and tail [(('character', 'Gc'), 144), (('rational', 'I'), 84)]
+   pairs with F^2 rational: 228; they are exactly the closing pairs: True
+   m =   2: pairs with (R_m) or (L_m):   23040; exactly the closing pairs: False; without the clause on A(0):   23040
+   m =   4: pairs with (R_m) or (L_m):    1224; exactly the closing pairs: False; without the clause on A(0):    1224
+   m =   8: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+   m =  16: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+   m =  13: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     408
+   m =  26: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+   m =  52: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+   m = 104: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+   m = 208: pairs with (R_m) or (L_m):     228; exactly the closing pairs: True ; without the clause on A(0):     228
+p = 17: placements 262144, with every d(r) odd off 0: 560; closing pairs 96 (control True); by branch and tail [(('rational', 'I'), 96)]
+   pairs with F^2 rational: 96; they are exactly the closing pairs: True
+   m =   2: pairs with (R_m) or (L_m):   17920; exactly the closing pairs: False; without the clause on A(0):   17920
+   m =   4: pairs with (R_m) or (L_m):    1536; exactly the closing pairs: False; without the clause on A(0):    1536
+   m =   8: pairs with (R_m) or (L_m):     192; exactly the closing pairs: False; without the clause on A(0):     192
+   m =  16: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+   m =  17: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+   m =  34: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+   m =  68: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+   m = 136: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+   m = 272: pairs with (R_m) or (L_m):      96; exactly the closing pairs: True ; without the clause on A(0):      96
+CONTROLS: PASS
+real 184.55
+user 175.67
+sys 8.41
+exit 0

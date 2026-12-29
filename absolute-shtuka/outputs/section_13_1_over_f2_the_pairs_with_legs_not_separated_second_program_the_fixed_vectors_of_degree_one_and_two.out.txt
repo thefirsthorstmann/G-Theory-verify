@@ -1,0 +1,13 @@
+delta=1 box (1, 1): 18 vectors (T + eps, mu) satisfy the relations of both legs, each with (a, b) != 0
+delta=1 box (2, 1): 78 vectors (T + eps, mu) satisfy the relations of both legs, each with (a, b) != 0
+N = lam**2*q - lam*mu*p + mu**2
+N*xi_1 = -lam
+N*xi_2 = mu
+N*xi_3 = lam*q - mu*p
+N*xi_4 = -lam*p*q + mu*p**2 - mu*q
+delta=2 box (1, 1): 65536 candidates, 64732 with N != 0, 0 satisfy the first-leg chain with (a1, b1) != 0
+seconds: 47
+real 47.50
+user 46.91
+sys 0.22
+exit 0

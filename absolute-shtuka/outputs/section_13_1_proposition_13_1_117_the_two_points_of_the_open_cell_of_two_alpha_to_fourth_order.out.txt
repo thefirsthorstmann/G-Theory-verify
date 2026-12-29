@@ -1,0 +1,43 @@
+== 1. The two-step Z = Y sigma_b(Y) at P+ and P-, all letters and momenta ==
+   [pass] det(pi^2 Z) = pi^4 in all 48 cases, so det Z = 1
+   [pass] pi^2 Z is integral with a unit in its first row in all 48 cases: relative position exactly 2 alpha
+   [pass] x = i (1 - z i)/(1 + z i), z = zeta^m, to sixth order in all 48 cases
+   [pass] the point does not depend on the letter
+   [pass] the point depends on the momentum only modulo 7
+   [pass] digits of x modulo pi^4 are (1, 1, 1/(1 + zb), 1 + c + c^2), c = zb/(1 + zb), in all 48 cases
+   place, m mod 7, residue zb of z, digits (x0, x1, x2, x3) of x; F_8 = F_2[w]/(w^3 + w + 1):
+     P+  m = 1   zb = w         x = (1, 1, w^2+w, w^2+1)
+     P+  m = 2   zb = w^2       x = (1, 1, w, w^2+w+1)
+     P+  m = 3   zb = w+1       x = (1, 1, w^2+1, w+1)
+     P+  m = 4   zb = w^2+w     x = (1, 1, w^2, w+1)
+     P+  m = 5   zb = w^2+w+1   x = (1, 1, w+1, w^2+w+1)
+     P+  m = 6   zb = w^2+1     x = (1, 1, w^2+w+1, w^2+1)
+     P-  m = 1   zb = w+1       x = (1, 1, w^2+1, w+1)
+     P-  m = 2   zb = w^2+1     x = (1, 1, w^2+w+1, w^2+1)
+     P-  m = 3   zb = w^2       x = (1, 1, w, w^2+w+1)
+     P-  m = 4   zb = w^2+w+1   x = (1, 1, w+1, w^2+w+1)
+     P-  m = 5   zb = w         x = (1, 1, w^2+w, w^2+1)
+     P-  m = 6   zb = w^2+w     x = (1, 1, w^2, w+1)
+   [pass] the third digit runs through the six elements of F_8 outside F_2
+   fourth digits occurring: ['w+1', 'w^2+1', 'w^2+w+1']
+   [pass] the fourth digit is never 0
+== 2. The Frobenius of O over Z_2[i] and the momenta ==
+   [pass] squaring the digits carries the point of momentum m to the point of momentum 2m
+   [pass] every Frobenius orbit of walk points has three elements: no walk point is F_2-rational
+   [pass] the 48 cases give six distinct points modulo pi^4
+== 3. The first step Y = F_0 E_z(m): its point of P^1(O/pi^2) ==
+   [pass] pi Y is integral with point (1 : x), x = 1 + pi modulo pi^2, the point (1 : i), in all cases
+== 4. The residue family at the diagonal, over F_2[t]/t^4 ==
+   [pass] t^2 M_1(t)^2 = [[t + t^2, 1], [t, 1 + t + t^2]] modulo 2
+   [pass] first column = (t + t^2)(1, 1 + t + t^2) modulo t^4: rank one, point (1 : 1 + t + t^2)
+   [pass] digits of the residue family's point: (1, 1, 1, 0), all in F_2
+   [pass] M_1(t) has the point (1 : 1 + t) modulo t^2
+== summary ==
+   walk:    x = 1 + pi + [1/(1+zb)] pi^2 + [1 + c + c^2] pi^3  (mod pi^4),  c = zb/(1+zb)
+   residue: x = 1 + t + t^2 (mod t^4)
+   they agree in the first two digits and differ in the third in all cases; in the fourth in all cases.
+ALL CHECKS PASSED
+real 0.24
+user 0.19
+sys 0.01
+exit 0

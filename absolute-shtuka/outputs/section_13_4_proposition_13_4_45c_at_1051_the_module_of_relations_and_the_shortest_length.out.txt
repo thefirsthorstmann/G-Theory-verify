@@ -1,0 +1,34 @@
+w = 131  w^3 mod p = 2
+M = 2^175 - 1 = 31 * 71 * 127 * 601 * 1801 * 39551 * 122921 * 60816001 * 535347624791488552837151
+  prime factor 31: deterministic test
+  prime factor 71: deterministic test
+  prime factor 127: deterministic test
+  prime factor 601: deterministic test
+  prime factor 1801: deterministic test
+  prime factor 39551: deterministic test
+  prime factor 122921: deterministic test
+  prime factor 60816001: deterministic test
+  prime factor 535347624791488552837151: Lucas certificate
+l = 31: x^3 - 2 has factors of degrees [1, 1, 1]; components of R_l: [('x - 4', [16, 4, 1])]
+l = 71: x^3 - 2 has factors of degrees [1, 2]; components of R_l: none
+l = 127: x^3 - 2 has factors of degrees [1, 1, 1]; components of R_l: none
+l = 601: x^3 - 2 has factors of degrees [1, 1, 1]; components of R_l: none
+l = 1801: x^3 - 2 has factors of degrees [1, 1, 1]; components of R_l: none
+l = 39551: x^3 - 2 has factors of degrees [1, 2]; components of R_l: none
+l = 122921: x^3 - 2 has factors of degrees [1, 2]; components of R_l: none
+l = 60816001: x^3 - 2 has factors of degrees [1, 1, 1]; components of R_l: none
+l = 535347624791488552837151: x^3 - 2 has factors of degrees [1, 2]; components of R_l: none
+primes l with R_l nonzero: [31]
+|R| = 31
+least number of binary digits 1 over the nonzero elements of R: 105
+l(1051) = min(f, that) = 105
+numbers of classes of the relations given by the nonzero elements of R:  [(105, 5), (210, 10), (315, 10), (420, 5)]
+  shortest: 105 classes, product is 1: True, is the subgroup of fifth powers: True, a coset of it: True, (M/31)*k with k = (1, 8, 2)
+  shortest: 105 classes, product is 1: True, is the subgroup of fifth powers: False, a coset of it: True, (M/31)*k with k = (2, 16, 4)
+  shortest: 105 classes, product is 1: True, is the subgroup of fifth powers: False, a coset of it: True, (M/31)*k with k = (4, 1, 8)
+  shortest: 105 classes, product is 1: True, is the subgroup of fifth powers: False, a coset of it: True, (M/31)*k with k = (8, 2, 16)
+  shortest: 105 classes, product is 1: True, is the subgroup of fifth powers: False, a coset of it: True, (M/31)*k with k = (16, 4, 1)
+real 1.21
+user 1.08
+sys 0.07
+exit 0

@@ -1,0 +1,22 @@
+Section 1. Over the integers
+  content of T^6 Phi7(T+1/T) - Phi7 Phi9: 2  number of nonzero coefficients: 9
+Section 2. Over F_2
+Section 3. The residue shtuka has entries in F_8(T); partial fractions
+Section 4. The general identity for q = 2^f
+Section 5. Census: the levels in j^*(level N1), N1 odd, 3..255
+   N1 =   3: (level, degree inside, phi) [(5, 4, 4)]
+   N1 =   5: (level, degree inside, phi) []  + points of levels beyond the window
+   N1 =   7: (level, degree inside, phi) [(7, 6, 6), (9, 6, 6)]
+   N1 =   9: (level, degree inside, phi) []  + points of levels beyond the window
+   N1 =  15: (level, degree inside, phi) [(15, 8, 8), (17, 8, 16)]
+   N1 =  21: (level, degree inside, phi) []  + points of levels beyond the window
+   N1 =  31: (level, degree inside, phi) [(11, 10, 10), (31, 30, 30), (33, 20, 20)]
+   N1 =  63: (level, degree inside, phi) [(13, 12, 12), (21, 12, 12), (63, 12, 36), (65, 36, 48)]
+   N1 = 127: (level, degree inside, phi) [(43, 42, 42), (127, 126, 126), (129, 84, 84)]
+  j^*(level N1) is a sum of whole levels for: [(3, [5]), (7, [7, 9]), (31, [11, 31, 33]), (127, [43, 127, 129])]
+  j^*(level N1) = level N1 + one other level for: [(7, [7, 9])]
+CHECKS: 155  FAILS: 0
+real 4.90
+user 4.82
+sys 0.03
+exit 0

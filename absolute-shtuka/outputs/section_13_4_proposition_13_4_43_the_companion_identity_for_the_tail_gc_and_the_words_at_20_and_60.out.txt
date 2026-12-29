@@ -1,0 +1,27 @@
+(1) the identity and its companion
+   there are 12 sets R with exactly one edge, and their complements have one edge too: True
+   tail I, +1 off the edges: 24 pairs (R, delta), 2 on each R, and every fibre sum is 1: True
+   tail Gc, -1 off the edges: 24 pairs (R, delta), 2 on each R, and A(i, j) = a_i a_j with a = (1, -1, 1, -1): True
+   with the tail I and -1 off the edges, or the tail Gc and +1 off the edges, no fibre sums are products: True
+
+(2) level 20, the classes {1, 1, 1, 2, 2, 2}
+      class 1 on three consecutive places: 6 placements, closing sign data on each: [16], pairs 96
+      class 1 on an edge and an isolated place: 12 placements, closing sign data on each: [12], pairs 144
+      class 1 on alternate places: 2 placements, closing sign data on each: [20], pairs 40
+   the closing sign data number 20, 16 and 12 on the 2, 6 and 12 placements, 280 pairs in all: True
+   the identity gives 24 closing pairs in the rational branch with A(0) - A(1) = 1, the companion 24 in the character branch with the class sums 0, 1, -1, -1, 1, and these are the 48 closing pairs whose fibre sums are products; on one class the companion does not close: True
+
+(3) level 60, type Y, in the form of Lemma 13.4.4
+   z^15 = 1 modulo Phi_15 = 1 - z + z^3 - z^4 + z^5 - z^7 + z^8: True
+   the representatives (-2)^j are 1 modulo 3 and are the classes of 2^j up to sign: True
+      pairs of type Y with a whole square, by the kind of the places of a class: {'alternate places': 12, 'three consecutive places': 24, 'an edge and an isolated place': 96}
+      the whole squares that occur: [1, 5, 45, 81]; squares equal to 0: 0
+   they number 12, 24 and 96, with the sets A of Rule 13.4.8: True
+   the sign vectors of the identity are A = {x1, x3} and {x2, x4}, 48 pairs, and there V = 1: True
+
+ALL HOLD: True
+(0.9 s)
+real 0.99
+user 0.93
+sys 0.01
+exit 0

@@ -1,0 +1,25 @@
+(i)  Hankel determinant formula in characteristic 2: True
+(ii) coefficients of T^-1, T^-2, T^-3 of w1 xi vanish mod 2: True
+     polynomial part f1 = xT + 1 + p1 x mod 2: True
+     f1 (x^2T^2 + xT + 1 + xy) = 1 + x^3 w1 mod 2: True
+(iii) over Q: f1 (xi1 T - xi2) - D - xi1^2 w1 + xi1 (xi3 + p1 xi2 + p2 xi1) = 0: True
+(iv) over Q, residue X of 13.1.55k(b) equals sigma [[m, 2s1 + eps + eps^], [0, -m]]: True
+Part 2: gamma = s1^3, e = s2^3, m = s2^2 + s2, over F2
+  b* of Lemma 13.1.55d(c) has polynomial entries: True
+  det a* = (T + s1)^4 mod 2: True
+  det b* = (T + s2)^4 mod 2: True
+  commutation a* b* = b* psi2(a*) mod 2: True
+  coefficient of T^2 of (T+s1)^2 A1 and (T+s2)^2 A2 is I mod 2: True True
+  degrees in T of (T+s1)^2 A1, (T+s2)^2 A2 at most 2: True True
+  A1 psi1(w) = w and A2 psi2(w) = w mod 2: True True
+  w = [T + s1**3*s2**2 + s1**3*s2 + s2**3, s2**2 + s2]  (T + e + gamma m, m)
+  A1 A2 != A2 A1 (as matrices, mod 2): True
+  on s2 = 0: X0 = 0: True  X'0 = s1^2 sigma N0: True  Y0 = N0: True  Y'0 = 0: True
+  exchanged pair: its second twist restricts to I on s2 = 0: True
+  h(0, 0) = 1 (Lemma 13.1.55s: at most 2)
+  h(1, 1) = 1 (Lemma 13.1.55s: at most 2)
+Part 3: Lemma 13.1.55d(c) at e = 0, m = s2 gives the b* of Proposition 13.1.54: True
+real 1.38
+user 1.28
+sys 0.09
+exit 0

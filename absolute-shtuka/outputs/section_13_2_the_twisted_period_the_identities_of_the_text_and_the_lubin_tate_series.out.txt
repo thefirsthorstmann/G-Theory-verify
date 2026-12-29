@@ -1,0 +1,17 @@
+PASS  (a) commutation of diag and n-   [0.0 s]
+PASS  (b) stabilizer of diag(1/d, d) L0   [0.0 s]
+PASS  (c) the lattices of lambda~ and mu~ near Z   [0.0 s]
+PASS  (d) Frobenius transport of the lattice, n = 1..4   [0.1 s]
+PASS  (e) position (2, -2) on the twisted diagonal, and the factor pi^(2n)   [0.1 s]
+PASS  (f) exp is the inverse of log through degree 32   [6.1 s]
+PASS  (f) pi^2 = 2i, pi^4 = -4, norm 16   [6.2 s]
+PASS  (f) [pi](X) integral at 2 through degree 32   [6.2 s]
+PASS  (f) [pi](X) congruent to X^2 modulo pi through degree 32   [6.2 s]
+PASS  (f) [pi](X) = pi X + higher terms   [6.2 s]
+PASS  (f) exponents 2(2^k - 1) - k >= 1 for k = 1..40   [6.2 s]
+coefficients of [pi](X), degrees 1 to 6: (1) + (1) i; (0) + (-1) i; (0) + (2) i; (1) + (-7) i; (-8) + (20) i; (40) + (-56) i
+ALL PASS  [6.2 s]
+real 6.64
+user 6.49
+sys 0.08
+exit 0

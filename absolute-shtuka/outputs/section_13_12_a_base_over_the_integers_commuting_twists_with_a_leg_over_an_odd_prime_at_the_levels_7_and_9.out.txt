@@ -1,0 +1,37 @@
+N=7 b=3 m=1 turn=(-1, -1, -1, -1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=4 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=3 m=1 turn=(1, 1, -1, 1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=4 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=3 m=2 turn=(-1, -1, -1, -1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=4 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=3 m=2 turn=(1, 1, -1, 1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=4 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=5 m=1 turn=(-1, -1, -1, -1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=2 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=5 m=1 turn=(1, 1, -1, 1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=2 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=5 m=2 turn=(-1, -1, -1, -1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=2 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=7 b=5 m=2 turn=(1, 1, -1, 1)  8trV=-5 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=2 partner (V-(-1)).Phi^k commutes=True  det(V-(-1))=11/8  64(t^2-4)=-231
+      8.det(V-c), c=-3..3: ['65', '30', '11', '8', '21', '50', '95']
+N=9 b=2 m=1 turn=(-1, -1, -1, -1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=1 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=2 m=1 turn=(1, 1, -1, 1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=1 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=2 m=2 turn=(-1, -1, -1, -1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=1 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=2 m=2 turn=(1, 1, -1, 1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=1 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=5 m=1 turn=(-1, -1, -1, -1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=5 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=5 m=1 turn=(1, 1, -1, 1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=5 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=5 m=2 turn=(-1, -1, -1, -1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=5 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+N=9 b=5 m=2 turn=(1, 1, -1, 1)  8trV=1 detV=1 8V integral=True V commutes=True  dim_Q commutant=4  k(11)=5 partner (V-(3)).Phi^k commutes=True  det(V-(3))=77/8  64(t^2-4)=-255
+      8.det(V-c), c=-3..3: ['83', '42', '17', '8', '15', '38', '77']
+all checks hold: True
+real 5.81
+user 5.71
+sys 0.03
+exit 0

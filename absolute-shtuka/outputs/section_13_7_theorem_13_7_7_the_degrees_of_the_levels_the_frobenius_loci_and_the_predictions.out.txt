@@ -1,0 +1,58 @@
+A. The degrees at the levels 7 and 9
+   level 7 letter 3: order 6, degrees 2 + 6Z, least positive 2, least absolute +2, places over 2: 2
+   level 7 letter 5: order 6, degrees 4 + 6Z, least positive 4, least absolute -2, places over 2: 2
+   level 9 letter 2: order 6, degrees 1 + 6Z, least positive 1, least absolute +1, places over 2: 1
+   level 9 letter 5: order 6, degrees 5 + 6Z, least positive 5, least absolute -1, places over 2: 1
+B. The Frobenius loci for the joint exponents
+   r = 101, degree +1: M = 99, levels up to 10^4: [3, 9, 11, 33, 99]
+   r = 101, degree +2: M = 10199, levels up to 10^4: [7, 31, 47, 217, 329, 1457]
+   r = 101, degree -1: M = 201, levels up to 10^4: [3, 67, 201]
+   r = 101, degree -2: M = 20401, levels up to 10^4: [23, 887]
+   r =  59, degree +1: M = 57, levels up to 10^4: [3, 19, 57]
+   r =  59, degree +2: M = 3479, levels up to 10^4: [7, 49, 71, 497, 3479]
+   r =  59, degree -1: M = 117, levels up to 10^4: [3, 9, 13, 39, 117]
+   r =  59, degree -2: M = 6961, levels up to 10^4: [6961]
+   r =  47, degree +1: M = 45, levels up to 10^4: [3, 5, 9, 15, 45]
+   r =  47, degree +2: M = 2207, levels up to 10^4: [2207]
+   r =  47, degree -1: M = 93, levels up to 10^4: [3, 31, 93]
+   r =  47, degree -2: M = 4417, levels up to 10^4: [7, 631, 4417]
+   r =   5, degree +1: M = 3, levels up to 10^4: [3]
+   r =   5, degree +2: M = 23, levels up to 10^4: [23]
+   r =   5, degree -1: M = 9, levels up to 10^4: [3, 9]
+   r =   5, degree -2: M = 49, levels up to 10^4: [7, 49]
+   r =   3, degree +1: M = 1, levels up to 10^4: []
+   r =   3, degree +2: M = 7, levels up to 10^4: [7]
+   r =   3, degree -1: M = 5, levels up to 10^4: [5]
+   r =   3, degree -2: M = 17, levels up to 10^4: [17]
+   r =  11, degree +1: M = 9, levels up to 10^4: [3, 9]
+   r =  11, degree +2: M = 119, levels up to 10^4: [7, 17, 119]
+   r =  11, degree -1: M = 21, levels up to 10^4: [3, 7, 21]
+   r =  11, degree -2: M = 241, levels up to 10^4: [241]
+C. The levels are disjoint over Z_2
+   4950 pairs of distinct odd N, N' <= 199: Phi_N and Phi_N' coprime modulo 2: True
+D. Predictions at levels where nothing is published
+   level  5 (phi = 4, places over 2: 1). letter: least positive | least absolute | orbits on places
+      2: 1|+1|1; 3: 3|-1|1; 4: none
+   level 11 (phi = 10, places over 2: 1). letter: least positive | least absolute | orbits on places
+      2: 1|+1|1; 3: none; 4: none; 5: none; 6: 9|-1|1; 7: 3|+3|1; 8: 7|-3|1; 9: none; 10: none
+   level 13 (phi = 12, places over 2: 1). letter: least positive | least absolute | orbits on places
+      2: 1|+1|1; 3: none; 4: none; 5: none; 6: 5|+5|1; 7: 11|-1|1; 8: none; 9: none; 10: none; 11: 7|-5|1; 12: none
+   level 15 (phi = 8, places over 2: 2). letter: least positive | least absolute | orbits on places
+      2: 1|+1|2; 4: none; 7: none; 8: 3|-1|2; 11: none; 13: none; 14: none
+   level 17 (phi = 16, places over 2: 2). letter: least positive | least absolute | orbits on places
+      2: 1|+1|2; 3: 14|-2|1; 4: none; 5: 6|+6|1; 6: 2|+2|1; 7: 10|-6|1; 8: 3|+3|2; 9: 7|-1|2; 10: 10|-6|1; 11: 2|+2|1; 12: 6|+6|1; 13: none; 14: 14|-2|1; 15: 5|-3|2; 16: none
+   level 21 (phi = 12, places over 2: 2). letter: least positive | least absolute | orbits on places
+      2: 1|+1|2; 4: none; 5: none; 8: none; 10: none; 11: 5|-1|2; 13: none; 16: none; 17: none; 19: none; 20: none
+E. Null model
+   odd levels 3..99, letters b with 2 in <b>: 767; least |k| = places in the orbit: 167
+   of these, b a generator of the units: 437; least |k| = places over 2: 79
+   coprime pairs of odd levels up to 99: 954; no joint iterate for some r: 708; different numbers of legs for some r: 950
+F. The least positive degree grows with the level
+   r =   3: r^k >= N + 2 at every level to 1999; levels up to 10^6 with a positive degree at most J: {1: 0, 2: 1, 3: 3}
+   r =   5: r^k >= N + 2 at every level to 1999; levels up to 10^6 with a positive degree at most J: {1: 1, 2: 2, 3: 4}
+   r = 101: r^k >= N + 2 at every level to 1999; levels up to 10^6 with a positive degree at most J: {1: 5, 2: 12, 3: 13}
+ALL CHECKS HOLD
+real 0.43
+user 0.41
+sys 0.01
+exit 0

@@ -1,0 +1,135 @@
+every system read is traced again with the number of faces recorded: True
+
+T1. THE POLYGON 1-2-4-5-7-8 UNDER U-PRIME: curves and crossings (chords, plus one for each crossed switch)
+   vector closed, scalar closed: curves of [3, 6, 9] segments, crossings 6
+   vector closed, scalar open: curves of [2, 2, 2, 3, 3, 3, 3] segments, crossings 6
+   vector closed, scalar crossed: curves of [3, 6, 9] segments, crossings 12
+   vector open, scalar closed: curves of [4, 4, 4, 6] segments, crossings 6
+   vector open, scalar open: curves of [2, 2, 2, 12] segments, crossings 6
+   vector open, scalar crossed: curves of [4, 4, 4, 6] segments, crossings 12
+   vector crossed, scalar closed: curves of [6, 12] segments, crossings 9
+   vector crossed, scalar open: curves of [2, 2, 2, 12] segments, crossings 9
+   vector crossed, scalar crossed: curves of [6, 12] segments, crossings 15
+   settings in one stroke: []
+
+T2. PLANAR among the 60 closed lines with the circle and 3-6-9: ['1-2-4-5-7-8'] | the polygon only: True
+
+T3. THE CLASSES OF THE 59 LINES UNDER THE SIX MAPS THAT KEEP THE TRIANGLE
+    columns: a line of the class | lines in the class | curves with every switch open | crossings | least genus |
+    torus systems | torus systems on which the open pairing crosses at no mark | of these, by winding:
+    C or c the circle winds or not, L or l the line, T or t the triangle
+    1-2-4-5-8-7  | 3 | 4 |  7 | 1 | 1840 | 512 | cLt:48 cLT:16 Clt:16 ClT:112 CLt:64 CLT:256 
+    1-2-5-4-8-7  | 3 | 4 |  8 | 1 | 1104 | 320 | cLt:32 cLT:16 Clt:16 ClT:64 CLt:32 CLT:160 
+    1-2-4-8-7-5  | 3 | 3 |  9 | 1 | 1056 | 224 | clt:16 clT:16 cLt:24 ClT:48 CLt:72 CLT:48 
+    1-2-7-8-4-5  | 1 | 4 |  9 | 1 |  912 | 320 | clt:16 clT:48 CLt:48 CLT:208   
+    1-2-4-7-8-5  | 6 | 3 | 10 | 1 |  816 | 144 | cLt:24 cLT:8 Clt:16 ClT:40 CLt:16 CLT:40 
+    1-2-4-7-5-8  | 3 | 3 | 11 | 1 |  768 |  96 | clt:8 cLt:16 ClT:8 CLt:56 CLT:8 
+    1-2-5-8-7-4  | 3 | 3 | 11 | 1 |  416 |  64 | ClT:48 CLt:16                  
+    1-2-4-8-5-7  | 6 | 2 | 12 | 1 |  544 |  76 | clt:4 cLt:12 Clt:8 ClT:8 CLt:12 CLT:32 
+    1-2-8-5-7-4  | 3 | 3 | 12 | 1 |  256 |   0 | -                              
+    1-2-7-5-8-4  | 6 | 2 | 13 | 1 |  316 |  32 | cLt:8 CLt:8 CLT:16             
+    1-4-2-7-5-8  | 3 | 2 | 14 | 1 |  204 |  16 | clt:2 cLt:4 ClT:2 CLt:6 CLT:2  
+    1-2-5-8-4-7  | 3 | 2 | 15 | 1 |  220 |   0 | -                              
+    1-4-2-8-5-7  | 3 | 1 | 15 | 1 |  136 |   4 | cLt:2 ClT:2                    A
+    1-5-7-2-4-8  | 1 | 2 | 15 | 1 |  112 |   8 | clt:2 Clt:6                    
+    1-2-7-4-8-5  | 3 | 2 | 16 | 1 |  220 |  16 | ClT:8 CLt:8                    
+    1-4-7-2-5-8  | 3 | 2 | 17 | 1 |   56 |   0 | -                              
+    1-4-8-2-7-5  | 3 | 2 | 18 | 1 |  112 |   0 | -                              
+    1-4-7-2-8-5  | 3 | 1 | 19 | 1 |   80 |   2 | ClT:2                          B
+    classes: 18 | classes in one stroke with every switch open: 2
+    classes with a torus system on which the open pairing crosses at no mark and the circle does not wind: 11 [('1-2-4-5-8-7', ''), ('1-2-4-7-5-8', ''), ('1-2-4-7-8-5', ''), ('1-2-4-8-5-7', ''), ('1-2-4-8-7-5', ''), ('1-2-5-4-8-7', ''), ('1-2-7-5-8-4', ''), ('1-2-7-8-4-5', ''), ('1-4-2-7-5-8', ''), ('1-4-2-8-5-7', 'A'), ('1-5-7-2-4-8', '')]
+    of these, in one stroke with every switch open: [('1-4-2-8-5-7', 'A')]
+    classes with such a system on which the line winds: 12 [('1-2-4-5-8-7', ''), ('1-2-4-7-5-8', ''), ('1-2-4-7-8-5', ''), ('1-2-4-8-5-7', ''), ('1-2-4-8-7-5', ''), ('1-2-5-4-8-7', ''), ('1-2-5-8-7-4', ''), ('1-2-7-4-8-5', ''), ('1-2-7-5-8-4', ''), ('1-2-7-8-4-5', ''), ('1-4-2-7-5-8', ''), ('1-4-2-8-5-7', 'A')]
+    of these, in one stroke with every switch open: [('1-4-2-8-5-7', 'A')]
+    the fewest torus systems: 56 on ['1-4-7-2-5-8'] | the most: 1840 on ['1-2-4-5-8-7']
+    classes with no torus system on which the open pairing crosses at no mark: [('1-2-5-8-4-7', 15, 2), ('1-2-8-5-7-4', 12, 3), ('1-4-7-2-5-8', 17, 2), ('1-4-8-2-7-5', 18, 2)]
+
+T4. THE 42 DRAWINGS IN ONE STROKE UNDER U-PRIME: torus systems on which the drawing's own pairing crosses at no mark
+    (vector switch, scalar switch, has such a torus system) -> drawings: {('crossed', 'crossed', True): 27, ('crossed', 'open', True): 3, ('open', 'crossed', True): 6, ('open', 'open', True): 6}
+    1-4-2-8-5-7, vector open, scalar open: crossings 15, torus systems 136, own pairing crossing nowhere on 4
+    1-4-7-5-2-8, vector open, scalar open: crossings 15, torus systems 136, own pairing crossing nowhere on 4
+    1-7-4-2-5-8, vector open, scalar open: crossings 15, torus systems 136, own pairing crossing nowhere on 4
+    1-2-4-8-7-5, vector crossed, scalar crossed: crossings 18, torus systems 1056, own pairing crossing nowhere on 20
+    1-2-7-5-4-8, vector crossed, scalar crossed: crossings 18, torus systems 1056, own pairing crossing nowhere on 20
+    1-4-2-8-5-7, vector crossed, scalar open: crossings 18, torus systems 136, own pairing crossing nowhere on 2
+    1-4-7-5-2-8, vector crossed, scalar open: crossings 18, torus systems 136, own pairing crossing nowhere on 2
+    1-5-4-2-7-8, vector crossed, scalar crossed: crossings 18, torus systems 1056, own pairing crossing nowhere on 20
+    1-7-4-2-5-8, vector crossed, scalar open: crossings 18, torus systems 136, own pairing crossing nowhere on 2
+    1-2-4-7-8-5, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-2-5-7-8-4, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-2-7-4-5-8, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-2-8-4-5-7, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-4-5-2-7-8, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-4-7-2-8-5, vector open, scalar open: crossings 19, torus systems 80, own pairing crossing nowhere on 2
+    1-4-8-5-2-7, vector open, scalar open: crossings 19, torus systems 80, own pairing crossing nowhere on 2
+    1-5-2-8-4-7, vector open, scalar open: crossings 19, torus systems 80, own pairing crossing nowhere on 2
+    1-5-4-2-8-7, vector crossed, scalar crossed: crossings 19, torus systems 816, own pairing crossing nowhere on 6
+    1-2-5-8-7-4, vector crossed, scalar crossed: crossings 20, torus systems 416, own pairing crossing nowhere on 8
+    1-2-8-5-4-7, vector crossed, scalar crossed: crossings 20, torus systems 416, own pairing crossing nowhere on 8
+    1-4-5-2-8-7, vector crossed, scalar crossed: crossings 20, torus systems 416, own pairing crossing nowhere on 8
+    1-2-4-8-5-7, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-2-5-7-4-8, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-4-2-8-5-7, vector open, scalar crossed: crossings 21, torus systems 136, own pairing crossing nowhere on 2
+    1-4-2-8-7-5, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-4-5-7-2-8, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-4-7-5-2-8, vector open, scalar crossed: crossings 21, torus systems 136, own pairing crossing nowhere on 2
+    1-5-2-4-7-8, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-7-2-4-5-8, vector crossed, scalar crossed: crossings 21, torus systems 544, own pairing crossing nowhere on 2
+    1-7-4-2-5-8, vector open, scalar crossed: crossings 21, torus systems 136, own pairing crossing nowhere on 2
+    1-2-7-5-8-4, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-2-8-4-7-5, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-4-2-7-8-5, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-5-2-4-8-7, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-5-4-7-2-8, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-7-2-5-4-8, vector crossed, scalar crossed: crossings 22, torus systems 316, own pairing crossing nowhere on 2
+    1-4-7-2-8-5, vector open, scalar crossed: crossings 25, torus systems 80, own pairing crossing nowhere on 2
+    1-4-8-5-2-7, vector open, scalar crossed: crossings 25, torus systems 80, own pairing crossing nowhere on 2
+    1-5-2-8-4-7, vector open, scalar crossed: crossings 25, torus systems 80, own pairing crossing nowhere on 2
+    1-4-7-2-8-5, vector crossed, scalar crossed: crossings 28, torus systems 80, own pairing crossing nowhere on 2
+    1-4-8-5-2-7, vector crossed, scalar crossed: crossings 28, torus systems 80, own pairing crossing nowhere on 2
+    1-5-2-8-4-7, vector crossed, scalar crossed: crossings 28, torus systems 80, own pairing crossing nowhere on 2
+    drawings in one stroke under U-prime with such a system: 42 of 42 | with every switch open: 6 of 6
+    the figure's line under the nine settings: (vector, scalar): curves, torus systems on which the pairing crosses at no mark
+       (closed, closed): 3 curves, 2
+       (closed, open): 4 curves, 36
+       (closed, crossed): 2 curves, 4
+       (open, closed): 4 curves, 2
+       (open, open): 1 curves, 4
+       (open, crossed): 1 curves, 2
+       (crossed, closed): 2 curves, 0
+       (crossed, open): 1 curves, 2
+       (crossed, crossed): 2 curves, 2
+
+T5. THE PARTS READ FROM THE GRAPH: maps of the marks that keep the graph, and splits into a closed line through nine
+    marks, a triangle and a closed line through the six other marks; one line of each class of T3
+    1-2-4-5-8-7     crossings  7, curves with every switch open 4: maps keeping the graph   2 | splits   8
+    1-2-5-4-8-7     crossings  8, curves with every switch open 4: maps keeping the graph   2 | splits   8
+    1-2-4-8-7-5     crossings  9, curves with every switch open 3: maps keeping the graph   2 | splits   4
+    1-2-7-8-4-5     crossings  9, curves with every switch open 4: maps keeping the graph   6 | splits   8
+    1-2-4-7-8-5     crossings 10, curves with every switch open 3: maps keeping the graph   1 | splits   4
+    1-2-4-7-5-8     crossings 11, curves with every switch open 3: maps keeping the graph   4 | splits   4
+    1-2-5-8-7-4     crossings 11, curves with every switch open 3: maps keeping the graph   2 | splits   4
+    1-2-4-8-5-7     crossings 12, curves with every switch open 2: maps keeping the graph   1 | splits   6
+    1-2-8-5-7-4     crossings 12, curves with every switch open 3: maps keeping the graph   4 | splits   4
+    1-2-7-5-8-4     crossings 13, curves with every switch open 2: maps keeping the graph   1 | splits   4
+    1-4-2-7-5-8     crossings 14, curves with every switch open 2: maps keeping the graph   8 | splits  12
+    1-2-5-8-4-7     crossings 15, curves with every switch open 2: maps keeping the graph   2 | splits   8
+    1-4-2-8-5-7  A  crossings 15, curves with every switch open 1: maps keeping the graph   2 | splits   5
+    1-5-7-2-4-8     crossings 15, curves with every switch open 2: maps keeping the graph  12 | splits   8
+    1-2-7-4-8-5     crossings 16, curves with every switch open 2: maps keeping the graph   2 | splits   8
+    1-4-7-2-5-8     crossings 17, curves with every switch open 2: maps keeping the graph  16 | splits   8
+    1-4-8-2-7-5     crossings 18, curves with every switch open 2: maps keeping the graph  12 | splits   8
+    1-4-7-2-8-5  B  crossings 19, curves with every switch open 1: maps keeping the graph  18 | splits   9
+    classes whose graph has one split only: []
+    splits -> classes: {4: 6, 5: 1, 6: 1, 8: 8, 9: 1, 12: 1}
+    maps keeping the graph -> classes: {1: 3, 2: 7, 4: 2, 6: 1, 8: 1, 12: 2, 16: 1, 18: 1}
+    a split of the figure's graph: triangle [3, 6, 9] | the line through nine marks uses [(1, 2), (1, 9), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9)]
+    a split of the figure's graph: triangle [1, 2, 4] | the line through nine marks uses [(1, 7), (1, 9), (2, 3), (2, 8), (3, 4), (4, 5), (5, 6), (6, 9), (7, 8)]
+    a split of the figure's graph: triangle [2, 3, 4] | the line through nine marks uses [(1, 2), (1, 4), (2, 8), (3, 6), (3, 9), (4, 5), (5, 7), (6, 7), (8, 9)]
+    a split of the figure's graph: triangle [5, 6, 7] | the line through nine marks uses [(1, 7), (1, 9), (2, 3), (2, 4), (3, 6), (4, 5), (5, 8), (6, 9), (7, 8)]
+    a split of the figure's graph: triangle [5, 7, 8] | the line through nine marks uses [(1, 2), (1, 7), (2, 8), (3, 4), (3, 9), (4, 5), (5, 6), (6, 7), (8, 9)]
+seconds: 1.9
+real 2.03
+user 1.97
+sys 0.03
+exit 0

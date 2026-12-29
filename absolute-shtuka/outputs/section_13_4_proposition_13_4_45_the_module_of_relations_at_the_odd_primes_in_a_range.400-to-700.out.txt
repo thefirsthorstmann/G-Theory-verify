@@ -1,0 +1,327 @@
+27 December 2026.  The shortest relations prod_(t in S) gamma_t = 1 among distinct
+classes, gamma_t = z^t + z^(-t) in A_p = F_2[z]/(Phi_p), at every odd prime p below a bound.
+
+Question (version 8): are the shortest relations,
+at every prime, products over the orbits of doubling or over their halves?
+
+Method.  A set S of classes is a vector V in (Z/M)^g, M = 2^f - 1; R = ker psi is an
+ideal of (Z/M)[x]/(x^g - 2).  For each l^a || M, R_l is found from the primitive idempotents e_i
+of (Z/l^a)[x]/(x^g - 2) (l does not divide g): R_l meets the Galois ring e_i Lambda in
+l^(b_i) e_i Lambda, b_i the largest l-exponent of the order of psi((M/l^a) e_i x^k), k < g.
+When l divides g, every vector of (Z/l^a)^g is tested.  R is enumerated by the Chinese remainder
+theorem; l(p) = min(f, least number of binary digits of a nonzero vector of R).
+
+Every shortest relation is evaluated again as a product of binomials in F_2[z]/(z^p - 1) and
+compared with the unit E of A_p, and every set reported as a relation is checked.  For each
+divisor e < f of f it is recorded whether the product over some orbit of t -> 2^e t is 1 (the
+norm of some gamma_r to the field with 2^e elements is 1).
+
+Null: C(n, l(p)) |R| / M^g, the number of sets of l(p) classes expected to have product 1 if the
+products of such sets were spread uniformly over the image of psi.
+
+Second version (27 December 2026): section_13_4_library_the_relations_over_the_galois_rings_with_discrete_logarithms (a) classifies the single class at p = 3 as the
+orbit of doubling (the first version printed "kept by no power", since f = 1 there); (b) finds R_l
+by discrete logarithms in one component field when l divides g (the first version left 241
+undecided); (c) at every prime with g > 1, for every l^a || M with a = 1, l not dividing g and
+l <= 20000, R_l is found by both methods and compared; (d) reports the least e dividing f with
+R contained in (M/(2^e - 1)) times the ring (then every relation is a union of orbits of
+t -> 2^e t, a product of norms to the field with 2^e elements).
+
+Usage: python3 -B <this file> LOWER BOUND [PER_PRIME_SECONDS]
+
+bound 700 per-prime limit (s) 240.0
+
+p = 401: f = 100, g = 2, w = 53, M = 3 . 5^3 . 11 . 31 . 41 . 101 . 251 . 601 . 1801 . 4051 . 8101 . 268501, |R| = 1, l(p) = 100, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.0563)
+     2  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 100, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True), (11, True), (31, True), (41, True), (101, True), (251, True), (601, True), (1801, True), (4051, True), (8101, True)]
+   (0.7 s)
+p = 409: f = 102, g = 2, w = 35, M = 3^2 . 7 . 103 . 307 . 2143 . 2857 . 6529 . 11119 . 43691 . 131071, |R| = 1, l(p) = 102, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.0558)
+     2  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 102, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(7, True), (103, True), (307, True), (2143, True), (2857, True), (6529, True), (11119, True)]
+   (0.7 s)
+p = 419: f = 209, g = 1, w = 2, M = 23 . 89 . 524287 . 94803416684681 . 1512348937147247 . 5346950541323960232319657, |R| = 1, l(p) = 209, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 1.22e-63)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 209, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (7.3 s)
+p = 421: f = 210, g = 1, w = 2, M = 3^2 . 7^2 . 11 . 31 . 43 . 71 . 127 . 151 . 211 . 281 . 331 . 337 . 5419 . 29191 . 86171 . 106681 . 122921 . 152041 . 664441 . 1564921, |R| = 1, l(p) = 210, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 6.08e-64)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 210, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (1.6 s)
+p = 431: f = 43, g = 5, w = 7, M = 431 . 9719 . 2099863, |R| = 1, l(p) = 43, shortest relations: 5
+   null C(n, l) |R| / M^g =  (about 6.83e-20)
+     5  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 43, 5, 5)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(431, True), (9719, True)]
+   (0.8 s)
+p = 433: f = 36, g = 6: UNDECIDED ({3: 'undecided (l divides g and (l^a)^g is large)'}; |R| = None)
+p = 439: f = 73, g = 3, w = 13, M = 439 . 2298041 . 9361973132609, |R| = 1, l(p) = 73, shortest relations: 3
+   null C(n, l) |R| / M^g =  (about 2.35e-07)
+     3  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 73, 3, 3)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(439, True)]
+   (0.5 s)
+p = 443: f = 221, g = 1, w = 2, M = 1327 . 8191 . 131071 . 2365454398418399772605086209214363458552839866247069233, |R| = 1, l(p) = 221, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 2.97e-67)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 221, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.4 s)
+p = 449: f = 112, g = 2, w = 30, M = 3 . 5 . 17 . 29 . 43 . 113 . 127 . 257 . 5153 . 15790321 . 54410972897, |R| = 1, l(p) = 112, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.0533)
+     2  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 112, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True), (5, True), (17, True), (29, True), (43, True), (113, True), (127, True), (257, True), (5153, True)]
+   (1.0 s)
+p = 457: f = 38, g = 6, w = 30, M = 3 . 174763 . 524287, |R| = 1, l(p) = 38, shortest relations: 6
+   null C(n, l) |R| / M^g =  (about 6.74e-26)
+     6  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 38, 6, 6)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (2.8 s)
+p = 461: f = 230, g = 1, w = 2, M = 3 . 11 . 31 . 47 . 691 . 14951 . 178481 . 2796203 . 4036961 . 1884103651 . 345767385170491 . 2646507710984041, |R| = 1, l(p) = 230, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 5.8e-70)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 230, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (1.5 s)
+p = 463: f = 231, g = 1, w = 2, M = 7^2 . 23 . 89 . 127 . 337 . 463 . 599479 . 581283643249112959 . 4982397651178256151338302204762057, |R| = 1, l(p) = 231, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 2.9e-70)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 231, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.9 s)
+p = 467: f = 233, g = 1, w = 2, M = 1399 . 135607 . 622577 . 116868129879077600270344856324766260085066532853492178431, |R| = 1, l(p) = 233, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 7.24e-71)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 233, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.3 s)
+p = 479: f = 239, g = 1, w = 2, M = 479 . 1913 . 5737 . 176383 . 134000609 . 7110008717824458123105014279253754096863768062879, |R| = 1, l(p) = 239, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 1.13e-72)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 239, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.5 s)
+p = 487: f = 243, g = 1, w = 2, M = 7 . 73 . 487 . 2593 . 71119 . 262657 . 97685839 . 16753783618801 . 192971705688577 . 3712990163251158343, |R| = 1, l(p) = 243, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 7.07e-74)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 243, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (5.0 s)
+p = 491: f = 245, g = 1, w = 2, M = 31 . 71 . 127 . 1471 . 122921 . 4432676798593 . 252359902034571016856214298851708529738525821631, |R| = 1, l(p) = 245, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 1.77e-74)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 245, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.8 s)
+p = 499: f = 83, g = 3, w = 10, M = 167 . 57912614113275649087721, |R| = 1, l(p) = 83, shortest relations: 3
+   null C(n, l) |R| / M^g =  (about 4.02e-08)
+     3  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 83, 3, 3)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(167, True)]
+   (0.5 s)
+p = 503: f = 251, g = 1, w = 2, M = 503 . 54217 . 178230287214063289511 . 61676882198695257501367 . 12070396178249893039969681, |R| = 1, l(p) = 251, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 2.76e-76)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 251, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (11.1 s)
+p = 509: f = 254, g = 1, w = 2, M = 3 . 56713727820156410577229101238628035243 . 170141183460469231731687303715884105727, |R| = 1, l(p) = 254, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 3.45e-77)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 254, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.5 s)
+p = 521: f = 130, g = 2, w = 163, M = 3 . 11 . 31 . 131 . 2731 . 8191 . 409891 . 7623851 . 145295143558111, |R| = 1, l(p) = 130, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.0494)
+     2  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 130, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True), (11, True), (31, True), (131, True), (2731, True), (8191, True)]
+   (1.0 s)
+p = 523: f = 261, g = 1, w = 2, M = 7 . 73 . 233 . 1103 . 2089 . 4177 . 9857737155463 . 328017025014102923449988663752960080886511412965881, |R| = 1, l(p) = 261, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 2.7e-79)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 261, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.9 s)
+p = 541: f = 270, g = 1, w = 2, M = 3^4 . 7 . 11 . 19 . 31 . 73 . 151 . 271 . 331 . 631 . 811 . 15121 . 23311 . 87211 . 262657 . 348031 . 18837001 . 49971617830801 . 385838642647891, |R| = 7, l(p) = 90, shortest relations: 3
+   null C(n, l) |R| / M^g =  (about 8.24e-08)
+     3  orbit of t -> 2^3 t (a norm to the field of 2^3 elements)
+        e.g. [1, 6, 7, 8, 15, 17, 20, 27, 29, 33, 36, 38, 39, 42, 44, 46, 48, 49, 50, 52, 56, 64, 71, 82, 89, 90, 93, 95, 102, 105, 106, 110, 111, 115, 119, 120, 122, 124, 125, 129, 130, 136, 140, 141, 148, 149, 157, 160, 162, 171, 172, 173, 174, 177, 179, 188, 189, 191, 194, 198, 201, 202, 203, 205, 207, 209, 214, 216, 219, 225, 228, 229, 231, 232, 233, 234, 236, 237, 239, 241, 242, 247, 249, 252, 253, 255, 264, 265, 266, 268]
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 270, 1, 1), (3, 90, 3, 3)]
+   R inside (M/(2^e - 1)) Lambda for e = 3; two methods compared at l = []
+   (2.8 s)
+p = 547: f = 273, g = 1, w = 2, M = 7^2 . 79 . 127 . 337 . 911 . 8191 . 121369 . 108749551 . 112901153 . 23140471537 . 4093204977277417 . 86977595801949844993, |R| = 1, l(p) = 273, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 6.59e-83)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 273, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (3.9 s)
+p = 557: f = 278, g = 1, w = 2, M = 3 . 4506937 . 5625767248687 . 123876132205208335762278423601 . 51542639524661795300074174250365699, |R| = 3, l(p) = 139, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.143)
+     2  half orbit (orbit of t -> 4t)
+        e.g. [1, 4, 6, 7, 9, 10, 15, 16, 17, 19, 22, 24, 25, 26, 28, 29, 33, 36, 39, 40, 42, 43, 46, 49, 54, 55, 59, 60, 62, 63, 64, 65, 67, 68, 69, 70, 71, 73, 74, 76, 79, 81, 82, 83, 88, 90, 93, 94, 96, 97, 100, 101, 102, 104, 105, 106, 109, 111, 112, 113, 114, 115, 116, 119, 121, 122, 123, 127, 131, 132, 133, 135, 137, 139, 141, 143, 144, 149, 150, 153, 154, 155, 156, 157, 159, 160, 167, 168, 169, 170, 171, 172, 173, 174, 175, 178, 179, 181, 182, 183, 184, 185, 190, 196, 197, 198, 203, 205, 206, 214, 216, 220, 225, 227, 229, 231, 233, 234, 235, 236, 240, 241, 248, 250, 252, 253, 255, 256, 258, 260, 261, 263, 265, 267, 268, 272, 273, 276, 277]
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 278, 1, 1), (2, 139, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 2; two methods compared at l = []
+   (1.1 s)
+p = 563: f = 281, g = 1, w = 2, M = 80929 . 48009215293052652841860443273079338843737271906291675944391068955229998769420319, |R| = 1, l(p) = 281, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 2.57e-85)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 281, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (0.3 s)
+p = 569: f = 142, g = 2, w = 201, M = 3 . 228479 . 48544121 . 56409643 . 212885833 . 13952598148481, |R| = 1, l(p) = 142, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.0473)
+     2  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 142, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True)]
+   (0.9 s)
+p = 571: f = 57, g = 5, w = 83, M = 7 . 32377 . 524287 . 1212847, |R| = 1, l(p) = 57, shortest relations: 5
+   null C(n, l) |R| / M^g =  (about 8.2e-26)
+     5  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 57, 5, 5)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(7, True)]
+   (1.1 s)
+p = 577: f = 72, g = 4, w = 135, M = 3^3 . 5 . 7 . 13 . 17 . 19 . 37 . 73 . 109 . 241 . 433 . 38737, |R| = 7, l(p) = 72, shortest relations: 4
+   null C(n, l) |R| / M^g =  (about 1.65e-17)
+     4  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 72, 4, 4)]
+   R inside (M/(2^e - 1)) Lambda for e = 3; two methods compared at l = [(5, True), (7, True), (13, True), (17, True), (19, True), (37, True), (73, True), (109, True), (241, True), (433, True)]
+   (1.7 s)
+p = 587: f = 293, g = 1, w = 2, M = 40122362455616221971122353 . 396645227028138890415611220710757921643910743103031701971222447, |R| = 1, l(p) = 293, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 6.28e-89)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 293, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (212.0 s)
+p = 593: f = 74, g = 4, w = 104, M = 3 . 223 . 1777 . 25781083 . 616318177, |R| = 1, l(p) = 74, shortest relations: 4
+   null C(n, l) |R| / M^g =  (about 8.17e-19)
+     4  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 74, 4, 4)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True), (223, True), (1777, True)]
+   (1.5 s)
+p = 599: f = 299, g = 1, w = 2, M = 47 . 599 . 8191 . 178481 . 9341359 . 14718679249 . 13444476836590589479 . 51441563151591093599 . 260242449712509916159, |R| = 1, l(p) = 299, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 9.82e-91)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 299, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (9.2 s)
+p = 601: f = 25, g = 12, w = 33, M = 31 . 601 . 1801, |R| = 1, l(p) = 25, shortest relations: 12
+   null C(n, l) |R| / M^g =  (about 9.59e-55)
+    12  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 25, 12, 12)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(31, True), (601, True), (1801, True)]
+   (9.9 s)
+p = 607: f = 303, g = 1, w = 2, M = 7 . 607 . 7432339208719 . 341117531003194129 . 1512768222413735255864403005264105839324374778520631853993, |R| = 1, l(p) = 303, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 6.14e-92)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 303, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (1.1 s)
+p = 613: f = 306, g = 1, w = 2, M = 3^3 . 7 . 19 . 73 . 103 . 307 . 919 . 2143 . 2857 . 6529 . 11119 . 43691 . 123931 . 131071 . 26159806891 . 27439122228481 . 75582488424179347083438319, |R| = 1, l(p) = 306, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 7.67e-93)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 306, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (3.0 s)
+p = 617: f = 77, g = 4, w = 123, M = 23 . 89 . 127 . 581283643249112959, |R| = 23, l(p) = 77, shortest relations: 4
+   null C(n, l) |R| / M^g =  (about 3.83e-18)
+     4  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 77, 4, 4)]
+   R inside (M/(2^e - 1)) Lambda for e = 11; two methods compared at l = [(23, True), (89, True), (127, True)]
+   (1.6 s)
+p = 619: f = 309, g = 1, w = 2, M = 7 . 2550183799 . 1953272766780718501831 . 3976656429941438590393 . 7521737478732572053581227840017636545169, |R| = 1, l(p) = 309, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 9.59e-94)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 309, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (41.8 s)
+p = 631: f = 45, g = 7, w = 196, M = 7 . 31 . 73 . 151 . 631 . 23311, |R| = 1, l(p) = 45, shortest relations: 7
+   null C(n, l) |R| / M^g =  (about 1.22e-40)
+     7  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 45, 7, 7)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(31, True), (73, True), (151, True), (631, True)]
+   (9.1 s)
+p = 641: f = 32, g = 10, w = 23, M = 3 . 5 . 17 . 257 . 65537, |R| = 1, l(p) = 32, shortest relations: 10
+   null C(n, l) |R| / M^g =  (about 5.23e-53)
+    10  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 32, 10, 10)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(3, True), (17, True), (257, True)]
+   (5.7 s)
+p = 643: f = 107, g = 3, w = 61, M = 162259276829213363391578010288127, |R| = 1, l(p) = 107, shortest relations: 3
+   null C(n, l) |R| / M^g =  (about 6.01e-10)
+     3  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 107, 3, 3)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (1.1 s)
+p = 647: f = 323, g = 1, w = 2, M = 647 . 7753 . 131071 . 524287 . 39044358788825633753 . 1269639828454588763972435091645259869185718465075550865591017, |R| = 1, l(p) = 323, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 5.85e-98)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 323, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (68.6 s)
+p = 653: f = 326, g = 1, w = 2, M = 3 . 150287 . 704161 . 110211473 . 11281292593 . 27669118297 . 1023398150341859 . 36230454570129675721 . 337570547050390415041769, |R| = 1, l(p) = 326, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 7.32e-99)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 326, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (3.5 s)
+p = 659: f = 329, g = 1, w = 2, M = 127 . 2351 . 4513 . 12503 . 200033 . 9106063 . 13264529 . 270447871 . 9934018379230425610659608142885693781941091888647157503817, |R| = 1, l(p) = 329, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 9.14e-100)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 329, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (1.5 s)
+p = 661: f = 330, g = 1, w = 2, M = 3^2 . 7 . 11^2 . 23 . 31 . 67 . 89 . 151 . 331 . 683 . 881 . 2971 . 3191 . 20857 . 201961 . 599479 . 48912491 . 415365721 . 2252127523412251 . 2048568835297380486760231, |R| = 1, l(p) = 330, shortest relations: 1
+   null C(n, l) |R| / M^g =  (about 4.57e-100)
+     1  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 330, 1, 1)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = []
+   (4.2 s)
+p = 673: f = 24, g = 14, w = 43, M = 3^2 . 5 . 7 . 13 . 17 . 241, |R| = 1, l(p) = 24, shortest relations: 14
+   null C(n, l) |R| / M^g =  (about 2.13e-65)
+    14  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 24, 14, 14)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(5, True), (13, True), (17, True), (241, True)]
+   (8.2 s)
+p = 677: f = 338, g = 1, w = 2, M = 3 . 2731 . 4057 . 8191 . 6740339310641 . 4929910764223610387 . 18526238646011086732742614043 . 3340762283952395329506327023033, |R| = 3, l(p) = 169, shortest relations: 2
+   null C(n, l) |R| / M^g =  (about 0.13)
+     2  half orbit (orbit of t -> 4t)
+        e.g. [1, 4, 6, 9, 10, 13, 14, 15, 16, 21, 22, 24, 25, 33, 34, 35, 36, 37, 38, 40, 41, 46, 49, 51, 52, 54, 55, 56, 57, 58, 59, 60, 62, 64, 69, 71, 77, 78, 79, 81, 84, 85, 86, 87, 88, 90, 93, 94, 95, 96, 97, 100, 101, 103, 106, 107, 113, 115, 117, 119, 121, 122, 126, 127, 129, 130, 132, 133, 134, 135, 136, 137, 139, 140, 141, 144, 145, 146, 148, 149, 150, 152, 155, 157, 159, 160, 161, 163, 164, 166, 167, 169, 173, 178, 182, 183, 184, 187, 189, 191, 193, 195, 196, 198, 199, 201, 203, 204, 208, 209, 210, 211, 215, 216, 217, 218, 219, 220, 222, 223, 224, 225, 228, 232, 235, 236, 240, 246, 248, 249, 250, 251, 253, 256, 262, 263, 265, 267, 273, 276, 277, 283, 284, 286, 289, 293, 294, 297, 301, 302, 305, 306, 307, 308, 312, 315, 316, 317, 319, 323, 324, 325, 327, 329, 330, 333, 335, 336, 337]
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 338, 1, 1), (2, 169, 2, 2)]
+   R inside (M/(2^e - 1)) Lambda for e = 2; two methods compared at l = []
+   (16.4 s)
+p = 683: f = 11, g = 31, w = 29, M = 23 . 89, |R| = 1, l(p) = 11, shortest relations: 31
+   null C(n, l) |R| / M^g =  (about 3.5e-83)
+    31  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 11, 31, 31)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(23, True), (89, True)]
+   (7.8 s)
+p = 691: f = 115, g = 3, w = 94, M = 31 . 47 . 14951 . 178481 . 4036961 . 2646507710984041, |R| = 1, l(p) = 115, shortest relations: 3
+   null C(n, l) |R| / M^g =  (about 1.49e-10)
+     3  orbit of doubling
+   orbits of t -> 2^e t with product 1 (e, size f/e, how many, of how many): [(1, 115, 3, 3)]
+   R inside (M/(2^e - 1)) Lambda for e = 1; two methods compared at l = [(31, True), (47, True), (14951, True)]
+   (1.7 s)
+
+SUMMARY
+primes treated: 47  undecided or failed: [433]
+l(p) < f at: [(541, 90, 270), (557, 139, 278), (677, 169, 338)]
+primes with a shortest relation that is neither an orbit of doubling nor a half orbit:
+    541 {'orbit of t -> 2^3 t (a norm to the field of 2^3 elements)': 3}
+least e with R inside (M/(2^e-1)) Lambda, where e < f: [(401, 1, 100), (409, 1, 102), (419, 1, 209), (421, 1, 210), (431, 1, 43), (439, 1, 73), (443, 1, 221), (449, 1, 112), (457, 1, 38), (461, 1, 230), (463, 1, 231), (467, 1, 233), (479, 1, 239), (487, 1, 243), (491, 1, 245), (499, 1, 83), (503, 1, 251), (509, 1, 254), (521, 1, 130), (523, 1, 261), (541, 3, 270), (547, 1, 273), (557, 2, 278), (563, 1, 281), (569, 1, 142), (571, 1, 57), (577, 3, 72), (587, 1, 293), (593, 1, 74), (599, 1, 299), (601, 1, 25), (607, 1, 303), (613, 1, 306), (617, 11, 77), (619, 1, 309), (631, 1, 45), (641, 1, 32), (643, 1, 107), (647, 1, 323), (653, 1, 326), (659, 1, 329), (661, 1, 330), (673, 1, 24), (677, 2, 338), (683, 1, 11), (691, 1, 115)]
+two methods compared at 73 prime factors l; all equal (else the run stops)
+R != 0 at: [541, 557, 577, 617, 677]
+total time 627.3 s
+real 627.80
+user 619.74
+sys 6.90
+exit 0

@@ -1,0 +1,147 @@
+"""The finite chain ring R = O / pi^L for O = W(F_q)[i], q = 2 or 4, and the Hermite forms of the submodules of R^2.
+
+27 December 2026. A module for these programs; it runs nothing by itself.
+
+O = W(F_q)[pi] with pi = 1 + i, so pi^2 = 2 pi - 2. An element is A + B pi with A, B in W(F_q): an integer for
+q = 2, a pair (c0, c1) = c0 + c1 w with w^2 + w + 1 = 0 for q = 4. Modulo pi^L the coefficient A is read modulo
+2^ceil(L/2) and B modulo 2^floor(L/2), because v(A + B pi) = min(2 v2(A), 2 v2(B) + 1). Exact integer arithmetic.
+
+A submodule M of R^2 has exactly one Hermite form M = < (pi^a, 0), (beta, pi^b) >, with 0 <= a, b <= L, with
+M meeting R e1 in pi^a R e1 and projecting onto pi^b R e2, with beta read modulo pi^a, and v(beta) >= a + b - L.
+The length of R^2 / M is a + b.
+"""
+from itertools import product
+
+
+class ChainRing:
+    def __init__(self, q, L):
+        assert q in (2, 4) and L >= 1
+        self.q, self.L, self.f = q, L, (1 if q == 2 else 2)
+        self.KA, self.KB = (L + 1) // 2, L // 2
+        self.mA, self.mB = 1 << self.KA, 1 << self.KB
+        z = (0,) * self.f
+        u = (1,) + z[1:]
+        self.zero, self.one, self.pi = (z, z), self._red(u, z), self._red(z, u)
+
+    def _wmul(self, u, v):
+        if self.f == 1:
+            return (u[0] * v[0],)
+        return (u[0] * v[0] - u[1] * v[1], u[0] * v[1] + u[1] * v[0] - u[1] * v[1])
+
+    def _red(self, A, B):
+        return (tuple(c % self.mA for c in A), tuple(c % self.mB for c in B))
+
+    def add(self, x, y):
+        return self._red(tuple(a + b for a, b in zip(x[0], y[0])), tuple(a + b for a, b in zip(x[1], y[1])))
+
+    def sub(self, x, y):
+        return self._red(tuple(a - b for a, b in zip(x[0], y[0])), tuple(a - b for a, b in zip(x[1], y[1])))
+
+    def mul(self, x, y):
+        (A, B), (C, D) = x, y
+        AC, BD, AD, BC = self._wmul(A, C), self._wmul(B, D), self._wmul(A, D), self._wmul(B, C)
+        return self._red(tuple(p - 2 * r for p, r in zip(AC, BD)),
+                         tuple(p + s + 2 * r for p, s, r in zip(AD, BC, BD)))
+
+    def sigma(self, x):
+        """The Frobenius of W(F_q), extended by sigma(pi) = pi; it sends w to w^2 = -1 - w."""
+        if self.f == 1:
+            return x
+        return self._red((x[0][0] - x[0][1], -x[0][1]), (x[1][0] - x[1][1], -x[1][1]))
+
+    def val(self, x):
+        """The pi-adic valuation, with val(0) = L."""
+        best = self.L
+        for coeffs, off in ((x[0], 0), (x[1], 1)):
+            for c in coeffs:
+                if c:
+                    best = min(best, 2 * ((c & -c).bit_length() - 1) + off)
+        return best
+
+    def pipow(self, n):
+        r = self.one
+        for _ in range(n):
+            r = self.mul(r, self.pi)
+        return r
+
+    def div_pi(self, x, n=1):
+        """A lift to R of x / pi^n, for val(x) >= n; it is determined modulo pi^(L - n)."""
+        for _ in range(n):
+            A, B = x
+            assert all(c % 2 == 0 for c in A)
+            x = self._red(tuple(a + b for a, b in zip(A, B)), tuple(-(a // 2) for a in A))
+        return x
+
+    def inv(self, x):
+        """The inverse of a unit, by Hensel's iteration y <- y (2 - x y) from an inverse modulo pi."""
+        assert self.val(x) == 0
+        y = self.one if self.f == 1 else None
+        if y is None:
+            for cand in ((1, 0), (0, 1), (1, 1)):
+                c = self._red(cand, (0, 0))
+                if self.val(self.sub(self.mul(x, c), self.one)) >= 1:
+                    y = c
+        two = self.add(self.one, self.one)
+        for _ in range(self.L.bit_length() + 1):
+            y = self.mul(y, self.sub(two, self.mul(x, y)))
+        assert self.mul(x, y) == self.one
+        return y
+
+    def elements(self):
+        return self.residues(self.L)
+
+    def residues(self, a):
+        """Representatives of R / pi^a R."""
+        ra, rb = range(1 << ((a + 1) // 2)), range(1 << (a // 2))
+        for A in product(ra, repeat=self.f):
+            for B in product(rb, repeat=self.f):
+                yield (A, B)
+
+    def reduce_mod(self, x, a):
+        ma, mb = 1 << ((a + 1) // 2), 1 << (a // 2)
+        return (tuple(c % ma for c in x[0]), tuple(c % mb for c in x[1]))
+
+    def hermite_forms(self, colength=None):
+        """All Hermite forms (a, b, beta), or those with a + b = colength."""
+        L = self.L
+        for a in range(L + 1):
+            for b in range(L + 1):
+                if colength is not None and a + b != colength:
+                    continue
+                for beta in self.residues(a):
+                    if self.val(beta) >= a + b - L:
+                        yield (a, b, beta)
+
+    def contains(self, form, v):
+        a, b, beta = form
+        if self.val(v[1]) < b:
+            return False
+        c = self.div_pi(v[1], b) if b < self.L else self.zero
+        return self.val(self.sub(v[0], self.mul(c, beta))) >= a
+
+    def hermite(self, g1, g2):
+        """The Hermite form of the submodule generated by the vectors g1 and g2 of R^2."""
+        L = self.L
+        if self.val(g1[1]) > self.val(g2[1]):
+            g1, g2 = g2, g1
+        b = self.val(g1[1])
+        if b == L:
+            return (min(self.val(g1[0]), self.val(g2[0])), L, self.zero)
+        u = self.inv(self.div_pi(g1[1], b))
+        beta = self.mul(u, g1[0])
+        c = self.div_pi(g2[1], b)
+        p = self.sub(g2[0], self.mul(c, beta))
+        a = min(self.val(p), L, L - b + self.val(beta))
+        return (a, b, self.reduce_mod(beta, a))
+
+    def generators(self, form):
+        a, b, beta = form
+        return ((self.pipow(a), self.zero), (beta, self.pipow(b)))
+
+    def act(self, g, form):
+        """The image of the submodule under the matrix g = ((g11, g12), (g21, g22))."""
+        vs = []
+        for v in self.generators(form):
+            vs.append((self.add(self.mul(g[0][0], v[0]), self.mul(g[0][1], v[1])),
+                       self.add(self.mul(g[1][0], v[0]), self.mul(g[1][1], v[1]))))
+        return self.hermite(vs[0], vs[1])

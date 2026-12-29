@@ -1,0 +1,8 @@
+pair (7, 3) | b^k = -1 for k in [3] | 2^k = -1 for k in [] | b^k = 2 for k in [-4, 2] | conjugation preserves the factor of zeta: False
+pair (7, 5) | b^k = -1 for k in [3] | 2^k = -1 for k in [] | b^k = 2 for k in [-2, 4] | conjugation preserves the factor of zeta: False
+pair (9, 2) | b^k = -1 for k in [3] | 2^k = -1 for k in [3] | b^k = 2 for k in [-5, 1] | conjugation preserves the factor of zeta: True
+pair (9, 5) | b^k = -1 for k in [3] | 2^k = -1 for k in [3] | b^k = 2 for k in [-1, 5] | conjugation preserves the factor of zeta: True
+real 0.04
+user 0.02
+sys 0.01
+exit 0

@@ -1,0 +1,18 @@
+Part A: (level, letter, prime) triples checked: 3432
+Part B: level 7 f = 3 g = 2 weight w = 2 ; 8V root valuations at 2: (0, 6), at odd p <= 3000: (0, 0)
+Part B: level 9 f = 6 g = 1 weight w = 1 ; 8V root valuations at 2: (0, 6), at odd p <= 3000: (0, 0)
+Part B: level 14 f = 3 g = 2 weight w = 2 ; 8V root valuations at 2: (0, 6), at odd p <= 3000: (0, 0)
+Part B: level 18 f = 6 g = 1 weight w = 1 ; 8V root valuations at 2: (0, 6), at odd p <= 3000: (0, 0)
+Part C: level 7 crossing (pi^-1, pi^1) and Phi^2 (pi^-2, pi^2) at the standard lattice; values of 8 tr Phi^6 over all third turns, units, letters, places: [-5]
+Part C: level 9 crossing (pi^-1, pi^1) and Phi^1 (pi^-1, pi^1) at the standard lattice; values of 8 tr Phi^6 over all third turns, units, letters, places: [1]
+Part C: level 14 crossing (pi^-1, pi^1) and Phi^2 (pi^-2, pi^2) at the standard lattice; values of 8 tr Phi^6 over all third turns, units, letters, places: [-5]
+Part C: level 18 crossing (pi^-1, pi^1) and Phi^1 (pi^-1, pi^1) at the standard lattice; values of 8 tr Phi^6 over all third turns, units, letters, places: [1]
+Part C cases: 864
+Part D: level 9 nu_b = ['1/2', '-1/2'] = Galois average of mu^-1; kappa 0 = 0; image of mu in pi-units (1, -1)
+Part D: level 18 nu_b = ['1/2', '-1/2'] = Galois average of mu^-1; kappa 0 = 0; image of mu in pi-units (1, -1)
+FAILURES: 0
+ALL CHECKS PASSED
+real 2.72
+user 2.65
+sys 0.02
+exit 0

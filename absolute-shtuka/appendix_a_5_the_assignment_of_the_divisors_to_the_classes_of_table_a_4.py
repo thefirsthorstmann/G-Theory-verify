@@ -135,7 +135,7 @@ for fn, pat, comps in (("appendix_a_5_the_odd_triple_5_7_9.out.txt",
         for N in base:
             if comp(N, 2) == 4 and all(has(N, c) for c in comps): ex.setdefault(N, "class 7: 5 triples at v2(N) = 2, Proposition A.5.5(vii) %s" % (comps,))
 enum = 0
-for fn in ("appendix_a_5_every_word_at_the_54_levels.out.txt", "appendix_a_5_every_word_at_listed_levels.out.txt", "appendix_a_5_every_word_at_listed_levels_controls_of_an_interrupted_run_at_540.out.txt"):
+for fn in ("appendix_a_5_every_word_at_the_54_levels.out.txt", "appendix_a_5_every_word_at_listed_levels.out.txt", "appendix_a_5_every_word_at_listed_levels_controls_at_540_in_part.out.txt"):
     if os.path.exists(O(fn)):
         for l in open(O(fn)):
             m = re.match(r"N (\d+) units \d+ words \d+ survivors \d+; closing 0 as expected", l)

@@ -1,0 +1,413 @@
+"""Shared routines (27 December 2026): the relations among the elements
+gamma_t = z^t + z^(-t) of A_p = F_2[z]/(Phi_p(z)), by the ideal of relations and its
+decomposition over the Galois rings of (Z/l^a)[x]/(x^g - 2).
+
+Written independently of the other programs; it imports none of them.
+
+Conventions.
+  - Elements of F_2[z]/(z^p - 1) are Python integers (bit i is the coefficient of z^i).
+    F_2[z]/(z^p - 1) = F_2 x A_p, and every product of the gamma_t lies in 0 x A_p, whose
+    unit element is E = z + z^2 + ... + z^(p-1) (the image of 1 + Phi_p).  So a product of
+    gamma_t equals 1 in A_p exactly when it equals E here.
+  - Classes: residues prime to p modulo sign, written as t in 1..(p-1)/2.
+  - f: least f >= 1 with 2^f = +-1 mod p; g = (p-1)/(2f); M = 2^f - 1.
+  - w: a generator of the classes with w^g = 2 (as classes).  Every class is 2^i w^j for exactly
+    one 0 <= i < f, 0 <= j < g.
+  - A set S of classes is the vector V = (V_0, ..., V_(g-1)), 0 <= V_j <= M, whose binary digit i
+    of V_j is 1 exactly when 2^i w^j lies in S.  Then prod_(t in S) gamma_t = psi(V) with
+    psi(V) = prod_j gamma_(w^j)^(V_j).
+  - x acts on vectors by (xV)_j = V_(j-1) for j >= 1 and (xV)_0 = 2 V_(g-1); psi(xV) is the
+    image of psi(V) under z -> z^w.  So R = ker psi is an ideal of (Z/M)[x]/(x^g - 2).
+"""
+from itertools import product as iproduct
+from math import comb
+
+from sympy import factorint, cyclotomic_poly, divisors, Poly, symbols, GF
+from sympy import factor_list
+
+X = symbols("x")
+
+
+# ---------------------------------------------------------------- arithmetic in F_2[z]/(z^p-1)
+
+class Ring:
+    def __init__(self, p):
+        self.p = p
+        self.mask = (1 << p) - 1
+        self.E = self.mask ^ 1          # z + ... + z^(p-1), the unit of 0 x A_p
+
+    def rot(self, a, i):
+        p = self.p
+        i %= p
+        if i == 0:
+            return a
+        return ((a << i) | (a >> (p - i))) & self.mask
+
+    def mul(self, a, b):
+        if bin(a).count("1") < bin(b).count("1"):
+            a, b = b, a
+        r = 0
+        i = 0
+        while b:
+            if b & 1:
+                r ^= self.rot(a, i)
+            b >>= 1
+            i += 1
+        return r
+
+    def sq(self, a):
+        p = self.p
+        r = 0
+        i = 0
+        while a:
+            if a & 1:
+                r ^= 1 << ((2 * i) % p)
+            a >>= 1
+            i += 1
+        return r
+
+    def pow(self, a, n):
+        """a^n inside 0 x A_p; n >= 0; a^0 = E."""
+        r = self.E
+        for bit in bin(n)[2:] if n > 0 else "":
+            r = self.sq(r)
+            if bit == "1":
+                r = self.mul(r, a)
+        return r
+
+    def gamma(self, t):
+        p = self.p
+        t %= p
+        return (1 << t) | (1 << ((p - t) % p))
+
+    def product_of_gammas(self, classes):
+        r = self.E
+        for t in classes:
+            r = self.mul(r, self.gamma(t))
+        return r
+
+
+# ---------------------------------------------------------------- classes, f, g, w
+
+def cls(t, p):
+    t %= p
+    return min(t, p - t)
+
+
+def order_f(p):
+    f, v = 1, 2 % p
+    while v not in (1, p - 1):
+        v = (v * 2) % p
+        f += 1
+    return f
+
+
+def class_generator(p, g):
+    """A generator w of (Z/p)^*/{+-1} with w^g = 2 as classes."""
+    n = (p - 1) // 2
+    for w in range(2, p):
+        if cls(pow(w, g, p), p) != cls(2, p):
+            continue
+        # order of w in the classes
+        seen, v, k = set(), 1, 0
+        v = w % p
+        k = 1
+        while cls(v, p) != 1:
+            v = (v * w) % p
+            k += 1
+        if k == n:
+            return w
+    raise ValueError("no generator")
+
+
+def coordinates(p):
+    """f, g, w and the map class -> (i, j) with class = 2^i w^j."""
+    f = order_f(p)
+    n = (p - 1) // 2
+    g = n // f
+    w = class_generator(p, g) if p > 3 else 1
+    where = {}
+    for j in range(g):
+        for i in range(f):
+            where[cls(pow(2, i, p) * pow(w, j, p), p)] = (i, j)
+    assert len(where) == n
+    return f, g, w, where
+
+
+def set_to_vector(S, f, g, where):
+    V = [0] * g
+    for t in S:
+        i, j = where[t]
+        V[j] |= 1 << i
+    return V
+
+
+def vector_to_set(V, f, g, w, p):
+    S = []
+    for j in range(g):
+        for i in range(f):
+            if (V[j] >> i) & 1:
+                S.append(cls(pow(2, i, p) * pow(w, j, p), p))
+    return sorted(S)
+
+
+def psi(ring, V, g, w):
+    p = ring.p
+    r = ring.E
+    for j in range(g):
+        if V[j]:
+            r = ring.mul(r, ring.pow(ring.gamma(pow(w, j, p)), V[j]))
+    return r
+
+
+# ---------------------------------------------------------------- factoring M = 2^f - 1
+
+def factor_M(f):
+    fac = {}
+    for d in divisors(f):
+        v = int(cyclotomic_poly(d, 2))
+        if v == 1:
+            continue
+        for q, e in factorint(v).items():
+            fac[int(q)] = fac.get(int(q), 0) + int(e)
+    chk = 1
+    for q, e in fac.items():
+        chk *= q ** e
+    assert chk == (1 << f) - 1
+    return fac
+
+
+# ---------------------------------------------------------------- (Z/m)[x]/(x^g - 2)
+
+def pmulmod(A, B, g, m):
+    """Product in (Z/m)[x]/(x^g - 2); A, B coefficient lists of length g."""
+    C = [0] * (2 * g)
+    for i, a in enumerate(A):
+        if a:
+            for j, b in enumerate(B):
+                if b:
+                    C[i + j] += a * b
+    for k in range(2 * g - 1, g - 1, -1):
+        if C[k]:
+            C[k - g] += 2 * C[k]
+            C[k] = 0
+    return [c % m for c in C[:g]]
+
+
+def xshift(V, g, m):
+    """x V in (Z/m)[x]/(x^g - 2)."""
+    return [(2 * V[g - 1]) % m] + [V[j] % m for j in range(g - 1)]
+
+
+def idempotents_mod_prime_power(g, l, a):
+    """Primitive idempotents of (Z/l^a)[x]/(x^g - 2) when l is odd and l does not divide g,
+    as (coefficient list, degree of the factor).  Returns None when x^g - 2 is not squarefree
+    mod l."""
+    m = l ** a
+    if g == 1:
+        return [([1], 1)]
+    if g % l == 0:
+        return None
+    F = Poly(X ** g - 2, X, modulus=l)
+    _, facs = F.factor_list()
+    out = []
+    for phi, mult in facs:
+        assert mult == 1
+        Ei = F.quo(phi)
+        s, t, h = Ei.gcdex(phi)          # s*Ei + t*phi = h = 1
+        assert h.degree() == 0
+        e = (s * Ei).rem(F)
+        coeffs = [int(c) % l for c in reversed(e.all_coeffs())]
+        coeffs += [0] * (g - len(coeffs))
+        # lift the idempotent from l to l^a: e <- 3e^2 - 2e^3
+        cur = coeffs
+        for _ in range(a + 2):
+            e2 = pmulmod(cur, cur, g, m)
+            e3 = pmulmod(e2, cur, g, m)
+            cur = [(3 * u - 2 * v) % m for u, v in zip(e2, e3)]
+        assert pmulmod(cur, cur, g, m) == cur
+        out.append((cur, phi.degree()))
+    # they sum to 1 and are orthogonal
+    tot = [0] * g
+    for e, _ in out:
+        tot = [(u + v) % m for u, v in zip(tot, e)]
+    assert tot == [1] + [0] * (g - 1)
+    for (e1, _), (e2, _) in iproduct(out, out):
+        if e1 is not e2:
+            assert pmulmod(e1, e2, g, m) == [0] * g
+    return out
+
+
+def element_order_l_power(ring, u, l, amax):
+    """Least v with u^(l^v) = E (u has order dividing l^amax)."""
+    v = 0
+    while u != ring.E:
+        u = ring.pow(u, l)
+        v += 1
+        assert v <= amax
+    return v
+
+
+def group_closure(gens, g, m):
+    """All Z-combinations of the vectors gens modulo m (as tuples)."""
+    elems = {tuple([0] * g)}
+    for gen in gens:
+        gen = tuple(x % m for x in gen)
+        new = set(elems)
+        frontier = list(elems)
+        while frontier:
+            nxt = []
+            for v in frontier:
+                s = tuple((a + b) % m for a, b in zip(v, gen))
+                if s not in new:
+                    new.add(s)
+                    nxt.append(s)
+            frontier = nxt
+        elems = new
+    return elems
+
+
+def relation_part(ring, f, g, w, l, a, brute_limit=3_000_000):
+    """R_l = {V in (Z/l^a)^g : psi((M/l^a) V) = 1}, as a set of tuples, and the method used."""
+    M = (1 << f) - 1
+    m = l ** a
+    cof = M // m
+    base = [ring.pow(ring.gamma(pow(w, j, ring.p)), cof) for j in range(g)]
+
+    def psi_l(V):
+        r = ring.E
+        for j in range(g):
+            if V[j] % m:
+                r = ring.mul(r, ring.pow(base[j], V[j] % m))
+        return r
+
+    ids = idempotents_mod_prime_power(g, l, a)
+    if ids is not None:
+        gens = []
+        for e, d in ids:
+            # generators of C_i: e x^k, k < g (more than needed, all in C_i)
+            vecs = []
+            cur = list(e)
+            for k in range(g):
+                vecs.append(cur)
+                cur = xshift(cur, g, m)
+            b = 0
+            for vec in vecs:
+                b = max(b, element_order_l_power(ring, psi_l(vec), l, a))
+            # R_l meets C_i in l^b C_i (C_i is a Galois ring, its ideals are l^b C_i)
+            if b < a:
+                gens += [[(l ** b) * c % m for c in vec] for vec in vecs]
+            ids_size = None
+        size_expected = 1
+        for e, d in ids:
+            pass
+        elems = group_closure(gens, g, m) if gens else {tuple([0] * g)}
+        # every element found is a relation
+        for V in list(elems)[:2000]:
+            assert psi_l(V) == ring.E
+        return elems, "idempotents"
+    # l divides g: test every vector
+    if m ** g > brute_limit:
+        return None, "undecided (l divides g and (l^a)^g is large)"
+    elems = set()
+    for V in iproduct(range(m), repeat=g):
+        if psi_l(V) == ring.E:
+            elems.add(tuple(V))
+    return elems, "every vector"
+
+
+def relation_ideal(p, enum_limit=5_000_000):
+    """The ideal R of relations at p, enumerated, with f, g, w, where, the factorisation."""
+    ring = Ring(p)
+    f, g, w, where = coordinates(p)
+    M = (1 << f) - 1
+    if M == 1:
+        return dict(ring=ring, f=f, g=g, w=w, where=where, fac={}, parts={}, R=[tuple([0] * g)],
+                    size=1, method={})
+    fac = factor_M(f)
+    parts, method = {}, {}
+    size = 1
+    for l, a in sorted(fac.items()):
+        el, how = relation_part(ring, f, g, w, l, a)
+        method[l] = how
+        if el is None:
+            return dict(ring=ring, f=f, g=g, w=w, where=where, fac=fac, parts=parts, R=None,
+                        size=None, method=method)
+        parts[l] = el
+        size *= len(el)
+    if size > enum_limit:
+        return dict(ring=ring, f=f, g=g, w=w, where=where, fac=fac, parts=parts, R=None,
+                    size=size, method=method)
+    # CRT: V = sum_l (M/l^a) u_l V_l, u_l (M/l^a) = 1 mod l^a
+    R = [tuple([0] * g)]
+    for l, a in sorted(fac.items()):
+        m = l ** a
+        c = (M // m) * pow(M // m, -1, m) % M
+        nonzero = [V for V in parts[l]]
+        R = [tuple((x + c * y) % M for x, y in zip(U, V)) for U in R for V in nonzero]
+    return dict(ring=ring, f=f, g=g, w=w, where=where, fac=fac, parts=parts, R=R, size=size,
+                method=method)
+
+
+def popcount_vec(V):
+    return sum(bin(v).count("1") for v in V)
+
+
+def shortest(info):
+    """l(p), the list of shortest relations as vectors (0 <= V_j <= M), and counts."""
+    f, g = info["f"], info["g"]
+    M = (1 << f) - 1
+    R = info["R"]
+    best = None
+    for V in R:
+        if any(V):
+            c = popcount_vec(V)
+            if best is None or c < best:
+                best = c
+    orbits = []
+    for j in range(g):
+        V = [0] * g
+        V[j] = M
+        orbits.append(tuple(V))
+    if M == 1:
+        return f, orbits
+    if best is None or best > f:
+        return f, orbits
+    short = [V for V in R if any(V) and popcount_vec(V) == best]
+    if best == f:
+        short = orbits + short
+    return best, short
+
+
+def stabiliser_e(S, p):
+    """Least e >= 1 with 2^e S = S as sets of classes."""
+    Sset = set(S)
+    e = 1
+    while True:
+        if {cls(pow(2, e, p) * t, p) for t in Sset} == Sset:
+            return e
+        e += 1
+
+
+def kind(S, p, f):
+    e = stabiliser_e(S, p)
+    t0 = S[0]
+    orbit = sorted({cls(pow(2, e * k, p) * t0, p) for k in range(f)})
+    single = orbit == sorted(S)
+    if e == f:
+        return e, "kept by no power 2^e with e < f"
+    if single and e == 1:
+        return e, "orbit of doubling"
+    if single and e == 2:
+        return e, "half orbit (orbit of t -> 4t)"
+    if single:
+        return e, "orbit of t -> 2^%d t (a norm to the field of 2^%d elements)" % (e, e)
+    return e, "union of %d orbits of t -> 2^%d t" % (len(S) * e // f, e)
+
+
+def chance_expectation(n, length, size_R, f, g):
+    """Number of sets of `length` classes expected to have product 1 if products were spread
+    uniformly over the image of psi: C(n, length) * |R| / M^g (exact fraction)."""
+    from fractions import Fraction
+    M = (1 << f) - 1
+    return Fraction(comb(n, length) * size_R, M ** g)

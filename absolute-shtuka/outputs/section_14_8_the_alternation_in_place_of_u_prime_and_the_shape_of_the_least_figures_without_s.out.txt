@@ -1,0 +1,12 @@
+polygon one stroke without a closed switch: 136 | least 9 [(3, (1, 2, 4, 5, 7, 8), 8)]
+other lines one stroke without a closed switch: 10600 | least 10 [(3, (1, 2, 4, 5, 8, 7), 8), (3, (1, 2, 5, 4, 7, 8), 8), (3, (1, 2, 8, 7, 5, 4), 8)]
+marks 6 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 6, (6, 'OO'): 2}
+marks 7 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 14}
+marks 8 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 104, (6, 'OO'): 24}
+marks 9 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 270, (6, 'OO'): 108}
+marks 10 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 840, (6, 'OO'): 220}
+marks 11 two triangles, one stroke, 6 crossings, by (chord crossings, switches): {(0, 'XX'): 1782, (6, 'OO'): 484}
+real 0.88
+user 0.82
+sys 0.02
+exit 0

@@ -1,0 +1,78 @@
+LINE d=none<=4 X=23 : 1 3 7 9 11 13 2 14 12 8 6 4
+LINE d=4 X=27 : 1 3 9 7 11 13 2 14 12 6 8 4
+LINE d=4 X=27 : 1 3 14 11 13 4 2 6 8 12 9 7
+LINE d=4 X=27 : 1 3 14 12 8 11 13 4 2 6 9 7
+LINE d=4 X=25 : 1 3 6 8 11 13 9 7 4 2 14 12
+LINE d=4 X=27 : 1 3 7 4 2 11 13 9 6 8 14 12
+LINE d=none<=4 X=23 : 1 3 7 9 11 13 8 6 4 2 14 12
+LINE d=4 X=25 : 1 3 6 8 4 2 14 12 9 7 11 13
+LINE d=none<=4 X=23 : 1 3 7 9 11 14 12 8 6 4 2 13
+LINE d=none<=4 X=23 : 1 3 8 6 4 2 14 12 7 9 11 13
+LINE d=4 X=27 : 1 3 9 7 11 14 12 6 8 4 2 13
+LINE d=none<=4 X=23 : 1 3 14 12 8 6 4 2 7 9 11 13
+LINE d=4 X=25 : 1 3 14 12 9 7 4 2 6 8 11 13
+LINE d=none<=4 X=23 : 1 3 6 8 4 2 13 11 9 7 12 14
+LINE d=none<=4 X=23 : 1 3 6 8 13 11 9 7 4 2 12 14
+LINE d=none<=4 X=23 : 1 3 7 4 2 13 11 9 6 8 12 14
+LINE d=none<=4 X=23 : 1 3 7 9 6 4 2 13 11 8 12 14
+LINE d=none<=4 X=23 : 1 3 7 9 12 8 6 4 2 13 11 14
+LINE d=none<=4 X=23 : 1 3 7 9 13 11 8 6 4 2 12 14
+LINE d=none<=4 X=23 : 1 3 8 6 4 2 13 11 7 9 12 14
+LINE d=none<=4 X=23 : 1 3 13 11 8 6 4 2 7 9 12 14
+LINE d=none<=4 X=23 : 1 3 13 11 9 7 4 2 6 8 12 14
+LINE d=4 X=27 : 1 4 2 11 13 9 7 3 6 8 14 12
+LINE d=none<=4 X=23 : 1 4 2 13 11 9 7 3 6 8 12 14
+n=15 prune=1 part=0/1 leaves=3344008 admissible=1530168 minX=23
+X 23 adm 15 d2 0 d3 0 d4 0 none 15
+X 24 adm 60 d2 48 d3 12 d4 0 none 0
+X 25 adm 177 d2 129 d3 45 d4 3 none 0
+X 26 adm 426 d2 366 d3 60 d4 0 none 0
+X 27 adm 1314 d2 1158 d3 150 d4 6 none 0
+X 28 adm 2334 d2 2244 d3 90 d4 0 none 0
+X 29 adm 4443 d2 4152 d3 291 d4 0 none 0
+X 30 adm 7298 d2 7220 d3 78 d4 0 none 0
+X 31 adm 11166 d2 11079 d3 87 d4 0 none 0
+X 32 adm 17658 d2 17550 d3 108 d4 0 none 0
+X 33 adm 22238 d2 22184 d3 54 d4 0 none 0
+X 34 adm 29772 d2 29754 d3 18 d4 0 none 0
+X 35 adm 38217 d2 38202 d3 15 d4 0 none 0
+X 36 adm 48062 d2 48038 d3 24 d4 0 none 0
+X 37 adm 57198 d2 57180 d3 18 d4 0 none 0
+X 38 adm 66246 d2 66234 d3 12 d4 0 none 0
+X 39 adm 71488 d2 71488 d3 0 d4 0 none 0
+X 40 adm 82548 d2 82548 d3 0 d4 0 none 0
+X 41 adm 86301 d2 86301 d3 0 d4 0 none 0
+X 42 adm 89942 d2 89942 d3 0 d4 0 none 0
+X 43 adm 90900 d2 90900 d3 0 d4 0 none 0
+X 44 adm 93060 d2 93060 d3 0 d4 0 none 0
+X 45 adm 87986 d2 87986 d3 0 d4 0 none 0
+X 46 adm 83976 d2 83976 d3 0 d4 0 none 0
+X 47 adm 79296 d2 79296 d3 0 d4 0 none 0
+X 48 adm 69822 d2 69822 d3 0 d4 0 none 0
+X 49 adm 68082 d2 68079 d3 3 d4 0 none 0
+X 50 adm 55902 d2 55902 d3 0 d4 0 none 0
+X 51 adm 53219 d2 53219 d3 0 d4 0 none 0
+X 52 adm 43818 d2 43818 d3 0 d4 0 none 0
+X 53 adm 37431 d2 37431 d3 0 d4 0 none 0
+X 54 adm 29484 d2 29484 d3 0 d4 0 none 0
+X 55 adm 25926 d2 25926 d3 0 d4 0 none 0
+X 56 adm 19728 d2 19728 d3 0 d4 0 none 0
+X 57 adm 14471 d2 14471 d3 0 d4 0 none 0
+X 58 adm 11328 d2 11328 d3 0 d4 0 none 0
+X 59 adm 9195 d2 9195 d3 0 d4 0 none 0
+X 60 adm 6024 d2 6024 d3 0 d4 0 none 0
+X 61 adm 4167 d2 4167 d3 0 d4 0 none 0
+X 62 adm 3078 d2 3078 d3 0 d4 0 none 0
+X 63 adm 2451 d2 2451 d3 0 d4 0 none 0
+X 64 adm 1626 d2 1626 d3 0 d4 0 none 0
+X 65 adm 735 d2 735 d3 0 d4 0 none 0
+X 66 adm 558 d2 558 d3 0 d4 0 none 0
+X 67 adm 429 d2 429 d3 0 d4 0 none 0
+X 68 adm 318 d2 318 d3 0 d4 0 none 0
+X 69 adm 111 d2 111 d3 0 d4 0 none 0
+X 70 adm 78 d2 78 d3 0 d4 0 none 0
+X 71 adm 66 d2 66 d3 0 d4 0 none 0
+
+real	0m5.482s
+user	0m5.421s
+sys	0m0.031s

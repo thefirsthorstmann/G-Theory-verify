@@ -1,0 +1,24 @@
+part 0: q = 2, L = 1: 2 elements, 1 units, arithmetic consistent
+part 0: q = 2, L = 2: 4 elements, 2 units, arithmetic consistent
+part 0: q = 2, L = 6: 64 elements, 32 units, arithmetic consistent
+part 0: q = 2, L = 8: 256 elements, 128 units, arithmetic consistent
+part 0: q = 4, L = 2: 16 elements, 12 units, arithmetic consistent
+part 0: q = 4, L = 3: 64 elements, 48 units, arithmetic consistent
+part 0: q = 4, L = 4: 256 elements, 192 units, arithmetic consistent
+part A: q = 2, n = 1: 7 lattices = 1 + q + ... + q^2; cells k = 0..1: [1, 6]
+part A: q = 2, n = 2: 31 lattices = 1 + q + ... + q^4; cells k = 0..2: [1, 6, 24]
+part A: q = 2, n = 3: 127 lattices = 1 + q + ... + q^6; cells k = 0..3: [1, 6, 24, 96]
+part A: q = 2, n = 4: 511 lattices = 1 + q + ... + q^8; cells k = 0..4: [1, 6, 24, 96, 384]
+part A: q = 4, n = 1: 21 lattices = 1 + q + ... + q^2; cells k = 0..1: [1, 20]
+part A: q = 4, n = 2: 341 lattices = 1 + q + ... + q^4; cells k = 0..2: [1, 20, 320]
+part A: q = 4, n = 3: 5461 lattices = 1 + q + ... + q^6; cells k = 0..3: [1, 20, 320, 5120]
+part A: q = 4, n = 4: 87381 lattices = 1 + q + ... + q^8; cells k = 0..4: [1, 20, 320, 5120, 81920]
+part B: q = 2, n = 1: 10 cyclic submodules, 15 submodules in all, 7 of order q^2 = the 7 Hermite forms of colength 2; hermite() correct on all 15
+part B: q = 2, n = 2: 46 cyclic submodules, 83 submodules in all, 31 of order q^4 = the 31 Hermite forms of colength 4; hermite() correct on all 83
+part B: q = 2, n = 3: 190 cyclic submodules, 367 submodules in all, 127 of order q^6 = the 127 Hermite forms of colength 6; hermite() correct on all 367
+part B: q = 4, n = 1: 26 cyclic submodules, 33 submodules in all, 21 of order q^2 = the 21 Hermite forms of colength 2; hermite() correct on all 33
+ALL CHECKS PASS
+real 21.55
+user 21.44
+sys 0.04
+exit 0

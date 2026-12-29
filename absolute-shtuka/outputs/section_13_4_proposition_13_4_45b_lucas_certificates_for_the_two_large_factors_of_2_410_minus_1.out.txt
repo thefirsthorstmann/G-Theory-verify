@@ -1,0 +1,62 @@
+3655725065508797181674078959681 - 1 = 2^6 * 3 * 5 * 13 * 41 * 747529 * 9557560127332364219
+   2: prime by trial division: True
+   3: prime by trial division: True
+   5: prime by trial division: True
+   13: prime by trial division: True
+   41: prime by trial division: True
+   747529: prime by trial division: True
+   9557560127332364219 - 1 = 2 * 17 * 281104709627422477
+      2: prime by trial division: True
+      17: prime by trial division: True
+      281104709627422477 - 1 = 2^2 * 3^4 * 137 * 53549 * 118263623
+         2: prime by trial division: True
+         3: prime by trial division: True
+         137: prime by trial division: True
+         53549: prime by trial division: True
+         118263623 - 1 = 2 * 1459 * 40529
+            2: prime by trial division: True
+            1459: prime by trial division: True
+            40529: prime by trial division: True
+         base 5: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 118263623 is prime
+      base 17: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 281104709627422477 is prime
+   base 2: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 9557560127332364219 is prime
+base 14: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 3655725065508797181674078959681 is prime
+CERTIFICATE for 3655725065508797181674078959681: True
+2125820563389437533390243893834597846757304863651 - 1 = 2 * 3 * 5^2 * 17 * 29 * 31 * 41 * 131 * 61681 * 320552943358651 * 8732134251795343577
+   2: prime by trial division: True
+   3: prime by trial division: True
+   5: prime by trial division: True
+   17: prime by trial division: True
+   29: prime by trial division: True
+   31: prime by trial division: True
+   41: prime by trial division: True
+   131: prime by trial division: True
+   61681: prime by trial division: True
+   320552943358651 - 1 = 2 * 3 * 5^2 * 71 * 277 * 401 * 270973
+      2: prime by trial division: True
+      3: prime by trial division: True
+      5: prime by trial division: True
+      71: prime by trial division: True
+      277: prime by trial division: True
+      401: prime by trial division: True
+      270973: prime by trial division: True
+   base 2: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 320552943358651 is prime
+   8732134251795343577 - 1 = 2^3 * 11 * 19 * 167 * 5417 * 5773096597
+      2: prime by trial division: True
+      11: prime by trial division: True
+      19: prime by trial division: True
+      167: prime by trial division: True
+      5417: prime by trial division: True
+      5773096597 - 1 = 2^2 * 3 * 997 * 482539
+         2: prime by trial division: True
+         3: prime by trial division: True
+         997: prime by trial division: True
+         482539: prime by trial division: True
+      base 2: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 5773096597 is prime
+   base 3: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 8732134251795343577 is prime
+base 7: a^(q-1) = 1 and a^((q-1)/r) != 1 for every prime r | q - 1: 2125820563389437533390243893834597846757304863651 is prime
+CERTIFICATE for 2125820563389437533390243893834597846757304863651: True
+real 3.39
+user 3.19
+sys 0.07
+exit 0

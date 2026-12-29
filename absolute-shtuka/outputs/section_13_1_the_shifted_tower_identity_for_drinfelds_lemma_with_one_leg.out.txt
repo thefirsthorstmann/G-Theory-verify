@@ -1,0 +1,12 @@
+PASS  1(a) for t_n r_n = r_(n+1) t_(n+1): T((1 - r) x) = (1 - r)(y), y_n = r_n t_n x_n, in 200 random towers
+PASS  1(a) control: the identity fails for some t that does not commute with r
+PASS  1(b) T(d) - d - g = (1 - r)(e) for d_0 = 0, d_n = t_(n-1) d_(n-1) - g_n, e_0 = -d_0 - g_0, e_n = -t_(n-1) d_(n-1), in 200 random towers with arbitrary r and t
+PASS  1(b) control: the identity fails for the recursion with the opposite sign
+PASS  2.1 Phi_36 = x^12 - x^6 + 1 is (x^2 + 1)^6 modulo 3
+PASS  2.2 x^2 + 1 has no root modulo 3: one prime over 3 in Z[zeta_36], e = 6, f = 2
+
+CHECKS: 6   FAILS: 0
+real 0.29
+user 0.25
+sys 0.01
+exit 0

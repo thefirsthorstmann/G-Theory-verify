@@ -1,0 +1,62 @@
+section_13_1_the_family_for_the_letter_5_at_level_7_through_the_inverse_twist: definitions of the program of the leg space (lines 1-285) executed; its part-0 checks gave 0 failures
+PASS  part 0 of the program of the leg space (the ring Z[zeta_28], pi = 1 + i, the automorphisms, the root t) passes
+PASS  the 2-adic root t of -231 is 5 modulo 128 (Proposition 9.18')
+== 0. the letter 5 on Q(zeta_28)
+PASS  sigma_5 fixes i = zeta_28^7 (5 = 1 modulo 4), hence pi = 1 + i
+PASS  sigma_5^2 = sigma_25 = sigma_9^-1 on Q(zeta_28); on Q(zeta_7) it is zeta -> zeta^4, the inverse of sigma_2
+PASS  sigma_5^4 = sigma_9 (the Frobenius sigma_2 fixing i), sigma_5^6 = 1, sigma_5^-1 = sigma_17 (the letter 3's lift)
+PASS  5^4 = 2 and 5^-2 = 2 modulo 7: the lifts k = 4 and k = -2 of Definition 4.1 both give the Frobenius at 2
+PASS  5 {1, 2, 4} = {3, 5, 6} modulo 7: sigma_5 exchanges the places P+ and P- over 2
+== A. the crossing Y, the square W and the four-letter product Q4 for the 96 walks with the letter 5
+PASS  96 walks: 16 third turns times the momenta 1, 3, 5, 9, 11, 13
+PASS  det Y = det W = det Q4 = 1 for all 96 walks
+PASS  Y, W and Q4 have coordinates in the power basis of Z[zeta_28] with denominators powers of 2
+PASS  pi Y, 2W and 2W^-1 are integral: W lies in GL_2(Z[zeta_28][1/2])
+PASS  Y and pi W are not integral at 2
+PASS  pi^4 Q4 and pi^4 Q4^-1 are integral (Phi^4 = Q4 sigma_9 is modified by four coroots)
+PASS  pi^3 Q4 is not integral at 2
+== B. the step, the idempotents and the root for the letter 5
+PASS  V = (Y sigma_5)^6 = W sigma_25(W) sigma_9(W) for all 96 walks
+PASS  8V has characteristic polynomial w^2 + 5w + 64 (no omega part): tr V = -5/8, det V = 1
+PASS  (16V + 5)^2 = -231 and Y sigma_5(V) = V Y exactly, for all 96 walks
+PASS  e+ + e- = 1, e+ e- = e- e+ = 0, tr e+- = 1, det e+- = 0: complementary idempotents of rank one
+PASS  Y sigma_5(e+-) = e+- Y, W sigma_25(e+-) = e+- W and Q4 sigma_9(e+-) = e+- Q4 for all 96 walks
+PASS  for each walk and each root, the four matrices of Y and the four of W are integral together or not
+PASS  for each walk exactly one square root of -231 in Z_2 makes the eight matrices e+ Y/pi, pi e- Y, pi Y^-1 e+, Y^-1 e-/pi, e+ W/pi^2, pi^2 e- W, pi^2 W^-1 e+, W^-1 e-/pi^2 integral (counts: root t = 5 mod 128: 96, root -t: 0)
+PASS  the root is t = 5 modulo 128 for all 96 walks, as for the letter 3 (Proposition 9.18')
+PASS  with that root e+ Q4/pi^4, pi^4 e- Q4, pi^4 Q4^-1 e+ and Q4^-1 e-/pi^4 are integral at 2
+== C. the inverse twist Phi^-1 = Y' sigma_17, a twist with the letter 3
+PASS  Y' = sigma_17(Y)^-1 satisfies Y' sigma_17(Y) = 1, so (Y' sigma_17)(Y sigma_5) = 1 (sigma_17 sigma_5 = 1)
+PASS  Q' = Y' sigma_17(Y') = sigma_9(W)^-1, so Phi^-2 = Q' sigma_9
+PASS  V' = (Y' sigma_17)^6 = V^-1 = Q' sigma_9(Q') sigma_9^2(Q')
+PASS  8V' has characteristic polynomial w^2 + 5w + 64: its eigenvalues have 2-adic valuations 0 and 6
+PASS  S' = (16V' + 5)/omega = -S, so e'+ = e- and e'- = e+
+PASS  Y' sigma_17(e'+-) = e'+- Y' and Q' sigma_9(e'+-) = e'+- Q' for all 96 walks
+PASS  det Y' = det Q' = 1 and their coordinates have denominators powers of 2
+PASS  pi Y', 2Q' and 2Q'^-1 are integral: Q' lies in GL_2(Z[zeta_28][1/2])
+PASS  Y' and pi Q' are not integral at 2
+PASS  with the root t, e'+ Y'/pi, pi e'- Y', pi Y'^-1 e'+, Y'^-1 e'-/pi, e'+ Q'/pi^2, pi^2 e'- Q', pi^2 Q'^-1 e'+ and Q'^-1 e'-/pi^2 are integral at 2 for all 96 walks
+PASS  e'+ and e'- are integral at 2 (omega -> t): g_v has entries in A^(2)
+PASS  e'+ = (e'+ Q'/pi^2)(pi^2 Q'^-1) and pi^2 Q'^-1 = i (2 Q'^-1)
+PASS  Q4 = V Q': the lift k = 4 is the lift k = -2 times the step, Phi^4 = V Phi^-2
+== D. the families with central scalars
+PASS  X'(c) = (c e'+ + c^-1 e'-) Y' equals sigma_17(X(c))^-1, X(c) = (c e+ + c^-1 e-) Y
+PASS  X(c1) sigma_5(X)(c2) = (c1 c2 e+ + (c1 c2)^-1 e-) W
+PASS  X'(c1) sigma_17(X')(c2) = (c1 c2 e'+ + (c1 c2)^-1 e'-) Q'
+PASS  (c e'+ + c^-1 e'-) Q' = sigma_9((c e+ + c^-1 e-) W)^-1: Z'(u1, u2) = sigma_9(Z5(u2, u1))^-1
+PASS  X(c1) sigma_5(X)(c2) sigma_5^2(X)(c3) sigma_5^3(X)(c4) = (c e+ + c^-1 e-) Q4, c = c1 c2 c3 c4
+== E. the change of generator for the inverse twist
+PASS  g_v Z'(xi) = Z'(v xi) phi_A(g_v) holds with alpha = v phi(alpha), for all 96 walks and both samples
+PASS  it fails with alpha = v phi(alpha) + 1, for all 96 walks and both samples
+== F. residue arithmetic for the legs (exponents of x, a point over P+, modulo 7)
+PASS  with P- identified with P+ by complex conjugation (exponent a -> -a), x -> x^5 becomes x -> x^-5 = x^2, the Frobenius once (Proposition 9.29, k = 1 for the letter 5)
+PASS  the Frobenius translates of the pair (x, x^5) are (x^2, x^10) = (x^2, x^3)
+PASS  x^2 lies over P+ and x^3 over P-: in the reversed order (x^3, x^2) the first leg lies over P- and the second over P+
+PASS  (x^2)^5 = x^3: the pair (x^2, x^3), ordered by the places (P+, P-), lies on the graph of x -> x^5
+PASS  (x^3)^3 = x^9 = x^2: the pair (x^3, x^2), in the order of the chain, lies on the graph of x -> x^3
+FAILS: 0
+time 125.3 s
+real 125.39
+user 120.47
+sys 1.48
+exit 0

@@ -1,0 +1,39 @@
+PASS  96 crossings, 96 distinct matrices, equal to the set from sixteen frames and six units
+PASS  (F, m) -> (F^-1, -9m) permutes the 96 crossings
+PASS  A1: holds in 96 of 96
+PASS  A2: holds in 96 of 96
+PASS  A3: holds in 96 of 96
+PASS  A4: holds in 96 of 96
+PASS  A5: holds in 96 of 96
+PASS  A6: holds in 96 of 96
+PASS  A7: holds in 96 of 96
+PASS  A8: holds in 96 of 96
+PASS  A9: holds in 96 of 96
+PASS  control C1: holds in 0 of 96 (expected 0)
+PASS  control C2: holds in 0 of 96 (expected 0)
+PASS  B1 at P+, root r: holds in 96 of 96 (expected 96)
+PASS  B2 at P+, root r: holds in 96 of 96 (expected 96)
+PASS  B3 at P+, root r: holds in 96 of 96 (expected 96)
+PASS  B4 at P+, root r: holds in 96 of 96 (expected 96)
+PASS  BX at P+, root r: holds in 0 of 96 (expected 0)
+PASS  B1 at P+, root -r: holds in 96 of 96 (expected 96)
+PASS  B2 at P+, root -r: holds in 0 of 96 (expected 0)
+PASS  B3 at P+, root -r: holds in 0 of 96 (expected 0)
+PASS  B4 at P+, root -r: holds in 96 of 96 (expected 96)
+PASS  BX at P+, root -r: holds in 96 of 96 (expected 96)
+PASS  B1 at P-, root r: holds in 96 of 96 (expected 96)
+PASS  B2 at P-, root r: holds in 96 of 96 (expected 96)
+PASS  B3 at P-, root r: holds in 96 of 96 (expected 96)
+PASS  B4 at P-, root r: holds in 96 of 96 (expected 96)
+PASS  BX at P-, root r: holds in 0 of 96 (expected 0)
+PASS  B1 at P-, root -r: holds in 96 of 96 (expected 96)
+PASS  B2 at P-, root -r: holds in 0 of 96 (expected 0)
+PASS  B3 at P-, root -r: holds in 0 of 96 (expected 0)
+PASS  B4 at P-, root -r: holds in 96 of 96 (expected 96)
+PASS  BX at P-, root -r: holds in 96 of 96 (expected 96)
+
+root r modulo 2^16: 63877; K = 48; checks failed: 0
+real 1.66
+user 1.62
+sys 0.02
+exit 0

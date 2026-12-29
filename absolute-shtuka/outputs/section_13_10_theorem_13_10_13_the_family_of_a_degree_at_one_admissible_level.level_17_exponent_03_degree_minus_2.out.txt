@@ -1,0 +1,31 @@
+level N = 17, exponent r = 3 = 3 mod N; order of r: h = 16; order of 2: f = 8; places over 2: g = 2
+powers of r modulo N: [1, 3, 9, 10, 13, 5, 15, 11, 16, 14, 8, 7, 4, 12, 2, 6]
+degrees: 14 + 16Z; degree checked: k = -2, n = 2 legs; tau = sigma_6; tau^n = sigma_2 and tau^h = 1: True
+2-adic precision: 2^52; momenta: 1-33; third turns: 16; crossings: 512
+  det(pi Y0) = pi^2, exactly                                          512 of  512
+  tau(t) = t, exactly                                                 512 of  512
+  t is a unit at every place over 2                                   512 of  512
+  t mod pi is the product formula                                     512 of  512
+  x+ x- = pi^(2h)                                                     512 of  512
+  x+ is pi^(2h) times a unit                                          512 of  512
+  tau(x+) = x+                                                        512 of  512
+  e+ e+ = e+, e+ e- = 0, e+ + e- = 1, tr e+ = 1                       512 of  512
+  Y0 tau(e+) = e+ Y0 and Y0 tau(e-) = e- Y0                           512 of  512
+  e+ Y0/pi integral, unit entry at each place                         512 of  512
+  pi e- Y0 integral, unit entry at each place                         512 of  512
+  pi Y0^-1 e+ integral, unit entry at each place                      512 of  512
+  Y0^-1 e-/pi integral, unit entry at each place                      512 of  512
+  e+ Q0/pi^n integral, unit entry at each place                       512 of  512
+  pi^n e- Q0 integral, unit entry at each place                       512 of  512
+  pi^n Q0^-1 e+ integral, unit entry at each place                    512 of  512
+  Q0^-1 e-/pi^n integral, unit entry at each place                    512 of  512
+  pi^n Q0 is not zero modulo pi at any place (exactly n coroots)      512 of  512
+  Q0 sigma_2(e+) = e+ Q0                                              512 of  512
+  det(P^2 M+ + M-) = P^2 for every P                                  512 of  512
+  the 2^n coefficient products are e+Q0, e-Q0 or 0                    512 of  512
+crossings: 512; clauses that failed: 0
+momentum m = N (not admissible): t is a unit at every place over 2: False
+real 15.22
+user 15.06
+sys 0.05
+exit 0

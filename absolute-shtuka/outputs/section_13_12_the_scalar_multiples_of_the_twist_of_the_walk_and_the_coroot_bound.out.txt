@@ -1,0 +1,9 @@
+x = 3 commutes: True  det(xG) = 9  x*conj(x) = 9
+x = (2 + I)**2/5 commutes: True  det(xG) = -7/25 + 24*I/25  x*conj(x) = 1
+j = 1 det G^(j) = 1  bound along V(pi) = 1
+j = 2 det G^(j) = 1  bound along V(pi) = 2
+j = 3 det G^(j) = 1  bound along V(pi) = 3
+real 1.63
+user 1.45
+sys 0.10
+exit 0

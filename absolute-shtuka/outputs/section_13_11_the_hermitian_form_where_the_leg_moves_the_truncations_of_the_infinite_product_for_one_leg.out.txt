@@ -1,0 +1,17 @@
+HOLDS | 1  c(xi) = xi - 2i
+HOLDS | 1  xi^2 + c(xi)^2 = 2 A (A - 2)
+HOLDS | 1  c(t) = i (t - pi)
+HOLDS | 2  f_n - 1 is divisible by pi^(2^n - 1) for n = 1..7
+HOLDS | 2  f_8 = 1 modulo x^(d+1), since 2^8 > d
+HOLDS | 3  phi(P_M) f_0 = P_M f_M for M = 1..8
+HOLDS | 3  c(P_M) P_M = 1 for M = 1..8
+HOLDS | 4  phi(w_0) q^-1 = w_0, that is phi(w_0) = Q w_0
+HOLDS | 4  c(w_0) w_0 = 1
+HOLDS | 5  u_+ = 1 modulo pi
+HOLDS | 5  c(u_+) u_+ = 1
+HOLDS | 5  w_0 t = c(t) u_+
+degree of truncation: 200 | checks: 12 | FAILS in all: 0
+real 0.40
+user 0.39
+sys 0.01
+exit 0

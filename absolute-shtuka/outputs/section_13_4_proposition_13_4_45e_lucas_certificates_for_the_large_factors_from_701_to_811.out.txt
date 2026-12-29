@@ -1,0 +1,26 @@
+p = 701: factor 535347624791488552837151 (24 digits): Lucas certificate True
+p = 709: no factor above 2^64
+p = 719: factor 370906580744492785430299503112990447 (36 digits): Lucas certificate True
+p = 719: factor 100361196281293745682520861860411315001 (39 digits): Lucas certificate True
+p = 727: factor 1786393878363164227858270210279 (31 digits): Lucas certificate True
+p = 733: no factor above 2^64
+p = 739: no factor above 2^64
+p = 743: factor 204712366597949333831 (21 digits): Lucas certificate True
+p = 743: factor 145980337155634444285232523876979318451464756266456641329 (57 digits): Lucas certificate True
+p = 751: factor 2139731020464054092520609592459940706818275139793055476751 (58 digits): Lucas certificate True
+p = 757: factor 207617485544258392970753527 (27 digits): Lucas certificate True
+p = 761: no factor above 2^64
+p = 769: no factor above 2^64
+p = 773: factor 61654440233248340616559 (23 digits): Lucas certificate True
+p = 773: factor 14732265321145317331353282383 (29 digits): Lucas certificate True
+p = 773: factor 1280761337388845898643 (22 digits): Lucas certificate True
+p = 787: factor 10350794431055162386718619237468234569 (38 digits): Lucas certificate True
+p = 787: factor 9833304614455302578430964280893955512223415028355534287 (55 digits): Lucas certificate True
+p = 797: factor 4884164093883941177660049098586324302977543600799 (49 digits): Lucas certificate True
+p = 797: factor 267823007376498379256993682056860433753700498963798805883563 (60 digits): Lucas certificate True
+p = 809: factor 845100400152152934331135470251 (30 digits): Lucas certificate True
+p = 811: no factor above 2^64
+real 217.53
+user 214.58
+sys 2.64
+exit 0

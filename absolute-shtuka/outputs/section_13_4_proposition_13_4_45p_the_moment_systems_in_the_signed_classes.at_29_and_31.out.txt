@@ -1,0 +1,22 @@
+p = 29: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 29, (L) tail Gc: with x_1 = 1, 594972 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 29, (R) tail Gc: with x_1 = 1, 594972 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 29, (R) tail I : with x_1 = 1, 1166510 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+   pairs that solve a system: 0; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 1): 0 pairs; pairs that close by the equalities: 0; the same pairs: True
+   closing pairs by branch and tail: []
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: []
+p = 31: the interpolation formula of Proposition 13.4.45i on 200 random pairs: True
+p = 31, (L) tail Ga: with x_1 = 1, 783000 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 31, (L) tail Gb: with x_1 = 1, 783000 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 31, (R) tail Gc: with x_1 = 1, 785610 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+p = 31, (R) tail I : with x_1 = 1, 25230 vectors pass the moments of order 1 and 2 and 0 solve the system; solutions 0, pairs 0, four vectors to a pair: True
+   pairs that solve a system: 0; their class sums satisfy (R_p), (L_p) exactly as the systems say: True
+   with the part at the prime 2 (modulus 1): 0 pairs; pairs that close by the equalities: 0; the same pairs: True
+   closing pairs by branch and tail: []
+   the first equation in the ratios rho, [pairs tested, pairs where it holds]: []
+CONTROLS: PASS
+real 129.15
+user 122.63
+sys 6.32
+exit 0

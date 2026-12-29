@@ -1,0 +1,11 @@
+HOLDS | (1+i)^6 = -8i
+HOLDS | N(xi) = N(i) = -1
+HOLDS | N(lambda_E) = -i
+HOLDS | N(lambda_(1-E)) = -i
+HOLDS | resultant(8l^2+5l+8, 64l^2+i) != 0 (value 262080 - 6592*I)
+HOLDS | -231 = 1 mod 8
+FAILS in all: 0
+real 0.62
+user 0.52
+sys 0.08
+exit 0

@@ -1,0 +1,13 @@
+p=5 q=3 c=6 c'=10 N=3 lambda=1: P(u)=phi(u) mod p^N: True; terms 4; denominators p^2; theta(u)-p: valuation 8/5 (exact below N)
+p=5 q=3 c=6 c'=10 N=3 lambda=2: P(u)=phi(u) mod p^N: True; terms 4; denominators p^2; theta(u)-p: valuation 1 (exact below N)
+p=5 q=3 c=6 c'=10 N=3 lambda=3: P(u)=phi(u) mod p^N: True; terms 4; denominators p^2; theta(u)-p: valuation 1 (exact below N)
+p=5 q=3 c=6 c'=10 N=3 lambda=4: P(u)=phi(u) mod p^N: True; terms 4; denominators p^2; theta(u)-p: valuation 1 (exact below N)
+p=3 q=5 c=10 c'=6 N=4 lambda=1: P(u)=phi(u) mod p^N: True; terms 10; denominators p^3; theta(u)-p: valuation 8/3 (exact below N)
+p=3 q=5 c=10 c'=6 N=4 lambda=2: P(u)=phi(u) mod p^N: True; terms 10; denominators p^3; theta(u)-p: valuation 1 (exact below N)
+p=2 q=3 c=3 c'=4 N=6 lambda=1: P(u)=phi(u) mod p^N: True; terms 8; denominators p^4; theta(u)-p: valuation 2 (exact below N)
+p=3 q=2 c=4 c'=3 N=4 lambda=1: P(u)=phi(u) mod p^N: True; terms 10; denominators p^3; theta(u)-p: valuation 5/3 (exact below N)
+p=3 q=2 c=4 c'=3 N=4 lambda=2: P(u)=phi(u) mod p^N: True; terms 10; denominators p^3; theta(u)-p: valuation 1 (exact below N)
+real 0.18
+user 0.12
+sys 0.01
+exit 0

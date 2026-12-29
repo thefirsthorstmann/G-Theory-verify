@@ -1,0 +1,123 @@
+T6. SPLITS WITH THE TRIANGLE ON EVERY THIRD MARK OF THE CLOSED LINE THROUGH NINE: one line of each class
+    columns: line | crossings | splits | of these with the triangle on every third mark | the class of each such
+    split read as a drawing of Proposition 2.8 (P: the line of the split is the polygon of its marks)
+    1-2-4-5-8-7     |  7 |  8 | 8 | {'1-2-4-5-8-7': 8}
+                    pairs of marks joined twice: 3 | readings counted by marks: 1, by class {'1-2-4-5-8-7': 1}
+    1-2-5-4-8-7     |  8 |  8 | 8 | {'1-2-5-4-8-7': 8}
+                    pairs of marks joined twice: 3 | readings counted by marks: 1, by class {'1-2-5-4-8-7': 1}
+    1-2-4-8-7-5     |  9 |  4 | 4 | {'1-2-4-8-7-5': 4}
+                    pairs of marks joined twice: 2 | readings counted by marks: 1, by class {'1-2-4-8-7-5': 1}
+    1-2-7-8-4-5     |  9 |  8 | 8 | {'1-2-7-8-4-5': 8}
+                    pairs of marks joined twice: 3 | readings counted by marks: 1, by class {'1-2-7-8-4-5': 1}
+    1-2-4-7-8-5     | 10 |  4 | 4 | {'1-2-4-7-8-5': 4}
+                    pairs of marks joined twice: 2 | readings counted by marks: 1, by class {'1-2-4-7-8-5': 1}
+    1-2-4-7-5-8     | 11 |  4 | 4 | {'1-2-4-7-5-8': 4}
+                    pairs of marks joined twice: 1 | readings counted by marks: 2, by class {'1-2-4-7-5-8': 2}
+    1-2-5-8-7-4     | 11 |  4 | 4 | {'1-2-5-8-7-4': 4}
+                    pairs of marks joined twice: 2 | readings counted by marks: 1, by class {'1-2-5-8-7-4': 1}
+    1-2-4-8-5-7     | 12 |  6 | 2 | {'1-2-4-8-5-7': 2}
+                    pairs of marks joined twice: 1 | readings counted by marks: 1, by class {'1-2-4-8-5-7': 1}
+    1-2-8-5-7-4     | 12 |  4 | 4 | {'1-2-8-5-7-4': 4}
+                    pairs of marks joined twice: 1 | readings counted by marks: 2, by class {'1-2-8-5-7-4': 2}
+    1-2-7-5-8-4     | 13 |  4 | 2 | {'1-2-7-5-8-4': 2}
+                    pairs of marks joined twice: 1 | readings counted by marks: 1, by class {'1-2-7-5-8-4': 1}
+    1-4-2-7-5-8     | 14 | 12 | 4 | {'1-4-2-7-5-8': 4}
+                    pairs of marks joined twice: 0 | readings counted by marks: 4, by class {'1-4-2-7-5-8': 4}
+    1-2-5-8-4-7     | 15 |  8 | 4 | {'1-2-5-8-4-7': 2, '1-2-7-4-8-5': 2}
+                    pairs of marks joined twice: 1 | readings counted by marks: 2, by class {'1-2-5-8-4-7': 1, '1-2-7-4-8-5': 1}
+    1-4-2-8-5-7  A  | 15 |  5 | 1 | {'1-4-2-8-5-7 A': 1}
+                    pairs of marks joined twice: 0 | readings counted by marks: 1, by class {'1-4-2-8-5-7': 1}
+    1-5-7-2-4-8     | 15 |  8 | 8 | {'1-4-8-2-7-5': 6, '1-5-7-2-4-8': 2}
+                    pairs of marks joined twice: 0 | readings counted by marks: 8, by class {'1-4-8-2-7-5': 6, '1-5-7-2-4-8': 2}
+    1-2-7-4-8-5     | 16 |  8 | 4 | {'1-2-7-4-8-5': 2, '1-2-5-8-4-7': 2}
+                    pairs of marks joined twice: 1 | readings counted by marks: 2, by class {'1-2-5-8-4-7': 1, '1-2-7-4-8-5': 1}
+    1-4-7-2-5-8     | 17 |  8 | 8 | {'1-4-7-2-5-8': 8}
+                    pairs of marks joined twice: 0 | readings counted by marks: 8, by class {'1-4-7-2-5-8': 8}
+    1-4-8-2-7-5     | 18 |  8 | 8 | {'1-5-7-2-4-8': 2, '1-4-8-2-7-5': 6}
+                    pairs of marks joined twice: 0 | readings counted by marks: 8, by class {'1-4-8-2-7-5': 6, '1-5-7-2-4-8': 2}
+    1-4-7-2-8-5  B  | 19 |  9 | 9 | {'1-4-7-2-8-5 B': 9}
+                    pairs of marks joined twice: 0 | readings counted by marks: 9, by class {'1-4-7-2-8-5': 9}
+    classes whose graph has exactly one split with the triangle on every third mark: ['1-4-2-8-5-7 A'] | of 18
+    classes whose graph has exactly one reading counted by marks: ['1-2-4-5-8-7', '1-2-5-4-8-7', '1-2-4-8-7-5', '1-2-7-8-4-5', '1-2-4-7-8-5', '1-2-5-8-7-4', '1-2-4-8-5-7', '1-2-7-5-8-4', '1-4-2-8-5-7 A']
+    classes with no pair of marks joined twice: ['1-4-2-7-5-8: readings 4', '1-4-2-8-5-7 A: readings 1', '1-5-7-2-4-8: readings 8', '1-4-7-2-5-8: readings 8', '1-4-8-2-7-5: readings 8', '1-4-7-2-8-5 B: readings 9']
+    classes whose graph is also a drawing of another class: ['1-2-5-8-4-7', '1-5-7-2-4-8', '1-2-7-4-8-5', '1-4-8-2-7-5']
+
+T7. THE 42 DRAWINGS IN ONE STROKE UNDER U-PRIME: on the torus systems on which the drawing's own pairing crosses
+    at no mark, which parts wind (C or c the circle winds or not, L or l the line, T or t the triangle)
+    class of 1-4-2-8-5-7  A  vector open    scalar open    crossings 15: 3 drawings, each {'ClT': 2, 'cLt': 2}
+    class of 1-2-4-8-7-5     vector crossed scalar crossed crossings 18: 3 drawings, each {'ClT': 12, 'clT': 4, 'clt': 4}
+    class of 1-4-2-8-5-7  A  vector crossed scalar open    crossings 18: 3 drawings, each {'ClT': 2}
+    class of 1-2-4-7-8-5     vector crossed scalar crossed crossings 19: 6 drawings, each {'CLT': 4, 'ClT': 2}
+    class of 1-4-7-2-8-5  B  vector open    scalar open    crossings 19: 3 drawings, each {'ClT': 2}
+    class of 1-2-5-8-7-4     vector crossed scalar crossed crossings 20: 3 drawings, each {'ClT': 8}
+    class of 1-2-4-8-5-7     vector crossed scalar crossed crossings 21: 6 drawings, each {'ClT': 2}
+    class of 1-4-2-8-5-7  A  vector open    scalar crossed crossings 21: 3 drawings, each {'ClT': 2}
+    class of 1-2-7-5-8-4     vector crossed scalar crossed crossings 22: 6 drawings, each {'CLT': 2}
+    class of 1-4-7-2-8-5  B  vector open    scalar crossed crossings 25: 3 drawings, each {'ClT': 2}
+    class of 1-4-7-2-8-5  B  vector crossed scalar crossed crossings 28: 3 drawings, each {'ClT': 2}
+    types that occur: ['CLT', 'ClT', 'cLt', 'clT', 'clt']
+    type CLT occurs on 12 of the 42 drawings, in 2 kinds (class, vector, scalar): [('1-2-4-7-8-5', 'crossed', 'crossed'), ('1-2-7-5-8-4', 'crossed', 'crossed')]
+    type ClT occurs on 36 of the 42 drawings, in 10 kinds (class, vector, scalar): [('1-2-4-7-8-5', 'crossed', 'crossed'), ('1-2-4-8-5-7', 'crossed', 'crossed'), ('1-2-4-8-7-5', 'crossed', 'crossed'), ('1-2-5-8-7-4', 'crossed', 'crossed'), ('1-4-2-8-5-7 A', 'crossed', 'open'), ('1-4-2-8-5-7 A', 'open', 'crossed'), ('1-4-2-8-5-7 A', 'open', 'open'), ('1-4-7-2-8-5 B', 'crossed', 'crossed'), ('1-4-7-2-8-5 B', 'open', 'crossed'), ('1-4-7-2-8-5 B', 'open', 'open')]
+    type cLt occurs on 3 of the 42 drawings, in 1 kinds (class, vector, scalar): [('1-4-2-8-5-7 A', 'open', 'open')]
+    type clT occurs on 3 of the 42 drawings, in 1 kinds (class, vector, scalar): [('1-2-4-8-7-5', 'crossed', 'crossed')]
+    type clt occurs on 3 of the 42 drawings, in 1 kinds (class, vector, scalar): [('1-2-4-8-7-5', 'crossed', 'crossed')]
+    drawings with a system on which the circle does not wind: 6 | on which the line does not wind: 36 | on which the triangle does not wind: 6
+
+T8. ONE SEGMENT REMOVED: the most faces of a rotation system (10 faces: planar; 8: least genus 1; 6: least genus 2)
+    the whole drawings: the most faces and the number of systems that reach them equal the first enumeration, all 60: True
+    over the 59 lines, (most faces with a segment removed: number of segments) -> lines:
+       {8: 12, 10: 6} -> 3 lines
+       {8: 13, 10: 5} -> 3 lines
+       {8: 14, 10: 4} -> 3 lines
+       {8: 15, 10: 3} -> 6 lines
+       {8: 16, 10: 2} -> 9 lines
+       {8: 17, 10: 1} -> 9 lines
+       {8: 18} -> 26 lines
+    lines among the 59 that become planar when some one segment is removed: 33 ['1-2-4-5-8-7', '1-2-4-7-5-8', '1-2-4-7-8-5', '1-2-4-8-5-7', '1-2-4-8-7-5', '1-2-5-4-7-8', '1-2-5-4-8-7', '1-2-5-7-4-8', '1-2-5-7-8-4', '1-2-7-4-5-8', '1-2-7-5-4-8', '1-2-7-5-8-4']
+    1-2-4-5-8-7     crossings  7: segments whose removal leaves a planar graph: 4 of 18
+    1-2-5-4-8-7     crossings  8: segments whose removal leaves a planar graph: 1 of 18
+    1-2-4-8-7-5     crossings  9: segments whose removal leaves a planar graph: 5 of 18
+    1-2-7-8-4-5     crossings  9: segments whose removal leaves a planar graph: 0 of 18
+    1-2-4-7-8-5     crossings 10: segments whose removal leaves a planar graph: 3 of 18
+    1-2-4-7-5-8     crossings 11: segments whose removal leaves a planar graph: 6 of 18
+    1-2-5-8-7-4     crossings 11: segments whose removal leaves a planar graph: 0 of 18
+    1-2-4-8-5-7     crossings 12: segments whose removal leaves a planar graph: 2 of 18
+    1-2-8-5-7-4     crossings 12: segments whose removal leaves a planar graph: 0 of 18
+    1-2-7-5-8-4     crossings 13: segments whose removal leaves a planar graph: 1 of 18
+    1-4-2-7-5-8     crossings 14: segments whose removal leaves a planar graph: 2 of 18
+    1-2-5-8-4-7     crossings 15: segments whose removal leaves a planar graph: 0 of 18
+    1-4-2-8-5-7  A  crossings 15: segments whose removal leaves a planar graph: 0 of 18
+    1-5-7-2-4-8     crossings 15: segments whose removal leaves a planar graph: 0 of 18
+    1-2-7-4-8-5     crossings 16: segments whose removal leaves a planar graph: 0 of 18
+    1-4-7-2-5-8     crossings 17: segments whose removal leaves a planar graph: 0 of 18
+    1-4-8-2-7-5     crossings 18: segments whose removal leaves a planar graph: 0 of 18
+    1-4-7-2-8-5  B  crossings 19: segments whose removal leaves a planar graph: 0 of 18
+    the polygon 1-2-4-5-7-8: {10: 18}
+    the figure: a simple graph with the triangles [(9, 3, 6), (1, 2, 4), (2, 3, 4), (5, 6, 7), (5, 7, 8)]
+    the figure with one segment removed: a plane drawing would have 10 faces, at most t of three sides (t the triangles left)
+    and the others of four or more, so 34 >= 40 - t would hold; it holds for 0 of the 18 segments
+    second engine, the figure without the segment 9-1: most faces 8 on 2736 systems (each counted nine times) | the C program: 8 on 304 | equal: True | 22.6 s
+    second engine, the figure without the segment 9-3: most faces 8 on 1422 systems (each counted nine times) | the C program: 8 on 158 | equal: True | 22.8 s
+    second engine, the figure without the segment 1-4: most faces 8 on 1854 systems (each counted nine times) | the C program: 8 on 206 | equal: True | 22.6 s
+
+T9. THE SECOND ENGINE ON ONE LINE OF EACH CLASS NOT COUNTED TWICE BEFORE
+    1-2-5-4-8-7  {1: 1451520, 3: 6287936, 5: 2204512, 7: 132624, 9: 1104} | equal to the C count: True | 22.7 s
+    1-2-4-8-7-5  {1: 1623888, 3: 6377144, 5: 1970328, 7: 105280, 9: 1056} | equal to the C count: True | 22.7 s
+    1-2-7-8-4-5  {1: 1485216, 3: 6317024, 5: 2152624, 7: 121920, 9: 912} | equal to the C count: True | 22.8 s
+    1-2-4-7-8-5  {1: 1653696, 3: 6392768, 5: 1932272, 7: 98144, 9: 816} | equal to the C count: True | 22.7 s
+    1-2-5-8-7-4  {1: 1697760, 3: 6418400, 5: 1874928, 7: 86192, 9: 416} | equal to the C count: True | 22.7 s
+    1-2-4-8-5-7  {1: 1820232, 3: 6466040, 5: 1716272, 7: 74608, 9: 544} | equal to the C count: True | 22.7 s
+    1-2-8-5-7-4  {1: 1849392, 3: 6471240, 5: 1689040, 7: 67768, 9: 256} | equal to the C count: True | 23.0 s
+    1-2-7-5-8-4  {1: 1868832, 3: 6488936, 5: 1654692, 7: 64920, 9: 316} | equal to the C count: True | 23.2 s
+    1-4-2-7-5-8  {1: 2104056, 3: 6520244, 5: 1406864, 7: 46328, 9: 204} | equal to the C count: True | 23.4 s
+    1-2-5-8-4-7  {1: 1923912, 3: 6518336, 5: 1579168, 7: 56060, 9: 220} | equal to the C count: True | 23.7 s
+    1-5-7-2-4-8  {1: 2208384, 3: 6543840, 5: 1289850, 7: 35510, 9: 112} | equal to the C count: True | 23.5 s
+    1-2-7-4-8-5  {1: 1923912, 3: 6518336, 5: 1579168, 7: 56060, 9: 220} | equal to the C count: True | 23.1 s
+    1-4-7-2-5-8  {1: 2270592, 3: 6566936, 5: 1212264, 7: 27848, 9: 56} | equal to the C count: True | 23.3 s
+    1-4-8-2-7-5  {1: 2208384, 3: 6543840, 5: 1289850, 7: 35510, 9: 112} | equal to the C count: True | 24.1 s
+    all equal: True
+seconds: 391.9
+real 392.12
+user 386.08
+sys 3.57
+exit 0

@@ -1,0 +1,40 @@
+A. the matrix M_1
+PASS  det N(t) = t^2 over the integers, so det M_1(t) = 1
+PASS  M_1(infinity) = [[1, 0], [1, 1]] and its square is 1 modulo 2
+PASS  N(t) O^2 = O (1, 1 + t) + t^2 O^2: both inclusions, with coefficients in Z[t] modulo 2
+B. the family over the leg space
+PASS  det of N(T - s2) N(T - s1) is ((T - s1)(T - s2))^2, so det M = 1
+PASS  M(infinity) = 1 modulo 2 (the coefficients of T^2 are 1, 2, 2, 1 up to sign)
+PASS  residue at T = s1 times d is [[0, d + 1], [0, 1]] modulo 2
+PASS  residue at T = s2 times d is [[d, d + 1], [d, d + 1]] modulo 2
+PASS  on the diagonal N(t)^2 = [[t^2 + t, 1], [t, t^2 + t + 1]] modulo 2: M_1(t)^2 has a pole of order exactly 2
+C. the residue shtuka over F_64
+PASS  T^3 + T + 1 and T^3 + T^2 + 1 have three roots each in F_64
+PASS  zeta^3 is a root of T^3 + T^2 + 1, and zeta lies in F_8
+PASS  det phi = 1
+PASS  phi(infinity) = 1
+PASS  pole of order exactly one at T = zeta and at T = zeta^3
+PASS  the alternating partial Frobenii visit six distinct pairs of legs and return to the first
+PASS  tau(N(T - c)) = N(T - c^2) for every c in F_64
+D. the composite over six steps
+PASS  the denominator of the threefold composite is Phi_7(T)
+PASS  the sixfold composite is the square of the threefold one
+PASS  its determinant is 1 (numerator determinant Phi_7^4)
+PASS  Phi_7 has six roots in F_64
+PASS  pole of order exactly two at each of the six roots: the numerator over Phi_7^2 does not vanish there
+PASS  the threefold composite has a pole of order exactly one at each of the six roots
+E. the number side to first order
+PASS  a + b i -> (a + b) + b e is multiplicative on a box of Gaussian integers (it is additive by its form)
+PASS  its kernel is 2 Z[i]: (a, b) maps to 0 exactly when a and b are even
+PASS  pi = 1 + i maps to e and i maps to 1 + e
+PASS  pi (2 F_0) = 2 i N_0, entry by entry
+PASS  the columns of N_0 are (1, i) and (1, i) - (0, 2 i), and 2 i = pi^2
+PASS  the line (1, i) reduces to (1, 1 + e)
+F. no comparison modulo pi^3
+PASS  pi^3 = -2 + 2 i has norm 8, and 2 has norm 4, so 2 is not 0 in Z[i]/pi^3; 4 = -pi^4 is 0 there
+
+ALL CHECKS PASSED
+real 0.56
+user 0.40
+sys 0.07
+exit 0

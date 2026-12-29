@@ -1,0 +1,35 @@
+p = 5: pairs that close by the equalities: 298 (control True); A(0) = 0 on every pair with gL = 0: True
+   gR on the pairs of tail I, Gc that do not close {value: pairs}: {1: 348, 2: 120, 3: 300, 4: 140, 5: 378, 6: 48, 7: 174, 8: 62, 9: 102, 10: 24, 11: 42, 12: 12}; largest 12
+   gL on the pairs of the tails of (L) that do not close, with p | A(0): {25: 48}; largest 25
+   gL without the clause p | A(0): {5: 384, 10: 122, 15: 240, 20: 48, 25: 48}; largest 25
+   moduli m <= 40 for which (R_m) or (L_m) holds on exactly the closing pairs: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   Proposition 13.4.45h on these pairs, for every m >= 16 (other than 25 at p = 5): True
+p = 7: pairs that close by the equalities: 288 (control True); A(0) = 0 on every pair with gL = 0: True
+   gR on the pairs of tail I, Gc that do not close {value: pairs}: {1: 16590, 2: 2556, 3: 2133, 4: 504, 5: 888, 6: 180, 7: 189, 8: 108, 9: 72}; largest 9
+   gL on the pairs of the tails of (L) that do not close, with p | A(0): {1: 16608, 2: 2250, 3: 2178, 4: 684, 5: 690, 6: 198, 7: 216, 8: 144, 9: 180}; largest 9
+   gL without the clause p | A(0): {1: 16608, 2: 2250, 3: 2178, 4: 684, 5: 690, 6: 198, 7: 216, 8: 144, 9: 180}; largest 9
+   moduli m <= 40 for which (R_m) or (L_m) holds on exactly the closing pairs: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   Proposition 13.4.45h on these pairs, for every m >= 16 (other than 25 at p = 5): True
+p = 11: pairs that close by the equalities: 60 (control True); A(0) = 0 on every pair with gL = 0: True
+   gR on the pairs of tail I, Gc that do not close {value: pairs}: {1: 474650, 2: 17640, 3: 5550, 4: 1320, 5: 540, 6: 120, 7: 60, 8: 120}; largest 8
+   gL on the pairs of the tails of (L) that do not close, with p | A(0): {1: 474470, 2: 18060, 3: 5700, 4: 900, 5: 450, 6: 180, 7: 180}; largest 7
+   gL without the clause p | A(0): {1: 474470, 2: 18060, 3: 5700, 4: 900, 5: 450, 6: 180, 7: 180}; largest 7
+   moduli m <= 40 for which (R_m) or (L_m) holds on exactly the closing pairs: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   Proposition 13.4.45h on these pairs, for every m >= 16 (other than 25 at p = 5): True
+p = 13: pairs that close by the equalities: 228 (control True); A(0) = 0 on every pair with gL = 0: True
+   gR on the pairs of tail I, Gc that do not close {value: pairs}: {1: 1463478, 2: 22068, 3: 6258, 4: 636, 5: 216, 6: 108}; largest 6
+   gL on the pairs of the tails of (L) that do not close, with p | A(0): {1: 178902, 2: 5832, 3: 2124, 4: 360, 5: 270}; largest 5
+   gL without the clause p | A(0): {1: 731646, 2: 11016, 3: 2880, 4: 360, 5: 270, 13: 180}; largest 13
+   moduli m <= 40 for which (R_m) or (L_m) holds on exactly the closing pairs: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   Proposition 13.4.45h on these pairs, for every m >= 16 (other than 25 at p = 5): True
+p = 17: pairs that close by the equalities: 96 (control True); A(0) = 0 on every pair with gL = 0: True
+   gR on the pairs of tail I, Gc that do not close {value: pairs}: {1: 8366440, 2: 16384, 3: 4248, 4: 1344, 8: 96}; largest 8
+   gL on the pairs of the tails of (L) that do not close, with p | A(0): {1: 1259792, 2: 8960, 3: 1392}; largest 3
+   gL without the clause p | A(0): {1: 4183760, 2: 8960, 3: 1584}; largest 3
+   moduli m <= 40 for which (R_m) or (L_m) holds on exactly the closing pairs: [5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   Proposition 13.4.45h on these pairs, for every m >= 16 (other than 25 at p = 5): True
+CONTROLS: PASS
+real 21.86
+user 20.19
+sys 1.58
+exit 0

@@ -1,0 +1,18 @@
+Part A. The exponent classes
+  letters (3, 2): r = 38 mod 63, 101 mod 126, 101 mod 252, letters at 7, 9, 14, 18 = (3, 2, 3, 11)
+  letters (3, 5): r = 59 mod 63, 59 mod 126, 185 mod 252, letters at 7, 9, 14, 18 = (3, 5, 3, 5)
+  letters (5, 2): r = 47 mod 63, 47 mod 126, 173 mod 252, letters at 7, 9, 14, 18 = (5, 2, 5, 11)
+  letters (5, 5): r = 5 mod 63, 5 mod 126, 5 mod 252, letters at 7, 9, 14, 18 = (5, 5, 5, 5)
+  generators at both levels, modulo 63: [5, 38, 47, 59]
+Part B. The evaluation carries psi_r to sigma_b exactly at the levels kept
+  intertwined in 128 cases; not intertwined in 25 cases, all with N even and r = 3 mod 4
+Part C. The torus iterate evaluates to the step of Definition 6.1
+  restrictions of the six-fold iterate compared with the step, per level: {7: 768, 9: 768, 14: 576, 18: 576}
+Part D. Clauses (i) and (ii) of Definition 6.2
+  shtuka data checked (lift, admitted pair, unit): 768
+Part E. The third turns at a place over 2
+checks: 7457, failures: 0
+real 30.48
+user 30.22
+sys 0.10
+exit 0

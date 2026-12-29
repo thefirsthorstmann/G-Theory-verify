@@ -1,0 +1,10 @@
+weight distribution of the code of degree at most 2: {0: 1, 16: 2604, 24: 291648, 28: 888832, 32: 1828134, 36: 888832, 40: 291648, 48: 2604, 64: 1}
+dual code, numbers of words of weight 0 to 8: [1, 0, 0, 0, 0, 0, 0, 0, 11160]
+affine subspaces of dimension 3 in F2^6: 11160
+least weight of the dual is 8 and its words of weight 8 number 11,160, the affine subspaces of dimension 3: True
+linear subspaces of dimension 3: 1395
+pairs (coset, monomial) with an odd sum: 0 | ALL CHECKS PASSED: True
+real 14.41
+user 14.31
+sys 0.04
+exit 0

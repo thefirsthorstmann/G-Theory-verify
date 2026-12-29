@@ -1,0 +1,6 @@
+L = 28: Gal(K/Q(i)) = [1, 5, 9, 13, 17, 25], sigma_2 = 9 of order 3; tau^n = sigma_2 solvable for n in [1, 2, 4, 5, 7, 8, 10, 11]
+L = 36: Gal(K/Q(i)) = [1, 5, 13, 17, 25, 29], sigma_2 = 29 of order 6; tau^n = sigma_2 solvable for n in [1, 5, 7, 11]
+real 0.04
+user 0.02
+sys 0.01
+exit 0

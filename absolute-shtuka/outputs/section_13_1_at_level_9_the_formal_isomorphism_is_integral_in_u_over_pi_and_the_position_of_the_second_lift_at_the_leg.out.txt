@@ -1,0 +1,36 @@
+level 9: 96 crossing matrices; orders 1 to 10
+  PASS  N1  q_1, ..., q_10 have entries in O_2  [96 of 96]
+  PASS  N2  q_1 = 2*(e+(2) - e+(5)); q_2 = e+(2) - e+(5) modulo pi  [96 of 96]
+  PASS  N3  e+(2) and e+(5) annihilate (1, 1) modulo pi; e+(2)*e+(5) has least valuation 0  [96 of 96]
+  PASS  N4  det G is a unit and e+(2)*Y*adj(G)*Y^-1*e+(5) has least valuation 0  [96 of 96]
+  q_1 = pi^1 Q_1: least valuation valuation 2 in 96
+  q_2 = pi^2 Q_2: least valuation valuation 0 in 96
+  q_3 = pi^3 Q_3: least valuation valuation 3 in 96
+  q_4 = pi^4 Q_4: least valuation valuation 0 in 96
+  q_5 = pi^5 Q_5: least valuation valuation 2 in 96
+  q_6 = pi^6 Q_6: least valuation valuation 0 in 96
+  q_7 = pi^7 Q_7: least valuation valuation 3 in 96
+  q_8 = pi^8 Q_8: least valuation valuation 0 in 96
+  q_9 = pi^9 Q_9: least valuation valuation 2 in 96
+  q_10 = pi^10 Q_10: least valuation valuation 0 in 96
+level 18: 96 crossing matrices; orders 1 to 10
+  PASS  N1  q_1, ..., q_10 have entries in O_2  [96 of 96]
+  PASS  N2  q_1 = 2*(e+(2) - e+(5)); q_2 = e+(2) - e+(5) modulo pi  [96 of 96]
+  PASS  N3  e+(2) and e+(5) annihilate (1, 1) modulo pi; e+(2)*e+(5) has least valuation 0  [96 of 96]
+  PASS  N4  det G is a unit and e+(2)*Y*adj(G)*Y^-1*e+(5) has least valuation 0  [96 of 96]
+  q_1 = pi^1 Q_1: least valuation valuation 2 in 96
+  q_2 = pi^2 Q_2: least valuation valuation 0 in 96
+  q_3 = pi^3 Q_3: least valuation valuation 3 in 96
+  q_4 = pi^4 Q_4: least valuation valuation 0 in 96
+  q_5 = pi^5 Q_5: least valuation valuation 2 in 96
+  q_6 = pi^6 Q_6: least valuation valuation 0 in 96
+  q_7 = pi^7 Q_7: least valuation valuation 3 in 96
+  q_8 = pi^8 Q_8: least valuation valuation 0 in 96
+  q_9 = pi^9 Q_9: least valuation valuation 2 in 96
+  q_10 = pi^10 Q_10: least valuation valuation 0 in 96
+
+FAILS: 0
+real 30.03
+user 29.61
+sys 0.12
+exit 0

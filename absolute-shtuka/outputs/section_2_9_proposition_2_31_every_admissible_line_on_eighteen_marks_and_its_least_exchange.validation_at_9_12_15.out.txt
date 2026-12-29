@@ -1,0 +1,238 @@
+== args 3 1 0
+LINE d=5 X=15 1-4-2-8-5-7
+LINE d=5 X=15 1-4-7-5-2-8
+LINE d=5 X=15 1-7-4-2-5-8
+SUMMARY n=9 K=3 part=0/1 prune=1 pairs=12 leaves=16 admissible=6 cpu_s=0.0
+EXCHANGE-SUBSETS-TRIED j2=90 j3=81 j4=45; lines settled by the fast path of uncrossings 0
+HIST X=15 count=3 d2=0 d3=0 d4=0 d5=3
+HIST X=19 count=3 d2=0 d3=3 d4=0 d5=0
+exit 0
+== args 3 1 0 -nopr
+LINE d=5 X=15 1-4-2-8-5-7
+LINE d=5 X=15 1-4-7-5-2-8
+LINE d=5 X=15 1-7-4-2-5-8
+SUMMARY n=9 K=3 part=0/1 prune=0 pairs=20 leaves=60 admissible=6 cpu_s=0.0
+EXCHANGE-SUBSETS-TRIED j2=90 j3=81 j4=45; lines settled by the fast path of uncrossings 0
+HIST X=15 count=3 d2=0 d3=0 d4=0 d5=3
+HIST X=19 count=3 d2=0 d3=3 d4=0 d5=0
+exit 0
+== args 4 1 0
+LINE d=4 X=20 1-3-5-2-10-7-9-11-6 witness X=19 5-2-10-6-3-1-11-9-7
+LINE d=5 X=19 1-3-5-7-9-11-2-6-10
+LINE d=5 X=19 1-3-5-7-10-2-6-9-11
+LINE d=4 X=21 1-3-6-9-11-2-5-7-10 witness X=19 6-2-11-9-7-5-3-1-10
+LINE d=5 X=19 1-3-6-10-2-5-7-9-11
+LINE d=4 X=20 1-3-10-5-7-9-6-2-11 witness X=19 10-7-5-3-1-11-9-6-2
+LINE d=4 X=20 1-10-6-3-5-7-2-9-11 witness X=19 10-6-3-1-11-9-7-5-2
+SUMMARY n=12 K=4 part=0/1 prune=1 pairs=40 leaves=3800 admissible=2083 cpu_s=0.0
+EXCHANGE-SUBSETS-TRIED j2=2903 j3=1743 j4=637; lines settled by the fast path of uncrossings 1974
+HIST X=19 count=3 d2=0 d3=0 d4=0 d5=3
+HIST X=20 count=9 d2=6 d3=0 d4=3 d5=0
+HIST X=21 count=25 d2=18 d3=6 d4=1 d5=0
+HIST X=22 count=51 d2=39 d3=12 d4=0 d5=0
+HIST X=23 count=42 d2=36 d3=6 d4=0 d5=0
+HIST X=24 count=108 d2=102 d3=6 d4=0 d5=0
+HIST X=25 count=189 d2=168 d3=21 d4=0 d5=0
+HIST X=26 count=141 d2=141 d3=0 d4=0 d5=0
+HIST X=27 count=204 d2=204 d3=0 d4=0 d5=0
+HIST X=28 count=198 d2=198 d3=0 d4=0 d5=0
+HIST X=29 count=168 d2=168 d3=0 d4=0 d5=0
+HIST X=30 count=229 d2=229 d3=0 d4=0 d5=0
+HIST X=31 count=96 d2=96 d3=0 d4=0 d5=0
+HIST X=32 count=162 d2=162 d3=0 d4=0 d5=0
+HIST X=33 count=126 d2=126 d3=0 d4=0 d5=0
+HIST X=34 count=114 d2=114 d3=0 d4=0 d5=0
+HIST X=35 count=114 d2=114 d3=0 d4=0 d5=0
+HIST X=36 count=50 d2=50 d3=0 d4=0 d5=0
+HIST X=37 count=15 d2=15 d3=0 d4=0 d5=0
+HIST X=38 count=12 d2=12 d3=0 d4=0 d5=0
+HIST X=39 count=18 d2=18 d3=0 d4=0 d5=0
+HIST X=42 count=9 d2=9 d3=0 d4=0 d5=0
+exit 0
+== args 4 1 0 -nopr
+LINE d=4 X=20 1-3-5-2-10-7-9-11-6 witness X=19 5-2-10-6-3-1-11-9-7
+LINE d=5 X=19 1-3-5-7-9-11-2-6-10
+LINE d=5 X=19 1-3-5-7-10-2-6-9-11
+LINE d=4 X=21 1-3-6-9-11-2-5-7-10 witness X=19 6-2-11-9-7-5-3-1-10
+LINE d=5 X=19 1-3-6-10-2-5-7-9-11
+LINE d=4 X=20 1-3-10-5-7-9-6-2-11 witness X=19 10-7-5-3-1-11-9-6-2
+LINE d=4 X=20 1-10-6-3-5-7-2-9-11 witness X=19 10-6-3-1-11-9-7-5-2
+SUMMARY n=12 K=4 part=0/1 prune=0 pairs=56 leaves=20160 admissible=2083 cpu_s=0.0
+EXCHANGE-SUBSETS-TRIED j2=2903 j3=1743 j4=637; lines settled by the fast path of uncrossings 1974
+HIST X=19 count=3 d2=0 d3=0 d4=0 d5=3
+HIST X=20 count=9 d2=6 d3=0 d4=3 d5=0
+HIST X=21 count=25 d2=18 d3=6 d4=1 d5=0
+HIST X=22 count=51 d2=39 d3=12 d4=0 d5=0
+HIST X=23 count=42 d2=36 d3=6 d4=0 d5=0
+HIST X=24 count=108 d2=102 d3=6 d4=0 d5=0
+HIST X=25 count=189 d2=168 d3=21 d4=0 d5=0
+HIST X=26 count=141 d2=141 d3=0 d4=0 d5=0
+HIST X=27 count=204 d2=204 d3=0 d4=0 d5=0
+HIST X=28 count=198 d2=198 d3=0 d4=0 d5=0
+HIST X=29 count=168 d2=168 d3=0 d4=0 d5=0
+HIST X=30 count=229 d2=229 d3=0 d4=0 d5=0
+HIST X=31 count=96 d2=96 d3=0 d4=0 d5=0
+HIST X=32 count=162 d2=162 d3=0 d4=0 d5=0
+HIST X=33 count=126 d2=126 d3=0 d4=0 d5=0
+HIST X=34 count=114 d2=114 d3=0 d4=0 d5=0
+HIST X=35 count=114 d2=114 d3=0 d4=0 d5=0
+HIST X=36 count=50 d2=50 d3=0 d4=0 d5=0
+HIST X=37 count=15 d2=15 d3=0 d4=0 d5=0
+HIST X=38 count=12 d2=12 d3=0 d4=0 d5=0
+HIST X=39 count=18 d2=18 d3=0 d4=0 d5=0
+HIST X=42 count=9 d2=9 d3=0 d4=0 d5=0
+exit 0
+== args 5 1 0
+LINE d=5 X=23 1-3-6-8-4-2-13-11-9-7-12-14
+LINE d=4 X=25 1-3-6-8-4-2-14-12-9-7-11-13 witness X=24 3-6-8-12-14-2-4-1-13-11-9-7
+LINE d=4 X=25 1-3-6-8-11-13-9-7-4-2-14-12 witness X=23 6-8-13-11-9-7-3-1-12-14-2-4
+LINE d=5 X=23 1-3-6-8-13-11-9-7-4-2-12-14
+LINE d=4 X=27 1-3-7-4-2-11-13-9-6-8-14-12 witness X=26 3-7-4-2-14-12-1-13-11-9-6-8
+LINE d=5 X=23 1-3-7-4-2-13-11-9-6-8-12-14
+LINE d=5 X=23 1-3-7-9-6-4-2-13-11-8-12-14
+LINE d=5 X=23 1-3-7-9-11-13-2-14-12-8-6-4
+LINE d=5 X=23 1-3-7-9-11-13-8-6-4-2-14-12
+LINE d=5 X=23 1-3-7-9-11-14-12-8-6-4-2-13
+LINE d=5 X=23 1-3-7-9-12-8-6-4-2-13-11-14
+LINE d=5 X=23 1-3-7-9-13-11-8-6-4-2-12-14
+LINE d=5 X=23 1-3-8-6-4-2-13-11-7-9-12-14
+LINE d=5 X=23 1-3-8-6-4-2-14-12-7-9-11-13
+LINE d=4 X=27 1-3-9-7-11-13-2-14-12-6-8-4 witness X=26 3-9-7-11-13-2-12-14-1-4-6-8
+LINE d=4 X=27 1-3-9-7-11-14-12-6-8-4-2-13 witness X=25 9-7-4-2-13-1-3-14-12-6-8-11
+LINE d=5 X=23 1-3-13-11-8-6-4-2-7-9-12-14
+LINE d=5 X=23 1-3-13-11-9-7-4-2-6-8-12-14
+LINE d=4 X=27 1-3-14-11-13-4-2-6-8-12-9-7 witness X=25 14-2-4-13-11-8-6-3-1-7-9-12
+LINE d=5 X=23 1-3-14-12-8-6-4-2-7-9-11-13
+LINE d=4 X=27 1-3-14-12-8-11-13-4-2-6-9-7 witness X=26 14-2-4-13-11-8-12-6-9-7-3-1
+LINE d=4 X=25 1-3-14-12-9-7-4-2-6-8-11-13 witness X=24 14-12-7-9-3-1-13-11-8-6-4-2
+LINE d=4 X=27 1-4-2-11-13-9-7-3-6-8-14-12 witness X=24 4-2-13-11-9-7-3-1-12-14-8-6
+LINE d=5 X=23 1-4-2-13-11-9-7-3-6-8-12-14
+SUMMARY n=15 K=5 part=0/1 prune=1 pairs=85 leaves=3344008 admissible=1530168 cpu_s=4.1
+EXCHANGE-SUBSETS-TRIED j2=144208 j3=45942 j4=8862; lines settled by the fast path of uncrossings 1526247
+HIST X=23 count=15 d2=0 d3=0 d4=0 d5=15
+HIST X=24 count=60 d2=48 d3=12 d4=0 d5=0
+HIST X=25 count=177 d2=129 d3=45 d4=3 d5=0
+HIST X=26 count=426 d2=366 d3=60 d4=0 d5=0
+HIST X=27 count=1314 d2=1158 d3=150 d4=6 d5=0
+HIST X=28 count=2334 d2=2244 d3=90 d4=0 d5=0
+HIST X=29 count=4443 d2=4152 d3=291 d4=0 d5=0
+HIST X=30 count=7298 d2=7220 d3=78 d4=0 d5=0
+HIST X=31 count=11166 d2=11079 d3=87 d4=0 d5=0
+HIST X=32 count=17658 d2=17550 d3=108 d4=0 d5=0
+HIST X=33 count=22238 d2=22184 d3=54 d4=0 d5=0
+HIST X=34 count=29772 d2=29754 d3=18 d4=0 d5=0
+HIST X=35 count=38217 d2=38202 d3=15 d4=0 d5=0
+HIST X=36 count=48062 d2=48038 d3=24 d4=0 d5=0
+HIST X=37 count=57198 d2=57180 d3=18 d4=0 d5=0
+HIST X=38 count=66246 d2=66234 d3=12 d4=0 d5=0
+HIST X=39 count=71488 d2=71488 d3=0 d4=0 d5=0
+HIST X=40 count=82548 d2=82548 d3=0 d4=0 d5=0
+HIST X=41 count=86301 d2=86301 d3=0 d4=0 d5=0
+HIST X=42 count=89942 d2=89942 d3=0 d4=0 d5=0
+HIST X=43 count=90900 d2=90900 d3=0 d4=0 d5=0
+HIST X=44 count=93060 d2=93060 d3=0 d4=0 d5=0
+HIST X=45 count=87986 d2=87986 d3=0 d4=0 d5=0
+HIST X=46 count=83976 d2=83976 d3=0 d4=0 d5=0
+HIST X=47 count=79296 d2=79296 d3=0 d4=0 d5=0
+HIST X=48 count=69822 d2=69822 d3=0 d4=0 d5=0
+HIST X=49 count=68082 d2=68079 d3=3 d4=0 d5=0
+HIST X=50 count=55902 d2=55902 d3=0 d4=0 d5=0
+HIST X=51 count=53219 d2=53219 d3=0 d4=0 d5=0
+HIST X=52 count=43818 d2=43818 d3=0 d4=0 d5=0
+HIST X=53 count=37431 d2=37431 d3=0 d4=0 d5=0
+HIST X=54 count=29484 d2=29484 d3=0 d4=0 d5=0
+HIST X=55 count=25926 d2=25926 d3=0 d4=0 d5=0
+HIST X=56 count=19728 d2=19728 d3=0 d4=0 d5=0
+HIST X=57 count=14471 d2=14471 d3=0 d4=0 d5=0
+HIST X=58 count=11328 d2=11328 d3=0 d4=0 d5=0
+HIST X=59 count=9195 d2=9195 d3=0 d4=0 d5=0
+HIST X=60 count=6024 d2=6024 d3=0 d4=0 d5=0
+HIST X=61 count=4167 d2=4167 d3=0 d4=0 d5=0
+HIST X=62 count=3078 d2=3078 d3=0 d4=0 d5=0
+HIST X=63 count=2451 d2=2451 d3=0 d4=0 d5=0
+HIST X=64 count=1626 d2=1626 d3=0 d4=0 d5=0
+HIST X=65 count=735 d2=735 d3=0 d4=0 d5=0
+HIST X=66 count=558 d2=558 d3=0 d4=0 d5=0
+HIST X=67 count=429 d2=429 d3=0 d4=0 d5=0
+HIST X=68 count=318 d2=318 d3=0 d4=0 d5=0
+HIST X=69 count=111 d2=111 d3=0 d4=0 d5=0
+HIST X=70 count=78 d2=78 d3=0 d4=0 d5=0
+HIST X=71 count=66 d2=66 d3=0 d4=0 d5=0
+exit 0
+== args 5 1 0 -nopr
+LINE d=5 X=23 1-3-6-8-4-2-13-11-9-7-12-14
+LINE d=4 X=25 1-3-6-8-4-2-14-12-9-7-11-13 witness X=24 3-6-8-12-14-2-4-1-13-11-9-7
+LINE d=4 X=25 1-3-6-8-11-13-9-7-4-2-14-12 witness X=23 6-8-13-11-9-7-3-1-12-14-2-4
+LINE d=5 X=23 1-3-6-8-13-11-9-7-4-2-12-14
+LINE d=4 X=27 1-3-7-4-2-11-13-9-6-8-14-12 witness X=26 3-7-4-2-14-12-1-13-11-9-6-8
+LINE d=5 X=23 1-3-7-4-2-13-11-9-6-8-12-14
+LINE d=5 X=23 1-3-7-9-6-4-2-13-11-8-12-14
+LINE d=5 X=23 1-3-7-9-11-13-2-14-12-8-6-4
+LINE d=5 X=23 1-3-7-9-11-13-8-6-4-2-14-12
+LINE d=5 X=23 1-3-7-9-11-14-12-8-6-4-2-13
+LINE d=5 X=23 1-3-7-9-12-8-6-4-2-13-11-14
+LINE d=5 X=23 1-3-7-9-13-11-8-6-4-2-12-14
+LINE d=5 X=23 1-3-8-6-4-2-13-11-7-9-12-14
+LINE d=5 X=23 1-3-8-6-4-2-14-12-7-9-11-13
+LINE d=4 X=27 1-3-9-7-11-13-2-14-12-6-8-4 witness X=26 3-9-7-11-13-2-12-14-1-4-6-8
+LINE d=4 X=27 1-3-9-7-11-14-12-6-8-4-2-13 witness X=25 9-7-4-2-13-1-3-14-12-6-8-11
+LINE d=5 X=23 1-3-13-11-8-6-4-2-7-9-12-14
+LINE d=5 X=23 1-3-13-11-9-7-4-2-6-8-12-14
+LINE d=4 X=27 1-3-14-11-13-4-2-6-8-12-9-7 witness X=25 14-2-4-13-11-8-6-3-1-7-9-12
+LINE d=5 X=23 1-3-14-12-8-6-4-2-7-9-11-13
+LINE d=4 X=27 1-3-14-12-8-11-13-4-2-6-9-7 witness X=26 14-2-4-13-11-8-12-6-9-7-3-1
+LINE d=4 X=25 1-3-14-12-9-7-4-2-6-8-11-13 witness X=24 14-12-7-9-3-1-13-11-8-6-4-2
+LINE d=4 X=27 1-4-2-11-13-9-7-3-6-8-14-12 witness X=24 4-2-13-11-9-7-3-1-12-14-8-6
+LINE d=5 X=23 1-4-2-13-11-9-7-3-6-8-12-14
+SUMMARY n=15 K=5 part=0/1 prune=0 pairs=110 leaves=19958400 admissible=1530168 cpu_s=9.0
+EXCHANGE-SUBSETS-TRIED j2=144208 j3=45942 j4=8862; lines settled by the fast path of uncrossings 1526247
+HIST X=23 count=15 d2=0 d3=0 d4=0 d5=15
+HIST X=24 count=60 d2=48 d3=12 d4=0 d5=0
+HIST X=25 count=177 d2=129 d3=45 d4=3 d5=0
+HIST X=26 count=426 d2=366 d3=60 d4=0 d5=0
+HIST X=27 count=1314 d2=1158 d3=150 d4=6 d5=0
+HIST X=28 count=2334 d2=2244 d3=90 d4=0 d5=0
+HIST X=29 count=4443 d2=4152 d3=291 d4=0 d5=0
+HIST X=30 count=7298 d2=7220 d3=78 d4=0 d5=0
+HIST X=31 count=11166 d2=11079 d3=87 d4=0 d5=0
+HIST X=32 count=17658 d2=17550 d3=108 d4=0 d5=0
+HIST X=33 count=22238 d2=22184 d3=54 d4=0 d5=0
+HIST X=34 count=29772 d2=29754 d3=18 d4=0 d5=0
+HIST X=35 count=38217 d2=38202 d3=15 d4=0 d5=0
+HIST X=36 count=48062 d2=48038 d3=24 d4=0 d5=0
+HIST X=37 count=57198 d2=57180 d3=18 d4=0 d5=0
+HIST X=38 count=66246 d2=66234 d3=12 d4=0 d5=0
+HIST X=39 count=71488 d2=71488 d3=0 d4=0 d5=0
+HIST X=40 count=82548 d2=82548 d3=0 d4=0 d5=0
+HIST X=41 count=86301 d2=86301 d3=0 d4=0 d5=0
+HIST X=42 count=89942 d2=89942 d3=0 d4=0 d5=0
+HIST X=43 count=90900 d2=90900 d3=0 d4=0 d5=0
+HIST X=44 count=93060 d2=93060 d3=0 d4=0 d5=0
+HIST X=45 count=87986 d2=87986 d3=0 d4=0 d5=0
+HIST X=46 count=83976 d2=83976 d3=0 d4=0 d5=0
+HIST X=47 count=79296 d2=79296 d3=0 d4=0 d5=0
+HIST X=48 count=69822 d2=69822 d3=0 d4=0 d5=0
+HIST X=49 count=68082 d2=68079 d3=3 d4=0 d5=0
+HIST X=50 count=55902 d2=55902 d3=0 d4=0 d5=0
+HIST X=51 count=53219 d2=53219 d3=0 d4=0 d5=0
+HIST X=52 count=43818 d2=43818 d3=0 d4=0 d5=0
+HIST X=53 count=37431 d2=37431 d3=0 d4=0 d5=0
+HIST X=54 count=29484 d2=29484 d3=0 d4=0 d5=0
+HIST X=55 count=25926 d2=25926 d3=0 d4=0 d5=0
+HIST X=56 count=19728 d2=19728 d3=0 d4=0 d5=0
+HIST X=57 count=14471 d2=14471 d3=0 d4=0 d5=0
+HIST X=58 count=11328 d2=11328 d3=0 d4=0 d5=0
+HIST X=59 count=9195 d2=9195 d3=0 d4=0 d5=0
+HIST X=60 count=6024 d2=6024 d3=0 d4=0 d5=0
+HIST X=61 count=4167 d2=4167 d3=0 d4=0 d5=0
+HIST X=62 count=3078 d2=3078 d3=0 d4=0 d5=0
+HIST X=63 count=2451 d2=2451 d3=0 d4=0 d5=0
+HIST X=64 count=1626 d2=1626 d3=0 d4=0 d5=0
+HIST X=65 count=735 d2=735 d3=0 d4=0 d5=0
+HIST X=66 count=558 d2=558 d3=0 d4=0 d5=0
+HIST X=67 count=429 d2=429 d3=0 d4=0 d5=0
+HIST X=68 count=318 d2=318 d3=0 d4=0 d5=0
+HIST X=69 count=111 d2=111 d3=0 d4=0 d5=0
+HIST X=70 count=78 d2=78 d3=0 d4=0 d5=0
+HIST X=71 count=66 d2=66 d3=0 d4=0 d5=0
+exit 0

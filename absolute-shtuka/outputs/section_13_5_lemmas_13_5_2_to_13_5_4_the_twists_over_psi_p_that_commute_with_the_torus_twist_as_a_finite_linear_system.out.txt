@@ -1,0 +1,29 @@
+Part A. Positive control: for p = r the twist itself commutes
+  r = p = 2, a = 1: dimension over Q(i) = 1
+  r = p = 2, a = 2: dimension over Q(i) = 1
+  r = p = 3, a = 1: dimension over Q(i) = 1
+  r = p = 3, a = 2: dimension over Q(i) = 1
+  r = p = 5, a = 1: dimension over Q(i) = 1
+  r = p = 5, a = 2: dimension over Q(i) = 1
+Part B. No nonzero solution when (p + 1)|a| < r - 1
+  174 cases with (p + 1)|a| < r - 1: the solution space is zero in each
+Part D. The exponents of Theorem 13.5.1 with p = 2
+  r = 5: dimension over Q(i) for four lifts: a=1:[0]  a=2:[0]  a=4:[0]  a=5:[0]  a=8:[0]  a=10:[0]  a=11:[0]  a=13:[0]  a=16:[0]  a=17:[0]  a=19:[0]  a=20:[0]
+  r = 38: dimension over Q(i) for four lifts: a=1:[0]  a=2:[0]  a=4:[0]  a=5:[0]  a=8:[0]  a=10:[0]  a=11:[0]  a=13:[0]  a=16:[0]  a=17:[0]  a=19:[0]  a=20:[0]
+  r = 47: dimension over Q(i) for four lifts: a=1:[0]  a=2:[0]  a=4:[0]  a=5:[0]  a=8:[0]  a=10:[0]  a=11:[0]  a=13:[0]  a=16:[0]  a=17:[0]  a=19:[0]  a=20:[0]
+  r = 59: dimension over Q(i) for four lifts: a=1:[0]  a=2:[0]  a=4:[0]  a=5:[0]  a=8:[0]  a=10:[0]  a=11:[0]  a=13:[0]  a=16:[0]  a=17:[0]  a=19:[0]  a=20:[0]
+  r = 101: dimension over Q(i) for four lifts: a=1:[0]  a=2:[0]  a=4:[0]  a=5:[0]  a=8:[0]  a=10:[0]  a=11:[0]  a=13:[0]  a=16:[0]  a=17:[0]  a=19:[0]  a=20:[0]
+  cases with a nonzero solution space: 0
+Part E (added after the first run). Odd primes p, and the iterates as a second positive control
+  r = 2, p = r^2 = 4, a = 1: dimension over Q(i) = 1 (the second iterate is a solution)
+  r = 3, p = r^2 = 9, a = 1: dimension over Q(i) = 1 (the second iterate is a solution)
+  r = 5, p = r^2 = 25, a = 1: dimension over Q(i) = 1 (the second iterate is a solution)
+  r = 5, a in (1, 2, 4, 5), two lifts: dimension over Q(i): p=3:[0]  p=7:[0]  p=11:[0]  p=13:[0]
+  r = 38, a in (1, 2, 4, 5), two lifts: dimension over Q(i): p=3:[0]  p=7:[0]  p=11:[0]  p=13:[0]
+  r = 47, a in (1, 2, 4, 5), two lifts: dimension over Q(i): p=3:[0]  p=7:[0]  p=11:[0]  p=13:[0]
+  r = 59, a in (1, 2, 4, 5), two lifts: dimension over Q(i): p=3:[0]  p=7:[0]  p=11:[0]  p=13:[0]
+checks: 770, failures: 0
+real 7.29
+user 7.23
+sys 0.05
+exit 0

@@ -1,0 +1,9 @@
+systems checked: 424995
+systems that write the count: 69
+failures of (A): []
+failures of (B): []
+systems that do not write the count and write no value only by a repeated weight: 6191
+real 40.39
+user 39.79
+sys 0.34
+exit 0

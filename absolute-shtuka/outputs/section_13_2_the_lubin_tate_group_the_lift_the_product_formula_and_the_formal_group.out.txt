@@ -1,0 +1,47 @@
+PASS (a) a_1 = a_0 mod pi^1
+PASS (a) control: not mod pi^2
+PASS (a) a_2 = a_1 mod pi^2
+PASS (a) control: not mod pi^3
+PASS (a) a_3 = a_2 mod pi^3
+PASS (a) control: not mod pi^4
+PASS (a) a_4 = a_3 mod pi^4
+PASS (a) control: not mod pi^5
+PASS (a) a_5 = a_4 mod pi^5
+PASS (a) control: not mod pi^6
+PASS (a) a_6 = a_5 mod pi^6
+PASS (a) control: not mod pi^7
+PASS (b) f^(1)(X) = X prod g(f^(j)(X))
+PASS (b) f^(2)(X) = X prod g(f^(j)(X))
+PASS (b) f^(3)(X) = X prod g(f^(j)(X))
+PASS (b) f^(4)(X) = X prod g(f^(j)(X))
+PASS (b) f^(5)(X) = X prod g(f^(j)(X))
+PASS (b) f^(6)(X) = X prod g(f^(j)(X))
+PASS (c) f(X + pi^1 D) - f(X) in pi^2
+PASS (c) f(X + pi^2 D) - f(X) in pi^3
+PASS (c) f(X + pi^3 D) - f(X) in pi^4
+PASS (c) f(X + pi^4 D) - f(X) in pi^5
+PASS (c) f(X + pi^5 D) - f(X) in pi^6
+PASS (c) f(X + pi^6 D) - f(X) in pi^7
+PASS (d) L(f(X)) = pi L(X) to degree 10
+PASS (d) E(L(X)) = X to degree 10
+PASS (d) [pi] = E(pi L) = f
+PASS (d) [0 + 1 i] has coefficients in Z_2[i], not all in Z[i]: True
+PASS (d) [2 + 0 i] has coefficients in Z_2[i], not all in Z[i]: True
+PASS (d) [3 + 2 i] has coefficients in Z_2[i], not all in Z[i]: True
+PASS (d) [-1 + 0 i] has coefficients in Z_2[i], not all in Z[i]: True
+PASS (d) [1 + -1 i] has coefficients in Z_2[i], not all in Z[i]: True
+PASS (d) F has coefficients in Z_2[i] (degree <= 10)
+PASS (d) control: L does not have coefficients in Z_2[i]
+PASS (d) F = X + Y mod degree 2
+PASS (d) f(F(X, Y)) = F(f(X), f(Y)) to degree 10
+PASS (e) x_0 integral, x_0 = y mod y^2
+PASS (e) x_1 integral, x_1 = y mod y^2
+PASS (e) x_2 integral, x_2 = y mod y^2
+PASS (e) x_3 integral, x_3 = y mod y^2
+PASS (e) x_4 integral, x_4 = y mod y^2
+PASS (e) x_5 integral, x_5 = y mod y^2
+ALL PASS
+real 0.35
+user 0.29
+sys 0.01
+exit 0
